@@ -1,0 +1,507 @@
+{
+  "generatedAt": "2026-11-29T03:34:39.659Z",
+  "sources": [
+    {
+      "path": "114年/114中國醫/化學.pdf.md",
+      "sha256": "b23436c78d0b0b516aba7285079a3974ca3df6e1dc116ec7ba42e07f7b676f58",
+      "subject": "化學",
+      "school": "中國醫",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114中國醫/國文.pdf.md",
+      "sha256": "85e7e2bf109285c4a09994a1c8c1aca5ae06417a8d0091f5e3167037858a97a1",
+      "subject": "國文",
+      "school": "中國醫",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114中國醫/物學.pdf.md",
+      "sha256": "96e7cad64ba2e9c9095fda29f476b163e04a63e3b41be897fac5ceb48a64a52f",
+      "subject": "生物",
+      "school": "中國醫",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114中國醫/英文.pdf.md",
+      "sha256": "9b72872e53e676192aa89417e09f28966fa895c1349832a8c9dd19bcbfd35dfa",
+      "subject": "英文",
+      "school": "中國醫",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114中興/化學.pdf.md",
+      "sha256": "5c7833bd98c8d6863eb4c495b68faa13b879f0768d508dd415afada542121636",
+      "subject": "化學",
+      "school": "中興",
+      "year": "114",
+      "parsed": 45,
+      "answers": 45,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114中興/生物.pdf.md",
+      "sha256": "2f8152ed4b1bc8d1dc3decb3d2a9f6fa19c7baf14efe53beb10245400f80df9e",
+      "subject": "生物",
+      "school": "中興",
+      "year": "114",
+      "parsed": 70,
+      "answers": 70,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114中興/英文.pdf.md",
+      "sha256": "2f152c0c874cd1b21bb5996e3738ae4c9beacec1cdb48f5265c8a9d8185c93bb",
+      "subject": "英文",
+      "school": "中興",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114慈濟/化學.pdf.md",
+      "sha256": "f4bf05466228d162e66493bde2239f627677e50dac12ca2b7178e28c11e6d4a7",
+      "subject": "化學",
+      "school": "慈濟",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 1,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114慈濟/國文.pdf.md",
+      "sha256": "5078872ab0bad15b97c58bf200f6be31b0a80592931eafdf136209bba45846d4",
+      "subject": "國文",
+      "school": "慈濟",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114慈濟/生物.pdf.md",
+      "sha256": "850139b98d192c9a34894c93c42dfe47fa0141c42f2ae78b957f52e5cc21eac6",
+      "subject": "生物",
+      "school": "慈濟",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114慈濟/英文.pdf.md",
+      "sha256": "98b503386246cd9c4980152c900525cc517f7def204bdc909ae50925f601bec5",
+      "subject": "英文",
+      "school": "慈濟",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114私醫/化學.pdf.md",
+      "sha256": "f1d56f3b2dcb777ab568bc3ab74bc778e04be8d896e925f248200abf618687b4",
+      "subject": "化學",
+      "school": "私醫",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114私醫/國文.pdf.md",
+      "sha256": "18455c99d391554425a87cd4079fa459c240d41ba4f5d0437f500896b01a336f",
+      "subject": "國文",
+      "school": "私醫",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114私醫/物學.pdf.md",
+      "sha256": "8b12fca4005622a00e64f93df65358ac176b8e61ef4ddfc81fd3f0948c8892c9",
+      "subject": "生物",
+      "school": "私醫",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114私醫/英文.pdf.md",
+      "sha256": "a1577824033df15fb168fb475277e33b9d151572ffd1ecb8b0ebe467d602f043",
+      "subject": "英文",
+      "school": "私醫",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114義守/化學.pdf.md",
+      "sha256": "5f816de0250805907bda68d35be5dff7fb7fe899be4ff78687f28683d204066e",
+      "subject": "化學",
+      "school": "義守",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114義守/國文.pdf.md",
+      "sha256": "ff5b997d91b93747b1cd6b8061ac608842308468d009569a04097d41049a9957",
+      "subject": "國文",
+      "school": "義守",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114義守/生物.pdf.md",
+      "sha256": "41c34c40ad2359036a1dc5346cdb53373c6a156c9e23938e85efcfabc24825b6",
+      "subject": "生物",
+      "school": "義守",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114義守/英文.pdf.md",
+      "sha256": "ada2e473c0ed8a99389ff8833c12c9f38405bd816ec91523cfb4f274cf766082",
+      "subject": "英文",
+      "school": "義守",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "114年/114高醫/化學.pdf.md",
+      "sha256": "f950db1dc25cca92298e1518373fc864d69b4a28f6f3888aa28dd05cc83bbc77",
+      "subject": "化學",
+      "school": "高醫",
+      "year": "114",
+      "parsed": 90,
+      "answers": 90,
+      "incomplete": 0,
+      "possibleImageMissing": 27
+    },
+    {
+      "path": "114年/114高醫/生物.pdf.md",
+      "sha256": "312b5df7ce1809e75385e575defedad329a42018e514a65eef488116f1971cf7",
+      "subject": "生物",
+      "school": "高醫",
+      "year": "114",
+      "parsed": 90,
+      "answers": 90,
+      "incomplete": 0,
+      "possibleImageMissing": 2
+    },
+    {
+      "path": "114年/114高醫/英文.pdf.md",
+      "sha256": "635e4d9bdd15303e3a9a64cf90e4d692273582b215b30952e95f7a14f12bf166",
+      "subject": "英文",
+      "school": "高醫",
+      "year": "114",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/中國醫/化學.pdf.md",
+      "sha256": "96f9e61ce7df7517eb29b225a57ced316071306db7ddd961b039cc9cb77b8e7b",
+      "subject": "化學",
+      "school": "中國醫",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/中國醫/國文.pdf.md",
+      "sha256": "4330f80707ca3e3aa08020fe8508827840fbbbc8a9e55dfd06cde3e2488c8930",
+      "subject": "國文",
+      "school": "中國醫",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/中國醫/生物.pdf.md",
+      "sha256": "cd5fc0d891beab77518a12dd85a98d47b0e72f64581bc6f5c8c92b0727b6182d",
+      "subject": "生物",
+      "school": "中國醫",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/中國醫/英文.pdf.md",
+      "sha256": "780c3ce3bb814497b08d5a22defa7a1b9a45d79ebb8666ac0df4c473241c21e7",
+      "subject": "英文",
+      "school": "中國醫",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/中興/化學.pdf.md",
+      "sha256": "d6903b771aec949ced69b0af2ca298fa9cdd6aa0b2173ae47bc1d58c8d82b375",
+      "subject": "化學",
+      "school": "中興",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 16
+    },
+    {
+      "path": "115年/中興/生物.pdf.md",
+      "sha256": "4afef109df46e0eaee62e84595a61a0899757b7c1ec4ecd64d78993ce4a0fc85",
+      "subject": "生物",
+      "school": "中興",
+      "year": "115",
+      "parsed": 75,
+      "answers": 75,
+      "incomplete": 3,
+      "possibleImageMissing": 2
+    },
+    {
+      "path": "115年/中興/英文.pdf.md",
+      "sha256": "fee0cc6436f4f9f18aed0a3e7272cdbe62101cbab732b338baa30e72c5553215",
+      "subject": "英文",
+      "school": "中興",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 10,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/慈濟/化學.pdf.md",
+      "sha256": "9a70c8caa764a4146791ff5f9692e045d1a0bea0ae46a1746bfc6fe42a9151d8",
+      "subject": "化學",
+      "school": "慈濟",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/慈濟/國文.pdf.md",
+      "sha256": "26013a174a2ea96f195e0f725cf83ac0b35a46a4a53369afe4e43bc54c81930a",
+      "subject": "國文",
+      "school": "慈濟",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/慈濟/物學.pdf.md",
+      "sha256": "8f190ffef6b5b9d97972fc4612d027ed86844e1e8084a1dc3568b287229bf50c",
+      "subject": "生物",
+      "school": "慈濟",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/慈濟/英文.pdf.md",
+      "sha256": "b6617ee074e307390546e3de6718ab3e680ea54e320ecd32457cfb3db6faebfc",
+      "subject": "英文",
+      "school": "慈濟",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/私醫/化學.pdf.md",
+      "sha256": "1545e3c451cb88ac2a0c10221178b173e807b2d51ddb6fae1f20c5c801237ce4",
+      "subject": "化學",
+      "school": "私醫",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/私醫/國文.pdf.md",
+      "sha256": "16fedd66ec5061146a6b2ba6decfa3e477ad4e7758a09e5b77c92b1bfea0e899",
+      "subject": "國文",
+      "school": "私醫",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/私醫/生物.pdf.md",
+      "sha256": "77b7f55b4761afdf930a33bf238bf5f0ddd827bbcd87197f619a3312149be8a5",
+      "subject": "生物",
+      "school": "私醫",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/私醫/英文.pdf.md",
+      "sha256": "2c21f7653dc196f2cf1e2183169c62260a17a073619410de1981786926b531b8",
+      "subject": "英文",
+      "school": "私醫",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/義守/化學.pdf.md",
+      "sha256": "c7c40ea12719e8207a4a4f9356d1e4fed0633fcda772086451b7810c636fd3e6",
+      "subject": "化學",
+      "school": "義守",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/義守/國文.pdf.md",
+      "sha256": "a242a32eadd1b33df0a55fc69f32224ad10e8a8e64ffb9ac819abdbcc911bf72",
+      "subject": "國文",
+      "school": "義守",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/義守/生物.pdf.md",
+      "sha256": "1a8f692ec19b7e1a05ece1f8e2b3a4b508e91758a0c2019143fd89f7e659ff47",
+      "subject": "生物",
+      "school": "義守",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/義守/英文.pdf.md",
+      "sha256": "e4f29adcc829b112fa994c5db7826b9e8f0fff395d39614687e9c549a89dbaaa",
+      "subject": "英文",
+      "school": "義守",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/高醫/化學.pdf.md",
+      "sha256": "5251a602798e2d719ae5974738cbb7f3d112796761686c3985567024a74bd94e",
+      "subject": "化學",
+      "school": "高醫",
+      "year": "115",
+      "parsed": 90,
+      "answers": 90,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/高醫/生物.pdf.md",
+      "sha256": "3038f14bedb82d0bef990cd9d54ff2aef03f849e93316aa9a59bfc02d26eed15",
+      "subject": "生物",
+      "school": "高醫",
+      "year": "115",
+      "parsed": 90,
+      "answers": 90,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    },
+    {
+      "path": "115年/高醫/英文.pdf.md",
+      "sha256": "ae306bad0575c0adc6d142b74c0644e5df78b90c21d3e01a5aec63f4af17cb3f",
+      "subject": "英文",
+      "school": "高醫",
+      "year": "115",
+      "parsed": 50,
+      "answers": 50,
+      "incomplete": 0,
+      "possibleImageMissing": 0
+    }
+  ],
+  "excluded": [
+    {
+      "path": "114年/114中山",
+      "reason": "掃描 PDF，依需求延後 OCR"
+    },
+    {
+      "path": "115年/中山",
+      "reason": "掃描 PDF，依需求延後 OCR"
+    }
+  ],
+  "totals": {
+    "questions": 2400,
+    "withAnswer": 2400,
+    "incomplete": 14,
+    "possibleImageMissing": 47,
+    "relatedLinks": 2175,
+    "reviewedExplanations": 0
+  }
+}

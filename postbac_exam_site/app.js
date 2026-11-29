@@ -1,0 +1,293 @@
+(() => {
+  'use strict';
+  const notes = window.QUESTION_NOTES || {};
+  const questions = (window.QUESTION_DATA || []).map(q => {
+    const note = notes[q.id];
+    if (!note) return q;
+    return {...q, stem: note.stem ?? q.stem, options: {...q.options,...note.options},
+      incomplete: q.incomplete && !note.transcriptionChecked};
+  });
+  const byId = new Map(questions.map(q => [q.id, q]));
+  const report = window.IMPORT_REPORT || {};
+  const $ = id => document.getElementById(id);
+  const app = $('app'), controls = $('controls'), dialog = $('relatedDialog');
+  const key = 'postbac_exam_progress_v1';
+  const read = (name, fallback) => { try { return JSON.parse(localStorage.getItem(name)) ?? fallback; } catch { return fallback; } };
+  const write = (name, value) => { try { localStorage.setItem(name, JSON.stringify(value)); } catch {} };
+  const progress = read(key, {});
+  const drafts = new Map();
+  let view = 'bank', exam = null, result = null, reviewFilter = 'all', page = 0, modalState;
+  const html = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const listOptions = field => [...new Set(questions.map(q => q[field]))].sort().map(v => `<option>${html(v)}</option>`).join('');
+  const labelled = q => `${q.year} ${q.school} ${q.subject} 第 ${q.number} 題`;
+  const letters = q => Object.keys(q.options || {});
+  const validAnswer = q => !!q.answer && (q.multiple ? [...q.answer].every(k=>letters(q).includes(k)) : letters(q).includes(q.answer));
+  const usable = q => !q.incomplete && validAnswer(q)
+    && Object.values(q.options).every(v=>String(v ?? '').trim())
+    && (!q.possibleImageMissing || notes[q.id]?.imageChecked);
+  const topic = q => notes[q.id]?.topic || '待標註觀念';
+  for (const field of ['year','school','subject']) $(field).insertAdjacentHTML('beforeend', listOptions(field));
+  const theme = read('postbac_exam_theme', 'tea');
+  $('theme').value = ['tea','dark','light'].includes(theme) ? theme : 'tea';
+  document.documentElement.dataset.theme = $('theme').value;
+  $('theme').onchange = () => {
+    document.documentElement.dataset.theme = $('theme').value;
+    write('postbac_exam_theme', $('theme').value);
+  };
+
+  function update(id, values) {
+    progress[id] = {...progress[id], ...values};
+    write(key, progress);
+  }
+  function score(q, answer) {
+    const old = progress[q.id] || {}, correct = answer === q.answer;
+    update(q.id, {lastAnswer: answer, gradedAnswer: answer, attempts: (old.attempts || 0) + 1,
+      correctCount: (old.correctCount || 0) + Number(correct), wrong: !!old.wrong || !correct});
+  }
+  function renderStem(q) {
+    if (q.imageQuestion) return '請依原卷題面作答。';
+    const stem = q.stem || '題幹待核';
+    let cursor = 0;
+    let marked = '';
+    for (const [start,end,label] of q.stemUnderlines ?? []) {
+      marked += html(stem.slice(cursor,start)) + `<u>${html(stem.slice(start,end))}</u>${label?`<sub>(${html(label)})</sub>`:''}`;
+      cursor = end;
+    }
+    return marked + html(stem.slice(cursor));
+  }
+  function card(q, mode, state = {}) {
+    const n = notes[q.id] || {}, p = progress[q.id] || {};
+    const taking = mode === 'exam', reviewing = mode === 'result', popup = mode === 'popup';
+    const showFlags = !popup && !(reviewing && result.preview);
+    const {choice, revealed = false, explain = false} = state;
+    const flagged = q.possibleImageMissing && !n.imageChecked;
+    const source = q.sourceFile.replace(/\.md$/, '').split('/').map(encodeURIComponent).join('/');
+    return `<article class="q" data-id="${html(q.id)}">
+      <div class="meta"><span class="tag">${html(labelled(q))}</span>
+      ${n.topic && !taking ? `<span class="tag">${html(n.topic)}</span>` : ''}
+      ${q.incomplete ? '<span class="tag danger">題文待核</span>' : ''}
+      ${flagged ? '<span class="tag danger">可能缺圖</span>' : ''}
+      ${showFlags ? `<span class="qno"></span><button class="flag ${p.uncertain?'on':''}" data-do="uncertain" aria-pressed="${!!p.uncertain}" aria-label="不確定">？</button><button class="flag ${p.favorite?'on':''}" data-do="favorite" aria-pressed="${!!p.favorite}" aria-label="收藏">★</button>` : ''}</div>
+      ${n.passage || q.passage || n.passageImages?.length ? `<details class="passage" ${state.passageOpen?'open':''}><summary>閱讀文章</summary>
+        ${n.passageImages?.length ? n.passageImages.map((src,i)=>`<a href="${html(src)}" target="_blank" rel="noopener" aria-label="放大原卷文章第 ${i+1} 部分"><img class="question-image" src="${html(src)}" alt="原卷閱讀文章第 ${i+1} 部分" loading="lazy"></a>`).join('') : `<p>${html(n.passage || q.passage).replace(new RegExp('__'+q.number+'__','g'),'<mark>__'+q.number+'__</mark>')}</p>`}</details>` : ''}
+      <div class="stem">${renderStem(q)}</div>
+      ${n.image ? `<img class="question-image" src="${html(n.image)}" alt="原卷題圖">` : ''}
+      ${q.originalImages?.map((src,i)=>`<a href="${html(src)}" target="_blank" rel="noopener" aria-label="放大原卷題面第 ${i+1} 部分"><img class="question-image" src="${html(src)}" alt="原卷題面第 ${i+1} 部分" loading="lazy"></a>`).join('') ?? ''}
+      ${flagged || q.incomplete ? `<p class="notice">請對照<a href="../${source}" target="_blank" rel="noopener">原題 PDF</a>確認題文與圖示。</p>` : ''}
+      ${q.multiple ? '<p class="tag">複選題 · 選出所有正確選項</p>' : ''}
+      <div class="options">${letters(q).map(k => {
+        const selected = (choice || '').includes(k);
+        const correct = revealed && !!q.answer?.includes(k);
+        const wrong = revealed && selected && !q.answer?.includes(k) && !!q.answer;
+        const option = q.layoutReview && (q.options[k]||'').length > 450 ? '選項排版待核，請對照原卷' : (n.options?.[k] ?? q.options[k] ?? '題文待核');
+        return `<button class="option ${selected?'selected':''} ${correct?'correct':''} ${wrong?'wrong':''}" data-do="pick" data-option="${k}" aria-pressed="${selected}" ${reviewing?'disabled':''}><span class="letter">${k}</span><span>${html(option)}${correct?' <strong class="verdict">✓ 正解</strong>':wrong?' <strong class="verdict">✕ 你的答案</strong>':''}</span></button>`;
+      }).join('')}</div>
+      ${taking ? '' : `<div class="actions">
+        ${!reviewing && !popup && usable(q) ? '<button class="primary" data-do="submit">送出答案</button>' : ''}
+        <button class="small" data-do="answer">${revealed?'收合答案':'顯示答案'}</button>
+        <button class="small" data-do="explain">${explain?'收合詳解':'顯示詳解'}</button>
+        ${showFlags && p.wrong ? '<button class="small danger" data-do="clearWrong">已理解，移出錯題</button>' : ''}
+        ${showFlags && p.favorite ? '<button class="small" data-do="clearFavorite">移出收藏</button>' : ''}</div>
+        ${revealed ? `<div class="answer open" role="status">原卷答案 <b>${html(q.answer || '待核')}</b>${state.graded ? (choice===q.answer?' · 答對':' · 答錯') : ''}${n.answerNote ? `<br>${html(n.answerNote)}` : ''}</div>` : ''}
+        ${explain ? `<div class="explanation open"><div class="note">${html(n.explanation || q.explanation || '這題的詳解仍在編寫中。')}</div>
+        ${n.reference ? `<p><a class="source-reference" href="${html(n.reference[1])}" target="_blank" rel="noopener">${html(n.reference[0])}</a></p>` : ''}
+        ${q.sourcePage || n.sourcePage ? `<p><a class="source-reference" href="../${source}#page=${Number(q.sourcePage || n.sourcePage)}" target="_blank" rel="noopener">對照原題 PDF 第 ${Number(q.sourcePage || n.sourcePage)} 頁</a></p>` : ''}
+        ${(n.related ?? q.related)?.length ? `<div class="related"><b>${n.related?'同觀念練習':'相似題候選（自動比對）'}</b><div>${(n.related ?? q.related).map(r => byId.get(r.id)).filter(Boolean).map(x => `<button class="small" data-do="related" data-target="${html(x.id)}">${html(labelled(x))}</button>`).join('')}</div></div>` : ''}</div>` : ''}`}
+      </article>`;
+  }
+  function stateFor(q, mode) {
+    if (mode === 'exam') return {choice: exam.answers[q.id]};
+    if (mode === 'result') return result.states[q.id] ??= {choice: result.answers[q.id], revealed: true, graded: true};
+    if (mode === 'popup') return modalState;
+    if (!drafts.has(q.id)) {
+      const choice = progress[q.id]?.gradedAnswer;
+      drafts.set(q.id, {choice, revealed: !!choice, graded: !!choice});
+    }
+    return drafts.get(q.id);
+  }
+  function renderCard(q, mode) { return card(q, mode, stateFor(q, mode)); }
+  function bank() {
+    const year = $('year').value, school = $('school').value, subject = $('subject').value;
+    const term = $('search').value.trim().toLowerCase(), filter = $('mode').value;
+    let visible = questions.filter(q => {
+      const p = progress[q.id] || {};
+      return (!year || q.year === year) && (!school || q.school === school) && (!subject || q.subject === subject)
+        && (!term || [q.stem, JSON.stringify(q.options), topic(q), labelled(q)].join(' ').toLowerCase().includes(term))
+        && (filter === 'all' || (filter === 'unanswered' ? !p.attempts : p[filter]));
+    });
+    if (filter === 'wrong') visible.sort((a,b) => (progress[b.id].attempts - progress[b.id].correctCount) - (progress[a.id].attempts - progress[a.id].correctCount));
+    const pages = Math.max(1, Math.ceil(visible.length / 30));
+    page = Math.min(page, pages - 1);
+    app.innerHTML = `<div class="summary">符合 ${visible.length} 題 · 第 ${page+1} / ${pages} 頁 · 全庫已作答 ${questions.filter(q => progress[q.id]?.attempts).length} 題</div>
+      ${visible.slice(page*30,page*30+30).map(q => renderCard(q,'bank')).join('') || '<p>沒有符合條件的題目。</p>'}
+      <div class="actions"><button class="small" id="prev" ${page===0?'disabled':''}>上一頁</button><button class="small" id="next" ${page+1>=pages?'disabled':''}>下一頁</button></div>`;
+    $('prev').onclick = () => { page--; bank(); window.scrollTo(0,0); };
+    $('next').onclick = () => { page++; bank(); window.scrollTo(0,0); };
+  }
+  function setup() {
+    app.innerHTML = `<section class="setup"><h2>考試模式</h2><div class="setup-grid">
+      ${[['year','年度'],['school','學校'],['subject','科目']].map(([field,label]) => `<label>${label}<select id="exam-${field}"><option value="">全部</option>${listOptions(field)}</select></label>`).join('')}
+      <label>題數<select id="exam-count"><option>20</option><option>50</option><option>100</option><option value="all">全部</option></select></label></div>
+      <p id="available" aria-live="polite"></p><div class="actions"><button id="start" class="primary">開始考試</button><button id="preview" class="small">預覽交卷結果</button></div></section>`;
+    const pool = () => questions.filter(q => usable(q) && ['year','school','subject'].every(f => !$('exam-'+f).value || q[f] === $('exam-'+f).value));
+    function availability() {
+      const count = pool().length;
+      $('available').textContent = `可選 ${count} 題。待核題文與可能缺圖題暫不計分。`;
+      $('start').disabled = $('preview').disabled = count === 0;
+    }
+    for (const f of ['year','school','subject']) $('exam-'+f).onchange = availability;
+    availability();
+    $('start').onclick = () => {
+      const selected = pool(), count = $('exam-count').value;
+      if (count !== 'all') {
+        for (let i=selected.length-1;i>0;i--) {
+          const j = Math.floor(Math.random()*(i+1));
+          [selected[i],selected[j]] = [selected[j],selected[i]];
+        }
+      }
+      exam = {questions: count === 'all' ? selected : selected.slice(0, Number(count)), answers: {}, elapsed: 0, since: Date.now()};
+      renderExam();
+    };
+    $('preview').onclick = () => {
+      const annotated = pool().filter(q => notes[q.id]?.topic);
+      const sample = (annotated.length ? annotated : pool()).slice(0,6);
+      result = {questions: sample, answers: Object.fromEntries(sample.map((q,i) => [q.id, i%2 ? q.answer : letters(q).find(k=>!q.answer.includes(k)) || q.answer[0]])), elapsed: 135000, preview: true, states: {}};
+      reviewFilter = 'all';
+      renderResult();
+    };
+  }
+  const elapsed = () => exam.elapsed + (exam.since === null ? 0 : Date.now() - exam.since);
+  function clock(ms) {
+    const seconds = Math.floor(ms/1000);
+    return [Math.floor(seconds/60),seconds%60].map(n => String(n).padStart(2,'0')).join(':');
+  }
+  function renderExam() {
+    app.innerHTML = `<section class="exam-head"><h2>模擬考</h2><div class="actions"><output id="clock">${clock(elapsed())}</output><button id="pause" class="small">暫停計時</button><button id="reset" class="small">計時歸零</button></div></section>
+      ${exam.questions.map(q => renderCard(q,'exam')).join('')}
+      <div class="submitbar"><span id="answered"></span><button id="finish" class="primary">交卷並計分</button></div>`;
+    examStatus();
+    $('pause').onclick = () => {
+      if (exam.since === null) exam.since = Date.now();
+      else { exam.elapsed = elapsed(); exam.since = null; }
+      $('pause').textContent = exam.since === null ? '繼續計時' : '暫停計時';
+    };
+    $('reset').onclick = () => { exam.elapsed = 0; if (exam.since !== null) exam.since = Date.now(); $('clock').textContent = '00:00'; };
+    $('finish').onclick = () => {
+      if (Object.keys(exam.answers).length !== exam.questions.length || !confirm('確定交卷？')) return;
+      for (const q of exam.questions) { score(q,exam.answers[q.id]); drafts.delete(q.id); }
+      result = {...exam, elapsed: elapsed(), states: {}};
+      exam = null;
+      reviewFilter = 'all';
+      renderResult();
+      window.scrollTo(0,0);
+    };
+  }
+  function examStatus() {
+    const count = Object.keys(exam.answers).length;
+    $('answered').textContent = `已作答 ${count} / ${exam.questions.length}`;
+    $('finish').disabled = count !== exam.questions.length;
+  }
+  setInterval(() => { if (exam && $('clock')) $('clock').textContent = clock(elapsed()); },250);
+
+  function renderResult() {
+    const wrong = result.questions.filter(q => result.answers[q.id] !== q.answer);
+    const uncertain = result.questions.filter(q => progress[q.id]?.uncertain);
+    const groups = new Map();
+    for (const q of result.questions) {
+      const label = notes[q.id]?.topic || `${q.subject}（觀念待標註）`;
+      if (!groups.has(label)) groups.set(label, []);
+      groups.get(label).push(q);
+    }
+    const rows = [...groups].map(([label, group]) => ({label, total:group.length, misses: group.filter(q => wrong.includes(q))})).filter(row => row.misses.length).sort((a,b) => b.misses.length/b.total-a.misses.length/a.total);
+    const visible = reviewFilter === 'wrong' ? wrong : reviewFilter === 'uncertain' ? uncertain : result.questions;
+    app.innerHTML = `<section class="result"><h2>${result.preview?'交卷結果預覽':'考試結果'}</h2>
+      <p class="score">${((1-wrong.length/result.questions.length)*100).toFixed(1)} 分</p>
+      <p>答對 ${result.questions.length-wrong.length} / ${result.questions.length} · 作答時間 ${clock(result.elapsed)} · 不確定 ${uncertain.length} 題</p>
+      ${result.preview?'<p>以下為示範成績，未計入練習紀錄。</p>':''}
+      <h3>錯題觀念</h3>
+      ${rows.length ? `<ul>${rows.map(r => `<li>${html(r.label)} · 答錯 ${r.misses.length} / ${r.total} · ${html(r.misses.map(labelled).join('、'))}</li>`).join('')}</ul>` : '<p>本次全數答對。</p>'}
+      <div class="actions"><button id="reviewAll" class="small">全部</button><button id="reviewWrong" class="small">錯題（${wrong.length}）</button><button id="reviewUncertain" class="small">不確定（${uncertain.length}）</button><button id="again" class="primary">返回考試設定</button></div></section>
+      ${visible.map(q => renderCard(q,'result')).join('') || '<p>沒有符合條件的題目。</p>'}`;
+    $('again').onclick = () => { result = null; setup(); window.scrollTo(0,0); };
+    for (const [id, filter] of [['reviewAll','all'],['reviewWrong','wrong'],['reviewUncertain','uncertain']]) {
+      $(id).setAttribute('aria-pressed', reviewFilter === filter);
+      $(id).onclick = () => { reviewFilter = filter; renderResult(); };
+    }
+  }
+  function popup(id) {
+    const q = byId.get(id);
+    if (!q) return;
+    modalState = {};
+    $('relatedContent').innerHTML = renderCard(q,'popup');
+    if (!dialog.open) dialog.showModal();
+    dialog.scrollTop = 0;
+  }
+  function actions(event, mode) {
+    const button = event.target.closest('[data-do]');
+    const article = button?.closest('[data-id]');
+    if (!article) return;
+    const q = byId.get(article.dataset.id), action = button.dataset.do, state = stateFor(q,mode);
+    const passageOpen = !!article.querySelector?.('.passage')?.open;
+    if (action === 'related') { popup(button.dataset.target); return; }
+    if (action === 'pick') {
+      const key = button.dataset.option;
+      const previous = state.choice || '';
+      const choice = q.multiple ? (previous.includes(key) ? previous.replace(key,'') : [...previous,key].sort().join('')) : key;
+      if (mode === 'exam') {
+        if (choice) exam.answers[q.id] = choice;
+        else delete exam.answers[q.id];
+        examStatus();
+      }
+      else Object.assign(state,{choice,revealed:false,graded:false});
+    }
+    if (action === 'submit') {
+      if (!state.choice) { alert('請先選擇答案。'); return; }
+      if (!state.graded) score(q,state.choice);
+      Object.assign(state,{revealed:true,graded:true});
+    }
+    if (action === 'answer') state.revealed = !state.revealed;
+    if (action === 'explain') state.explain = !state.explain;
+    if (action === 'uncertain') update(q.id,{uncertain:!progress[q.id]?.uncertain});
+    if (action === 'favorite') update(q.id,{favorite:true});
+    if (action === 'clearWrong' || action === 'clearFavorite') {
+      update(q.id,{[action === 'clearWrong' ? 'wrong' : 'favorite']:false});
+      if (mode === 'bank' && ['wrong','favorite'].includes($('mode').value)) { bank(); return; }
+    }
+    const replacement = document.createElement('template');
+    replacement.innerHTML = card(q,mode,{...stateFor(q,mode),passageOpen});
+    const next = replacement.content.firstElementChild;
+    article.replaceWith(next);
+    const buttons = [...next.querySelectorAll('[data-do]')];
+    (buttons.find(b => b.dataset.do === action && b.dataset.option === button.dataset.option) || buttons[0])?.focus({preventScroll:true});
+  }
+  app.onclick = event => actions(event,view==='bank'?'bank':exam?'exam':'result');
+  $('relatedContent').onclick = event => actions(event,'popup');
+  $('closeRelated').onclick = () => dialog.close();
+  dialog.onclick = event => { if (event.target === dialog) dialog.close(); };
+  function showReport() {
+    const images = new Set(questions.flatMap(q=>[...(q.originalImages||[]),...(notes[q.id]?.passageImages||[]),notes[q.id]?.image].filter(Boolean)));
+    app.innerHTML = `<section class="report"><h2>匯入狀態</h2><p>已撰寫詳解 ${questions.filter(q=>notes[q.id]?.explanation).length} / ${questions.length} 題 · 原卷裁圖 ${images.size} 張 · 可能缺圖待查 ${questions.filter(q=>q.possibleImageMissing&&!notes[q.id]?.imageChecked).length} 題</p>
+      <p><a class="source-reference" href="pdf-audit.json">PDF 掃查與人工核對紀錄</a></p>
+      <table><thead><tr><th>試卷</th><th>題數</th><th>答案配對</th><th>詳解</th><th>題文待核</th><th>可能缺圖待查</th></tr></thead><tbody>
+      ${(report.sources||[]).map(s=>{
+        const paper = questions.filter(q=>q.sourceFile===s.path);
+        return `<tr><td>${html(s.year+' '+s.school+' '+s.subject)}</td><td>${s.parsed}</td><td>${s.answers}</td>
+          <td>${paper.filter(q=>notes[q.id]?.explanation).length} / ${s.parsed}</td>
+          <td>${paper.filter(q=>q.incomplete).length}</td><td>${paper.filter(q=>q.possibleImageMissing&&!notes[q.id]?.imageChecked).length}</td></tr>`;
+      }).join('')}</tbody></table>
+      <ul>${(report.excluded||[]).map(x=>`<li>${html(x.path)}：${html(x.reason)}</li>`).join('')}</ul></section>`;
+  }
+  for (const tab of document.querySelectorAll('.nav')) tab.onclick = () => {
+    if (tab.dataset.view === view) return;
+    if (exam && !confirm('離開會結束本次未交卷的考試。確定離開？')) return;
+    exam = result = null;
+    view = tab.dataset.view;
+    document.querySelectorAll('.nav').forEach(x => x.classList.toggle('active',x===tab));
+    controls.hidden = view !== 'bank';
+    ({bank,exam:setup,report:showReport})[view]();
+    window.scrollTo(0,0);
+  };
+  controls.oninput = () => { page = 0; bank(); };
+  $('top').onclick = () => window.scrollTo({top:0,behavior:'smooth'});
+  bank();
+})();

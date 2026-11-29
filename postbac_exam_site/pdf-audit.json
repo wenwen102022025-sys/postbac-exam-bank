@@ -1,0 +1,2208 @@
+{
+  "files": [
+    {
+      "path": "114年/114中國醫/化學.pdf",
+      "sha256": "ee3cc54cf98fbebb077587340d75e34c46fea4e4c712f14c9f6af80d95e822e7",
+      "role": "試卷",
+      "pages": 8,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1,
+        "2": 8
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "全卷第 2–8 頁已逐頁核對，17 題原圖與化學式、選項已補正，所有題目均有原卷頁碼",
+      "pdf_stem_matches": 21,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114中國醫/國文.pdf",
+      "sha256": "4ef5b5aa6480766b7f78f79d5d783ee7a56259cf7d0075e08e20417e55f2b63a",
+      "role": "試卷",
+      "pages": 10,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1,
+        "10": 2
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "全卷第 2–10 頁已逐頁核對，分離 8 個閱讀題組，擷取第 48 題字形圖，50 題標註原卷頁碼",
+      "pdf_stem_matches": 27,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114中國醫/物學.pdf",
+      "sha256": "6e46f6c172436ff06c479c0732b6c3a9dc8e7642326466e7860b3258f0090e27",
+      "role": "試卷",
+      "pages": 10,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1,
+        "8": 2
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–10 頁全卷 50 題已核對，補回 5 張原卷圖表，重建四組共用題幹及分隔選項",
+      "pdf_stem_matches": 37,
+      "layout_candidates": [
+        {
+          "id": "114-中國醫-生物-006",
+          "page": 2,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "114-中國醫-生物-016",
+          "page": 4,
+          "verify_options": [
+            "D"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "114年/114中國醫/答案.pdf",
+      "sha256": "c20f71517855d837ae875a113625d4c8c598e3dd893ba96579118a080860418c",
+      "role": "答案",
+      "pages": 4,
+      "low_text_pages": [],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {},
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "國文、英文、化學及生物答案表已核對"
+    },
+    {
+      "path": "114年/114中國醫/英文.pdf",
+      "sha256": "7aae906951050349a915eddba1b5ca4cdbe07f36345106f5b6592ce78e314c3d",
+      "role": "試卷",
+      "pages": 12,
+      "low_text_pages": [],
+      "distinct_number_candidates": 40,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "原卷第 2–12 頁已逐頁檢視題型與版面，無需補圖，第 25–40 題分段已核對並修正",
+      "pdf_stem_matches": 30,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114中山/化學.pdf",
+      "sha256": "5408c7f0c5919916bcd85bc34a7b7142308b96ef4ba578568a6f35d0381b9b1b",
+      "role": "試卷",
+      "status": "依使用者安排延後"
+    },
+    {
+      "path": "114年/114中山/生物.pdf",
+      "sha256": "41a5ae93de0951b7511a8e0b5411faf2b21b8099bd11002bc1790a9bc2f35524",
+      "role": "試卷",
+      "status": "依使用者安排延後"
+    },
+    {
+      "path": "114年/114中山/英文.pdf",
+      "sha256": "fa007fd69e8f283e5ed1359e3f30c2c4e472a9c32ec446c91878161f520bce20",
+      "role": "試卷",
+      "status": "依使用者安排延後"
+    },
+    {
+      "path": "114年/114中興/化學.pdf",
+      "sha256": "5c7833bd98c8d6863eb4c495b68faa13b879f0768d508dd415afada542121636",
+      "role": "試卷",
+      "pages": 11,
+      "low_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {
+        "1": 3,
+        "2": 4,
+        "3": 7,
+        "4": 5,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 4,
+        "9": 4,
+        "10": 5,
+        "11": 4
+      },
+      "imported": 45,
+      "status": "已核對原卷",
+      "text_layer_status": "含低文字量頁",
+      "visual_review": "45 題原卷裁圖，包含 5 題複選",
+      "pdf_stem_matches": 0,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114中興/生物.pdf",
+      "sha256": "2f8152ed4b1bc8d1dc3decb3d2a9f6fa19c7baf14efe53beb10245400f80df9e",
+      "role": "試卷",
+      "pages": 13,
+      "low_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {
+        "1": 3,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4,
+        "11": 5,
+        "12": 4,
+        "13": 6
+      },
+      "imported": 70,
+      "status": "已核對原卷",
+      "text_layer_status": "含低文字量頁",
+      "visual_review": "70 題原卷裁圖",
+      "pdf_stem_matches": 0,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114中興/答案.pdf",
+      "sha256": "3c699395390c1d0a09b069e62d519e27cd08073a9911b641d13962ab85157645",
+      "role": "答案",
+      "pages": 4,
+      "low_text_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "含低文字量頁",
+      "visual_review": "英文、化學、生物三張答案表已逐欄核對，物理未匯入"
+    },
+    {
+      "path": "114年/114中興/英文.pdf",
+      "sha256": "2f152c0c874cd1b21bb5996e3738ae4c9beacec1cdb48f5265c8a9d8185c93bb",
+      "role": "試卷",
+      "pages": 13,
+      "low_text_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {
+        "1": 3,
+        "2": 5,
+        "3": 4,
+        "4": 4,
+        "5": 4,
+        "6": 5,
+        "7": 4,
+        "8": 4,
+        "9": 5,
+        "10": 5,
+        "11": 4,
+        "12": 4,
+        "13": 4
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "含低文字量頁",
+      "visual_review": "50 題逐題轉錄，閱讀原文採原卷裁圖",
+      "pdf_stem_matches": 0,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114慈濟/化學.pdf",
+      "sha256": "90cdba7f001354c9860fece0270257fb1c7e537176bac94d92333162c0437b61",
+      "role": "試卷",
+      "pages": 8,
+      "low_text_pages": [],
+      "distinct_number_candidates": 51,
+      "embedded_image_pages": {
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 3
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "已逐題核對第 2–8 頁全卷 50 題，補回 18 張原圖並修復公式、跨題黏接與選項",
+      "pdf_stem_matches": 29,
+      "layout_candidates": [
+        {
+          "id": "114-慈濟-化學-002",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "114-慈濟-化學-004",
+          "page": 2,
+          "verify_options": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "114-慈濟-化學-011",
+          "page": 3,
+          "verify_options": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "id": "114-慈濟-化學-014",
+          "page": 3,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "114-慈濟-化學-024",
+          "page": 4,
+          "verify_options": [
+            "A",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "114-慈濟-化學-035",
+          "page": 6,
+          "verify_options": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "114-慈濟-化學-048",
+          "page": 8,
+          "verify_options": [
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "114年/114慈濟/國文.pdf",
+      "sha256": "4b96b84e38065ef1be076146673988a09835314f620344e1fa626bfdcf15eab5",
+      "role": "試卷",
+      "pages": 9,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {},
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–9 頁全卷 50 題已核對，還原排序選句、新詩換行及跨頁文章分段，原卷無需裁圖",
+      "pdf_stem_matches": 24,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114慈濟/生物.pdf",
+      "sha256": "1e3770b10952e9e6d624559d08e289255eb566e8d3338677d8539b7ab14147e1",
+      "role": "試卷",
+      "pages": 8,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "2": 2,
+        "3": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–8 頁全卷 50 題已核對，補回第 6 題光週期實驗圖及第 12 題 STR 圖譜，修正錯位選項",
+      "pdf_stem_matches": 43,
+      "layout_candidates": [
+        {
+          "id": "114-慈濟-生物-021",
+          "page": 4,
+          "verify_options": [
+            "A"
+          ]
+        },
+        {
+          "id": "114-慈濟-生物-028",
+          "page": 5,
+          "verify_options": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "114-慈濟-生物-036",
+          "page": 6,
+          "verify_options": [
+            "B"
+          ]
+        },
+        {
+          "id": "114-慈濟-生物-038",
+          "page": 7,
+          "verify_options": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "id": "114-慈濟-生物-044",
+          "page": 7,
+          "verify_options": [
+            "D"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "114年/114慈濟/答案.pdf",
+      "sha256": "ee74d7f1d6515901ae6807189727f860f62c1ebb38e36c3560e460af1401bcae",
+      "role": "答案",
+      "pages": 4,
+      "low_text_pages": [],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {},
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "國文第 1 頁、化學第 2 頁、英文第 3 頁與生物第 4 頁的官方答案已各核對 50 題"
+    },
+    {
+      "path": "114年/114慈濟/英文.pdf",
+      "sha256": "b644a5731f8f4d179f476264af04443581a8cbe37ced498005704f487ce1900c",
+      "role": "試卷",
+      "pages": 10,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {},
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–10 頁共 50 題逐頁核對，修正選項顯示順序、克漏字位置及第 31–35 題閱讀續文，無需裁圖",
+      "pdf_stem_matches": 32,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114私醫/化學.pdf",
+      "sha256": "18581ab588e39b1800eeacb2359d6ad7b0ef6df3864a15fa1bc770c74de514b2",
+      "role": "試卷",
+      "pages": 8,
+      "low_text_pages": [],
+      "distinct_number_candidates": 51,
+      "embedded_image_pages": {
+        "1": 1,
+        "5": 1,
+        "7": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "全卷第 2–8 頁 50 題已核對，補回 8 張原卷數據表與圖，修正公式、選項及頁尾黏接",
+      "pdf_stem_matches": 21,
+      "layout_candidates": [
+        {
+          "id": "114-私醫-化學-030",
+          "page": 5,
+          "verify_options": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "id": "114-私醫-化學-033",
+          "page": 6,
+          "verify_options": [
+            "A",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "114-私醫-化學-036",
+          "page": 6,
+          "verify_options": [
+            "C"
+          ]
+        },
+        {
+          "id": "114-私醫-化學-047",
+          "page": 8,
+          "verify_options": [
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "114年/114私醫/國文.pdf",
+      "sha256": "fb87c59f117d922b741af874de83c49f00c70e4eb7d0f8690d6a3416aefcd5b8",
+      "role": "試卷",
+      "pages": 11,
+      "low_text_pages": [],
+      "distinct_number_candidates": 51,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–11 頁全卷 50 題已核對，分出十段題文並還原詩行、排序及條文分項，原卷無需裁圖",
+      "pdf_stem_matches": 14,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114私醫/物學.pdf",
+      "sha256": "377380e6fcab98c2be1335541c81586beaed20d5a004f018a1f70c32093da045",
+      "role": "試卷",
+      "pages": 9,
+      "low_text_pages": [],
+      "distinct_number_candidates": 51,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "普通生物全卷第 2–9 頁 50 題已核對，無需補圖，修正多處選項錯位及頁尾黏接",
+      "pdf_stem_matches": 37,
+      "layout_candidates": [
+        {
+          "id": "114-私醫-生物-007",
+          "page": 2,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-009",
+          "page": 3,
+          "verify_options": [
+            "B"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-011",
+          "page": 3,
+          "verify_options": [
+            "B"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-012",
+          "page": 3,
+          "verify_options": [
+            "B"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-013",
+          "page": 3,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-018",
+          "page": 4,
+          "verify_options": [
+            "C"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-020",
+          "page": 4,
+          "verify_options": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-022",
+          "page": 5,
+          "verify_options": [
+            "B"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-024",
+          "page": 5,
+          "verify_options": [
+            "B"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-028",
+          "page": 5,
+          "verify_options": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-033",
+          "page": 6,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-046",
+          "page": 8,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "114-私醫-生物-050",
+          "page": 9,
+          "verify_options": [
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "114年/114私醫/答案.pdf",
+      "sha256": "3de1b4bd142c89f6f676cdc32c0748b50a2f79e42e186b1645fd672717f14cf0",
+      "role": "答案",
+      "pages": 4,
+      "low_text_pages": [],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {},
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "國文第 1 頁、普通化學第 2 頁、英文第 3 頁及普通生物第 4 頁官方答案已各核對 50 題"
+    },
+    {
+      "path": "114年/114私醫/英文.pdf",
+      "sha256": "954cc8d868ee5f61c7f9fd76651c8b41a4c219e52156c5a3274bc0b3beaf5b0b",
+      "role": "試卷",
+      "pages": 10,
+      "low_text_pages": [],
+      "distinct_number_candidates": 51,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–10 頁及官方答案全卷已核對，重建第 10 題 D 選項、三組克漏字標記及三篇閱讀段落，無需裁圖",
+      "pdf_stem_matches": 34,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114義守/化學.pdf",
+      "sha256": "ebcf80f06fbe652f95d10c357e57d00fc0ebb8bbf301043720f368777e81a628",
+      "role": "試卷",
+      "pages": 8,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 7,
+        "2": 57,
+        "3": 75,
+        "4": 35,
+        "5": 24,
+        "6": 6,
+        "7": 7,
+        "8": 6
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "全卷第 1–8 頁 50 題已核對，補入 18 張原圖並修復三處選項與下題題幹黏接",
+      "pdf_stem_matches": 24,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114義守/國文.pdf",
+      "sha256": "07880899ea38b8dd8ff9f2f280d26df7040f1cfc6c154663467d62ec8d6679dd",
+      "role": "試卷",
+      "pages": 9,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1,
+        "9": 2
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 1–9 頁全卷 50 題已核對，補回第 44 題原卷表格及第 50 題兩欄對話，恢復填空線及詩行",
+      "pdf_stem_matches": 28,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114義守/生物.pdf",
+      "sha256": "220c0d4532c4be9716c216508361f870604d12a56380a434cfc23c8092ef1b24",
+      "role": "試卷",
+      "pages": 6,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1,
+        "5": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 1–6 頁全卷 50 題已核對，補回第 45 題心肌動作電位圖，確認第 36 題是文字題",
+      "pdf_stem_matches": 34,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114義守/答案.pdf",
+      "sha256": "0abb16f3b507f2bb5ea2a1fb3a5ae52be2252250e56b92c7853d0039f0218ab1",
+      "role": "答案",
+      "pages": 1,
+      "low_text_pages": [],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {
+        "1": 9
+      },
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 1 頁國文、化學、英文與生物答表已逐欄各核對 50 題"
+    },
+    {
+      "path": "114年/114義守/英文.pdf",
+      "sha256": "d1797b1256798b3fb255c0762e9704687e6bff5384107e6634fe4b0d5843e370",
+      "role": "試卷",
+      "pages": 8,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 1–8 頁與全部 50 題官方答案已核對，恢復空格及閱讀段落，移除混入文章的頁首，印章為試卷表頭，無需裁圖",
+      "pdf_stem_matches": 39,
+      "layout_candidates": []
+    },
+    {
+      "path": "114年/114高醫/化學.pdf",
+      "sha256": "477f6599d604fb1124bd6c9740faacba8b3718cbb6f50bd4beadb9e0913ef2f9",
+      "role": "試卷",
+      "pages": 16,
+      "low_text_pages": [],
+      "distinct_number_candidates": 91,
+      "embedded_image_pages": {
+        "1": 1,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "7": 4,
+        "8": 3,
+        "10": 1,
+        "11": 1
+      },
+      "imported": 90,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–16 頁 90 題及公式、圖表已核對；題圖已附於對應題號，補入第 18 題酸解離常數表",
+      "pdf_stem_matches": 70,
+      "layout_candidates": [
+        {
+          "id": "114-高醫-化學-002",
+          "page": 2,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-004",
+          "page": 2,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "114-高醫-化學-012",
+          "page": 3,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-013",
+          "page": 3,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-018",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "114-高醫-化學-020",
+          "page": 4,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-025",
+          "page": 5,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-026",
+          "page": 5,
+          "verify_options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "id": "114-高醫-化學-027",
+          "page": 5,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "114-高醫-化學-029",
+          "page": 6,
+          "verify_options": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "id": "114-高醫-化學-030",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "114-高醫-化學-036",
+          "page": 7,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-037",
+          "page": 7,
+          "verify_options": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "id": "114-高醫-化學-039",
+          "page": 8,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-040",
+          "page": 8,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "114-高醫-化學-047",
+          "page": 9,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-048",
+          "page": 9,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-060",
+          "page": 11,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-061",
+          "page": 11,
+          "verify_options": [
+            "B",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "id": "114-高醫-化學-062",
+          "page": 11,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-064",
+          "page": 12,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-065",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "114-高醫-化學-067",
+          "page": 12,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-070",
+          "page": 13,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-071",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "114-高醫-化學-073",
+          "page": 13,
+          "verify_options": [
+            "D",
+            "E"
+          ]
+        },
+        {
+          "id": "114-高醫-化學-080",
+          "page": 15,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-085",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "114-高醫-化學-086",
+          "page": 16,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-化學-087",
+          "page": 16,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "114-高醫-化學-089",
+          "page": 16,
+          "verify_options": []
+        }
+      ]
+    },
+    {
+      "path": "114年/114高醫/生物.pdf",
+      "sha256": "89ed38a1616dcf64762a64dc39ad7dbcb60a9f8db09c1aaba4cac4500124d09e",
+      "role": "試卷",
+      "pages": 18,
+      "low_text_pages": [],
+      "distinct_number_candidates": 90,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 90,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–18 頁 90 題及官方答案已核對，補入第 65 題蛋白質純化原卷表格",
+      "pdf_stem_matches": 84,
+      "layout_candidates": [
+        {
+          "id": "114-高醫-生物-029",
+          "page": 6,
+          "verify_options": []
+        },
+        {
+          "id": "114-高醫-生物-081",
+          "page": 16,
+          "verify_options": []
+        }
+      ]
+    },
+    {
+      "path": "114年/114高醫/答案.pdf",
+      "sha256": "9b304093984adddad6b7f71a86bd021c613ae1949944ca8e5472867cc328702d",
+      "role": "答案",
+      "pages": 1,
+      "low_text_pages": [],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {},
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 1 頁英文 50 題、物理及化學 90 題、生物及生化 90 題答案均核對"
+    },
+    {
+      "path": "114年/114高醫/英文.pdf",
+      "sha256": "63424290ec7ade08ac951c7d5229c2aefb1320d5674b94a44a5d34394fb43f10",
+      "role": "試卷",
+      "pages": 11,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–11 頁與 50 題選擇題官方答案已核對，還原劃線、四篇閱讀段落與選項邊界，無需裁圖",
+      "pdf_stem_matches": 43,
+      "layout_candidates": []
+    },
+    {
+      "path": "115年/中國醫/化學.pdf",
+      "sha256": "72f57ff89dd50ad474fa0bed146dfd858ad0efd2ca3c851bcd8bdfcc693d806c",
+      "role": "試卷",
+      "pages": 10,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1,
+        "2": 3
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "原卷第 2–10 頁逐頁核對，補全光譜、分子結構、反應圖及形式電荷示意，共 21 張裁圖",
+      "pdf_stem_matches": 24,
+      "layout_candidates": [
+        {
+          "id": "115-中國醫-化學-001",
+          "page": 2,
+          "verify_options": [
+            "A",
+            "B",
+            "D"
+          ]
+        },
+        {
+          "id": "115-中國醫-化學-002",
+          "page": 2,
+          "verify_options": [
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "115年/中國醫/國文.pdf",
+      "sha256": "9479960b597a4a2d0e4b9cf625dfc98f877d34b8a756589b649333a19a5b7f62",
+      "role": "試卷",
+      "pages": 9,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–9 頁共 50 題逐頁核對，確認九組閱讀題幹，恢復篇章與詩行排版，無需裁切圖表",
+      "pdf_stem_matches": 12,
+      "layout_candidates": []
+    },
+    {
+      "path": "115年/中國醫/生物.pdf",
+      "sha256": "a72835cabc958b49f826d3ddbc0344380b643917898de5fad2dba741d925474d",
+      "role": "試卷",
+      "pages": 10,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–10 頁全卷 50 題已逐頁核對，無原卷圖表，第 29 題選項與第 30–31 題共用題幹已分離，化學式已恢復",
+      "pdf_stem_matches": 48,
+      "layout_candidates": []
+    },
+    {
+      "path": "115年/中國醫/答案.pdf",
+      "sha256": "1bfbbc8d721654833c68b5faa664ca558afddb0f74cf1099d505a545ab0a5a9c",
+      "role": "答案",
+      "pages": 4,
+      "low_text_pages": [],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {},
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "國文、化學、英文及生物各 50 題均與原卷第 1–4 頁答案表核對，題目疑義保留官方答案並加註"
+    },
+    {
+      "path": "115年/中國醫/英文.pdf",
+      "sha256": "3a277afb3d9331881355142e7580ae7a948db818a484f93bc56aa12dbed5e764",
+      "role": "試卷",
+      "pages": 11,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–11 頁共 50 題，逐頁核對原卷。已分離 8 組文章與選項，補回 20 個克漏字題號及第 42、47 題空格。無需裁切圖表",
+      "pdf_stem_matches": 30,
+      "layout_candidates": []
+    },
+    {
+      "path": "115年/中山/化學.pdf",
+      "sha256": "d66b3902198d35214d8ab687d32e93394f2c052951bdbb328da433d4fed54074",
+      "role": "試卷",
+      "status": "依使用者安排延後"
+    },
+    {
+      "path": "115年/中山/生物.pdf",
+      "sha256": "bde78495d0b8cf56e77174aac4f3f98fdffc748360b111745f4be707c6049cca",
+      "role": "試卷",
+      "status": "依使用者安排延後"
+    },
+    {
+      "path": "115年/中山/英文.pdf",
+      "sha256": "3d5c6bd98554726d9421e8e59c621c4dc53988eeb57cb0f3eb3ece6a2ba29df9",
+      "role": "試卷",
+      "status": "依使用者安排延後"
+    },
+    {
+      "path": "115年/中興/化學.pdf",
+      "sha256": "f3992ff0937a1b0b9f9ddc69e7430aee0f79e69ba78d11e67515ab55caa49e45",
+      "role": "試卷",
+      "pages": 10,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–10 頁 50 題及官方答案已核對，附 14 張題圖；第 5、8 題框內反應式完整轉錄",
+      "pdf_stem_matches": 38,
+      "layout_candidates": [
+        {
+          "id": "115-中興-化學-001",
+          "page": 2,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-化學-003",
+          "page": 2,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-化學-010",
+          "page": 3,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-化學-012",
+          "page": 3,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-化學-015",
+          "page": 4,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-化學-017",
+          "page": 4,
+          "verify_options": [
+            "A",
+            "B",
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-化學-018",
+          "page": 5,
+          "verify_options": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "id": "115-中興-化學-021",
+          "page": 5,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-化學-023",
+          "page": 5,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-化學-024",
+          "page": 6,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-化學-025",
+          "page": 6,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-化學-026",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-化學-028",
+          "page": 7,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-化學-029",
+          "page": 7,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-化學-031",
+          "page": 7,
+          "verify_options": [
+            "C"
+          ]
+        },
+        {
+          "id": "115-中興-化學-034",
+          "page": 8,
+          "verify_options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "id": "115-中興-化學-035",
+          "page": 8,
+          "verify_options": [
+            "C"
+          ]
+        },
+        {
+          "id": "115-中興-化學-038",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-化學-040",
+          "page": 8,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-化學-043",
+          "reason": "題幹未能唯一定位"
+        }
+      ]
+    },
+    {
+      "path": "115年/中興/生物.pdf",
+      "sha256": "2fa764eb579fe8ec90331666a368485bef3c5707e4309a348e86ea22853fccd3",
+      "role": "試卷",
+      "pages": 11,
+      "low_text_pages": [],
+      "distinct_number_candidates": 75,
+      "embedded_image_pages": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1
+      },
+      "imported": 75,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–11 頁 75 題及官方答案已核對，頁內點陣圖為浮水印，無需裁圖",
+      "pdf_stem_matches": 72,
+      "layout_candidates": [
+        {
+          "id": "115-中興-生物-001",
+          "page": 2,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "115-中興-生物-002",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-生物-003",
+          "page": 2,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-生物-005",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-生物-006",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-生物-007",
+          "page": 2,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-生物-018",
+          "page": 3,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-生物-022",
+          "page": 4,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-生物-031",
+          "page": 4,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "115-中興-生物-038",
+          "page": 5,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-生物-044",
+          "page": 6,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-生物-050",
+          "page": 7,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-生物-057",
+          "page": 8,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-生物-064",
+          "page": 9,
+          "verify_options": []
+        },
+        {
+          "id": "115-中興-生物-066",
+          "page": 9,
+          "verify_options": [
+            "D"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "115年/中興/答案.pdf",
+      "sha256": "fbdb2b9762718952f53fc63f1075a05bdd6dfbf9e24682dacf3fd6eb814f3156",
+      "role": "答案",
+      "pages": 3,
+      "low_text_pages": [],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 1–3 頁英文 50 題、化學 50 題、普通生物及生化概論 75 題均核對"
+    },
+    {
+      "path": "115年/中興/英文.pdf",
+      "sha256": "2f278059ee74e559aaae7ca954eea61a52284e0b370900b6c67085fbb2547510",
+      "role": "試卷",
+      "pages": 8,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–8 頁 50 題及官方答案已核對，第 8 題的四個選項跨頁，原卷無需裁圖",
+      "pdf_stem_matches": 40,
+      "layout_candidates": [
+        {
+          "id": "115-中興-英文-008",
+          "page": 2,
+          "verify_options": [
+            "B"
+          ]
+        },
+        {
+          "id": "115-中興-英文-015",
+          "page": 3,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-英文-023",
+          "page": 4,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-英文-031",
+          "page": 5,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-中興-英文-036",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-英文-037",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-英文-038",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-英文-039",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-英文-040",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-英文-041",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-英文-042",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-英文-043",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-英文-044",
+          "reason": "題幹未能唯一定位"
+        },
+        {
+          "id": "115-中興-英文-045",
+          "reason": "題幹未能唯一定位"
+        }
+      ]
+    },
+    {
+      "path": "115年/慈濟/化學.pdf",
+      "sha256": "b5713e55ec3477b1a673f0a75e8c160e0e6f38ed3ab0145c85f1936a522bd3bb",
+      "role": "試卷",
+      "pages": 9,
+      "low_text_pages": [],
+      "distinct_number_candidates": 51,
+      "embedded_image_pages": {
+        "2": 7,
+        "3": 2,
+        "5": 23,
+        "6": 16,
+        "7": 16,
+        "8": 37,
+        "9": 11
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "已逐題核對第 2–9 頁全卷 50 題，補回 19 張原圖並修正公式與選項",
+      "pdf_stem_matches": 19,
+      "layout_candidates": [
+        {
+          "id": "115-慈濟-化學-020",
+          "page": 4,
+          "verify_options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "115-慈濟-化學-034",
+          "page": 6,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-慈濟-化學-050",
+          "page": 9,
+          "verify_options": [
+            "D"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "115年/慈濟/國文.pdf",
+      "sha256": "eb4e132c6e6e7a6c178ddb6a57ddcd893bd106477873f35da9e7aae143d8e590",
+      "role": "試卷",
+      "pages": 10,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {},
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–10 頁 50 題已核對，重建第 2、3、5、6 題選項並清除頁首殘字，原卷無需裁圖",
+      "pdf_stem_matches": 24,
+      "layout_candidates": []
+    },
+    {
+      "path": "115年/慈濟/物學.pdf",
+      "sha256": "b9fd9a8424c6c2c3467dd50f7fac5bda07370387cb18b245b7aa37bee6fa77cd",
+      "role": "試卷",
+      "pages": 9,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {},
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "生物第 2–9 頁全卷 50 題已核對，補回第 11、12 題共用的腦區表格",
+      "pdf_stem_matches": 45,
+      "layout_candidates": [
+        {
+          "id": "115-慈濟-生物-004",
+          "page": 2,
+          "verify_options": [
+            "C"
+          ]
+        },
+        {
+          "id": "115-慈濟-生物-050",
+          "page": 9,
+          "verify_options": [
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "115年/慈濟/答案.pdf",
+      "sha256": "f6d4f484e8a21c421a472dafc6b082f6fe49452527d66c7959b56e03dc92e73c",
+      "role": "答案",
+      "pages": 4,
+      "low_text_pages": [],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {},
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "國文第 1 頁、化學第 2 頁、英文第 3 頁及生物第 4 頁官方答案已各核對 50 題"
+    },
+    {
+      "path": "115年/慈濟/英文.pdf",
+      "sha256": "a8019d21c93f3c3cc4ebff3c5e4c2a9ad0de269196f7563d4d2c77716f802e1f",
+      "role": "試卷",
+      "pages": 9,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {},
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–9 頁及 50 題官方答案已核對，修正全卷選項排序、克漏字標記及跨頁閱讀頁首，無需裁圖",
+      "pdf_stem_matches": 35,
+      "layout_candidates": []
+    },
+    {
+      "path": "115年/私醫/化學.pdf",
+      "sha256": "13319253eb5703c05e18e40725e7929d385f25ba56d584f588762e297365f84a",
+      "role": "試卷",
+      "pages": 9,
+      "low_text_pages": [],
+      "distinct_number_candidates": 51,
+      "embedded_image_pages": {
+        "4": 1,
+        "5": 1,
+        "8": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "已逐題核對第 2–9 頁全卷 50 題，補回 5 張原圖表並修正公式與選項",
+      "pdf_stem_matches": 21,
+      "layout_candidates": [
+        {
+          "id": "115-私醫-化學-002",
+          "page": 2,
+          "verify_options": [
+            "A"
+          ]
+        },
+        {
+          "id": "115-私醫-化學-004",
+          "page": 2,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-私醫-化學-012",
+          "page": 3,
+          "verify_options": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "id": "115-私醫-化學-014",
+          "page": 3,
+          "verify_options": [
+            "A",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "115-私醫-化學-023",
+          "page": 5,
+          "verify_options": [
+            "C"
+          ]
+        },
+        {
+          "id": "115-私醫-化學-026",
+          "page": 5,
+          "verify_options": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "id": "115-私醫-化學-047",
+          "page": 8,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-私醫-化學-048",
+          "page": 8,
+          "verify_options": [
+            "A",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "115年/私醫/國文.pdf",
+      "sha256": "df6373c803870909aab646f60735e9cb5cb9b27813ef60083c994f037a826795",
+      "role": "試卷",
+      "pages": 11,
+      "low_text_pages": [],
+      "distinct_number_candidates": 51,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–11 頁全卷 50 題已核對，將第 30、31、36–40 題的引文獨立呈現，原卷無需裁圖",
+      "pdf_stem_matches": 26,
+      "layout_candidates": []
+    },
+    {
+      "path": "115年/私醫/生物.pdf",
+      "sha256": "a5344ae132424e7bf47f691c1411d2974880a5672fcd9c9b2cf430f771d26cd2",
+      "role": "試卷",
+      "pages": 10,
+      "low_text_pages": [],
+      "distinct_number_candidates": 51,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "普通生物全卷第 2–10 頁 50 題已核對，無需補圖，修復第 7、8、9、11、42、45 題選項錯位",
+      "pdf_stem_matches": 48,
+      "layout_candidates": [
+        {
+          "id": "115-私醫-生物-006",
+          "page": 2,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-私醫-生物-007",
+          "page": 3,
+          "verify_options": [
+            "B"
+          ]
+        },
+        {
+          "id": "115-私醫-生物-008",
+          "page": 3,
+          "verify_options": [
+            "C"
+          ]
+        },
+        {
+          "id": "115-私醫-生物-011",
+          "page": 3,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-私醫-生物-017",
+          "page": 4,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-私醫-生物-023",
+          "page": 5,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-私醫-生物-028",
+          "page": 6,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-私醫-生物-039",
+          "page": 8,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-私醫-生物-042",
+          "page": 9,
+          "verify_options": [
+            "B"
+          ]
+        },
+        {
+          "id": "115-私醫-生物-045",
+          "page": 9,
+          "verify_options": [
+            "D"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "115年/私醫/答案.pdf",
+      "sha256": "42c98188189c71541f9f7f4c51f532d6d594c305007cecbee3afb98dda9b5cd8",
+      "role": "答案",
+      "pages": 4,
+      "low_text_pages": [],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {},
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "國文第 1 頁、英文第 2 頁、普通生物第 3 頁及普通化學第 4 頁官方答案已各核對 50 題"
+    },
+    {
+      "path": "115年/私醫/英文.pdf",
+      "sha256": "bc66d70ab96c415ab4f08a9ce498dd9634e6fdf60f868b93b045c004250894b2",
+      "role": "試卷",
+      "pages": 10,
+      "low_text_pages": [],
+      "distinct_number_candidates": 51,
+      "embedded_image_pages": {},
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–10 頁及 50 題官方答案已核對，恢復克漏字與跨頁閱讀分段，修正第 10 題選項邊界，無需裁圖",
+      "pdf_stem_matches": 35,
+      "layout_candidates": [
+        {
+          "id": "115-私醫-英文-011",
+          "page": 2,
+          "verify_options": [
+            "D"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "115年/義守/化學.pdf",
+      "sha256": "4deb32674528c4f757eba22cfa009338c8d91f18c0bed3a7aaa0c2f6286c98e4",
+      "role": "試卷",
+      "pages": 7,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1,
+        "2": 1,
+        "3": 3,
+        "4": 21,
+        "5": 28
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "全卷第 1–7 頁 50 題已核對，補入 13 張原卷圖，修復第 3、4、8、9 題黏接",
+      "pdf_stem_matches": 27,
+      "layout_candidates": [
+        {
+          "id": "115-義守-化學-002",
+          "page": 1,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-義守-化學-033",
+          "page": 5,
+          "verify_options": [
+            "A"
+          ]
+        },
+        {
+          "id": "115-義守-化學-042",
+          "page": 6,
+          "verify_options": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "115-義守-化學-047",
+          "page": 7,
+          "verify_options": [
+            "A"
+          ]
+        },
+        {
+          "id": "115-義守-化學-048",
+          "page": 7,
+          "verify_options": [
+            "D"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "115年/義守/國文.pdf",
+      "sha256": "73dbb478051e5583836ea5db914c21de6afc8efaf236fee59ad3b0898431db50",
+      "role": "試卷",
+      "pages": 9,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 1–9 頁全卷與 50 題官方答案已核對，恢復第 50 題引詩分行，移除選項頁碼，原卷無需裁圖",
+      "pdf_stem_matches": 29,
+      "layout_candidates": []
+    },
+    {
+      "path": "115年/義守/生物.pdf",
+      "sha256": "b834500c3be13ab083996eaba5e420e3d743273c536ebee6bfafd4c5e83528a6",
+      "role": "試卷",
+      "pages": 7,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 1–7 頁全卷 50 題已對照原卷，無題圖，修復離子式、選項分隔與頁尾黏接",
+      "pdf_stem_matches": 29,
+      "layout_candidates": [
+        {
+          "id": "115-義守-生物-050",
+          "page": 7,
+          "verify_options": [
+            "D"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "115年/義守/答案.pdf",
+      "sha256": "5bf03986c2110d654ca8a91f8dcea21a446229f922dba1f08d123fd1d9411ae0",
+      "role": "答案",
+      "pages": 1,
+      "low_text_pages": [],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 1 頁國文、化學、英文及生物官方答表已各核對 50 題"
+    },
+    {
+      "path": "115年/義守/英文.pdf",
+      "sha256": "874d4f121c1dc5c274855701b7c7adb297b3599e85211b73da1f25b840e16559",
+      "role": "試卷",
+      "pages": 7,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 1–7 頁與 50 題官方答案已核對，移除選項頁尾與文章頁首，恢復克漏字空格及閱讀段落，試題無需裁圖",
+      "pdf_stem_matches": 35,
+      "layout_candidates": []
+    },
+    {
+      "path": "115年/高醫/化學.pdf",
+      "sha256": "0ae7bf5f836e72a322291f299551431f58c93fc15bbbffaab6179dc9d4d73441",
+      "role": "試卷",
+      "pages": 16,
+      "low_text_pages": [],
+      "distinct_number_candidates": 90,
+      "embedded_image_pages": {
+        "1": 1,
+        "2": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 2,
+        "10": 2,
+        "11": 1,
+        "12": 1,
+        "14": 2,
+        "16": 2
+      },
+      "imported": 90,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "已逐題核對原卷第 2–16 頁第 1–90 題，補入 27 張原圖及修復上下標、公式與選項",
+      "pdf_stem_matches": 76,
+      "layout_candidates": [
+        {
+          "id": "115-高醫-化學-003",
+          "page": 2,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-006",
+          "page": 3,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-014",
+          "page": 4,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-015",
+          "page": 4,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-016",
+          "page": 4,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-025",
+          "page": 5,
+          "verify_options": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-026",
+          "page": 5,
+          "verify_options": [
+            "A",
+            "C",
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-030",
+          "page": 6,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-032",
+          "page": 6,
+          "verify_options": [
+            "C"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-040",
+          "page": 8,
+          "verify_options": [
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-041",
+          "page": 8,
+          "verify_options": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-045",
+          "page": 9,
+          "verify_options": [
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-056",
+          "page": 11,
+          "verify_options": [
+            "C",
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-065",
+          "page": 12,
+          "verify_options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-068",
+          "page": 13,
+          "verify_options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-069",
+          "page": 13,
+          "verify_options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-070",
+          "page": 13,
+          "verify_options": [
+            "D"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-075",
+          "page": 14,
+          "verify_options": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "id": "115-高醫-化學-088",
+          "page": 16,
+          "verify_options": [
+            "C",
+            "E"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "115年/高醫/生物.pdf",
+      "sha256": "f3a7ce8a5059ac5e76040e79e0c82d8ce0305e4881370e965f11ee9bd519aaae",
+      "role": "試卷",
+      "pages": 18,
+      "low_text_pages": [],
+      "distinct_number_candidates": 90,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 90,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–18 頁共 90 題逐頁核對，復原選項分界及公式上下標，無應裁切的題目圖表",
+      "pdf_stem_matches": 87,
+      "layout_candidates": [
+        {
+          "id": "115-高醫-生物-088",
+          "page": 18,
+          "verify_options": [
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "115年/高醫/答案.pdf",
+      "sha256": "681fecab43d97bcb7a0c5329e051e5802133ff663f1a48987f7f5344a86e40bc",
+      "role": "答案",
+      "pages": 1,
+      "low_text_pages": [],
+      "distinct_number_candidates": 0,
+      "embedded_image_pages": {},
+      "imported": null,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "物理及化學、普通生物及生化概論各 90 題官方答案已核對"
+    },
+    {
+      "path": "115年/高醫/英文.pdf",
+      "sha256": "1267d11e0e51d1c2df5e5c3ba29444d009ff40e95c95d4075bdf320cf3167cc5",
+      "role": "試卷",
+      "pages": 11,
+      "low_text_pages": [],
+      "distinct_number_candidates": 50,
+      "embedded_image_pages": {
+        "1": 1
+      },
+      "imported": 50,
+      "status": "已核對原卷",
+      "text_layer_status": "PDF 文字層已掃查",
+      "visual_review": "第 2–11 頁與 50 題選擇題官方答案已核對，還原劃線、四篇文章段落與選項邊界，無需裁圖",
+      "pdf_stem_matches": 45,
+      "layout_candidates": []
+    }
+  ]
+}
