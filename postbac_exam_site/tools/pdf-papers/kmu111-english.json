@@ -1,0 +1,1013 @@
+{
+  "year": "111",
+  "school": "高醫",
+  "subject": "英文",
+  "sourceFile": "111年/高醫/英文.pdf",
+  "answerFile": "111年/高醫/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nIn Lebanon, traders and corrupted people have withheld 74% of the country’s subsidized goods from the public over the past year.",
+      "options": {
+        "A": "enacted",
+        "B": "enabled",
+        "C": "endowed",
+        "D": "enlarged",
+        "E": "engaged"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          136,
+          146
+        ]
+      ]
+    },
+    {
+      "number": 2,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nWhile the police said it was unclear who was responsible for the alleged attack, the victims reported extremists attempting to sabotage talks to end the war.",
+      "options": {
+        "A": "operate",
+        "B": "offend",
+        "C": "ordain",
+        "D": "obstruct",
+        "E": "object"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          187,
+          195
+        ]
+      ]
+    },
+    {
+      "number": 3,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nAfter the magnitude 7 earthquake, debris littered everywhere in the megacity.",
+      "options": {
+        "A": "racket",
+        "B": "revel",
+        "C": "ritual",
+        "D": "roulette",
+        "E": "rubble"
+      },
+      "answer": "E",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          94,
+          100
+        ]
+      ]
+    },
+    {
+      "number": 4,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nAfter working with my new colleague for a week, I realized that we are incongruous with each other because of our different working styles.",
+      "options": {
+        "A": "incoherent",
+        "B": "incompatible",
+        "C": "incomparable",
+        "D": "inconceivable",
+        "E": "inconclusive"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          131,
+          142
+        ]
+      ]
+    },
+    {
+      "number": 5,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThe review of the new talk show was so vitriolic that we all expressed doubts about the reviewer’s background.",
+      "options": {
+        "A": "caustic",
+        "B": "flattering",
+        "C": "insightful",
+        "D": "nonsensical",
+        "E": "unprofessional"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          99,
+          108
+        ]
+      ]
+    },
+    {
+      "number": 6,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nBenson always fears that by inadvertence he would answer the question in the wrong place.",
+      "options": {
+        "A": "overlap",
+        "B": "overpressure",
+        "C": "overture",
+        "D": "oversight",
+        "E": "overhaul"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          88,
+          100
+        ]
+      ]
+    },
+    {
+      "number": 7,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nA good translator like Tracy Lim recreates the nuances and tonality of the works in their mother tongue.",
+      "options": {
+        "A": "mixtures",
+        "B": "niceties",
+        "C": "priorities",
+        "D": "rattles",
+        "E": "segments"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          107,
+          114
+        ]
+      ]
+    },
+    {
+      "number": 8,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThe route to the restaurant is very convoluted. Drive carefully!",
+      "options": {
+        "A": "nefarious",
+        "B": "decorous",
+        "C": "tortuous",
+        "D": "humongous",
+        "E": "notorious"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          96,
+          106
+        ]
+      ]
+    },
+    {
+      "number": 9,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nJohn has a haphazard working style. It is suffering to work with him.",
+      "options": {
+        "A": "deprecatory",
+        "B": "depository",
+        "C": "declamatory",
+        "D": "depilatory",
+        "E": "desultory"
+      },
+      "answer": "E",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          71,
+          80
+        ]
+      ]
+    },
+    {
+      "number": 10,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThe defeat ten years ago was definitely the rock-bottom of Ashley’s career, and it took her a long time to recover from the business failure.",
+      "options": {
+        "A": "zenith",
+        "B": "pinnacle",
+        "C": "summit",
+        "D": "nadir",
+        "E": "tyro"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          104,
+          115
+        ]
+      ]
+    },
+    {
+      "number": 11,
+      "stem": "The nationwide power ____ that hit Taiwan in early March was caused by a malfunction of its power grid system.",
+      "options": {
+        "A": "outage",
+        "B": "outrage",
+        "C": "outburst",
+        "D": "outlook",
+        "E": "outbreak"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "stem": "The boss made it clear that she wanted a clear and organized proposal, not a(n) ____ one.",
+      "options": {
+        "A": "chronic",
+        "B": "intrinsic",
+        "C": "nebulous",
+        "D": "proficient",
+        "E": "receptive"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "stem": "The ___ of the regulations makes the start of our project impossible. We need further clarification.",
+      "options": {
+        "A": "morale",
+        "B": "morality",
+        "C": "morpheme",
+        "D": "morass",
+        "E": "mortgage"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "stem": "Until now, the authorities have resisted locking down the city to avoid ____ the economy.",
+      "options": {
+        "A": "depicting",
+        "B": "revising",
+        "C": "unfertilizing",
+        "D": "satirizing",
+        "E": "destabilizing"
+      },
+      "answer": "E",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "stem": "The police claimed that media coverage as a whole was ____ against the defendants, which could be rather unfair and unjust.",
+      "options": {
+        "A": "pranked",
+        "B": "slanted",
+        "C": "parachuted",
+        "D": "slaughtered",
+        "E": "evacuated"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "stem": "Submissions are given a(n) _____ check, to ensure that at least they meet the requirements of a scientific paper.",
+      "options": {
+        "A": "cursory",
+        "B": "elegiac",
+        "C": "fallacious",
+        "D": "oblivious",
+        "E": "susceptible"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "stem": "This Italian designer is famous for her _____ costumes, such as black cape and vinyl trousers handcrafted to include 10,000 pearls.",
+      "options": {
+        "A": "anonymous",
+        "B": "flamboyant",
+        "C": "mandatory",
+        "D": "respiratory",
+        "E": "volatile"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "stem": "A prodigiously talented and _____ chef, Alice always travels from place to place in the city to find inspiration.",
+      "options": {
+        "A": "pejorative",
+        "B": "penurious",
+        "C": "perilous",
+        "D": "peripatetic",
+        "E": "petrifying"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "stem": "Peter Molly, whose _____ restaurant Molly serves luxurious food, has lost many customers since the pandemic.",
+      "options": {
+        "A": "vertiginous",
+        "B": "eponymous",
+        "C": "presumptuous",
+        "D": "spurious",
+        "E": "unscrupulous"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "stem": "Rumor has it that at the present moment Jackson is being far too ____ with company funds, which might lead to some potential financial crisis for the company.",
+      "options": {
+        "A": "mouldy",
+        "B": "racy",
+        "C": "frugal",
+        "D": "prodigal",
+        "E": "savoury"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "stem": "Divorce can be, ____ its initial devastation, a step toward new health and a good life.",
+      "options": {
+        "A": "despite",
+        "B": "though",
+        "C": "owing to",
+        "D": "except for",
+        "E": "so as to"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "stem": "On the first day of school we were welcomed by the teachers, ____ were experts in linguistics.",
+      "options": {
+        "A": "each of whom",
+        "B": "most of them",
+        "C": "most of whom",
+        "D": "and much of them",
+        "E": "and most of whom"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "stem": "A rhetorical question requires neither information nor response. ____, the principal purpose is to achieve a rhetorical effect, such as showing disagreement.",
+      "options": {
+        "A": "Likewise",
+        "B": "Simultaneously",
+        "C": "Moreover",
+        "D": "Rather",
+        "E": "Accordingly"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "stem": "The spiral is one of the oldest geometric shapes found in the ancient world. The petroglyphs of the symbols ____ back to the Neolithic period.",
+      "options": {
+        "A": "are dating",
+        "B": "have been dated",
+        "C": "were dated",
+        "D": "date",
+        "E": "which dated"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "stem": "____ from the psychiatry raised some eyebrows at that time.",
+      "options": {
+        "A": "That Billy Milligan was released",
+        "B": "Billy Milligan had released",
+        "C": "With Billy Milligan being released",
+        "D": "Of Billy Milligan had been released",
+        "E": "Billy Milligan was released"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nOthers raise concerns about precedents: if the government wipes out current student loans, future college students may have an incentive to take on debts, hoping they will also forgive.",
+      "options": {
+        "A": "about",
+        "B": "wipes out",
+        "C": "may have",
+        "D": "hoping",
+        "E": "forgive"
+      },
+      "answer": "E",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          94,
+          99
+        ],
+        [
+          130,
+          139
+        ],
+        [
+          187,
+          195
+        ],
+        [
+          227,
+          233
+        ],
+        [
+          249,
+          256
+        ]
+      ]
+    },
+    {
+      "number": 27,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nNeurologists believe that each virus is capable of crossing into the brain and damages the fragile structures controlling the co-ordination of movement, knew as the basal ganglia, initiating a process of degeneration which can lead to Parkinson’s.",
+      "options": {
+        "A": "capable of",
+        "B": "and damages",
+        "C": "controlling",
+        "D": "knew as",
+        "E": "which can lead to"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          112,
+          122
+        ],
+        [
+          147,
+          158
+        ],
+        [
+          182,
+          193
+        ],
+        [
+          225,
+          232
+        ],
+        [
+          289,
+          306
+        ]
+      ]
+    },
+    {
+      "number": 28,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nAccording to the Iowa Department of Agriculture and Land Stewardship, the virus detected in a flock of commercial pullet chickens in Franklin County was impacted 250,000 birds.",
+      "options": {
+        "A": "According to",
+        "B": "detected",
+        "C": "a flock of",
+        "D": "in",
+        "E": "was impacted"
+      },
+      "answer": "E",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          72,
+          84
+        ],
+        [
+          152,
+          160
+        ],
+        [
+          164,
+          174
+        ],
+        [
+          202,
+          204
+        ],
+        [
+          221,
+          233
+        ]
+      ]
+    },
+    {
+      "number": 29,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nCritics have called into a question the legality of a railway project that, if approved, would connect key cities on the eastern side of the country, a situation which will make travel more convenient.",
+      "options": {
+        "A": "called into a question",
+        "B": "legality",
+        "C": "if approved",
+        "D": "which",
+        "E": "more convenient"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          85,
+          107
+        ],
+        [
+          112,
+          120
+        ],
+        [
+          148,
+          159
+        ],
+        [
+          234,
+          239
+        ],
+        [
+          257,
+          272
+        ]
+      ]
+    },
+    {
+      "number": 30,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nRebuilding alliances may be central to the president’s global strategy, but in Europe, as elsewhere, the world has changed. For example, European allies have upped their defense spend to fight against their common enemies.",
+      "options": {
+        "A": "Rebuilding",
+        "B": "be central",
+        "C": "but",
+        "D": "have upped",
+        "E": "defense spend"
+      },
+      "answer": "E",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          72,
+          82
+        ],
+        [
+          97,
+          107
+        ],
+        [
+          144,
+          147
+        ],
+        [
+          225,
+          235
+        ],
+        [
+          242,
+          255
+        ]
+      ]
+    },
+    {
+      "number": 31,
+      "stem": "What is the main purpose of the passage?",
+      "options": {
+        "A": "To tell the story of Shinchi Kakushin.",
+        "B": "To explain the production process of miso.",
+        "C": "To introduce the birthplace of Japanese soy sauce.",
+        "D": "To illustrate the importance of Japanese soy sauce.",
+        "E": "To compare and contrast Kinzanji miso and Japanese soy sauce."
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In 2017, Japan’s Agency for Cultural Affairs designated Yuasa a Japan Heritage Site for being the birthplace of Japanese soy sauce, which is said to have been first made here in the late 13th century. The now-beloved condiment came about soon after a Japanese Buddhist monk named Shinchi Kakushin returned from a trip to China and became the abbot at Kokoku-ji Temple near Yuasa. He brought with him a recipe for making Kinzanji miso, a uniquely chunky type of miso made from whole soybeans, various other grains (such as barley and rice) and vegetables.\n\nYuasa’s townsfolk soon discovered that the small amount of liquid pooling in tubs of fermenting Kinzanji miso, as its ingredients were pressed down with heavy stones, was in itself delicious. This by-product, called tamari (a generic word that means “to accumulate”), became the basis for soy sauce as we know it today. Within years, Yuasa was transformed from being a _____________ on the Kumano Kodo pilgrimage route that leads to the renowned temples and shrines on nearby Mt. Koya, into Japan’s most important soy sauce brewing center.\n\nToday, the town’s historical district is protected by Japanese law. It is an extensive area encompassing 323 houses and other hongawara-buki (traditional buildings) recognized for their immense cultural value. Many of them still have their traditional lattice windows and curved tile roofs, architectural features that were symbols to passers-by of the owners’ prosperity. Visiting them tells the remarkable story of the intertwined fortunes of Kinzanji miso and soy sauce."
+    },
+    {
+      "number": 32,
+      "stem": "Which of the following people are most likely interested in the passage?",
+      "options": {
+        "A": "Bakers.",
+        "B": "Florists.",
+        "C": "Retailers.",
+        "D": "Journalists.",
+        "E": "Travel agents."
+      },
+      "answer": "E",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In 2017, Japan’s Agency for Cultural Affairs designated Yuasa a Japan Heritage Site for being the birthplace of Japanese soy sauce, which is said to have been first made here in the late 13th century. The now-beloved condiment came about soon after a Japanese Buddhist monk named Shinchi Kakushin returned from a trip to China and became the abbot at Kokoku-ji Temple near Yuasa. He brought with him a recipe for making Kinzanji miso, a uniquely chunky type of miso made from whole soybeans, various other grains (such as barley and rice) and vegetables.\n\nYuasa’s townsfolk soon discovered that the small amount of liquid pooling in tubs of fermenting Kinzanji miso, as its ingredients were pressed down with heavy stones, was in itself delicious. This by-product, called tamari (a generic word that means “to accumulate”), became the basis for soy sauce as we know it today. Within years, Yuasa was transformed from being a _____________ on the Kumano Kodo pilgrimage route that leads to the renowned temples and shrines on nearby Mt. Koya, into Japan’s most important soy sauce brewing center.\n\nToday, the town’s historical district is protected by Japanese law. It is an extensive area encompassing 323 houses and other hongawara-buki (traditional buildings) recognized for their immense cultural value. Many of them still have their traditional lattice windows and curved tile roofs, architectural features that were symbols to passers-by of the owners’ prosperity. Visiting them tells the remarkable story of the intertwined fortunes of Kinzanji miso and soy sauce."
+    },
+    {
+      "number": 33,
+      "stem": "Which of the following best completes the last sentence in Paragraph 2?",
+      "options": {
+        "A": "center",
+        "B": "bureau",
+        "C": "factory",
+        "D": "warehouse",
+        "E": "way station"
+      },
+      "answer": "E",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In 2017, Japan’s Agency for Cultural Affairs designated Yuasa a Japan Heritage Site for being the birthplace of Japanese soy sauce, which is said to have been first made here in the late 13th century. The now-beloved condiment came about soon after a Japanese Buddhist monk named Shinchi Kakushin returned from a trip to China and became the abbot at Kokoku-ji Temple near Yuasa. He brought with him a recipe for making Kinzanji miso, a uniquely chunky type of miso made from whole soybeans, various other grains (such as barley and rice) and vegetables.\n\nYuasa’s townsfolk soon discovered that the small amount of liquid pooling in tubs of fermenting Kinzanji miso, as its ingredients were pressed down with heavy stones, was in itself delicious. This by-product, called tamari (a generic word that means “to accumulate”), became the basis for soy sauce as we know it today. Within years, Yuasa was transformed from being a _____________ on the Kumano Kodo pilgrimage route that leads to the renowned temples and shrines on nearby Mt. Koya, into Japan’s most important soy sauce brewing center.\n\nToday, the town’s historical district is protected by Japanese law. It is an extensive area encompassing 323 houses and other hongawara-buki (traditional buildings) recognized for their immense cultural value. Many of them still have their traditional lattice windows and curved tile roofs, architectural features that were symbols to passers-by of the owners’ prosperity. Visiting them tells the remarkable story of the intertwined fortunes of Kinzanji miso and soy sauce."
+    },
+    {
+      "number": 34,
+      "stem": "Which of the following statements is TRUE?",
+      "options": {
+        "A": "The taste of fermenting Kinzanji miso was unsavory.",
+        "B": "Kinzanji miso is a by-product of Japanese soy sauce.",
+        "C": "Shinchi Kakushin was the priest of Kokoku-ji Temple.",
+        "D": "Shinchi Kakushin brought the ingredients of Kinzanji miso from China.",
+        "E": "Except for soybeans, no other grains are needed when we make Kinzanji miso."
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In 2017, Japan’s Agency for Cultural Affairs designated Yuasa a Japan Heritage Site for being the birthplace of Japanese soy sauce, which is said to have been first made here in the late 13th century. The now-beloved condiment came about soon after a Japanese Buddhist monk named Shinchi Kakushin returned from a trip to China and became the abbot at Kokoku-ji Temple near Yuasa. He brought with him a recipe for making Kinzanji miso, a uniquely chunky type of miso made from whole soybeans, various other grains (such as barley and rice) and vegetables.\n\nYuasa’s townsfolk soon discovered that the small amount of liquid pooling in tubs of fermenting Kinzanji miso, as its ingredients were pressed down with heavy stones, was in itself delicious. This by-product, called tamari (a generic word that means “to accumulate”), became the basis for soy sauce as we know it today. Within years, Yuasa was transformed from being a _____________ on the Kumano Kodo pilgrimage route that leads to the renowned temples and shrines on nearby Mt. Koya, into Japan’s most important soy sauce brewing center.\n\nToday, the town’s historical district is protected by Japanese law. It is an extensive area encompassing 323 houses and other hongawara-buki (traditional buildings) recognized for their immense cultural value. Many of them still have their traditional lattice windows and curved tile roofs, architectural features that were symbols to passers-by of the owners’ prosperity. Visiting them tells the remarkable story of the intertwined fortunes of Kinzanji miso and soy sauce."
+    },
+    {
+      "number": 35,
+      "stem": "Which of the following is the best title for the passage?",
+      "options": {
+        "A": "Yuasa",
+        "B": "Mt. Koya",
+        "C": "Kinzanji miso",
+        "D": "Shinchi Kakushin",
+        "E": "Kokoku-ji Temple"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In 2017, Japan’s Agency for Cultural Affairs designated Yuasa a Japan Heritage Site for being the birthplace of Japanese soy sauce, which is said to have been first made here in the late 13th century. The now-beloved condiment came about soon after a Japanese Buddhist monk named Shinchi Kakushin returned from a trip to China and became the abbot at Kokoku-ji Temple near Yuasa. He brought with him a recipe for making Kinzanji miso, a uniquely chunky type of miso made from whole soybeans, various other grains (such as barley and rice) and vegetables.\n\nYuasa’s townsfolk soon discovered that the small amount of liquid pooling in tubs of fermenting Kinzanji miso, as its ingredients were pressed down with heavy stones, was in itself delicious. This by-product, called tamari (a generic word that means “to accumulate”), became the basis for soy sauce as we know it today. Within years, Yuasa was transformed from being a _____________ on the Kumano Kodo pilgrimage route that leads to the renowned temples and shrines on nearby Mt. Koya, into Japan’s most important soy sauce brewing center.\n\nToday, the town’s historical district is protected by Japanese law. It is an extensive area encompassing 323 houses and other hongawara-buki (traditional buildings) recognized for their immense cultural value. Many of them still have their traditional lattice windows and curved tile roofs, architectural features that were symbols to passers-by of the owners’ prosperity. Visiting them tells the remarkable story of the intertwined fortunes of Kinzanji miso and soy sauce."
+    },
+    {
+      "number": 36,
+      "stem": "The main purpose of this article is to _____.",
+      "options": {
+        "A": "compare two religions",
+        "B": "describe differences between two funerals",
+        "C": "argue that all funerals are similar in some ways",
+        "D": "explain why funerals have become profitable in Taiwan",
+        "E": "introduce Joanna Nichols’ contribution to children with hearing impairments"
+      },
+      "answer": "B",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "While death and taxes are the two facts of life, not all funerals are alike. During the same week, there were two news reports related to funerals that reflected glaring differences.\n\nThe first concerned the death of Joanna Nichols, the founder of the Children’s Hearing Foundation in Taipei. Nichols dedicated the last twenty-three years of her life to bringing speech, communication, and hope to children with hearing impairments. She died of cervical cancer at the age of forty-seven. In her obituary, her death was portrayed as a peaceful return to the eternal rest in the arms of a loving God, and her funeral ceremony was an invitation to celebrate her life.\n\nThe second article reported the involvement of gangsters in the funeral enterprise. In Taiwan, funerals are big business. To secure the well-being of the deceased and appease their spirits in the afterlife, relatives would burn paper money, houses, cars and whatever paper replicas of worldly comforts they could offer. Professional mourners are hired to wail to proclaim piety. Singers and even strip dancers have become common sights at funerals. In fact, the amount of money spent on a funeral becomes indicative of the wealth and status of the family in mourning. As such, funerals have become a lucrative endeavor for funeral homes, and the underworld has begun to stake out their claims.\n\nCompare the two reports. Apart from the genuine sorrow of the grieving families, the first speaks of peace in the face of death and quiet confidence in life after death, while the second reflects fear and insecurity in the after world. Nichols’ funeral marked the celebration of her life lived, in contrast to the average funeral which marks the finality of death. Final respects to Nichols were paid with dignity by remembering and appreciating who she was rather than by paying big money for the funeral. Last of all, grief was expressed and comfort gained through the knowledge of a loving God rather than through the paid cries of professional mourners. Why would one funeral, the sacred rite of death, reflect serenity and triumph, while another, also a religious rite of death, hint at fear and empty materialism?"
+    },
+    {
+      "number": 37,
+      "stem": "How did Nichols’ family respond to her death?",
+      "options": {
+        "A": "They burned a lot of products made of paper.",
+        "B": "They believed that she returned to the embrace of God.",
+        "C": "They found it unfair that God took her away from them.",
+        "D": "They founded a foundation for children with hearing impairments.",
+        "E": "They were comforted by the knowledge that she would be rich in the afterlife."
+      },
+      "answer": "B",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "While death and taxes are the two facts of life, not all funerals are alike. During the same week, there were two news reports related to funerals that reflected glaring differences.\n\nThe first concerned the death of Joanna Nichols, the founder of the Children’s Hearing Foundation in Taipei. Nichols dedicated the last twenty-three years of her life to bringing speech, communication, and hope to children with hearing impairments. She died of cervical cancer at the age of forty-seven. In her obituary, her death was portrayed as a peaceful return to the eternal rest in the arms of a loving God, and her funeral ceremony was an invitation to celebrate her life.\n\nThe second article reported the involvement of gangsters in the funeral enterprise. In Taiwan, funerals are big business. To secure the well-being of the deceased and appease their spirits in the afterlife, relatives would burn paper money, houses, cars and whatever paper replicas of worldly comforts they could offer. Professional mourners are hired to wail to proclaim piety. Singers and even strip dancers have become common sights at funerals. In fact, the amount of money spent on a funeral becomes indicative of the wealth and status of the family in mourning. As such, funerals have become a lucrative endeavor for funeral homes, and the underworld has begun to stake out their claims.\n\nCompare the two reports. Apart from the genuine sorrow of the grieving families, the first speaks of peace in the face of death and quiet confidence in life after death, while the second reflects fear and insecurity in the after world. Nichols’ funeral marked the celebration of her life lived, in contrast to the average funeral which marks the finality of death. Final respects to Nichols were paid with dignity by remembering and appreciating who she was rather than by paying big money for the funeral. Last of all, grief was expressed and comfort gained through the knowledge of a loving God rather than through the paid cries of professional mourners. Why would one funeral, the sacred rite of death, reflect serenity and triumph, while another, also a religious rite of death, hint at fear and empty materialism?"
+    },
+    {
+      "number": 38,
+      "stem": "In the second news article, funerals are considered big business because _____.",
+      "options": {
+        "A": "death is inevitable",
+        "B": "gangsters are often involved in funerals",
+        "C": "people spend a lot of money on funerals",
+        "D": "funerals are low-cost but high-profit events",
+        "E": "religious practices have become less important in funerals"
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "While death and taxes are the two facts of life, not all funerals are alike. During the same week, there were two news reports related to funerals that reflected glaring differences.\n\nThe first concerned the death of Joanna Nichols, the founder of the Children’s Hearing Foundation in Taipei. Nichols dedicated the last twenty-three years of her life to bringing speech, communication, and hope to children with hearing impairments. She died of cervical cancer at the age of forty-seven. In her obituary, her death was portrayed as a peaceful return to the eternal rest in the arms of a loving God, and her funeral ceremony was an invitation to celebrate her life.\n\nThe second article reported the involvement of gangsters in the funeral enterprise. In Taiwan, funerals are big business. To secure the well-being of the deceased and appease their spirits in the afterlife, relatives would burn paper money, houses, cars and whatever paper replicas of worldly comforts they could offer. Professional mourners are hired to wail to proclaim piety. Singers and even strip dancers have become common sights at funerals. In fact, the amount of money spent on a funeral becomes indicative of the wealth and status of the family in mourning. As such, funerals have become a lucrative endeavor for funeral homes, and the underworld has begun to stake out their claims.\n\nCompare the two reports. Apart from the genuine sorrow of the grieving families, the first speaks of peace in the face of death and quiet confidence in life after death, while the second reflects fear and insecurity in the after world. Nichols’ funeral marked the celebration of her life lived, in contrast to the average funeral which marks the finality of death. Final respects to Nichols were paid with dignity by remembering and appreciating who she was rather than by paying big money for the funeral. Last of all, grief was expressed and comfort gained through the knowledge of a loving God rather than through the paid cries of professional mourners. Why would one funeral, the sacred rite of death, reflect serenity and triumph, while another, also a religious rite of death, hint at fear and empty materialism?"
+    },
+    {
+      "number": 39,
+      "stem": "Which of the following statements is NOT TRUE?",
+      "options": {
+        "A": "In both funerals, the families felt sad.",
+        "B": "Both funerals involved religious beliefs.",
+        "C": "In both funerals, the families tried to seek comfort.",
+        "D": "In both funerals, it is believed that people go somewhere after death.",
+        "E": "Both funerals showed similar attitudes toward the afterlife of the deceased."
+      },
+      "answer": "E",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "While death and taxes are the two facts of life, not all funerals are alike. During the same week, there were two news reports related to funerals that reflected glaring differences.\n\nThe first concerned the death of Joanna Nichols, the founder of the Children’s Hearing Foundation in Taipei. Nichols dedicated the last twenty-three years of her life to bringing speech, communication, and hope to children with hearing impairments. She died of cervical cancer at the age of forty-seven. In her obituary, her death was portrayed as a peaceful return to the eternal rest in the arms of a loving God, and her funeral ceremony was an invitation to celebrate her life.\n\nThe second article reported the involvement of gangsters in the funeral enterprise. In Taiwan, funerals are big business. To secure the well-being of the deceased and appease their spirits in the afterlife, relatives would burn paper money, houses, cars and whatever paper replicas of worldly comforts they could offer. Professional mourners are hired to wail to proclaim piety. Singers and even strip dancers have become common sights at funerals. In fact, the amount of money spent on a funeral becomes indicative of the wealth and status of the family in mourning. As such, funerals have become a lucrative endeavor for funeral homes, and the underworld has begun to stake out their claims.\n\nCompare the two reports. Apart from the genuine sorrow of the grieving families, the first speaks of peace in the face of death and quiet confidence in life after death, while the second reflects fear and insecurity in the after world. Nichols’ funeral marked the celebration of her life lived, in contrast to the average funeral which marks the finality of death. Final respects to Nichols were paid with dignity by remembering and appreciating who she was rather than by paying big money for the funeral. Last of all, grief was expressed and comfort gained through the knowledge of a loving God rather than through the paid cries of professional mourners. Why would one funeral, the sacred rite of death, reflect serenity and triumph, while another, also a religious rite of death, hint at fear and empty materialism?"
+    },
+    {
+      "number": 40,
+      "stem": "What does the saying “death and taxes are the two facts of life” mean?",
+      "options": {
+        "A": "Death and taxes may happen to anyone in their lifetime.",
+        "B": "People do not need to pay taxes anymore when they die.",
+        "C": "Death and taxes are two unavoidable events in everyone’s life.",
+        "D": "People are so afraid of paying taxes that they would rather die.",
+        "E": "In their lifetime, everyone has two chances to face death and taxes."
+      },
+      "answer": "C",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "While death and taxes are the two facts of life, not all funerals are alike. During the same week, there were two news reports related to funerals that reflected glaring differences.\n\nThe first concerned the death of Joanna Nichols, the founder of the Children’s Hearing Foundation in Taipei. Nichols dedicated the last twenty-three years of her life to bringing speech, communication, and hope to children with hearing impairments. She died of cervical cancer at the age of forty-seven. In her obituary, her death was portrayed as a peaceful return to the eternal rest in the arms of a loving God, and her funeral ceremony was an invitation to celebrate her life.\n\nThe second article reported the involvement of gangsters in the funeral enterprise. In Taiwan, funerals are big business. To secure the well-being of the deceased and appease their spirits in the afterlife, relatives would burn paper money, houses, cars and whatever paper replicas of worldly comforts they could offer. Professional mourners are hired to wail to proclaim piety. Singers and even strip dancers have become common sights at funerals. In fact, the amount of money spent on a funeral becomes indicative of the wealth and status of the family in mourning. As such, funerals have become a lucrative endeavor for funeral homes, and the underworld has begun to stake out their claims.\n\nCompare the two reports. Apart from the genuine sorrow of the grieving families, the first speaks of peace in the face of death and quiet confidence in life after death, while the second reflects fear and insecurity in the after world. Nichols’ funeral marked the celebration of her life lived, in contrast to the average funeral which marks the finality of death. Final respects to Nichols were paid with dignity by remembering and appreciating who she was rather than by paying big money for the funeral. Last of all, grief was expressed and comfort gained through the knowledge of a loving God rather than through the paid cries of professional mourners. Why would one funeral, the sacred rite of death, reflect serenity and triumph, while another, also a religious rite of death, hint at fear and empty materialism?"
+    },
+    {
+      "number": 41,
+      "stem": "Which of the following titles is the best for this passage?",
+      "options": {
+        "A": "TikTok Brain Explained",
+        "B": "TikTok, the Last Frontier",
+        "C": "TikTok, the New Brain Juice for Everybody",
+        "D": "TikTok: the Saviour of COVID-19 Pandemic",
+        "E": "A Conversation with the Mastermind Behind TikTok"
+      },
+      "answer": "A",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Since the early days of the pandemic, as many people were forced to be stuck at home, TikTok has emerged as one of the most popular apps. These trending short videos of special effects, of entertainment, and of choreographed dances offer people an opportunity to reach out to people because of the lockdown. Multiple studies, however, have shown that too much of TikTok can also be damaging to the brain.\n\nLike many social media apps, TikTok too uses algorithms to quickly figure out what a user likes. Before a user is even aware, the highly personalized TikTok algorithm fuels the “For You” feed and makes the app even more addictive to the users. TikTok allows users to create an unlimited stream of new content, watch trends come and go on a daily basis, and find something new with just a quick swipe. The “For You” page actually keeps users’ attention by creating a constant sense of curiosity and excitement about what may come up next. As these videos on TikTok are short, users can determine whether they want to stay watching or quickly move onto something else—something they might find more interesting or stimulating.\n\nThis is where the problems arise. As this constant need for faster information, new content and exciting daily trends is only continuing to grow, numerous studies have indicated a dramatic decrease in the attention span of people over time. Apart from that, emerging research suggests that watching short, fast-paced videos on TikTok makes it even more challenging for young children or adolescents to sustain activities that do not guarantee instant—and constant—gratification. While these highly personalized videos the app’s recommendation engine shows users activate the reward centers of the brain, as compared with the general-interest videos shown to new users, dopamine, as a neurotransmitter, gets released in the brain when it is expecting a reward. When a user watches many videos that he or she enjoys, a sudden rush of dopamine will be released into the user’s brain, and this will reinforce craving for something stimulating, such as another funny TikTok video. The dopamine rush of endless short videos makes it even more difficult for young viewers to switch their focus to slower-moving activities that require more sustained, undivided attention.\n\nResearchers are just beginning to conduct long-term studies on digital media’s effects on young children’s brains. The focus is now on the impact that TikTok might have on children’s brain development, particularly their cognitive development. Although the results are not in yet, many scholars and parents are already predicting that for the children of the future generation, their ability to process less-rapid, less-rewarding things may change or be harmed. But the trend might be irreversible. Parents are thus advised to schedule with children regular times each day when the app cannot be used, or even set time limits for younger kids directly with the help from technology."
+    },
+    {
+      "number": 42,
+      "stem": "Which of the following words is closest in meaning with “gratification” in the third paragraph?",
+      "options": {
+        "A": "hostility",
+        "B": "estimation",
+        "C": "satisfaction",
+        "D": "eccentricity",
+        "E": "discernment"
+      },
+      "answer": "C",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Since the early days of the pandemic, as many people were forced to be stuck at home, TikTok has emerged as one of the most popular apps. These trending short videos of special effects, of entertainment, and of choreographed dances offer people an opportunity to reach out to people because of the lockdown. Multiple studies, however, have shown that too much of TikTok can also be damaging to the brain.\n\nLike many social media apps, TikTok too uses algorithms to quickly figure out what a user likes. Before a user is even aware, the highly personalized TikTok algorithm fuels the “For You” feed and makes the app even more addictive to the users. TikTok allows users to create an unlimited stream of new content, watch trends come and go on a daily basis, and find something new with just a quick swipe. The “For You” page actually keeps users’ attention by creating a constant sense of curiosity and excitement about what may come up next. As these videos on TikTok are short, users can determine whether they want to stay watching or quickly move onto something else—something they might find more interesting or stimulating.\n\nThis is where the problems arise. As this constant need for faster information, new content and exciting daily trends is only continuing to grow, numerous studies have indicated a dramatic decrease in the attention span of people over time. Apart from that, emerging research suggests that watching short, fast-paced videos on TikTok makes it even more challenging for young children or adolescents to sustain activities that do not guarantee instant—and constant—gratification. While these highly personalized videos the app’s recommendation engine shows users activate the reward centers of the brain, as compared with the general-interest videos shown to new users, dopamine, as a neurotransmitter, gets released in the brain when it is expecting a reward. When a user watches many videos that he or she enjoys, a sudden rush of dopamine will be released into the user’s brain, and this will reinforce craving for something stimulating, such as another funny TikTok video. The dopamine rush of endless short videos makes it even more difficult for young viewers to switch their focus to slower-moving activities that require more sustained, undivided attention.\n\nResearchers are just beginning to conduct long-term studies on digital media’s effects on young children’s brains. The focus is now on the impact that TikTok might have on children’s brain development, particularly their cognitive development. Although the results are not in yet, many scholars and parents are already predicting that for the children of the future generation, their ability to process less-rapid, less-rewarding things may change or be harmed. But the trend might be irreversible. Parents are thus advised to schedule with children regular times each day when the app cannot be used, or even set time limits for younger kids directly with the help from technology."
+    },
+    {
+      "number": 43,
+      "stem": "According to this passage, which of the following statements is TRUE?",
+      "options": {
+        "A": "Dopamine will be released when we are facing challenges.",
+        "B": "TikTok has revolutionized how people interact with each other.",
+        "C": "TikTok is favorable among youngsters because of peer pressure.",
+        "D": "Attention span might be lengthened because of social media apps.",
+        "E": "With algorithms, TikTok is able to feed its users with contents that cater to users’ interests."
+      },
+      "answer": "E",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Since the early days of the pandemic, as many people were forced to be stuck at home, TikTok has emerged as one of the most popular apps. These trending short videos of special effects, of entertainment, and of choreographed dances offer people an opportunity to reach out to people because of the lockdown. Multiple studies, however, have shown that too much of TikTok can also be damaging to the brain.\n\nLike many social media apps, TikTok too uses algorithms to quickly figure out what a user likes. Before a user is even aware, the highly personalized TikTok algorithm fuels the “For You” feed and makes the app even more addictive to the users. TikTok allows users to create an unlimited stream of new content, watch trends come and go on a daily basis, and find something new with just a quick swipe. The “For You” page actually keeps users’ attention by creating a constant sense of curiosity and excitement about what may come up next. As these videos on TikTok are short, users can determine whether they want to stay watching or quickly move onto something else—something they might find more interesting or stimulating.\n\nThis is where the problems arise. As this constant need for faster information, new content and exciting daily trends is only continuing to grow, numerous studies have indicated a dramatic decrease in the attention span of people over time. Apart from that, emerging research suggests that watching short, fast-paced videos on TikTok makes it even more challenging for young children or adolescents to sustain activities that do not guarantee instant—and constant—gratification. While these highly personalized videos the app’s recommendation engine shows users activate the reward centers of the brain, as compared with the general-interest videos shown to new users, dopamine, as a neurotransmitter, gets released in the brain when it is expecting a reward. When a user watches many videos that he or she enjoys, a sudden rush of dopamine will be released into the user’s brain, and this will reinforce craving for something stimulating, such as another funny TikTok video. The dopamine rush of endless short videos makes it even more difficult for young viewers to switch their focus to slower-moving activities that require more sustained, undivided attention.\n\nResearchers are just beginning to conduct long-term studies on digital media’s effects on young children’s brains. The focus is now on the impact that TikTok might have on children’s brain development, particularly their cognitive development. Although the results are not in yet, many scholars and parents are already predicting that for the children of the future generation, their ability to process less-rapid, less-rewarding things may change or be harmed. But the trend might be irreversible. Parents are thus advised to schedule with children regular times each day when the app cannot be used, or even set time limits for younger kids directly with the help from technology."
+    },
+    {
+      "number": 44,
+      "stem": "Among the following adjectives, which can best describe the author’s general attitudes toward the overuse of TikTok?",
+      "options": {
+        "A": "celestial",
+        "B": "cautious",
+        "C": "healthful",
+        "D": "optimistic",
+        "E": "delusional"
+      },
+      "answer": "B",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Since the early days of the pandemic, as many people were forced to be stuck at home, TikTok has emerged as one of the most popular apps. These trending short videos of special effects, of entertainment, and of choreographed dances offer people an opportunity to reach out to people because of the lockdown. Multiple studies, however, have shown that too much of TikTok can also be damaging to the brain.\n\nLike many social media apps, TikTok too uses algorithms to quickly figure out what a user likes. Before a user is even aware, the highly personalized TikTok algorithm fuels the “For You” feed and makes the app even more addictive to the users. TikTok allows users to create an unlimited stream of new content, watch trends come and go on a daily basis, and find something new with just a quick swipe. The “For You” page actually keeps users’ attention by creating a constant sense of curiosity and excitement about what may come up next. As these videos on TikTok are short, users can determine whether they want to stay watching or quickly move onto something else—something they might find more interesting or stimulating.\n\nThis is where the problems arise. As this constant need for faster information, new content and exciting daily trends is only continuing to grow, numerous studies have indicated a dramatic decrease in the attention span of people over time. Apart from that, emerging research suggests that watching short, fast-paced videos on TikTok makes it even more challenging for young children or adolescents to sustain activities that do not guarantee instant—and constant—gratification. While these highly personalized videos the app’s recommendation engine shows users activate the reward centers of the brain, as compared with the general-interest videos shown to new users, dopamine, as a neurotransmitter, gets released in the brain when it is expecting a reward. When a user watches many videos that he or she enjoys, a sudden rush of dopamine will be released into the user’s brain, and this will reinforce craving for something stimulating, such as another funny TikTok video. The dopamine rush of endless short videos makes it even more difficult for young viewers to switch their focus to slower-moving activities that require more sustained, undivided attention.\n\nResearchers are just beginning to conduct long-term studies on digital media’s effects on young children’s brains. The focus is now on the impact that TikTok might have on children’s brain development, particularly their cognitive development. Although the results are not in yet, many scholars and parents are already predicting that for the children of the future generation, their ability to process less-rapid, less-rewarding things may change or be harmed. But the trend might be irreversible. Parents are thus advised to schedule with children regular times each day when the app cannot be used, or even set time limits for younger kids directly with the help from technology."
+    },
+    {
+      "number": 45,
+      "stem": "What can be inferred from the passage?",
+      "options": {
+        "A": "Scholars believe the current trend can be reversible.",
+        "B": "TikTok should be held accountable for damaging young children’s eyes.",
+        "C": "Parents should discourage their children from using apps like TikTok at all.",
+        "D": "Parents should discuss with children how to better manage the use of Tik Tok.",
+        "E": "Children’s cognitive development will be enhanced because of these brief videos."
+      },
+      "answer": "D",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Since the early days of the pandemic, as many people were forced to be stuck at home, TikTok has emerged as one of the most popular apps. These trending short videos of special effects, of entertainment, and of choreographed dances offer people an opportunity to reach out to people because of the lockdown. Multiple studies, however, have shown that too much of TikTok can also be damaging to the brain.\n\nLike many social media apps, TikTok too uses algorithms to quickly figure out what a user likes. Before a user is even aware, the highly personalized TikTok algorithm fuels the “For You” feed and makes the app even more addictive to the users. TikTok allows users to create an unlimited stream of new content, watch trends come and go on a daily basis, and find something new with just a quick swipe. The “For You” page actually keeps users’ attention by creating a constant sense of curiosity and excitement about what may come up next. As these videos on TikTok are short, users can determine whether they want to stay watching or quickly move onto something else—something they might find more interesting or stimulating.\n\nThis is where the problems arise. As this constant need for faster information, new content and exciting daily trends is only continuing to grow, numerous studies have indicated a dramatic decrease in the attention span of people over time. Apart from that, emerging research suggests that watching short, fast-paced videos on TikTok makes it even more challenging for young children or adolescents to sustain activities that do not guarantee instant—and constant—gratification. While these highly personalized videos the app’s recommendation engine shows users activate the reward centers of the brain, as compared with the general-interest videos shown to new users, dopamine, as a neurotransmitter, gets released in the brain when it is expecting a reward. When a user watches many videos that he or she enjoys, a sudden rush of dopamine will be released into the user’s brain, and this will reinforce craving for something stimulating, such as another funny TikTok video. The dopamine rush of endless short videos makes it even more difficult for young viewers to switch their focus to slower-moving activities that require more sustained, undivided attention.\n\nResearchers are just beginning to conduct long-term studies on digital media’s effects on young children’s brains. The focus is now on the impact that TikTok might have on children’s brain development, particularly their cognitive development. Although the results are not in yet, many scholars and parents are already predicting that for the children of the future generation, their ability to process less-rapid, less-rewarding things may change or be harmed. But the trend might be irreversible. Parents are thus advised to schedule with children regular times each day when the app cannot be used, or even set time limits for younger kids directly with the help from technology."
+    },
+    {
+      "number": 46,
+      "stem": "Which of the following titles suits this article best?",
+      "options": {
+        "A": "Ishiguro’s Klara and the Sun imagines a world full of human clones",
+        "B": "Ishiguro’s Klara and the Sun presents a future without human beings",
+        "C": "Ishiguro’s Klara and the Sun explores artificial intelligence and human hearts",
+        "D": "Ishiguro’s Klara and the Sun exemplifies the grave dangers of artificial intelligence",
+        "E": "Ishiguro’s Klara and the Sun manifests a utopia where artificial intelligence governs human beings"
+      },
+      "answer": "C",
+      "sourcePage": 10,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Klara and the Sun, published in 2021, was the eighth novel by the Nobel Prize-winning British novelist Kazuo Ishiguro. Highly anticipated, the dystopian science fiction sets in the U.S. in an uncomfortably near yet unspecified future: technology has rendered many people “postemployed” and created a blunt caste system where the so-called “lifted” are on top. With this wide-focus social backdrop of this novel, most of the time the story is told from a very limited point-of-view of Klara, a solar-powered AF—Artificial Friend. As a companion robot, Klara is highly different from her own kind: she has an appetite for observing and learning, and has the most sophisticated understanding amongst all the AFs sold in the store. She is chosen by a very sickly fourteen-year-old Josie to be her companion. Klara is loyal and tactful, and she is able to absorb difficulty and return care. Her role, as she describes it, is to prevent loneliness and to serve. As a companion robot, Klara has a deep reverence for the sun, which she regards as a deity. Solar-powered herself, Klara comes to believe that attention to sun should be a matter of survival for humans. Throughout the novel, Klara is on a mission to help Josie restore her health from a mysterious, seemingly terminally-ill disease, and she believes the sun possesses the power to cure Josie.\n\nIshiguro’s readers are no strangers to the recurring theme from his previous works—loss, regret, sacrifice, longing, and a sense of reality afloat. And this novel is no exception. In Klara and the Sun, however, technology takes a more central role, and Ishiguro uses artificial intelligence, both biological and mechanized, to reflect on what it means to be human. Ishiguro uses the novel to contest the idea: “Can AI actually get to that empathy by understanding human emotions?” The current society seems to embrace artificial intelligence wholeheartedly, and allows AI to creep into every aspect of society, from job applications, to data mining with algorithms, or even to medicine in clinical setting. As the nature of this generation of machine learning, known as “reinforcement learning”, is vastly different from that of the old forms of AI, human beings may lose control of what AI does thereafter. With this novel, Ishiguro intends to manifest a dark allegory that speaks about the danger of unchecked technological advances, the loss of innocence, and the dignity of simple lives. Although the novel concludes with a positive note in believing how AFs like Klara would be able to provide unfailingly considerate and loyal companionship, the hauntingly beautiful story subtly addresses various looming challenges and controversies regarding AI ethics such as the limitations of machine learning and unsupervised deep learning. Many questions remain unanswered in the novel. But what is beyond doubt here is that Ishiguro has produced another masterpiece, a work that depicts the tenderness, beauty and fragility of humanity through the eyes of an AI."
+    },
+    {
+      "number": 47,
+      "stem": "What does the word “deity” mean in the first paragraph?",
+      "options": {
+        "A": "an eating habit",
+        "B": "a god or goddess",
+        "C": "a revealing garment",
+        "D": "a product made from milk",
+        "E": "a record of private thoughts"
+      },
+      "answer": "B",
+      "sourcePage": 10,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Klara and the Sun, published in 2021, was the eighth novel by the Nobel Prize-winning British novelist Kazuo Ishiguro. Highly anticipated, the dystopian science fiction sets in the U.S. in an uncomfortably near yet unspecified future: technology has rendered many people “postemployed” and created a blunt caste system where the so-called “lifted” are on top. With this wide-focus social backdrop of this novel, most of the time the story is told from a very limited point-of-view of Klara, a solar-powered AF—Artificial Friend. As a companion robot, Klara is highly different from her own kind: she has an appetite for observing and learning, and has the most sophisticated understanding amongst all the AFs sold in the store. She is chosen by a very sickly fourteen-year-old Josie to be her companion. Klara is loyal and tactful, and she is able to absorb difficulty and return care. Her role, as she describes it, is to prevent loneliness and to serve. As a companion robot, Klara has a deep reverence for the sun, which she regards as a deity. Solar-powered herself, Klara comes to believe that attention to sun should be a matter of survival for humans. Throughout the novel, Klara is on a mission to help Josie restore her health from a mysterious, seemingly terminally-ill disease, and she believes the sun possesses the power to cure Josie.\n\nIshiguro’s readers are no strangers to the recurring theme from his previous works—loss, regret, sacrifice, longing, and a sense of reality afloat. And this novel is no exception. In Klara and the Sun, however, technology takes a more central role, and Ishiguro uses artificial intelligence, both biological and mechanized, to reflect on what it means to be human. Ishiguro uses the novel to contest the idea: “Can AI actually get to that empathy by understanding human emotions?” The current society seems to embrace artificial intelligence wholeheartedly, and allows AI to creep into every aspect of society, from job applications, to data mining with algorithms, or even to medicine in clinical setting. As the nature of this generation of machine learning, known as “reinforcement learning”, is vastly different from that of the old forms of AI, human beings may lose control of what AI does thereafter. With this novel, Ishiguro intends to manifest a dark allegory that speaks about the danger of unchecked technological advances, the loss of innocence, and the dignity of simple lives. Although the novel concludes with a positive note in believing how AFs like Klara would be able to provide unfailingly considerate and loyal companionship, the hauntingly beautiful story subtly addresses various looming challenges and controversies regarding AI ethics such as the limitations of machine learning and unsupervised deep learning. Many questions remain unanswered in the novel. But what is beyond doubt here is that Ishiguro has produced another masterpiece, a work that depicts the tenderness, beauty and fragility of humanity through the eyes of an AI."
+    },
+    {
+      "number": 48,
+      "stem": "Judging from this article, which of the following adjectives is most likely to be used to portray Klara?",
+      "options": {
+        "A": "crude",
+        "B": "biased",
+        "C": "ferocious",
+        "D": "dominant",
+        "E": "perceptive"
+      },
+      "answer": "E",
+      "sourcePage": 10,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Klara and the Sun, published in 2021, was the eighth novel by the Nobel Prize-winning British novelist Kazuo Ishiguro. Highly anticipated, the dystopian science fiction sets in the U.S. in an uncomfortably near yet unspecified future: technology has rendered many people “postemployed” and created a blunt caste system where the so-called “lifted” are on top. With this wide-focus social backdrop of this novel, most of the time the story is told from a very limited point-of-view of Klara, a solar-powered AF—Artificial Friend. As a companion robot, Klara is highly different from her own kind: she has an appetite for observing and learning, and has the most sophisticated understanding amongst all the AFs sold in the store. She is chosen by a very sickly fourteen-year-old Josie to be her companion. Klara is loyal and tactful, and she is able to absorb difficulty and return care. Her role, as she describes it, is to prevent loneliness and to serve. As a companion robot, Klara has a deep reverence for the sun, which she regards as a deity. Solar-powered herself, Klara comes to believe that attention to sun should be a matter of survival for humans. Throughout the novel, Klara is on a mission to help Josie restore her health from a mysterious, seemingly terminally-ill disease, and she believes the sun possesses the power to cure Josie.\n\nIshiguro’s readers are no strangers to the recurring theme from his previous works—loss, regret, sacrifice, longing, and a sense of reality afloat. And this novel is no exception. In Klara and the Sun, however, technology takes a more central role, and Ishiguro uses artificial intelligence, both biological and mechanized, to reflect on what it means to be human. Ishiguro uses the novel to contest the idea: “Can AI actually get to that empathy by understanding human emotions?” The current society seems to embrace artificial intelligence wholeheartedly, and allows AI to creep into every aspect of society, from job applications, to data mining with algorithms, or even to medicine in clinical setting. As the nature of this generation of machine learning, known as “reinforcement learning”, is vastly different from that of the old forms of AI, human beings may lose control of what AI does thereafter. With this novel, Ishiguro intends to manifest a dark allegory that speaks about the danger of unchecked technological advances, the loss of innocence, and the dignity of simple lives. Although the novel concludes with a positive note in believing how AFs like Klara would be able to provide unfailingly considerate and loyal companionship, the hauntingly beautiful story subtly addresses various looming challenges and controversies regarding AI ethics such as the limitations of machine learning and unsupervised deep learning. Many questions remain unanswered in the novel. But what is beyond doubt here is that Ishiguro has produced another masterpiece, a work that depicts the tenderness, beauty and fragility of humanity through the eyes of an AI."
+    },
+    {
+      "number": 49,
+      "stem": "In the second paragraph, which of the following statements best demonstrates the writer’s attitude toward AI?",
+      "options": {
+        "A": "The writer casts no doubt on the technological advancements involving AI.",
+        "B": "The writer despises artificial intelligence and believes that it should be renounced.",
+        "C": "The writer adores the invention and intervention of artificial intelligence in every aspect of our lives.",
+        "D": "The writer hopes that in the near future, artificial intelligence is the sole solution for unresolved human issues.",
+        "E": "The writer believes while artificial intelligence is widely used, there should be some restrictions on the application of AI."
+      },
+      "answer": "E",
+      "sourcePage": 11,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Klara and the Sun, published in 2021, was the eighth novel by the Nobel Prize-winning British novelist Kazuo Ishiguro. Highly anticipated, the dystopian science fiction sets in the U.S. in an uncomfortably near yet unspecified future: technology has rendered many people “postemployed” and created a blunt caste system where the so-called “lifted” are on top. With this wide-focus social backdrop of this novel, most of the time the story is told from a very limited point-of-view of Klara, a solar-powered AF—Artificial Friend. As a companion robot, Klara is highly different from her own kind: she has an appetite for observing and learning, and has the most sophisticated understanding amongst all the AFs sold in the store. She is chosen by a very sickly fourteen-year-old Josie to be her companion. Klara is loyal and tactful, and she is able to absorb difficulty and return care. Her role, as she describes it, is to prevent loneliness and to serve. As a companion robot, Klara has a deep reverence for the sun, which she regards as a deity. Solar-powered herself, Klara comes to believe that attention to sun should be a matter of survival for humans. Throughout the novel, Klara is on a mission to help Josie restore her health from a mysterious, seemingly terminally-ill disease, and she believes the sun possesses the power to cure Josie.\n\nIshiguro’s readers are no strangers to the recurring theme from his previous works—loss, regret, sacrifice, longing, and a sense of reality afloat. And this novel is no exception. In Klara and the Sun, however, technology takes a more central role, and Ishiguro uses artificial intelligence, both biological and mechanized, to reflect on what it means to be human. Ishiguro uses the novel to contest the idea: “Can AI actually get to that empathy by understanding human emotions?” The current society seems to embrace artificial intelligence wholeheartedly, and allows AI to creep into every aspect of society, from job applications, to data mining with algorithms, or even to medicine in clinical setting. As the nature of this generation of machine learning, known as “reinforcement learning”, is vastly different from that of the old forms of AI, human beings may lose control of what AI does thereafter. With this novel, Ishiguro intends to manifest a dark allegory that speaks about the danger of unchecked technological advances, the loss of innocence, and the dignity of simple lives. Although the novel concludes with a positive note in believing how AFs like Klara would be able to provide unfailingly considerate and loyal companionship, the hauntingly beautiful story subtly addresses various looming challenges and controversies regarding AI ethics such as the limitations of machine learning and unsupervised deep learning. Many questions remain unanswered in the novel. But what is beyond doubt here is that Ishiguro has produced another masterpiece, a work that depicts the tenderness, beauty and fragility of humanity through the eyes of an AI."
+    },
+    {
+      "number": 50,
+      "stem": "What can be inferred from the article?",
+      "options": {
+        "A": "This is not the first time that Ishiguro deals with themes related to loss.",
+        "B": "Kazuo Ishiguro is without a doubt a sci-fi novelist who only works on the topic.",
+        "C": "The writer believes the author has patronized his readers with an unrealistic vision about the future.",
+        "D": "Klara and the Sun condemns how artificial intelligence would take over the world ultimately.",
+        "E": "Klara and the Sun puts forward technological advancement in order to avoid controversies."
+      },
+      "answer": "A",
+      "sourcePage": 11,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Klara and the Sun, published in 2021, was the eighth novel by the Nobel Prize-winning British novelist Kazuo Ishiguro. Highly anticipated, the dystopian science fiction sets in the U.S. in an uncomfortably near yet unspecified future: technology has rendered many people “postemployed” and created a blunt caste system where the so-called “lifted” are on top. With this wide-focus social backdrop of this novel, most of the time the story is told from a very limited point-of-view of Klara, a solar-powered AF—Artificial Friend. As a companion robot, Klara is highly different from her own kind: she has an appetite for observing and learning, and has the most sophisticated understanding amongst all the AFs sold in the store. She is chosen by a very sickly fourteen-year-old Josie to be her companion. Klara is loyal and tactful, and she is able to absorb difficulty and return care. Her role, as she describes it, is to prevent loneliness and to serve. As a companion robot, Klara has a deep reverence for the sun, which she regards as a deity. Solar-powered herself, Klara comes to believe that attention to sun should be a matter of survival for humans. Throughout the novel, Klara is on a mission to help Josie restore her health from a mysterious, seemingly terminally-ill disease, and she believes the sun possesses the power to cure Josie.\n\nIshiguro’s readers are no strangers to the recurring theme from his previous works—loss, regret, sacrifice, longing, and a sense of reality afloat. And this novel is no exception. In Klara and the Sun, however, technology takes a more central role, and Ishiguro uses artificial intelligence, both biological and mechanized, to reflect on what it means to be human. Ishiguro uses the novel to contest the idea: “Can AI actually get to that empathy by understanding human emotions?” The current society seems to embrace artificial intelligence wholeheartedly, and allows AI to creep into every aspect of society, from job applications, to data mining with algorithms, or even to medicine in clinical setting. As the nature of this generation of machine learning, known as “reinforcement learning”, is vastly different from that of the old forms of AI, human beings may lose control of what AI does thereafter. With this novel, Ishiguro intends to manifest a dark allegory that speaks about the danger of unchecked technological advances, the loss of innocence, and the dignity of simple lives. Although the novel concludes with a positive note in believing how AFs like Klara would be able to provide unfailingly considerate and loyal companionship, the hauntingly beautiful story subtly addresses various looming challenges and controversies regarding AI ethics such as the limitations of machine learning and unsupervised deep learning. Many questions remain unanswered in the novel. But what is beyond doubt here is that Ishiguro has produced another masterpiece, a work that depicts the tenderness, beauty and fragility of humanity through the eyes of an AI."
+    },
+    {
+      "number": 51,
+      "type": "written",
+      "section": "作文題",
+      "points": 20,
+      "stem": "Write an essay of at least 200 words in an appropriate style on the following topic. What does the phrase “medical ethics” mean? How important are “medical ethics” to doctors and patients? Give specific examples to answer the above-mentioned questions.",
+      "options": {},
+      "answer": null,
+      "sourcePage": 11,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

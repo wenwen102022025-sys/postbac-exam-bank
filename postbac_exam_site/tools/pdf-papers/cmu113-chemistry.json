@@ -1,0 +1,850 @@
+{
+  "year": "113",
+  "school": "中國醫",
+  "subject": "化學",
+  "sourceFile": "113年/中國醫/化學.pdf",
+  "answerFile": "113年/中國醫/答案.pdf",
+  "answerPage": 2,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "stem": "下列反應何者可以得到預期產物？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-01.png"
+      ]
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "stem": "下列化合物進行單一烷基化之產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-02.png"
+      ]
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "stem": "下列反應之產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-03.png"
+      ]
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "stem": "下列化合物的名稱何者有誤？",
+      "options": {
+        "A": "cumene",
+        "B": "piperidine",
+        "C": "quinoline",
+        "D": "thiophene"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-04.png"
+      ],
+      "stemUnderlines": [
+        [
+          10,
+          12
+        ]
+      ]
+    },
+    {
+      "number": 5,
+      "sourcePage": 2,
+      "stem": "下列人名反應何者產物不是醛？",
+      "options": {
+        "A": "Gattermann-Koch反應",
+        "B": "Kolbe-Schmitt反應",
+        "C": "Reimer-Tiemann反應",
+        "D": "Rosenmund還原反應"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          10,
+          12
+        ]
+      ]
+    },
+    {
+      "number": 6,
+      "sourcePage": 3,
+      "stem": "下列化合物含有多少個掌性中心(chiral center)？",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-06.png"
+      ]
+    },
+    {
+      "number": 7,
+      "sourcePage": 3,
+      "stem": "下列哪個反應的產物所含碳原子數目與起始物不同？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-07.png"
+      ],
+      "stemUnderlines": [
+        [
+          20,
+          22
+        ]
+      ]
+    },
+    {
+      "number": 8,
+      "sourcePage": 3,
+      "stem": "下列反應所使用的最佳試劑為何？",
+      "options": {
+        "A": "HBr, ROOR, ∆",
+        "B": "1) HBr, 2) H₂, Pd/C",
+        "C": "1) Br₂, 2) H₂, Pd/C",
+        "D": "1) H₂, Pd/C, 2) Br₂, hν"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-08.png"
+      ]
+    },
+    {
+      "number": 9,
+      "sourcePage": 3,
+      "stem": "下列化合物進行消去反應的主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-09.png"
+      ]
+    },
+    {
+      "number": 10,
+      "sourcePage": 3,
+      "stem": "下列化合物(I-IV)的 pKₐ由大到小依序為：",
+      "options": {
+        "A": "III > I > II > IV",
+        "B": "III > II > I > IV",
+        "C": "IV > I > II > III",
+        "D": "IV > II > I > III"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-10.png"
+      ]
+    },
+    {
+      "number": 11,
+      "sourcePage": 4,
+      "stem": "下列為有機鹵化物在質譜中分子離子（molecular ion，M⁺）區域的各個訊號之相對強度，請問此化合物所含的鹵素數目及種類為何？\nM⁺ (51)；M⁺ + 2 (100)；M⁺ + 4 (49)",
+      "options": {
+        "A": "1 個Br",
+        "B": "2 個Br",
+        "C": "2 個Cl",
+        "D": "1 個Br，1個 Cl"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 4,
+      "stem": "某一烴類化合物含有偶數個碳原子，將 1 莫耳此烴類化合物完全燃燒，需消耗 6 莫耳的氧氣，則該烴類化合物的同分異構物共有多少種？",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 4,
+      "stem": "已知笑氣分解成氮氣與氧氣為一級反應，其半生期為t。若將16 大氣壓的笑氣置於一固定體積與溫度的容器中，經過多少時間後，此系統的總壓會變為23 大氣壓？",
+      "options": {
+        "A": "2.0t",
+        "B": "2.5t",
+        "C": "3.0t",
+        "D": "4.0t"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 4,
+      "stem": "某一難溶鹽 AₘBₙ 在水中達 AₘBₙ(s) ⇌ mAⁿ⁺(aq) + nBᵐ⁻(aq) 平衡時，溶解度積常數可表示為 Kₛₚ = 0.5 × [Aⁿ⁺]³，則此難溶鹽類的化學式可能為下列何者？",
+      "options": {
+        "A": "AB",
+        "B": "AB₂",
+        "C": "AB₃",
+        "D": "A₂B"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 4,
+      "stem": "等重量的丙烯與環丁烷，下列敘述何者正確？",
+      "options": {
+        "A": "兩者含有相同數目的分子",
+        "B": "兩者完全燃燒時，所釋放的熱量相同",
+        "C": "兩者完全燃燒後，所生成的水分子數相同",
+        "D": "兩者完全燃燒時，所消耗的氧氣分子數不同"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 4,
+      "stem": "已知反應：Ag(s) + H₂S(g) + O₂(g) → Ag₂S(s) + H₂O(l)，則將10.8 克的銀與硫化氫3.4 克和氧氣 6.4 克反應後，下列敘述何者正確？(Ag 的原子量為 108.0 g/mol)",
+      "options": {
+        "A": "Ag是限量試劑",
+        "B": "H₂S是限量試劑",
+        "C": "Ag與 H₂S皆是限量試劑",
+        "D": "Ag₂S最多生成 6.2 克"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 4,
+      "stem": "HCN及HF 於 25 °C時，在水中的 Kₐ分別為 6.2 × 10⁻¹⁰及7.2 × 10⁻⁴，則以下鹼的強度順序為何？",
+      "options": {
+        "A": "CN⁻ > F⁻ > H₂O",
+        "B": "F⁻ > CN⁻ > H₂O",
+        "C": "F⁻> H₂O > CN⁻",
+        "D": "H₂O > F⁻ > CN⁻"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 4,
+      "stem": "已知0.1 莫耳 CoCl₃·xNH₃溶於500 克水中，所生成之溶液在−1.488 °C 凝固，則 x為多少？ (水的凝固點下降常數 Kꜰ = 1.86 °C/m)",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 4,
+      "stem": "某未知濃度的亞硫酸氫鈉水溶液 80 毫升可與 0.2 M氫氧化鈉水溶液 40 毫升作用達到當量點，則該溶液可使多少毫升的0.1 M 過錳酸鉀酸性水溶液退色？",
+      "options": {
+        "A": "16 毫升",
+        "B": "32 毫升",
+        "C": "64 毫升",
+        "D": "80 毫升"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 4,
+      "stem": "下列鹵素離子在二甲基甲醯胺中，何者是最佳的親核劑？",
+      "options": {
+        "A": "Br⁻",
+        "B": "Cl⁻",
+        "C": "F⁻",
+        "D": "I⁻"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 5,
+      "stem": "請問 10 毫升 12 M 的 HCl 需加水稀釋至多少體積，其溶液的pH 值才會與 0.90 M 的醋酸水溶液相近？(醋酸的 Kₐ = 1.8 × 10⁻⁵)",
+      "options": {
+        "A": "30 毫升",
+        "B": "300 毫升",
+        "C": "3 升",
+        "D": "30 升"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 5,
+      "stem": "已知 Mn + Zn²⁺ → Zn + Mn²⁺，Fe + Co²⁺ → Fe²⁺ + Co，又 Fe + Zn²⁺不發生反應，則下列何者正確？",
+      "options": {
+        "A": "還原力：Fe > Co > Zn",
+        "B": "還原力：Zn > Co > Fe",
+        "C": "氧化力：Co²⁺ > Fe²⁺ > Zn²⁺",
+        "D": "氧化力：Zn²⁺ > Fe²⁺ > Co²⁺"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 5,
+      "stem": "下列三種金屬錯離子，中心金屬離子所含的未成對電子總數為何？ [Zn(H₂O)₆]²⁺、[Ni(CN)₄]²⁻ (square planar)、[Co(NH₃)₆]³⁺ (strong field)",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 5,
+      "stem": "下列分子偶極距不為零的有幾個？ BeCl₂、CBr₄、CS₂、H₂S、ICl₃、O₃、SF₄、SO₃、XeCl₂",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          7,
+          10
+        ]
+      ]
+    },
+    {
+      "number": 25,
+      "sourcePage": 5,
+      "stem": "下列哪個化合物在一般條件下不會形成環狀結構？",
+      "options": {
+        "A": "sorbitol",
+        "B": "glucose",
+        "C": "ribose",
+        "D": "frutose"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-25.png"
+      ],
+      "stemUnderlines": [
+        [
+          13,
+          15
+        ]
+      ]
+    },
+    {
+      "number": 26,
+      "sourcePage": 5,
+      "stem": "關於下列化合物(Acyclovir)的敘述何者不正確？",
+      "options": {
+        "A": "此化合物具有芳香環",
+        "B": "此化合物含有一個羥基",
+        "C": "此化合物可以產生氫鍵",
+        "D": "此化合物含有四個胺基"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-26.png"
+      ],
+      "stemUnderlines": [
+        [
+          23,
+          26
+        ]
+      ]
+    },
+    {
+      "number": 27,
+      "sourcePage": 5,
+      "stem": "於 25 °C 時反應 Ag⁺ + 2NH₃ ⇌ [Ag(NH₃)₂]⁺ 之形成常數（formation constant）為 1.5 × 10⁷；反應 Ag⁺ + 2CN⁻ ⇌ [Ag(CN)₂]⁻ 之形成常數為 1.0 × 10²¹。下列反應於 25 °C 時之平衡常數（equilibrium constant）為？\n[Ag(NH₃)₂]⁺ + 2CN⁻ ⇌ [Ag(CN)₂]⁻ + 2NH₃",
+      "options": {
+        "A": "1.5 × 10⁻¹⁴",
+        "B": "1.5 × 10¹⁴",
+        "C": "6.7 × 10⁻¹³",
+        "D": "6.7 × 10¹³"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "sourcePage": 6,
+      "stem": "[Cr(en)₃]²⁺有多少個未成對電子(unpaired electron)？(en: ethylene diamine)",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "5"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 6,
+      "stem": "一個由鎂電極（Mg electrode）置於 1.0 M Mg(NO₃)₂ 溶液中與銀電極（Ag electrode）置於 1.0 M AgNO₃ 溶液中組成的化學電池，計算此電池在 25 °C 下的電壓。\n標準還原電位為：\nAg⁺ (1.0 M) + e⁻ → Ag(s)　E° = 0.80 V\nMg²⁺ (1.0 M) + 2e⁻ → Mg(s)　E° = −2.37 V",
+      "options": {
+        "A": "−1.57 V",
+        "B": "1.57 V",
+        "C": "−3.17 V",
+        "D": "3.17 V"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "sourcePage": 6,
+      "stem": "苯的莫耳熔化熱（heat of fusion）與汽化熱（heat of vaporization）分別為 10.9 kJ/mol 與 31.0 kJ/mol。計算苯由固態 → 液態與液態 → 氣態過程中，亂度（entropy）的變化。\n（於一大氣壓下，苯於 5.5 °C 熔化，80.1 °C 沸騰。）",
+      "options": {
+        "A": "ΔSꜰᴜꜱ= 39.1 J/K·mol; ΔSᴠᴀᴘ= 87.8 J/K·mol",
+        "B": "ΔSꜰᴜꜱ= 391 J/K·mol; ΔSᴠᴀᴘ= 878 J/K·mol",
+        "C": "ΔSꜰᴜꜱ= 3.91 J/K·mol; ΔSᴠᴀᴘ= 8.78 J/K·mol",
+        "D": "ΔSꜰᴜꜱ= 3.91 J/K·mol; ΔSᴠᴀᴘ= 878 J/K·mol"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "sourcePage": 6,
+      "stem": "下列哪個酸性化合物可用來準備pH = 8.60的緩衝溶液？",
+      "options": {
+        "A": "HA (Kₐ = 2.7 × 10⁻³)",
+        "B": "HB (Kₐ = 4.4 × 10⁻⁶)",
+        "C": "HC (Kₐ = 2.6 × 10⁻⁹)",
+        "D": "HD (Kₐ = 4.6 × 10⁻¹²)"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "sourcePage": 6,
+      "stem": "三種不同鉀鹽 KX，KY 與 KZ 之 0.10 M 溶液的 pH 分別為 7.0，9.0 與 11.0。HX，HY 與 HZ 酸度大小排列為何？",
+      "options": {
+        "A": "HX > HY > HZ",
+        "B": "HX > HZ > HY",
+        "C": "HY > HZ > HX",
+        "D": "HZ > HY > HX"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "sourcePage": 6,
+      "stem": "將一含 0.750 莫耳（mol）的 H₂ 與 0.750 莫耳（mol）的 I₂ 置於一個一公升（1.00-L）的不鏽鋼容器中並加熱至 430 °C。此反應 H₂(g) + I₂(g) ⇌ 2HI(g) 之 K𝒸 = 54.3。\n在反應平衡時 H₂、I₂ 與 HI 的濃度分別為何？",
+      "options": {
+        "A": "[H₂] = 1.18 M; [I₂] = 1.18 M; [HI] = 0.160 M",
+        "B": "[H₂] = 0.160 M; [I₂] = 0.160 M; [HI] = 0.160 M",
+        "C": "[H₂] = 0.160 M; [I₂] = 0.160 M; [HI] = 1.18 M",
+        "D": "[H₂] = 0.160 M; [I₂] = 1.18 M; [HI] = 0.160 M"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "sourcePage": 6,
+      "stem": "乙烷形成甲基自由基是一級反應，在 700 °C 時速率常數為 5.36 × 10⁻⁴ s⁻¹。\nC₂H₆(g) → 2CH₃(g)\n此反應半生期為（min）？",
+      "options": {
+        "A": "0.215",
+        "B": "2.15",
+        "C": "21.5",
+        "D": "215.0"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 35,
+      "sourcePage": 7,
+      "stem": "0.010 M 碘化鉀溶液在 25 °C 時滲透壓為 0.465 大氣壓(atm)。請算出在此濃度下碘化鉀之凡荷夫常數(van’t Hoff factor)。(氣體常數 R: 0.082 L·atm/K·mol)",
+      "options": {
+        "A": "0.95",
+        "B": "1.9",
+        "C": "3.8",
+        "D": "38.0"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "sourcePage": 7,
+      "stem": "氮氣在 25 °C及一大氣壓(1 atm)時的溶解度為 6.8 × 10⁻⁴ mol/L。在此條件下氮氣溶於水中的濃度為？(一大氣壓下氮氣的分壓為0.78 大氣壓。)",
+      "options": {
+        "A": "3.4 × 10⁻⁴ M",
+        "B": "3.5 × 10⁻⁴ M",
+        "C": "5.3 × 10⁻⁴ M",
+        "D": "8.7 × 10⁻⁴ M"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 37,
+      "sourcePage": 7,
+      "stem": "下列哪些化合物或離子可以與水形成氫鍵？ CH₃OCH₃, CH₄, F⁻, HCOOH, Na⁺",
+      "options": {
+        "A": "F⁻, HCOOH",
+        "B": "F⁻, HCOOH, Na⁺",
+        "C": "CH₃OCH₃, HCOOH, F⁻",
+        "D": "CH₃OCH₃, CH₄, F⁻, HCOOH, Na⁺"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 38,
+      "sourcePage": 7,
+      "stem": "下列化合物沸點的排列順序何者正確？",
+      "options": {
+        "A": "HI > HBr > HCl > HF",
+        "B": "SbH₃ > AsH₃ > PH₃ > NH₃",
+        "C": "H₂Te > H₂Se > H₂S > H₂O",
+        "D": "SnH₄ > GeH₄ > SiH₄ > CH₄"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "sourcePage": 7,
+      "stem": "PF₅分子中心磷原子(phosphorus atom)的混成軌域為？",
+      "options": {
+        "A": "sp³",
+        "B": "spd³",
+        "C": "sp²d²",
+        "D": "sp³d"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "sourcePage": 7,
+      "stem": "下列分子或離子哪些是正四面體結構？\nSiCl₄、SeF₄、XeF₄、CI₄、CdCl₄²⁻",
+      "options": {
+        "A": "SiCl₄、CdCl₄²⁻",
+        "B": "SeF₄、XeF₄、CI₄",
+        "C": "SiCl₄、CI₄、CdCl₄²⁻",
+        "D": "SiCl₄、SeF₄、XeF₄、CI₄、CdCl₄²⁻"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "sourcePage": 7,
+      "stem": "下列哪個分子氮原子與氮原子的鍵長最短？",
+      "options": {
+        "A": "N₂",
+        "B": "N₂O",
+        "C": "N₂H₄",
+        "D": "N₂O₄"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "sourcePage": 7,
+      "stem": "2-甲基-1,3-環己二烯與 1 當量的 HBr 反應，總共可生成幾個產物(包含立體異構物)？",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "sourcePage": 7,
+      "stem": "下列反應的主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-43.png"
+      ]
+    },
+    {
+      "number": 44,
+      "sourcePage": 8,
+      "stem": "下列反應的主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-44.png"
+      ]
+    },
+    {
+      "number": 45,
+      "sourcePage": 8,
+      "stem": "下列反應的主要產物為何？(Ts = -SO₂C₆H₄CH₃)",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-45.png"
+      ]
+    },
+    {
+      "number": 46,
+      "sourcePage": 8,
+      "stem": "下列反應的主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-46.png"
+      ]
+    },
+    {
+      "number": 47,
+      "sourcePage": 8,
+      "stem": "依據離子半徑大小(由大到小)排列下列等電子物質。 Mg²⁺, Na⁺, F⁻, O²⁻",
+      "options": {
+        "A": "F⁻ > O²⁻ > Na⁺ > Mg²⁺",
+        "B": "Mg²⁺ > Na⁺ > O²⁻ > F⁻",
+        "C": "Mg²⁺ > O²⁻ > Na⁺ > F⁻",
+        "D": "O²⁻ > F⁻ > Na⁺ > Mg²⁺"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "sourcePage": 9,
+      "stem": "下列反應的主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-48.png"
+      ]
+    },
+    {
+      "number": 49,
+      "sourcePage": 9,
+      "stem": "下列反應的主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-49.png"
+      ]
+    },
+    {
+      "number": 50,
+      "sourcePage": 9,
+      "stem": "下列反應的主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu113-chem-50.png"
+      ]
+    }
+  ]
+}

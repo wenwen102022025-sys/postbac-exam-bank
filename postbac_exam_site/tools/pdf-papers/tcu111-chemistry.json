@@ -1,0 +1,795 @@
+{
+  "year": "111",
+  "school": "慈濟",
+  "subject": "化學",
+  "sourceFile": "111年/慈濟/化學.pdf",
+  "answerFile": "111年/慈濟/答案.pdf",
+  "answerPage": 2,
+  "questions": [
+    {
+      "number": 1,
+      "stem": "請平衡下列在酸性溶液中的氧化還原反應方程式。試問 H₂C₂O₄ 和 H₂O 的係數為何？ MnO₄⁻(aq) + H₂C₂O₄(aq) → Mn²⁺(aq) + CO₂(g)",
+      "options": {
+        "A": "H₂C₂O₄ = 5, H₂O = 8",
+        "B": "H₂C₂O₄ = 1, H₂O = 1",
+        "C": "H₂C₂O₄ = 5, H₂O = 1",
+        "D": "H₂C₂O₄ = 1, H₂O = 4"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "stem": "下列試劑何者可以將 3-己炔轉換成(Z)-3-己烯？",
+      "options": {
+        "A": "H₂, Pt",
+        "B": "Li, NH₃",
+        "C": "H₂, Lindlar's catalyst",
+        "D": "H₂SO₄, H₂O"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "stem": "下列結構中何者名稱是正確的？",
+      "options": {
+        "A": "I, II",
+        "B": "II, III",
+        "C": "III, IV",
+        "D": "I, III"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu111-chem-03.png"
+      ]
+    },
+    {
+      "number": 4,
+      "stem": "下列反應的主要產物為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu111-chem-04-stem.png",
+        "assets/tcu111-chem-04.png"
+      ]
+    },
+    {
+      "number": 5,
+      "stem": "下列鹽類化合物何者溶於水中其pH值最小？",
+      "options": {
+        "A": "NaCl",
+        "B": "KCl",
+        "C": "MgCl₂",
+        "D": "AlCl₃"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "stem": "下列分子中何者為極性分子？",
+      "options": {
+        "A": "PBr₅",
+        "B": "CCl₄",
+        "C": "SF₄",
+        "D": "XeF₂"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "stem": "下列試劑何者與2-甲基-1-丁醇反應後產生的主要產物為2-甲基丁醛？",
+      "options": {
+        "A": "LiAlH₄",
+        "B": "Na₂Cr₂O₇",
+        "C": "PCC",
+        "D": "KMnO₄"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "stem": "下列三種化合物（I–III）進行氫化反應（hydrogenation）生成正戊烷（pentane）時，釋放出的熱能多寡次序為何？\nI. CH₃CH＝CHCH₃（trans）\nII. (CH₃)₂C＝CH₂\nIII. CH₃CH＝CHCH₃（cis）",
+      "options": {
+        "A": "I < II < III",
+        "B": "I < III < II",
+        "C": "II < I < III",
+        "D": "III < II < I"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "stem": "下列何者最容易進行芳香族親電取代反應(electrophilic aromatic substitution)？",
+      "options": {
+        "A": "苯(benzene)",
+        "B": "甲氧苯(anisole)",
+        "C": "甲苯(toluene)",
+        "D": "苯甲醛(benzaldehyde)"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "stem": "關於下列反應的敘述，何者正確？",
+      "options": {
+        "A": "氫陰離子(H⁻) 進行反應時來自 Re 面向，產物為(R)-苯乙醇",
+        "B": "氫陰離子(H⁻) 進行反應時來自 Re面向，產物之組態為(S)-苯乙醇",
+        "C": "氫陰離子(H⁻) 進行反應時來自 Si面向，產物之組態為(R)-苯乙醇",
+        "D": "氫陰離子(H⁻) 進行反應時來自 Si面向，產物之組態為(S)-苯乙醇"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu111-chem-10.png"
+      ]
+    },
+    {
+      "number": 11,
+      "stem": "思考以下環烷類化合物之氧化反應，為使每單位之 CH₂ 具有最大的燃燒熱（heat of combustion），n 應為多少？\n(CH₂)ₙ + (3n/2) O₂ → n CO₂ + n H₂O + Heat",
+      "options": {
+        "A": "n = 3",
+        "B": "n = 4",
+        "C": "n = 5",
+        "D": "n = 6"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "stem": "下列反應的主要產物為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu111-chem-12.png"
+      ]
+    },
+    {
+      "number": 13,
+      "stem": "胺基酸（amino acid）的化學通式如圖。下列 R 基團與胺基酸之名稱組合何者正確？",
+      "options": {
+        "A": "R = H, Alanine",
+        "B": "R = CH(CH₃)₂, Isoleucine",
+        "C": "R = CH₂OH, Serine",
+        "D": "R = CH₂CO₂H, Glutamic acid"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu111-chem-13.png"
+      ]
+    },
+    {
+      "number": 14,
+      "stem": "葡萄糖(glucose) 為生命體內最豐富的醣類化合物，其結構式如右圖， 其在水溶液中最普遍的結構為下列何者？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu111-chem-14-stem.png",
+        "assets/tcu111-chem-14.png"
+      ]
+    },
+    {
+      "number": 15,
+      "stem": "下列何者為 Sₙ2 反應中，最好的親核基(nucleophile)？",
+      "options": {
+        "A": "F⁻",
+        "B": "Cl⁻",
+        "C": "Br⁻",
+        "D": "I⁻"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "stem": "吸收什麼類型的電磁輻射會導致氫原子核作核磁自旋態的躍遷(即核磁共振(nuclear magnetic resonance)的現象)？",
+      "options": {
+        "A": "X射線(X-ray)",
+        "B": "無線電波(radio wave)",
+        "C": "微波(microwave)",
+        "D": "紅外光(infrared light)"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "stem": "水的沸點為 100℃，其氣化熱(enthalpy of vaporization)為 40.7 kJ/mol，在常壓下液態水 (H₂O(l))與氣態水(H₂O(g))之莫耳熱容(molar heat capacity)分別 75.3 JK⁻¹mol⁻¹及 36.4 JK⁻¹mol⁻¹。在100℃時，若系統中有 2 莫耳的水，則 H₂O(l) ↔ H₂O(g)反應的系統熵值差(∆Ssys)為何？",
+      "options": {
+        "A": "218 J/K",
+        "B": "1338 J/K",
+        "C": "133.8 J/K",
+        "D": "109 J/K"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "stem": "在 300 K 時，NOBr(g) 分解成 NO(g) 與 Br₂(g)。在體積 1.0 L 的容器中置入 NOBr(g)，容器壓力為 3.8 atm。到達平衡時，NOBr(g) 分壓為 2.2 atm，平衡常數 Kₚ 為何？\n2NOBr(g) ⇌ 2NO(g) + Br₂(g)",
+      "options": {
+        "A": "1.2",
+        "B": "2.4",
+        "C": "0.58",
+        "D": "0.42"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "stem": "5 × 10⁻⁸ M的 HNO₃ 水溶液之 pH 值為何？",
+      "options": {
+        "A": "7.1",
+        "B": "7.3",
+        "C": "6.9",
+        "D": "5"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "stem": "NOBr(g)分解成 NO(g)及 Br₂(g)的反應及速率定律(rate law)如下： 2NOBr(g) → 2NO(g) + Br₂(g) Rate = -{d[NOBr]/dt} = k[NOBr]² 此反應之半生期(half-life)為 2秒，NOBr(g)起始濃度為 0.90，則 k值為",
+      "options": {
+        "A": "5.5 s⁻¹",
+        "B": "0.55 s⁻¹",
+        "C": "0.055 s⁻¹",
+        "D": "0.0055 s⁻¹"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "stem": "水分子(H₂O)在 30℃下之蒸氣壓為 31.8 torr，在此溫度下液態水的密度為 0.99567 g/cm³， 則在 30℃下，水蒸氣的密度為？(g/L)",
+      "options": {
+        "A": "0.09",
+        "B": "0.06",
+        "C": "0.03",
+        "D": "0.12"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "stem": "以下那一種晶格不屬於立體晶系(Cubic)",
+      "options": {
+        "A": "Primitive (原始的)cell",
+        "B": "Body-centered (體心)cell",
+        "C": "Face-centered (面心)cell",
+        "D": "End-centered (邊心)cell"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "stem": "大氣中的臭氧（O₃，ozone）與 O(g) 反應分解為 O₂(g) 的步驟如下，哪個分子是催化劑？\nO₃(g) + NO(g) → NO₂(g) + O₂(g)（慢）\nNO₂(g) + O(g) → NO(g) + O₂(g)（快）",
+      "options": {
+        "A": "NO(g)",
+        "B": "NO₂(g)",
+        "C": "O₂(g)",
+        "D": "O(g)"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "stem": "某一化合物之分子式為C₉H₁₀O₃。此化合物最多可以包含多少個雙鍵？",
+      "options": {
+        "A": "9",
+        "B": "5",
+        "C": "6",
+        "D": "4"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "stem": "請問下列結構總共有幾個掌性中心(chiral center)？",
+      "options": {
+        "A": "2個",
+        "B": "3個",
+        "C": "4個",
+        "D": "5個"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu111-chem-25.png"
+      ]
+    },
+    {
+      "number": 26,
+      "stem": "下列鹵化物何者適合與苯進行傅里德-克拉夫茨(Friedel–Crafts)反應？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu111-chem-26.png"
+      ]
+    },
+    {
+      "number": 27,
+      "stem": "以下哪種化合物對於 Sₙ1 機制具有最快的反應速率？",
+      "options": {
+        "A": "CH₃CH₂I",
+        "B": "CH₃I",
+        "C": "(CH₃)₂CHI",
+        "D": "(CH₃)₃CI"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "stem": "下列選項何者為分子式 C₄H₇ClO 且 IR光譜在 1715 cm⁻¹有明顯訊號的 ¹H NMR 圖譜？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu111-chem-28.png"
+      ]
+    },
+    {
+      "number": 29,
+      "stem": "下列分子何者 pKa 最小？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu111-chem-29.png"
+      ]
+    },
+    {
+      "number": 30,
+      "stem": "甲杯用 NaCl 與 NaOH 配成之溶液；乙杯用 HCl 與 H₂SO₄ 配成之溶液；丙杯用 CH₃COOH 與 HCl 配成之溶液；丁杯用 CH₃COOH、CH₃COONa 配成之溶液，何者較適合作為緩衝溶液(buffer solution)？",
+      "options": {
+        "A": "甲",
+        "B": "乙",
+        "C": "丙",
+        "D": "丁"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "stem": "將一質量為 20.92 g且溫度達 90.00℃的金屬塊放入 100 ml的 22.50℃水中，最後達至熱平衡時的水溫為 23.00℃。假設過程在一孤立系統中進行，且無任何狀態變化，試問此金屬塊的比熱(specific heat)為何？(水的比熱為 4.184 J/g∙℃)",
+      "options": {
+        "A": "0.149 J/g∙℃",
+        "B": "0.169 J/g∙℃",
+        "C": "0.189 J/g∙℃",
+        "D": "0.209 J/g∙℃"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "stem": "下列選項關於 NH₃(g)+HCl(g)→NH₄Cl(s)反應自發進行方向的可能性敘述，何者正確？",
+      "options": {
+        "A": "在任何溫度下，反應自發向右進行。",
+        "B": "在任何溫度下，反應自發向左進行。",
+        "C": "在高溫下，反應自發向左進行；在低溫下，反應自發向右進行。",
+        "D": "在高溫下，反應自發向右進行；在低溫下，反應自發向左進行。"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "stem": "下列哪一個化合物具有光學活性(optical activity)？",
+      "options": {
+        "A": "cis⁻¹,3-dichlorocyclohexane",
+        "B": "trans⁻¹,3-dichlorocyclohexane",
+        "C": "cis⁻¹,4-dichlorocyclohexane",
+        "D": "trans⁻¹,4-dichlorocyclohexane"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "stem": "以下四種化合物(I-IV)對於親電芳香取代反應(electrophilic aromatic substitution)的反應性排序何者正確？",
+      "options": {
+        "A": "II > I > III > IV",
+        "B": "II > III > I > IV",
+        "C": "I > IV > III > II",
+        "D": "IV > III > II > I"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu111-chem-34.png"
+      ]
+    },
+    {
+      "number": 35,
+      "stem": "下哪一個化合物與 KMnO₄ 反應後的主要產物不是產生苯甲酸(benzoic acid)？",
+      "options": {
+        "A": "C₆H₅CH=CH₂",
+        "B": "C₆H₅COCH₃",
+        "C": "C₆H₅C(CH₃)₃",
+        "D": "C₆H₅CH₂CH₂CH₃"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "stem": "一個原子中最多有多少電子可以有量子數 n = 4, l = 2？",
+      "options": {
+        "A": "6",
+        "B": "10",
+        "C": "18",
+        "D": "32"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 37,
+      "stem": "考慮以下平衡，哪項是正確的 K_eq 表達式？\nH₂(g) + I₂(s) ⇌ 2HI(g)，ΔH＝+68.0 kJ/mol",
+      "options": {
+        "A": "[HI]²/[H₂]",
+        "B": "[H₂][I₂]/[HI]",
+        "C": "√([H₂][I₂])/[HI]²",
+        "D": "[HI]²/([H₂][I₂])"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 38,
+      "stem": "計算 pH 值為 9.4 的溶液中的[H⁺]為何？",
+      "options": {
+        "A": "1 × 10⁻¹ M",
+        "B": "3 × 10⁻⁵ M",
+        "C": "9 M",
+        "D": "4 × 10⁻¹⁰ M"
+      },
+      "answer": "D",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "stem": "用 30.5 mL 的 0.108 M NaOH 滴定 0.210 g 酸樣品(分子量=192 g/mol)至酚酞終點，則酸的分子式為何？",
+      "options": {
+        "A": "HA",
+        "B": "H₂A",
+        "C": "H₃A",
+        "D": "H₄A"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "stem": "使用以下數據計算反應 C₄H₄(g) + 2H₂(g) → C₄H₈(g)的 ΔH° (kJ)？ ΔH°combustion for C₄H₄(g) = –2341 kJ/mol ΔH°combustion for H₂(g) = –286 kJ/mol ΔH°combustion for C₄H₈(g) = –2755 kJ/mol",
+      "options": {
+        "A": "–158",
+        "B": "158",
+        "C": "–128",
+        "D": "128"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "stem": "對於一維盒子中的電子，從基態激發電子的最小能量是多少？",
+      "options": {
+        "A": "5h²/(8mL²)",
+        "B": "2h²/(8mL²)",
+        "C": "h²/(8mL²)",
+        "D": "3h²/(8mL²)"
+      },
+      "answer": "D",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "stem": "以下何者半徑最小？",
+      "options": {
+        "A": "Se²⁻",
+        "B": "Sr²⁺",
+        "C": "Ca²⁺",
+        "D": "Kr"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "stem": "對於元素 Cs、F 與 Cl，陰電性(electronegativity)增加的順序為何？",
+      "options": {
+        "A": "Cl < Cs < F",
+        "B": "Cs < Cl < F",
+        "C": "F < Cs < Cl",
+        "D": "F < Cl < Cs"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 44,
+      "stem": "根據分子軌域(molecular orbital)理論，哪一個分子較不可能存在？",
+      "options": {
+        "A": "H₂²⁻",
+        "B": "H₂⁻",
+        "C": "H₂",
+        "D": "H₂⁺"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 45,
+      "stem": "下列化合物依照水中溶解度的增加排列為何？ I. CH₃–CH₂–CH₂–CH₃ II. CH₃–CH₂–O–CH₂–CH₃ III. CH₃–CH₂–OH IV. CH₃–OH",
+      "options": {
+        "A": "I< II< IV<III",
+        "B": "I< III < IV< II",
+        "C": "I< II< III< IV",
+        "D": "III < IV< II< I"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "stem": "下列哪個配位化合物是逆磁性(diamagnetic)？",
+      "options": {
+        "A": "[Fe(CN)₆]⁴⁻",
+        "B": "[Mn(CN)₆]⁴⁻",
+        "C": "[V(CN)₆]³⁻",
+        "D": "[Cr(CN)₆]³⁻"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 47,
+      "stem": "下列不屬於帶電物質的是？",
+      "options": {
+        "A": "α粒子",
+        "B": "β粒子",
+        "C": "γ粒子",
+        "D": "以上均非"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "stem": "NaI的晶格能(lattice energy)為–686 kJ/mol，溶解熱(heat of solution)為–7.6 kJ/mol。 以 kJ/mol為單位計算 NaI(s) 的水合能(hydration energy)？",
+      "options": {
+        "A": "–694.6",
+        "B": "+694.6",
+        "C": "–678.4",
+        "D": "+678.4"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "stem": "下列哪個是最好的還原劑？\nCl₂ + 2e⁻ → 2Cl⁻，E°＝1.36 V\nMg²⁺ + 2e⁻ → Mg，E°＝−2.37 V\n2H⁺ + 2e⁻ → H₂，E°＝0.00 V",
+      "options": {
+        "A": "Cl–",
+        "B": "Mg",
+        "C": "H₂",
+        "D": "Cl₂"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "stem": "計算 5.00 莫耳的單原子理想氣體在定壓下由 135℃冷卻到 85℃時的熵值差(entropy change) 為何(J/K)？(ln0.877 = –0.131)",
+      "options": {
+        "A": "–8.16",
+        "B": "–13.6",
+        "C": "–2.72",
+        "D": "–9.62"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

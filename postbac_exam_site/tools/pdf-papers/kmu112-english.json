@@ -1,0 +1,1277 @@
+{
+  "year": "112",
+  "school": "高醫",
+  "subject": "英文",
+  "sourceFile": "112年/高醫/英文.pdf",
+  "answerFile": "112年/高醫/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThe presidential candidate involved in the corruption scandal is struggling to salvage his reputation.",
+      "options": {
+        "A": "redeem",
+        "B": "relapse",
+        "C": "repel",
+        "D": "revere",
+        "E": "revoke"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          139,
+          146
+        ]
+      ]
+    },
+    {
+      "number": 2,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nIt was a latent variable with three elements: psychological wellbeing, life satisfaction, and satisfaction with the use of time.",
+      "options": {
+        "A": "underdeveloped",
+        "B": "underestimated",
+        "C": "underlying",
+        "D": "undermining",
+        "E": "undertaking"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          69,
+          75
+        ]
+      ]
+    },
+    {
+      "number": 3,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThe decision to accept the job offer was met with ambivalence. The salary was attractive, but the working hours were long and inconvenient.",
+      "options": {
+        "A": "disgrace",
+        "B": "empathy",
+        "C": "hesitancy",
+        "D": "objection",
+        "E": "resentment"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          110,
+          121
+        ]
+      ]
+    },
+    {
+      "number": 4,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThe young heir lived a prodigal lifestyle, spending his vast inheritance on frivolous things and leaving him with nothing in the end.",
+      "options": {
+        "A": "abandoned",
+        "B": "extravagant",
+        "C": "peripheral",
+        "D": "temporary",
+        "E": "vulnerable"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          83,
+          91
+        ]
+      ]
+    },
+    {
+      "number": 5,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nDespite a tight labor market, the earning power of Japanese workers has remained stagnant.",
+      "options": {
+        "A": "aberrant",
+        "B": "concomitant",
+        "C": "dormant",
+        "D": "mutant",
+        "E": "nonchalant"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          141,
+          149
+        ]
+      ]
+    },
+    {
+      "number": 6,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThe lawyer tried to obfuscate the facts of the case to confuse the jury and make it difficult for them to reach a verdict.",
+      "options": {
+        "A": "articulate",
+        "B": "elucidate",
+        "C": "mollify",
+        "D": "perplex",
+        "E": "refurbish"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          80,
+          89
+        ]
+      ]
+    },
+    {
+      "number": 7,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThe soporific effect of the old professor’s lecture made it difficult for the students to stay awake. Many of them nodded off in class.",
+      "options": {
+        "A": "abstruse",
+        "B": "effervescent",
+        "C": "garrulous",
+        "D": "narcissistic",
+        "E": "somnolent"
+      },
+      "answer": "E",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          64,
+          73
+        ]
+      ]
+    },
+    {
+      "number": 8,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nDemocracy can be regarded as a system designed to promote political equality, to placate the masses, and to look after their interests.",
+      "options": {
+        "A": "berate",
+        "B": "coddle",
+        "C": "efface",
+        "D": "pacify",
+        "E": "tamper"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          141,
+          148
+        ]
+      ]
+    },
+    {
+      "number": 9,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nTaiwan has a reputation as one of Asia’s most progressive places, with a young demographic that has become increasingly more diverse and inclusive.",
+      "options": {
+        "A": "diluted",
+        "B": "disrupted",
+        "C": "distorted",
+        "D": "varied",
+        "E": "verified"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          185,
+          192
+        ]
+      ]
+    },
+    {
+      "number": 10,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nCharlie fell in love with Janifer immediately after they met at the ball, but his younger sister tried to dissuade him from marrying her.",
+      "options": {
+        "A": "deter",
+        "B": "detain",
+        "C": "impel",
+        "D": "propel",
+        "E": "refrain"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          166,
+          174
+        ]
+      ]
+    },
+    {
+      "number": 11,
+      "stem": "To many beginners, the behavior of the stock market appears to be _____. They cannot predict its performance.",
+      "options": {
+        "A": "eclectic",
+        "B": "eligible",
+        "C": "erratic",
+        "D": "erudite",
+        "E": "evocative"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "stem": "The politician’s speech was full of _____ language, making it difficult for the audience to understand his true intentions.",
+      "options": {
+        "A": "cryptic",
+        "B": "fecund",
+        "C": "lucid",
+        "D": "solicitous",
+        "E": "tonic"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "stem": "The company’s profits reached their _____ during the recession. It took years of hard work and dedication to bring them back to their former levels.",
+      "options": {
+        "A": "apogee",
+        "B": "nadir",
+        "C": "pinnacle",
+        "D": "summit",
+        "E": "zenith"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "stem": "Although some schools are postponing new projects, others are forging ahead with plans to _____ programs that have long existed at some old national colleges.",
+      "options": {
+        "A": "elongate",
+        "B": "elucidate",
+        "C": "emigrate",
+        "D": "emulate",
+        "E": "evacuate"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "stem": "Despite his efforts to reconcile with his estranged cousin, the latter continued to make _____ remarks about him during family gatherings.",
+      "options": {
+        "A": "derogatory",
+        "B": "gregarious",
+        "C": "laudable",
+        "D": "pedagogical",
+        "E": "translucent"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "stem": "Many insurance companies are under pressure to increase premiums to stay _____.",
+      "options": {
+        "A": "benevolent",
+        "B": "fraudulent",
+        "C": "negligent",
+        "D": "pertinent",
+        "E": "solvent"
+      },
+      "answer": "E",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "stem": "Two South African universities conducted integrated classes, but the apartheid government was preparing legislation that would force them to _____.",
+      "options": {
+        "A": "safeguard",
+        "B": "segregate",
+        "C": "subtract",
+        "D": "supplant",
+        "E": "systemize"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "stem": "A seventy-year-old man was found dead after a landslide _____ a block of houses.",
+      "options": {
+        "A": "enacted",
+        "B": "enchanted",
+        "C": "engraved",
+        "D": "engulfed",
+        "E": "enlisted"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "stem": "An additional on-demand option lets clients make a one-time purchase of certain items in _____.",
+      "options": {
+        "A": "barge",
+        "B": "barren",
+        "C": "boom",
+        "D": "bulge",
+        "E": "bulk"
+      },
+      "answer": "E",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "stem": "The Midwest is known for rich, _____ topsoil good for growing crops, making agriculture a star industry in the region.",
+      "options": {
+        "A": "fertile",
+        "B": "fictional",
+        "C": "figurative",
+        "D": "forged",
+        "E": "fragile"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "stem": "My doctor suggested _____ taking a daily multivitamin to ensure I was getting all the necessary nutrients for optimal health.",
+      "options": {
+        "A": "to start",
+        "B": "for me to start",
+        "C": "that I start",
+        "D": "that I started",
+        "E": "that I had started"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "stem": "The fact that the company failed to meet its sales target is not surprising, _____ the fierce competition in the market and the economic downturn.",
+      "options": {
+        "A": "be given",
+        "B": "giving",
+        "C": "to give",
+        "D": "gave",
+        "E": "given"
+      },
+      "answer": "E",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "stem": "We regret to announce that Mr. Wilson has resigned his position as Dean of International office, _____ next Monday.",
+      "options": {
+        "A": "effecting",
+        "B": "effect",
+        "C": "effected",
+        "D": "effective",
+        "E": "effectiveness"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "stem": "The cake was baked by my grandmother, _____ her delicious desserts and culinary skills.",
+      "options": {
+        "A": "who is known as",
+        "B": "who is known for",
+        "C": "that is known as",
+        "D": "that is known for",
+        "E": "she is known as"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "stem": "The new movie theater, which was designed by a renowned architect, _____ to be completed by the end of this year.",
+      "options": {
+        "A": "expected",
+        "B": "expecting",
+        "C": "is expected",
+        "D": "had expected",
+        "E": "which is expected"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nCrop cultivation has been especially challenging due to climate change, ultimate resulting in either too much or too little water.",
+      "options": {
+        "A": "has been",
+        "B": "due to",
+        "C": "ultimate",
+        "D": "resulting in",
+        "E": "either"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          89,
+          97
+        ],
+        [
+          121,
+          127
+        ],
+        [
+          144,
+          152
+        ],
+        [
+          153,
+          165
+        ],
+        [
+          166,
+          172
+        ]
+      ]
+    },
+    {
+      "number": 27,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nGrowing up near an active volcano when he was young, he dedicated most of his time after school to projects distributed medical equipment to regional health networks for emergency preparation.",
+      "options": {
+        "A": "Growing up",
+        "B": "dedicated",
+        "C": "to",
+        "D": "distributed",
+        "E": "for"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          72,
+          82
+        ],
+        [
+          128,
+          137
+        ],
+        [
+          168,
+          170
+        ],
+        [
+          180,
+          191
+        ],
+        [
+          238,
+          241
+        ]
+      ]
+    },
+    {
+      "number": 28,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nThe museum had founded in 1952 by a group of art enthusiasts, who believed that the city needed a space dedicated to the appreciation and preservation of contemporary art. Since then, it has been visited by millions of people from around the world.",
+      "options": {
+        "A": "had founded",
+        "B": "a group of",
+        "C": "who believed",
+        "D": "dedicated to",
+        "E": "has been visited"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          83,
+          94
+        ],
+        [
+          106,
+          116
+        ],
+        [
+          134,
+          146
+        ],
+        [
+          176,
+          188
+        ],
+        [
+          259,
+          275
+        ]
+      ]
+    },
+    {
+      "number": 29,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nWomen lose sexual hormones such as estrogen when they undergo menopause, either naturally through the body’s decreased production or by removal of the ovaries via surgery. In addition, just how the loss of those hormones and the impact of hormone replacement therapy affects dementia risk is unclear.",
+      "options": {
+        "A": "such as",
+        "B": "when",
+        "C": "either",
+        "D": "In addition",
+        "E": "affects"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          99,
+          106
+        ],
+        [
+          116,
+          120
+        ],
+        [
+          145,
+          151
+        ],
+        [
+          244,
+          255
+        ],
+        [
+          339,
+          346
+        ]
+      ]
+    },
+    {
+      "number": 30,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nMasi, who was part of the team that worked with the young survivors and families was affected by the shooting at Sandy Hook Elementary School in 2012, says standard strategies for addressing trauma in adults, such as cognitive behavior therapy, can also be helpful with children, with some modifications.",
+      "options": {
+        "A": "who",
+        "B": "that",
+        "C": "was affected",
+        "D": "for",
+        "E": "with"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          78,
+          81
+        ],
+        [
+          103,
+          107
+        ],
+        [
+          153,
+          165
+        ],
+        [
+          248,
+          251
+        ],
+        [
+          352,
+          356
+        ]
+      ]
+    },
+    {
+      "number": 31,
+      "stem": "What does the writer NOT say about the Marathon des Sables?",
+      "options": {
+        "A": "It makes you feel incredibly excited.",
+        "B": "It gives you a real sense of achievement.",
+        "C": "It’s extremely difficult.",
+        "D": "It can be a life-or-death situation when you get lost.",
+        "E": "It can be influenced by extreme weather swings in the desert."
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "We’ve all heard amazing stories in which people struggle heroically to survive against all odds. [ 1 ] The truth, though, is that not all survivors are quite so heroic. As the following story shows, the will to survive isn’t always so strong. [ 2 ] Thrilling yet terrifying, the Marathon des Sables is arguably the world’s toughest foot race. Competitors attempt a six-day, 150-mile run across the Sahara Desert in temperatures of over 100 degrees.\n\nJust imagine getting lost in the Sahara Desert. That is exactly what happened to an Italian policeman named Mauro Prosperi, a regular competitor, when he took part in the race in 1994. He said, “When strong winds blew over a desert, tiny particles of sand began to vibrate before they’re whipped into the air. A sandstorm can reach heights of 15 meters, travelling at speeds of up to 40 kilometers an hour. Inside the dark, howling center of a storm, sand lacerated the skin, eyes and throat.” Fearing that he could be buried in sand and unwilling to give up his position in the race, he kept moving. This was against the advice of race organizers who had instructed runners to stop and take cover in a sleeping bag if a sandstorm enveloped them. After eight hours trapped in the storm, Prosperi found himself suddenly, palpably alone in the still desert night.\n\n[ 3 ] With no water, no food and no hope, Prosperi made a decision: this little tomb would also be his final resting place. But when his attempt did not succeed, Prosperi said he soon “came to my senses.” “I realized that the marathon was moving on, that I couldn’t rely on the race officials to save me,”he said, “I decided I must confront the desert myself.” For three whole days, Mauro tried to find his way back to the course, with barely any water and no idea what direction he was heading in. He started to visualize the agonizing death he would soon have to face. A friend had once told him that dying of thirst was the worst of all possible deaths. Fearing such a long and painful death, he decided to cut his wrists with a knife. But, short of water, his blood was thick and would not flow. Five more days passed until, miraculously, a group of Tuareg nomads found him and took him to a village. [ 4 ]\n\nMauro discovered he was in Algeria, more than 180 miles away from the race course. In 1995, a documentary crew returned to the shrine where Prosperi sheltered for several days and found some of his belongings, along with bat skeletons. Two years after his ordeal, Prosperi felt well enough to return to his passion: endurance running. Determined to finish what he started, he ran the Marathon des Sables. He has now completed the race six times, placing 13th in 2001. [ 5 ]",
+      "passageUnderlines": [
+        [
+          97,
+          102
+        ],
+        [
+          243,
+          248
+        ],
+        [
+          1313,
+          1318
+        ],
+        [
+          2218,
+          2223
+        ],
+        [
+          2693,
+          2698
+        ]
+      ]
+    },
+    {
+      "number": 32,
+      "stem": "In which of the positions marked [ 1 ], [ 2 ], [ 3 ], [ 4 ] and [ 5 ] does the following sentence best belong to?\n\n“We wonder what we would have done in similar impossible situations and find it hard to imagine how these people found the strength to stay alive.”",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          33,
+          38
+        ],
+        [
+          40,
+          45
+        ],
+        [
+          47,
+          52
+        ],
+        [
+          54,
+          59
+        ],
+        [
+          64,
+          69
+        ]
+      ],
+      "passage": "We’ve all heard amazing stories in which people struggle heroically to survive against all odds. [ 1 ] The truth, though, is that not all survivors are quite so heroic. As the following story shows, the will to survive isn’t always so strong. [ 2 ] Thrilling yet terrifying, the Marathon des Sables is arguably the world’s toughest foot race. Competitors attempt a six-day, 150-mile run across the Sahara Desert in temperatures of over 100 degrees.\n\nJust imagine getting lost in the Sahara Desert. That is exactly what happened to an Italian policeman named Mauro Prosperi, a regular competitor, when he took part in the race in 1994. He said, “When strong winds blew over a desert, tiny particles of sand began to vibrate before they’re whipped into the air. A sandstorm can reach heights of 15 meters, travelling at speeds of up to 40 kilometers an hour. Inside the dark, howling center of a storm, sand lacerated the skin, eyes and throat.” Fearing that he could be buried in sand and unwilling to give up his position in the race, he kept moving. This was against the advice of race organizers who had instructed runners to stop and take cover in a sleeping bag if a sandstorm enveloped them. After eight hours trapped in the storm, Prosperi found himself suddenly, palpably alone in the still desert night.\n\n[ 3 ] With no water, no food and no hope, Prosperi made a decision: this little tomb would also be his final resting place. But when his attempt did not succeed, Prosperi said he soon “came to my senses.” “I realized that the marathon was moving on, that I couldn’t rely on the race officials to save me,”he said, “I decided I must confront the desert myself.” For three whole days, Mauro tried to find his way back to the course, with barely any water and no idea what direction he was heading in. He started to visualize the agonizing death he would soon have to face. A friend had once told him that dying of thirst was the worst of all possible deaths. Fearing such a long and painful death, he decided to cut his wrists with a knife. But, short of water, his blood was thick and would not flow. Five more days passed until, miraculously, a group of Tuareg nomads found him and took him to a village. [ 4 ]\n\nMauro discovered he was in Algeria, more than 180 miles away from the race course. In 1995, a documentary crew returned to the shrine where Prosperi sheltered for several days and found some of his belongings, along with bat skeletons. Two years after his ordeal, Prosperi felt well enough to return to his passion: endurance running. Determined to finish what he started, he ran the Marathon des Sables. He has now completed the race six times, placing 13th in 2001. [ 5 ]",
+      "passageUnderlines": [
+        [
+          97,
+          102
+        ],
+        [
+          243,
+          248
+        ],
+        [
+          1313,
+          1318
+        ],
+        [
+          2218,
+          2223
+        ],
+        [
+          2693,
+          2698
+        ]
+      ]
+    },
+    {
+      "number": 33,
+      "stem": "In the final paragraph, the word “ordeal” in line 3 is closet in meaning to _____.",
+      "options": {
+        "A": "affluence",
+        "B": "command",
+        "C": "devastation",
+        "D": "trial",
+        "E": "valor"
+      },
+      "answer": "D",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "We’ve all heard amazing stories in which people struggle heroically to survive against all odds. [ 1 ] The truth, though, is that not all survivors are quite so heroic. As the following story shows, the will to survive isn’t always so strong. [ 2 ] Thrilling yet terrifying, the Marathon des Sables is arguably the world’s toughest foot race. Competitors attempt a six-day, 150-mile run across the Sahara Desert in temperatures of over 100 degrees.\n\nJust imagine getting lost in the Sahara Desert. That is exactly what happened to an Italian policeman named Mauro Prosperi, a regular competitor, when he took part in the race in 1994. He said, “When strong winds blew over a desert, tiny particles of sand began to vibrate before they’re whipped into the air. A sandstorm can reach heights of 15 meters, travelling at speeds of up to 40 kilometers an hour. Inside the dark, howling center of a storm, sand lacerated the skin, eyes and throat.” Fearing that he could be buried in sand and unwilling to give up his position in the race, he kept moving. This was against the advice of race organizers who had instructed runners to stop and take cover in a sleeping bag if a sandstorm enveloped them. After eight hours trapped in the storm, Prosperi found himself suddenly, palpably alone in the still desert night.\n\n[ 3 ] With no water, no food and no hope, Prosperi made a decision: this little tomb would also be his final resting place. But when his attempt did not succeed, Prosperi said he soon “came to my senses.” “I realized that the marathon was moving on, that I couldn’t rely on the race officials to save me,”he said, “I decided I must confront the desert myself.” For three whole days, Mauro tried to find his way back to the course, with barely any water and no idea what direction he was heading in. He started to visualize the agonizing death he would soon have to face. A friend had once told him that dying of thirst was the worst of all possible deaths. Fearing such a long and painful death, he decided to cut his wrists with a knife. But, short of water, his blood was thick and would not flow. Five more days passed until, miraculously, a group of Tuareg nomads found him and took him to a village. [ 4 ]\n\nMauro discovered he was in Algeria, more than 180 miles away from the race course. In 1995, a documentary crew returned to the shrine where Prosperi sheltered for several days and found some of his belongings, along with bat skeletons. Two years after his ordeal, Prosperi felt well enough to return to his passion: endurance running. Determined to finish what he started, he ran the Marathon des Sables. He has now completed the race six times, placing 13th in 2001. [ 5 ]",
+      "passageUnderlines": [
+        [
+          97,
+          102
+        ],
+        [
+          243,
+          248
+        ],
+        [
+          1313,
+          1318
+        ],
+        [
+          2218,
+          2223
+        ],
+        [
+          2693,
+          2698
+        ]
+      ]
+    },
+    {
+      "number": 34,
+      "stem": "Mauro attempted suicide because _____.",
+      "options": {
+        "A": "he knew someone who had died of thirst",
+        "B": "he thought it would be better than dying slowly without water",
+        "C": "he had blood circulation problems",
+        "D": "he wanted to take his friend’s advice",
+        "E": "he did need some water"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "We’ve all heard amazing stories in which people struggle heroically to survive against all odds. [ 1 ] The truth, though, is that not all survivors are quite so heroic. As the following story shows, the will to survive isn’t always so strong. [ 2 ] Thrilling yet terrifying, the Marathon des Sables is arguably the world’s toughest foot race. Competitors attempt a six-day, 150-mile run across the Sahara Desert in temperatures of over 100 degrees.\n\nJust imagine getting lost in the Sahara Desert. That is exactly what happened to an Italian policeman named Mauro Prosperi, a regular competitor, when he took part in the race in 1994. He said, “When strong winds blew over a desert, tiny particles of sand began to vibrate before they’re whipped into the air. A sandstorm can reach heights of 15 meters, travelling at speeds of up to 40 kilometers an hour. Inside the dark, howling center of a storm, sand lacerated the skin, eyes and throat.” Fearing that he could be buried in sand and unwilling to give up his position in the race, he kept moving. This was against the advice of race organizers who had instructed runners to stop and take cover in a sleeping bag if a sandstorm enveloped them. After eight hours trapped in the storm, Prosperi found himself suddenly, palpably alone in the still desert night.\n\n[ 3 ] With no water, no food and no hope, Prosperi made a decision: this little tomb would also be his final resting place. But when his attempt did not succeed, Prosperi said he soon “came to my senses.” “I realized that the marathon was moving on, that I couldn’t rely on the race officials to save me,”he said, “I decided I must confront the desert myself.” For three whole days, Mauro tried to find his way back to the course, with barely any water and no idea what direction he was heading in. He started to visualize the agonizing death he would soon have to face. A friend had once told him that dying of thirst was the worst of all possible deaths. Fearing such a long and painful death, he decided to cut his wrists with a knife. But, short of water, his blood was thick and would not flow. Five more days passed until, miraculously, a group of Tuareg nomads found him and took him to a village. [ 4 ]\n\nMauro discovered he was in Algeria, more than 180 miles away from the race course. In 1995, a documentary crew returned to the shrine where Prosperi sheltered for several days and found some of his belongings, along with bat skeletons. Two years after his ordeal, Prosperi felt well enough to return to his passion: endurance running. Determined to finish what he started, he ran the Marathon des Sables. He has now completed the race six times, placing 13th in 2001. [ 5 ]",
+      "passageUnderlines": [
+        [
+          97,
+          102
+        ],
+        [
+          243,
+          248
+        ],
+        [
+          1313,
+          1318
+        ],
+        [
+          2218,
+          2223
+        ],
+        [
+          2693,
+          2698
+        ]
+      ]
+    },
+    {
+      "number": 35,
+      "stem": "Mauro was rescued _____.",
+      "options": {
+        "A": "eight days after he got lost",
+        "B": "not far from where he first got lost",
+        "C": "by people who had been looking for him",
+        "D": "and sent back to Italy",
+        "E": "when people found the traces that he left on the road"
+      },
+      "answer": "A",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "We’ve all heard amazing stories in which people struggle heroically to survive against all odds. [ 1 ] The truth, though, is that not all survivors are quite so heroic. As the following story shows, the will to survive isn’t always so strong. [ 2 ] Thrilling yet terrifying, the Marathon des Sables is arguably the world’s toughest foot race. Competitors attempt a six-day, 150-mile run across the Sahara Desert in temperatures of over 100 degrees.\n\nJust imagine getting lost in the Sahara Desert. That is exactly what happened to an Italian policeman named Mauro Prosperi, a regular competitor, when he took part in the race in 1994. He said, “When strong winds blew over a desert, tiny particles of sand began to vibrate before they’re whipped into the air. A sandstorm can reach heights of 15 meters, travelling at speeds of up to 40 kilometers an hour. Inside the dark, howling center of a storm, sand lacerated the skin, eyes and throat.” Fearing that he could be buried in sand and unwilling to give up his position in the race, he kept moving. This was against the advice of race organizers who had instructed runners to stop and take cover in a sleeping bag if a sandstorm enveloped them. After eight hours trapped in the storm, Prosperi found himself suddenly, palpably alone in the still desert night.\n\n[ 3 ] With no water, no food and no hope, Prosperi made a decision: this little tomb would also be his final resting place. But when his attempt did not succeed, Prosperi said he soon “came to my senses.” “I realized that the marathon was moving on, that I couldn’t rely on the race officials to save me,”he said, “I decided I must confront the desert myself.” For three whole days, Mauro tried to find his way back to the course, with barely any water and no idea what direction he was heading in. He started to visualize the agonizing death he would soon have to face. A friend had once told him that dying of thirst was the worst of all possible deaths. Fearing such a long and painful death, he decided to cut his wrists with a knife. But, short of water, his blood was thick and would not flow. Five more days passed until, miraculously, a group of Tuareg nomads found him and took him to a village. [ 4 ]\n\nMauro discovered he was in Algeria, more than 180 miles away from the race course. In 1995, a documentary crew returned to the shrine where Prosperi sheltered for several days and found some of his belongings, along with bat skeletons. Two years after his ordeal, Prosperi felt well enough to return to his passion: endurance running. Determined to finish what he started, he ran the Marathon des Sables. He has now completed the race six times, placing 13th in 2001. [ 5 ]",
+      "passageUnderlines": [
+        [
+          97,
+          102
+        ],
+        [
+          243,
+          248
+        ],
+        [
+          1313,
+          1318
+        ],
+        [
+          2218,
+          2223
+        ],
+        [
+          2693,
+          2698
+        ]
+      ]
+    },
+    {
+      "number": 36,
+      "stem": "What is the writer’s main purpose for writing this passage?",
+      "options": {
+        "A": "To promote medical tourism as an alternative.",
+        "B": "To highlight the risks of medical tourism.",
+        "C": "To explain why medical tourism becomes popular.",
+        "D": "To criticize Mexico for providing medical tourism.",
+        "E": "To compare medical tourism with other types of tourism."
+      },
+      "answer": "B",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The recent kidnapping of four Americans in Mexico brought attention to a common practice for many people in the United States: medical tourism. The four Americans were caught in a shootout between criminal drug organizations. A family member said the four were on a trip from the U.S. so that one of them could get cosmetic surgery from a doctor in Matamoros.\n\n[ 1 ] Arturo Bustamante, a health policy professor at the University of California, Los Angeles, said that those who visit Mexico for care are mostly Mexican or Latino immigrants living in the U.S. [ 2 ] He said non-Latino patients mainly cross the border to get treatment for their teeth, buy prescription drugs, or to receive cosmetic surgery or some cancer treatments not covered in the U.S.\n\nHowever, the U.S. Centers for Disease Control and Prevention (or CDC) warns that medical tourism could be risky depending on the country and the medical center. Among the risks are infectious diseases, quality of care, language difficulties, and follow-up care. [ 3 ]\n\nTo reduce risks, the CDC advises people to work with a healthcare provider or travel medicine provider before making the trip. [ 4 ] Lydia Gan of North Carolina noted that care providers often have someone pick patients up at the airport and take them to the health center or hotel. Edelheit of the Medical Tourism Association added that patients should research care quality before considering prices. “They really need to make sure they are going with the best of the best,” he said.\n\nOnce patients choose a country and a provider, the CDC advises to bring medical records and to inform medical workers of any health problems. After a procedure, the agency says to get copies of all new medical records and to plan for follow-up care. [ 5 ] If someone has medical problems after returning home, it may be hard for their doctor to learn the details about the care received during a trip.",
+      "passageUnderlines": [
+        [
+          361,
+          366
+        ],
+        [
+          559,
+          564
+        ],
+        [
+          1019,
+          1024
+        ],
+        [
+          1153,
+          1158
+        ],
+        [
+          1763,
+          1768
+        ]
+      ]
+    },
+    {
+      "number": 37,
+      "stem": "What type of information is included in the first paragraph?",
+      "options": {
+        "A": "A sarcasm.",
+        "B": "An account.",
+        "C": "An editorial.",
+        "D": "A retrospective.",
+        "E": "An obituary."
+      },
+      "answer": "B",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The recent kidnapping of four Americans in Mexico brought attention to a common practice for many people in the United States: medical tourism. The four Americans were caught in a shootout between criminal drug organizations. A family member said the four were on a trip from the U.S. so that one of them could get cosmetic surgery from a doctor in Matamoros.\n\n[ 1 ] Arturo Bustamante, a health policy professor at the University of California, Los Angeles, said that those who visit Mexico for care are mostly Mexican or Latino immigrants living in the U.S. [ 2 ] He said non-Latino patients mainly cross the border to get treatment for their teeth, buy prescription drugs, or to receive cosmetic surgery or some cancer treatments not covered in the U.S.\n\nHowever, the U.S. Centers for Disease Control and Prevention (or CDC) warns that medical tourism could be risky depending on the country and the medical center. Among the risks are infectious diseases, quality of care, language difficulties, and follow-up care. [ 3 ]\n\nTo reduce risks, the CDC advises people to work with a healthcare provider or travel medicine provider before making the trip. [ 4 ] Lydia Gan of North Carolina noted that care providers often have someone pick patients up at the airport and take them to the health center or hotel. Edelheit of the Medical Tourism Association added that patients should research care quality before considering prices. “They really need to make sure they are going with the best of the best,” he said.\n\nOnce patients choose a country and a provider, the CDC advises to bring medical records and to inform medical workers of any health problems. After a procedure, the agency says to get copies of all new medical records and to plan for follow-up care. [ 5 ] If someone has medical problems after returning home, it may be hard for their doctor to learn the details about the care received during a trip.",
+      "passageUnderlines": [
+        [
+          361,
+          366
+        ],
+        [
+          559,
+          564
+        ],
+        [
+          1019,
+          1024
+        ],
+        [
+          1153,
+          1158
+        ],
+        [
+          1763,
+          1768
+        ]
+      ]
+    },
+    {
+      "number": 38,
+      "stem": "Regarding medical tourism, which of the following suggestions is NOT provided in the passage?",
+      "options": {
+        "A": "Choose cheaper medical procedures.",
+        "B": "Obtain all new medical records.",
+        "C": "Do research before going abroad.",
+        "D": "Seek a healthcare provider for help.",
+        "E": "Have a local guide sent by travel medicine providers."
+      },
+      "answer": "A",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The recent kidnapping of four Americans in Mexico brought attention to a common practice for many people in the United States: medical tourism. The four Americans were caught in a shootout between criminal drug organizations. A family member said the four were on a trip from the U.S. so that one of them could get cosmetic surgery from a doctor in Matamoros.\n\n[ 1 ] Arturo Bustamante, a health policy professor at the University of California, Los Angeles, said that those who visit Mexico for care are mostly Mexican or Latino immigrants living in the U.S. [ 2 ] He said non-Latino patients mainly cross the border to get treatment for their teeth, buy prescription drugs, or to receive cosmetic surgery or some cancer treatments not covered in the U.S.\n\nHowever, the U.S. Centers for Disease Control and Prevention (or CDC) warns that medical tourism could be risky depending on the country and the medical center. Among the risks are infectious diseases, quality of care, language difficulties, and follow-up care. [ 3 ]\n\nTo reduce risks, the CDC advises people to work with a healthcare provider or travel medicine provider before making the trip. [ 4 ] Lydia Gan of North Carolina noted that care providers often have someone pick patients up at the airport and take them to the health center or hotel. Edelheit of the Medical Tourism Association added that patients should research care quality before considering prices. “They really need to make sure they are going with the best of the best,” he said.\n\nOnce patients choose a country and a provider, the CDC advises to bring medical records and to inform medical workers of any health problems. After a procedure, the agency says to get copies of all new medical records and to plan for follow-up care. [ 5 ] If someone has medical problems after returning home, it may be hard for their doctor to learn the details about the care received during a trip.",
+      "passageUnderlines": [
+        [
+          361,
+          366
+        ],
+        [
+          559,
+          564
+        ],
+        [
+          1019,
+          1024
+        ],
+        [
+          1153,
+          1158
+        ],
+        [
+          1763,
+          1768
+        ]
+      ]
+    },
+    {
+      "number": 39,
+      "stem": "Which of the following statements is true?",
+      "options": {
+        "A": "Medical tourism is still banned in the United States.",
+        "B": "All cancer treatments have been covered in the United States.",
+        "C": "Follow-up plans should be prepared before going back to the United States.",
+        "D": "Language is not an issue for those who seek a healthcare provider for help.",
+        "E": "Four Americans went to Mexico and were killed there by their doctor in surgery."
+      },
+      "answer": "C",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The recent kidnapping of four Americans in Mexico brought attention to a common practice for many people in the United States: medical tourism. The four Americans were caught in a shootout between criminal drug organizations. A family member said the four were on a trip from the U.S. so that one of them could get cosmetic surgery from a doctor in Matamoros.\n\n[ 1 ] Arturo Bustamante, a health policy professor at the University of California, Los Angeles, said that those who visit Mexico for care are mostly Mexican or Latino immigrants living in the U.S. [ 2 ] He said non-Latino patients mainly cross the border to get treatment for their teeth, buy prescription drugs, or to receive cosmetic surgery or some cancer treatments not covered in the U.S.\n\nHowever, the U.S. Centers for Disease Control and Prevention (or CDC) warns that medical tourism could be risky depending on the country and the medical center. Among the risks are infectious diseases, quality of care, language difficulties, and follow-up care. [ 3 ]\n\nTo reduce risks, the CDC advises people to work with a healthcare provider or travel medicine provider before making the trip. [ 4 ] Lydia Gan of North Carolina noted that care providers often have someone pick patients up at the airport and take them to the health center or hotel. Edelheit of the Medical Tourism Association added that patients should research care quality before considering prices. “They really need to make sure they are going with the best of the best,” he said.\n\nOnce patients choose a country and a provider, the CDC advises to bring medical records and to inform medical workers of any health problems. After a procedure, the agency says to get copies of all new medical records and to plan for follow-up care. [ 5 ] If someone has medical problems after returning home, it may be hard for their doctor to learn the details about the care received during a trip.",
+      "passageUnderlines": [
+        [
+          361,
+          366
+        ],
+        [
+          559,
+          564
+        ],
+        [
+          1019,
+          1024
+        ],
+        [
+          1153,
+          1158
+        ],
+        [
+          1763,
+          1768
+        ]
+      ]
+    },
+    {
+      "number": 40,
+      "stem": "In which of the positions marked [ 1 ], [ 2 ], [ 3 ], [ 4 ] and [ 5 ] does the following sentence best belong to?\n\n“The risk for patients may not end after a procedure.”",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "E",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          33,
+          38
+        ],
+        [
+          40,
+          45
+        ],
+        [
+          47,
+          52
+        ],
+        [
+          54,
+          59
+        ],
+        [
+          64,
+          69
+        ]
+      ],
+      "passage": "The recent kidnapping of four Americans in Mexico brought attention to a common practice for many people in the United States: medical tourism. The four Americans were caught in a shootout between criminal drug organizations. A family member said the four were on a trip from the U.S. so that one of them could get cosmetic surgery from a doctor in Matamoros.\n\n[ 1 ] Arturo Bustamante, a health policy professor at the University of California, Los Angeles, said that those who visit Mexico for care are mostly Mexican or Latino immigrants living in the U.S. [ 2 ] He said non-Latino patients mainly cross the border to get treatment for their teeth, buy prescription drugs, or to receive cosmetic surgery or some cancer treatments not covered in the U.S.\n\nHowever, the U.S. Centers for Disease Control and Prevention (or CDC) warns that medical tourism could be risky depending on the country and the medical center. Among the risks are infectious diseases, quality of care, language difficulties, and follow-up care. [ 3 ]\n\nTo reduce risks, the CDC advises people to work with a healthcare provider or travel medicine provider before making the trip. [ 4 ] Lydia Gan of North Carolina noted that care providers often have someone pick patients up at the airport and take them to the health center or hotel. Edelheit of the Medical Tourism Association added that patients should research care quality before considering prices. “They really need to make sure they are going with the best of the best,” he said.\n\nOnce patients choose a country and a provider, the CDC advises to bring medical records and to inform medical workers of any health problems. After a procedure, the agency says to get copies of all new medical records and to plan for follow-up care. [ 5 ] If someone has medical problems after returning home, it may be hard for their doctor to learn the details about the care received during a trip.",
+      "passageUnderlines": [
+        [
+          361,
+          366
+        ],
+        [
+          559,
+          564
+        ],
+        [
+          1019,
+          1024
+        ],
+        [
+          1153,
+          1158
+        ],
+        [
+          1763,
+          1768
+        ]
+      ]
+    },
+    {
+      "number": 41,
+      "stem": "How does the author show the complication of running a corporate?",
+      "options": {
+        "A": "The author explains it with detailed processes.",
+        "B": "The author illustrates it by providing instances.",
+        "C": "The author argues for it with specific cases.",
+        "D": "The author describes it with expressive emotions.",
+        "E": "The author demonstrates it by mind-numbing syndicates."
+      },
+      "answer": "B",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Running a big business is complicated — often mind-numbingly so. Seemingly straightforward processes, such as taking an order and receiving the payment, can take thousands of possible paths. For example, if an extra credit-check is needed, delivery has to be confirmed or a follow-up invoice sent. Though often necessary, the rigmarole complicates life for companies and slows things down. The resulting inefficiencies can cost businesses eye-watering amounts — between 20% and 30% of annual revenue, according to one estimate.\n\nSoftware-makers are now finding ways to untangle the procedural spaghetti with the help of “process mining.” Its dull name notwithstanding, it is one of the fastest-growing areas of information technology (IT). Celonis, a German process-miner, recently raised $1bn at a valuation of $13bn, making it Germany’s biggest startup and its hottest tech success story since SAP, a business-software giant, was founded 50 years ago.\n\nConsultants have long tried to model and optimize business processes for corporate clients, but their abstract models rarely reflected the complex reality. To get a better view, two things needed to happen. Firms had to be able to extract “log files” from IT systems, showing in minute detail how these systems operate. In addition, algorithms had to be developed to process these data. Based on that, corporates can automatically construct a model which shows you what is really happening. That helps companies determine if, for instance, the extra credit check leads to unnecessary shipping delays or if the confirmation of delivery was registered in a timely fashion."
+    },
+    {
+      "number": 42,
+      "stem": "According to the passage, which of the followings is the expression “eye-watering” in the first paragraph closest in meaning to?",
+      "options": {
+        "A": "credulous",
+        "B": "inspiring",
+        "C": "touching",
+        "D": "imaginable",
+        "E": "considerable"
+      },
+      "answer": "E",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Running a big business is complicated — often mind-numbingly so. Seemingly straightforward processes, such as taking an order and receiving the payment, can take thousands of possible paths. For example, if an extra credit-check is needed, delivery has to be confirmed or a follow-up invoice sent. Though often necessary, the rigmarole complicates life for companies and slows things down. The resulting inefficiencies can cost businesses eye-watering amounts — between 20% and 30% of annual revenue, according to one estimate.\n\nSoftware-makers are now finding ways to untangle the procedural spaghetti with the help of “process mining.” Its dull name notwithstanding, it is one of the fastest-growing areas of information technology (IT). Celonis, a German process-miner, recently raised $1bn at a valuation of $13bn, making it Germany’s biggest startup and its hottest tech success story since SAP, a business-software giant, was founded 50 years ago.\n\nConsultants have long tried to model and optimize business processes for corporate clients, but their abstract models rarely reflected the complex reality. To get a better view, two things needed to happen. Firms had to be able to extract “log files” from IT systems, showing in minute detail how these systems operate. In addition, algorithms had to be developed to process these data. Based on that, corporates can automatically construct a model which shows you what is really happening. That helps companies determine if, for instance, the extra credit check leads to unnecessary shipping delays or if the confirmation of delivery was registered in a timely fashion."
+    },
+    {
+      "number": 43,
+      "stem": "What is the purpose of process mining?",
+      "options": {
+        "A": "To abstract business models.",
+        "B": "To improve and update business processes.",
+        "C": "To develop algorithms for IT systems.",
+        "D": "To slow things down for companies.",
+        "E": "To make business processes more complicated."
+      },
+      "answer": "B",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Running a big business is complicated — often mind-numbingly so. Seemingly straightforward processes, such as taking an order and receiving the payment, can take thousands of possible paths. For example, if an extra credit-check is needed, delivery has to be confirmed or a follow-up invoice sent. Though often necessary, the rigmarole complicates life for companies and slows things down. The resulting inefficiencies can cost businesses eye-watering amounts — between 20% and 30% of annual revenue, according to one estimate.\n\nSoftware-makers are now finding ways to untangle the procedural spaghetti with the help of “process mining.” Its dull name notwithstanding, it is one of the fastest-growing areas of information technology (IT). Celonis, a German process-miner, recently raised $1bn at a valuation of $13bn, making it Germany’s biggest startup and its hottest tech success story since SAP, a business-software giant, was founded 50 years ago.\n\nConsultants have long tried to model and optimize business processes for corporate clients, but their abstract models rarely reflected the complex reality. To get a better view, two things needed to happen. Firms had to be able to extract “log files” from IT systems, showing in minute detail how these systems operate. In addition, algorithms had to be developed to process these data. Based on that, corporates can automatically construct a model which shows you what is really happening. That helps companies determine if, for instance, the extra credit check leads to unnecessary shipping delays or if the confirmation of delivery was registered in a timely fashion."
+    },
+    {
+      "number": 44,
+      "stem": "Which of the following statements is NOT true?",
+      "options": {
+        "A": "Celonis is a successful process-miner.",
+        "B": "Running a corporate can be quite challenging.",
+        "C": "Process mining enables corporates to figure out their business reality.",
+        "D": "Two factors are crucial in the development of a process mining model.",
+        "E": "Any corporate can easily establish a process mining model all by themselves."
+      },
+      "answer": "E",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Running a big business is complicated — often mind-numbingly so. Seemingly straightforward processes, such as taking an order and receiving the payment, can take thousands of possible paths. For example, if an extra credit-check is needed, delivery has to be confirmed or a follow-up invoice sent. Though often necessary, the rigmarole complicates life for companies and slows things down. The resulting inefficiencies can cost businesses eye-watering amounts — between 20% and 30% of annual revenue, according to one estimate.\n\nSoftware-makers are now finding ways to untangle the procedural spaghetti with the help of “process mining.” Its dull name notwithstanding, it is one of the fastest-growing areas of information technology (IT). Celonis, a German process-miner, recently raised $1bn at a valuation of $13bn, making it Germany’s biggest startup and its hottest tech success story since SAP, a business-software giant, was founded 50 years ago.\n\nConsultants have long tried to model and optimize business processes for corporate clients, but their abstract models rarely reflected the complex reality. To get a better view, two things needed to happen. Firms had to be able to extract “log files” from IT systems, showing in minute detail how these systems operate. In addition, algorithms had to be developed to process these data. Based on that, corporates can automatically construct a model which shows you what is really happening. That helps companies determine if, for instance, the extra credit check leads to unnecessary shipping delays or if the confirmation of delivery was registered in a timely fashion."
+    },
+    {
+      "number": 45,
+      "stem": "What is the article mainly about?",
+      "options": {
+        "A": "To inform big corporates of the success of Celonis.",
+        "B": "To complain about big corporates and their business.",
+        "C": "To request corporates to consult about process priming.",
+        "D": "To introduce a potential solution to business challenges.",
+        "E": "To explain why process mining is a complicated business."
+      },
+      "answer": "D",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Running a big business is complicated — often mind-numbingly so. Seemingly straightforward processes, such as taking an order and receiving the payment, can take thousands of possible paths. For example, if an extra credit-check is needed, delivery has to be confirmed or a follow-up invoice sent. Though often necessary, the rigmarole complicates life for companies and slows things down. The resulting inefficiencies can cost businesses eye-watering amounts — between 20% and 30% of annual revenue, according to one estimate.\n\nSoftware-makers are now finding ways to untangle the procedural spaghetti with the help of “process mining.” Its dull name notwithstanding, it is one of the fastest-growing areas of information technology (IT). Celonis, a German process-miner, recently raised $1bn at a valuation of $13bn, making it Germany’s biggest startup and its hottest tech success story since SAP, a business-software giant, was founded 50 years ago.\n\nConsultants have long tried to model and optimize business processes for corporate clients, but their abstract models rarely reflected the complex reality. To get a better view, two things needed to happen. Firms had to be able to extract “log files” from IT systems, showing in minute detail how these systems operate. In addition, algorithms had to be developed to process these data. Based on that, corporates can automatically construct a model which shows you what is really happening. That helps companies determine if, for instance, the extra credit check leads to unnecessary shipping delays or if the confirmation of delivery was registered in a timely fashion."
+    },
+    {
+      "number": 46,
+      "stem": "What does the article tell us about the biotech startup?",
+      "options": {
+        "A": "It has the technology to convert carbon emissions into ethanol.",
+        "B": "It helps businesses to become carbon smart by turning to green energy.",
+        "C": "It uses the bacteria to create environmentally friendly fossil fuels.",
+        "D": "It uses genetically modified plants to produce textiles.",
+        "E": "It helps the brewery to reduce their carbon footprint."
+      },
+      "answer": "A",
+      "sourcePage": 10,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Industrial emissions are responsible for producing most greenhouse gases and particulate emissions that are harmful to our health and our planet.\n\nThe business world has an increasing demand for innovative solutions to reduce greenhouse gas emissions in order to ensure human’s continued ability to live and thrive. A growing number of companies are dedicated to the research and development of carbon-capturing and carbon-recycling technology, which has already been adopted by airlines, home care companies, fragrance companies and now textile production.\n\nA biotech startup company has partnered with a sportswear brand to create the world’s first yarn and fabric made from waste gas captured from industrial emissions. Waste gas emitted from a steel mill is captured and reused to produce ethanol, which is later converted to polyester. The carbon-recycling technology is similar to that of a brewery; but instead of using sugars and yeast to make beer, industrial emissions are converted by bacteria to fuels and chemicals.\n\nThe company’s goal is to help more businesses become “Carbon Smart” to achieve their climate change goals around carbon reduction, by radically change how they source, utilize and dispose of carbon.\n\nBy capturing and upcycling industrial carbon emissions to make yarn, the finished garments not only have a lower carbon footprint, but also ensure lower levels of community pollution. Recycling carbon emissions is key to the circular economy, which will keep fossil carbon in the ground ─ reducing the use of fossil fuels and pollution when used to make value-added products such as polyester. In other words, the technology promotes circularity by keeping carbon in the material cycle.\n\nThis kind of waste-gas-based polyester not only has the same appearance but also the same properties and functionality of virgin polyester. Moreover, once the waste-gas-based textiles reach the end of their useful life, they can be gasified and fermented without taxing the environment."
+    },
+    {
+      "number": 47,
+      "stem": "What does the phrase “taxing the environment” in the final paragraph mean?",
+      "options": {
+        "A": "Causing burden to the environment.",
+        "B": "Charging extra fees.",
+        "C": "Making adaptations to the environment.",
+        "D": "Increasing tax revenues.",
+        "E": "Reducing industrial exhaust."
+      },
+      "answer": "A",
+      "sourcePage": 10,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Industrial emissions are responsible for producing most greenhouse gases and particulate emissions that are harmful to our health and our planet.\n\nThe business world has an increasing demand for innovative solutions to reduce greenhouse gas emissions in order to ensure human’s continued ability to live and thrive. A growing number of companies are dedicated to the research and development of carbon-capturing and carbon-recycling technology, which has already been adopted by airlines, home care companies, fragrance companies and now textile production.\n\nA biotech startup company has partnered with a sportswear brand to create the world’s first yarn and fabric made from waste gas captured from industrial emissions. Waste gas emitted from a steel mill is captured and reused to produce ethanol, which is later converted to polyester. The carbon-recycling technology is similar to that of a brewery; but instead of using sugars and yeast to make beer, industrial emissions are converted by bacteria to fuels and chemicals.\n\nThe company’s goal is to help more businesses become “Carbon Smart” to achieve their climate change goals around carbon reduction, by radically change how they source, utilize and dispose of carbon.\n\nBy capturing and upcycling industrial carbon emissions to make yarn, the finished garments not only have a lower carbon footprint, but also ensure lower levels of community pollution. Recycling carbon emissions is key to the circular economy, which will keep fossil carbon in the ground ─ reducing the use of fossil fuels and pollution when used to make value-added products such as polyester. In other words, the technology promotes circularity by keeping carbon in the material cycle.\n\nThis kind of waste-gas-based polyester not only has the same appearance but also the same properties and functionality of virgin polyester. Moreover, once the waste-gas-based textiles reach the end of their useful life, they can be gasified and fermented without taxing the environment."
+    },
+    {
+      "number": 48,
+      "stem": "What can be inferred from the article?",
+      "options": {
+        "A": "Industrial emissions can be fermented to become fertilizer.",
+        "B": "The sportswear company cuts down production because of air pollution.",
+        "C": "The business world is looking for ways to combat circular economy.",
+        "D": "There is no such thing as waste, only resources in the wrong place.",
+        "E": "The steel industry uses recycled metal to reduce their carbon footprint."
+      },
+      "answer": "D",
+      "sourcePage": 11,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Industrial emissions are responsible for producing most greenhouse gases and particulate emissions that are harmful to our health and our planet.\n\nThe business world has an increasing demand for innovative solutions to reduce greenhouse gas emissions in order to ensure human’s continued ability to live and thrive. A growing number of companies are dedicated to the research and development of carbon-capturing and carbon-recycling technology, which has already been adopted by airlines, home care companies, fragrance companies and now textile production.\n\nA biotech startup company has partnered with a sportswear brand to create the world’s first yarn and fabric made from waste gas captured from industrial emissions. Waste gas emitted from a steel mill is captured and reused to produce ethanol, which is later converted to polyester. The carbon-recycling technology is similar to that of a brewery; but instead of using sugars and yeast to make beer, industrial emissions are converted by bacteria to fuels and chemicals.\n\nThe company’s goal is to help more businesses become “Carbon Smart” to achieve their climate change goals around carbon reduction, by radically change how they source, utilize and dispose of carbon.\n\nBy capturing and upcycling industrial carbon emissions to make yarn, the finished garments not only have a lower carbon footprint, but also ensure lower levels of community pollution. Recycling carbon emissions is key to the circular economy, which will keep fossil carbon in the ground ─ reducing the use of fossil fuels and pollution when used to make value-added products such as polyester. In other words, the technology promotes circularity by keeping carbon in the material cycle.\n\nThis kind of waste-gas-based polyester not only has the same appearance but also the same properties and functionality of virgin polyester. Moreover, once the waste-gas-based textiles reach the end of their useful life, they can be gasified and fermented without taxing the environment."
+    },
+    {
+      "number": 49,
+      "stem": "Which of the following statements is true?",
+      "options": {
+        "A": "The biotech startup uses the carbon captured to generate electricity.",
+        "B": "The carbon-capturing technology can be used to power a brewery without burning fossils fuels.",
+        "C": "The polluted air emitted from a steel factory can now become the raw material of clothes.",
+        "D": "The sportswear company reduces their carbon footprint by using recycled fabrics.",
+        "E": "The waste-gas-based polyester is more durable than virgin polyester."
+      },
+      "answer": "C",
+      "sourcePage": 11,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Industrial emissions are responsible for producing most greenhouse gases and particulate emissions that are harmful to our health and our planet.\n\nThe business world has an increasing demand for innovative solutions to reduce greenhouse gas emissions in order to ensure human’s continued ability to live and thrive. A growing number of companies are dedicated to the research and development of carbon-capturing and carbon-recycling technology, which has already been adopted by airlines, home care companies, fragrance companies and now textile production.\n\nA biotech startup company has partnered with a sportswear brand to create the world’s first yarn and fabric made from waste gas captured from industrial emissions. Waste gas emitted from a steel mill is captured and reused to produce ethanol, which is later converted to polyester. The carbon-recycling technology is similar to that of a brewery; but instead of using sugars and yeast to make beer, industrial emissions are converted by bacteria to fuels and chemicals.\n\nThe company’s goal is to help more businesses become “Carbon Smart” to achieve their climate change goals around carbon reduction, by radically change how they source, utilize and dispose of carbon.\n\nBy capturing and upcycling industrial carbon emissions to make yarn, the finished garments not only have a lower carbon footprint, but also ensure lower levels of community pollution. Recycling carbon emissions is key to the circular economy, which will keep fossil carbon in the ground ─ reducing the use of fossil fuels and pollution when used to make value-added products such as polyester. In other words, the technology promotes circularity by keeping carbon in the material cycle.\n\nThis kind of waste-gas-based polyester not only has the same appearance but also the same properties and functionality of virgin polyester. Moreover, once the waste-gas-based textiles reach the end of their useful life, they can be gasified and fermented without taxing the environment."
+    },
+    {
+      "number": 50,
+      "stem": "Which of the followings would be the best title for this article?",
+      "options": {
+        "A": "Turning Air into Green Gold.",
+        "B": "The Fatal Effects of Industrial Emissions.",
+        "C": "The Greenhouse Gas Effect at a Glance.",
+        "D": "Green Energy for the Steel Industry.",
+        "E": "Circular Economy Explained."
+      },
+      "answer": "A",
+      "sourcePage": 11,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Industrial emissions are responsible for producing most greenhouse gases and particulate emissions that are harmful to our health and our planet.\n\nThe business world has an increasing demand for innovative solutions to reduce greenhouse gas emissions in order to ensure human’s continued ability to live and thrive. A growing number of companies are dedicated to the research and development of carbon-capturing and carbon-recycling technology, which has already been adopted by airlines, home care companies, fragrance companies and now textile production.\n\nA biotech startup company has partnered with a sportswear brand to create the world’s first yarn and fabric made from waste gas captured from industrial emissions. Waste gas emitted from a steel mill is captured and reused to produce ethanol, which is later converted to polyester. The carbon-recycling technology is similar to that of a brewery; but instead of using sugars and yeast to make beer, industrial emissions are converted by bacteria to fuels and chemicals.\n\nThe company’s goal is to help more businesses become “Carbon Smart” to achieve their climate change goals around carbon reduction, by radically change how they source, utilize and dispose of carbon.\n\nBy capturing and upcycling industrial carbon emissions to make yarn, the finished garments not only have a lower carbon footprint, but also ensure lower levels of community pollution. Recycling carbon emissions is key to the circular economy, which will keep fossil carbon in the ground ─ reducing the use of fossil fuels and pollution when used to make value-added products such as polyester. In other words, the technology promotes circularity by keeping carbon in the material cycle.\n\nThis kind of waste-gas-based polyester not only has the same appearance but also the same properties and functionality of virgin polyester. Moreover, once the waste-gas-based textiles reach the end of their useful life, they can be gasified and fermented without taxing the environment."
+    },
+    {
+      "number": 51,
+      "type": "written",
+      "section": "作文題",
+      "points": 20,
+      "stem": "Write an essay of at least 200 words regarding the following statement:\n\nChatGPT can save lives in the Emergency Room, but it needs supervision: “It is at once both smarter and dumber than any person you’ve ever met.”",
+      "options": {},
+      "answer": null,
+      "sourcePage": 11,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

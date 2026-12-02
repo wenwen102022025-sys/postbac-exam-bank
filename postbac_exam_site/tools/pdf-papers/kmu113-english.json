@@ -1,0 +1,1308 @@
+{
+  "year": "113",
+  "school": "高醫",
+  "subject": "英文",
+  "sourceFile": "113年/高醫/英文.pdf",
+  "answerFile": "113年/高醫/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThe politician's speech was filled with equivocations to avoid making clear commitments.",
+      "options": {
+        "A": "ambiguity",
+        "B": "brevity",
+        "C": "clarity",
+        "D": "deficiency",
+        "E": "efficiency"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          100,
+          113
+        ]
+      ]
+    },
+    {
+      "number": 2,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThe professor's lectures were often digressive, delving into related topics not directly linked to the main subject.",
+      "options": {
+        "A": "concise",
+        "B": "constructive",
+        "C": "dispensable",
+        "D": "irrelevant",
+        "E": "meandering"
+      },
+      "answer": "E",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          96,
+          106
+        ]
+      ]
+    },
+    {
+      "number": 3,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nFishermen know that the depletion of fish stock will adversely affect their businesses.",
+      "options": {
+        "A": "animation",
+        "B": "defection",
+        "C": "enlargement",
+        "D": "overflow",
+        "E": "reduction"
+      },
+      "answer": "E",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          84,
+          93
+        ]
+      ]
+    },
+    {
+      "number": 4,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nPart of the film's strength lies in how deftly it humanizes its high-tech premise.",
+      "options": {
+        "A": "abruptly",
+        "B": "brusquely",
+        "C": "clumsily",
+        "D": "ingeniously",
+        "E": "listlessly"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          100,
+          106
+        ]
+      ]
+    },
+    {
+      "number": 5,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\n'Only God can change this place': Haitians see no end to spiralling violence.",
+      "options": {
+        "A": "ecstatic",
+        "B": "edifying",
+        "C": "emphatic",
+        "D": "escalating",
+        "E": "euphoric"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          117,
+          127
+        ]
+      ]
+    },
+    {
+      "number": 6,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nBoth legal and illegal fishing operations are decimating the ocean’s wildlife, which poses a severe threat to marine ecosystems and biodiversity.",
+      "options": {
+        "A": "accumulate",
+        "B": "alienate",
+        "C": "amalgamate",
+        "D": "ameliorate",
+        "E": "annihilate"
+      },
+      "answer": "E",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          106,
+          116
+        ]
+      ]
+    },
+    {
+      "number": 7,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThe country roads are extremely perilous. Drivers may bump into some wild animals.",
+      "options": {
+        "A": "precancerous",
+        "B": "precarious",
+        "C": "precautionary",
+        "D": "precious",
+        "E": "precipitous"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          92,
+          100
+        ]
+      ]
+    },
+    {
+      "number": 8,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nSome customers preferred their scallops unadorned, while others enjoy them seasoned with a dash of soy or tartar sauce.",
+      "options": {
+        "A": "aesthetic",
+        "B": "agitated",
+        "C": "alleged",
+        "D": "anterior",
+        "E": "austere"
+      },
+      "answer": "E",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          100,
+          109
+        ]
+      ]
+    },
+    {
+      "number": 9,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nThis keynote speech is long and pedestrian.",
+      "options": {
+        "A": "proactive",
+        "B": "probationary",
+        "C": "procedural",
+        "D": "prodigious",
+        "E": "prosaic"
+      },
+      "answer": "E",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          92,
+          102
+        ]
+      ]
+    },
+    {
+      "number": 10,
+      "stem": "Choose the word closest in meaning to the underlined word.\n\nReducing the budget deficit is of paramount importance.",
+      "options": {
+        "A": "preparatory",
+        "B": "preponderant",
+        "C": "prepositional",
+        "D": "preposterous",
+        "E": "prepubescent"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          94,
+          103
+        ]
+      ]
+    },
+    {
+      "number": 11,
+      "stem": "Last year’s profits were more the result of financial _____ of hand than genuine growth.",
+      "options": {
+        "A": "conformity",
+        "B": "divergence",
+        "C": "impasse",
+        "D": "sleight",
+        "E": "surplus"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "stem": "The politician offered only indirect commentary on his own deed while the public expected a _____ remark.",
+      "options": {
+        "A": "candid",
+        "B": "evasive",
+        "C": "laconic",
+        "D": "restrained",
+        "E": "reticent"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "stem": "The divers checked their breathing _____ before they were on board.",
+      "options": {
+        "A": "appal",
+        "B": "apparatchik",
+        "C": "apparatus",
+        "D": "apparition",
+        "E": "appeal"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "stem": "Saving a language calls for a revitalization team to _____ and activate people at all levels within an endangered speech community.",
+      "options": {
+        "A": "debilitate",
+        "B": "demoralize",
+        "C": "emasculate",
+        "D": "galvanize",
+        "E": "paralyze"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "stem": "Defensive nationalism is a form of national-_____, or a people’s movement focused on protecting the nation against globalizing forces.",
+      "options": {
+        "A": "eclecticism",
+        "B": "ethnocentrism",
+        "C": "parallelism",
+        "D": "pauperism",
+        "E": "populism"
+      },
+      "answer": "E",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "stem": "Huck sought not only to win the case but also to inflict a(n) _____ punishment on his adversary.",
+      "options": {
+        "A": "addictive",
+        "B": "dimensional",
+        "C": "melancholic",
+        "D": "sagacious",
+        "E": "vindictive"
+      },
+      "answer": "E",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "stem": "Even a speech on a serious subject should be _____ with a little humour.",
+      "options": {
+        "A": "assailed",
+        "B": "besieged",
+        "C": "bombarded",
+        "D": "coerced",
+        "E": "leavened"
+      },
+      "answer": "E",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "stem": "The police officers were found guilty of serious _____ of duty.",
+      "options": {
+        "A": "declension",
+        "B": "dereliction",
+        "C": "detonation",
+        "D": "discretion",
+        "E": "disposition"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "stem": "The model railway has all the buildings, bridges, and trees in _____.",
+      "options": {
+        "A": "hindrance",
+        "B": "intervention",
+        "C": "miniature",
+        "D": "peak",
+        "E": "vain"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "stem": "Not wanting others to criticize her, she _____ any involvement in the company’s hiring scandal.",
+      "options": {
+        "A": "disavowed",
+        "B": "displaced",
+        "C": "dissolved",
+        "D": "distended",
+        "E": "distracted"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "stem": "But for the leg injury he suffered last year, he _____ for the national team.",
+      "options": {
+        "A": "will probably pick",
+        "B": "would probably pick",
+        "C": "would probably be picking",
+        "D": "shall probably be picked",
+        "E": "would probably have been picked"
+      },
+      "answer": "E",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "stem": "Since Kate went to the college, she has had trouble _____ her time. Thus, she missed many classes.",
+      "options": {
+        "A": "manage",
+        "B": "managed",
+        "C": "managing",
+        "D": "to manage",
+        "E": "to managing"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "stem": "_____ the electricity rate will rise by average 11% next month is expected to cause a profound impact on the national economics.",
+      "options": {
+        "A": "As",
+        "B": "And",
+        "C": "That",
+        "D": "Which",
+        "E": "What"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "stem": "_____ halfway between Hawaii and Australia, Tuvalu is threatened by rising sea levels.",
+      "options": {
+        "A": "Be located",
+        "B": "Locating",
+        "C": "Has been located",
+        "D": "Located",
+        "E": "Has locating"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "stem": "They recommended that the windows _____ opened.",
+      "options": {
+        "A": "had to",
+        "B": "not be",
+        "C": "ought not to",
+        "D": "should not",
+        "E": "better be not"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nShould students have questions regarding their assignments, they could write an email to make an appointment with the professor. The professor usually replies within three days as long as he is away on a business trip.",
+      "options": {
+        "A": "Should",
+        "B": "regarding",
+        "C": "with",
+        "D": "within",
+        "E": "as long as"
+      },
+      "answer": "E",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          72,
+          78,
+          "A"
+        ],
+        [
+          103,
+          112,
+          "B"
+        ],
+        [
+          181,
+          185,
+          "C"
+        ],
+        [
+          231,
+          237,
+          "D"
+        ],
+        [
+          249,
+          259,
+          "E"
+        ]
+      ]
+    },
+    {
+      "number": 27,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nThe future of AI holds tremendous potential, with advancements expecting in various sectors like healthcare, transportation, and finance. However, ethical considerations, job displacement, and the need for responsible AI governance are crucial factors that will shape its development and impact on society.",
+      "options": {
+        "A": "holds",
+        "B": "advancements",
+        "C": "expecting",
+        "D": "the need for",
+        "E": "that will"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          89,
+          94,
+          "A"
+        ],
+        [
+          122,
+          134,
+          "B"
+        ],
+        [
+          135,
+          144,
+          "C"
+        ],
+        [
+          265,
+          277,
+          "D"
+        ],
+        [
+          324,
+          333,
+          "E"
+        ]
+      ]
+    },
+    {
+      "number": 28,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nStrawberry squid, as they’re known, are well adapted to their habitat. Their red color, when absorbing in the sunless deep, fades into a brownish black, blending them into their surroundings.",
+      "options": {
+        "A": "as",
+        "B": "to",
+        "C": "when absorbing",
+        "D": "fades",
+        "E": "blending"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          90,
+          92,
+          "A"
+        ],
+        [
+          125,
+          127,
+          "B"
+        ],
+        [
+          160,
+          174,
+          "C"
+        ],
+        [
+          196,
+          201,
+          "D"
+        ],
+        [
+          225,
+          233,
+          "E"
+        ]
+      ]
+    },
+    {
+      "number": 29,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nThe governor had committed to lower the burden of new parents by reducing the tax rate and providing rental subsidies. However, none of his promise was kept, which really disappointed his people.",
+      "options": {
+        "A": "had committed",
+        "B": "to lower",
+        "C": "none of",
+        "D": "was",
+        "E": "which"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          85,
+          98,
+          "A"
+        ],
+        [
+          99,
+          107,
+          "B"
+        ],
+        [
+          200,
+          207,
+          "C"
+        ],
+        [
+          220,
+          223,
+          "D"
+        ],
+        [
+          230,
+          235,
+          "E"
+        ]
+      ]
+    },
+    {
+      "number": 30,
+      "stem": "Choose the underlined part that contains ungrammatical use of English.\n\nThe painting exhibited in the grand museum was stolen last night. The public felt shocking and sad because the painting was closely related to the history of the city and meant a lot to the people.",
+      "options": {
+        "A": "exhibited",
+        "B": "was stolen",
+        "C": "shocking",
+        "D": "because",
+        "E": "was closely related"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          85,
+          94,
+          "A"
+        ],
+        [
+          115,
+          125,
+          "B"
+        ],
+        [
+          154,
+          162,
+          "C"
+        ],
+        [
+          171,
+          178,
+          "D"
+        ],
+        [
+          192,
+          211,
+          "E"
+        ]
+      ]
+    },
+    {
+      "number": 31,
+      "stem": "What is the purpose of this passage?",
+      "options": {
+        "A": "To argue about a policy",
+        "B": "To ask for protection",
+        "C": "To explain the structure of the American government",
+        "D": "To promote an app",
+        "E": "To tell a story about oil drilling"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The American Congress voted on a bill that could ban TikTok and the new legislation has a lot of users worried. There are thousands of small business that are on TikTok, and many American families are going to be hurt as a result of this ban. It was hard to imagine the devastation either socially, financially or socioeconomically for some people who rely on these platforms. 70,000 plus emails and more than 7,000 calls were sent to the members of Congress, and a Congressional letter has been officially sent to the Department of the Interior.\n\nWhen over 1.1 million letters were sent to the White House urging to stop an $8 million oil drilling project in Alaska, the vast majority of the letters that were sent were coming through the educational content from TikTok. The administration’s policies were influenced through that. The oil drilling was stopped a few months later. This could only prove the influence of social media like TikTok. However, if the government is aware of its real impact, they should be regulating all the social media companies, not simply TikTok.\n\nThere was an urge for passing comprehensive data privacy laws in the US. In this way, more people could be protected, and at the same time, keep these apps. It also paves a way for safer apps in the future. What’s at stake is a platform that has been consistently, relentlessly used to organize and for young people to teach each other, to share resources, to learn, and to take action as a result of those learnings.",
+      "passageBold": [
+        [
+          986,
+          989
+        ]
+      ]
+    },
+    {
+      "number": 32,
+      "stem": "What is the best title for this passage?",
+      "options": {
+        "A": "Cautions: TikTok is Everywhere",
+        "B": "TikTok: A New Business Model",
+        "C": "The Effects of a TikTok Ban",
+        "D": "TikTok is Harmful",
+        "E": "Why TikTok is a Better Business Media Than Others"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The American Congress voted on a bill that could ban TikTok and the new legislation has a lot of users worried. There are thousands of small business that are on TikTok, and many American families are going to be hurt as a result of this ban. It was hard to imagine the devastation either socially, financially or socioeconomically for some people who rely on these platforms. 70,000 plus emails and more than 7,000 calls were sent to the members of Congress, and a Congressional letter has been officially sent to the Department of the Interior.\n\nWhen over 1.1 million letters were sent to the White House urging to stop an $8 million oil drilling project in Alaska, the vast majority of the letters that were sent were coming through the educational content from TikTok. The administration’s policies were influenced through that. The oil drilling was stopped a few months later. This could only prove the influence of social media like TikTok. However, if the government is aware of its real impact, they should be regulating all the social media companies, not simply TikTok.\n\nThere was an urge for passing comprehensive data privacy laws in the US. In this way, more people could be protected, and at the same time, keep these apps. It also paves a way for safer apps in the future. What’s at stake is a platform that has been consistently, relentlessly used to organize and for young people to teach each other, to share resources, to learn, and to take action as a result of those learnings.",
+      "passageBold": [
+        [
+          986,
+          989
+        ]
+      ]
+    },
+    {
+      "number": 33,
+      "stem": "Why is ‘oil drilling’ mentioned in Paragraph 2?",
+      "options": {
+        "A": "To defend for the knowledgeable contents on TikTok",
+        "B": "To exemplify how influential TikTok can be on policy making",
+        "C": "To prove TikTok is a good marketing tool for oil drilling companies",
+        "D": "To show the relation between TikTok and oil drilling industry",
+        "E": "To urge for changes in oil drilling industry"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The American Congress voted on a bill that could ban TikTok and the new legislation has a lot of users worried. There are thousands of small business that are on TikTok, and many American families are going to be hurt as a result of this ban. It was hard to imagine the devastation either socially, financially or socioeconomically for some people who rely on these platforms. 70,000 plus emails and more than 7,000 calls were sent to the members of Congress, and a Congressional letter has been officially sent to the Department of the Interior.\n\nWhen over 1.1 million letters were sent to the White House urging to stop an $8 million oil drilling project in Alaska, the vast majority of the letters that were sent were coming through the educational content from TikTok. The administration’s policies were influenced through that. The oil drilling was stopped a few months later. This could only prove the influence of social media like TikTok. However, if the government is aware of its real impact, they should be regulating all the social media companies, not simply TikTok.\n\nThere was an urge for passing comprehensive data privacy laws in the US. In this way, more people could be protected, and at the same time, keep these apps. It also paves a way for safer apps in the future. What’s at stake is a platform that has been consistently, relentlessly used to organize and for young people to teach each other, to share resources, to learn, and to take action as a result of those learnings.",
+      "passageBold": [
+        [
+          986,
+          989
+        ]
+      ]
+    },
+    {
+      "number": 34,
+      "stem": "What does ‘its’ in Paragraph 2 refer to?",
+      "options": {
+        "A": "of the American Congress",
+        "B": "of the U.S. government",
+        "C": "of the oil drilling project",
+        "D": "of TikTok",
+        "E": "of American families"
+      },
+      "answer": "D",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The American Congress voted on a bill that could ban TikTok and the new legislation has a lot of users worried. There are thousands of small business that are on TikTok, and many American families are going to be hurt as a result of this ban. It was hard to imagine the devastation either socially, financially or socioeconomically for some people who rely on these platforms. 70,000 plus emails and more than 7,000 calls were sent to the members of Congress, and a Congressional letter has been officially sent to the Department of the Interior.\n\nWhen over 1.1 million letters were sent to the White House urging to stop an $8 million oil drilling project in Alaska, the vast majority of the letters that were sent were coming through the educational content from TikTok. The administration’s policies were influenced through that. The oil drilling was stopped a few months later. This could only prove the influence of social media like TikTok. However, if the government is aware of its real impact, they should be regulating all the social media companies, not simply TikTok.\n\nThere was an urge for passing comprehensive data privacy laws in the US. In this way, more people could be protected, and at the same time, keep these apps. It also paves a way for safer apps in the future. What’s at stake is a platform that has been consistently, relentlessly used to organize and for young people to teach each other, to share resources, to learn, and to take action as a result of those learnings.",
+      "passageBold": [
+        [
+          986,
+          989
+        ]
+      ],
+      "stemBold": [
+        [
+          11,
+          14
+        ]
+      ]
+    },
+    {
+      "number": 35,
+      "stem": "Which of the following suggestions is made by the author of this passage?",
+      "options": {
+        "A": "American people should stop running business on TikTok.",
+        "B": "The American Congress should be responsible for the harm of TikTok.",
+        "C": "Regulations should be made to include all social media.",
+        "D": "The American government should protect the lives of its people.",
+        "E": "TikTok should deliver more knowledge."
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The American Congress voted on a bill that could ban TikTok and the new legislation has a lot of users worried. There are thousands of small business that are on TikTok, and many American families are going to be hurt as a result of this ban. It was hard to imagine the devastation either socially, financially or socioeconomically for some people who rely on these platforms. 70,000 plus emails and more than 7,000 calls were sent to the members of Congress, and a Congressional letter has been officially sent to the Department of the Interior.\n\nWhen over 1.1 million letters were sent to the White House urging to stop an $8 million oil drilling project in Alaska, the vast majority of the letters that were sent were coming through the educational content from TikTok. The administration’s policies were influenced through that. The oil drilling was stopped a few months later. This could only prove the influence of social media like TikTok. However, if the government is aware of its real impact, they should be regulating all the social media companies, not simply TikTok.\n\nThere was an urge for passing comprehensive data privacy laws in the US. In this way, more people could be protected, and at the same time, keep these apps. It also paves a way for safer apps in the future. What’s at stake is a platform that has been consistently, relentlessly used to organize and for young people to teach each other, to share resources, to learn, and to take action as a result of those learnings.",
+      "passageBold": [
+        [
+          986,
+          989
+        ]
+      ]
+    },
+    {
+      "number": 36,
+      "stem": "Which of the following statements is NOT mentioned regarding “literature”?",
+      "options": {
+        "A": "Reading literature will help us know human experience.",
+        "B": "The creation of literary works reflects our imagination ability.",
+        "C": "Literature demonstrates our mental power.",
+        "D": "Literature contains more than words on a page.",
+        "E": "The literary works created by AI are worthless."
+      },
+      "answer": "E",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In the ever-evolving landscape of human civilization, literature has served as both a mirror reflecting our collective essence and a beacon guiding our exploration of the human experience. From the earliest cave paintings to the modern-day novels and poems that adorn bookstore shelves, literature has been a testament to our capacity for imagination, empathy, and introspection.\n\nIn recent years, the advent of artificial intelligence (AI) has sparked new conversations about the intersection of technology and humanity. As AI continues to advance, some have questioned its impact on literature and the role it may play in shaping our understanding of what it means to be human.\n\nAt its core, literature has always been a reflection of the human condition, exploring themes of love, loss, identity, and belonging. It is through literature that we find solace in times of sorrow, inspiration in moments of doubt, and connection with others who share our joys and struggles. Yet, as AI technologies become increasingly sophisticated, there are those who wonder whether machines can truly capture the essence of human experience in the same way that human authors can.\n\nWhile AI has shown remarkable abilities to generate text and even mimic the style of famous authors, there remains a fundamental difference between the output of a machine and the creative expression of a human mind. Literature is more than just words on a page; it is the product of lived experiences, emotions, and insights unique to each individual. It is the product of our humanity.\n\nHowever, this is not to say that AI has no place in the realm of literature. In fact, AI has the potential to complement human creativity and expand the boundaries of what is possible in storytelling. By analyzing vast amounts of data and identifying patterns in language and narrative structure, AI algorithms can offer new perspectives and insights that may not have been apparent to human authors alone.\n\nUltimately, the future of literature lies at the intersection of AI and humanity, where technology and creativity converge to inspire, challenge, and enrich our understanding of the world and ourselves. As we continue to navigate this dynamic landscape, it is essential to remember that while AI may enhance our capabilities as storytellers, it is our humanity that gives literature its enduring power to illuminate the human experience in all its complexity and beauty.",
+      "passageBold": [
+        [
+          1667,
+          1677
+        ]
+      ]
+    },
+    {
+      "number": 37,
+      "stem": "According to the passage, which of the following statements is TRUE about AI?",
+      "options": {
+        "A": "AI can replace human authors.",
+        "B": "AI can be used to help human authors.",
+        "C": "AI can not imitate the writings of human authors.",
+        "D": "AI has no place in the field of literature.",
+        "E": "AI has stopped its evolution."
+      },
+      "answer": "B",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In the ever-evolving landscape of human civilization, literature has served as both a mirror reflecting our collective essence and a beacon guiding our exploration of the human experience. From the earliest cave paintings to the modern-day novels and poems that adorn bookstore shelves, literature has been a testament to our capacity for imagination, empathy, and introspection.\n\nIn recent years, the advent of artificial intelligence (AI) has sparked new conversations about the intersection of technology and humanity. As AI continues to advance, some have questioned its impact on literature and the role it may play in shaping our understanding of what it means to be human.\n\nAt its core, literature has always been a reflection of the human condition, exploring themes of love, loss, identity, and belonging. It is through literature that we find solace in times of sorrow, inspiration in moments of doubt, and connection with others who share our joys and struggles. Yet, as AI technologies become increasingly sophisticated, there are those who wonder whether machines can truly capture the essence of human experience in the same way that human authors can.\n\nWhile AI has shown remarkable abilities to generate text and even mimic the style of famous authors, there remains a fundamental difference between the output of a machine and the creative expression of a human mind. Literature is more than just words on a page; it is the product of lived experiences, emotions, and insights unique to each individual. It is the product of our humanity.\n\nHowever, this is not to say that AI has no place in the realm of literature. In fact, AI has the potential to complement human creativity and expand the boundaries of what is possible in storytelling. By analyzing vast amounts of data and identifying patterns in language and narrative structure, AI algorithms can offer new perspectives and insights that may not have been apparent to human authors alone.\n\nUltimately, the future of literature lies at the intersection of AI and humanity, where technology and creativity converge to inspire, challenge, and enrich our understanding of the world and ourselves. As we continue to navigate this dynamic landscape, it is essential to remember that while AI may enhance our capabilities as storytellers, it is our humanity that gives literature its enduring power to illuminate the human experience in all its complexity and beauty.",
+      "passageBold": [
+        [
+          1667,
+          1677
+        ]
+      ]
+    },
+    {
+      "number": 38,
+      "stem": "What is the main idea of the passage?",
+      "options": {
+        "A": "The impact of literature on human civilization",
+        "B": "The positive influence of AI on literature",
+        "C": "The role of technology in shaping human creativity",
+        "D": "The enduring power of storytelling in human culture",
+        "E": "The intersection of AI and analysis of human experience"
+      },
+      "answer": "B",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In the ever-evolving landscape of human civilization, literature has served as both a mirror reflecting our collective essence and a beacon guiding our exploration of the human experience. From the earliest cave paintings to the modern-day novels and poems that adorn bookstore shelves, literature has been a testament to our capacity for imagination, empathy, and introspection.\n\nIn recent years, the advent of artificial intelligence (AI) has sparked new conversations about the intersection of technology and humanity. As AI continues to advance, some have questioned its impact on literature and the role it may play in shaping our understanding of what it means to be human.\n\nAt its core, literature has always been a reflection of the human condition, exploring themes of love, loss, identity, and belonging. It is through literature that we find solace in times of sorrow, inspiration in moments of doubt, and connection with others who share our joys and struggles. Yet, as AI technologies become increasingly sophisticated, there are those who wonder whether machines can truly capture the essence of human experience in the same way that human authors can.\n\nWhile AI has shown remarkable abilities to generate text and even mimic the style of famous authors, there remains a fundamental difference between the output of a machine and the creative expression of a human mind. Literature is more than just words on a page; it is the product of lived experiences, emotions, and insights unique to each individual. It is the product of our humanity.\n\nHowever, this is not to say that AI has no place in the realm of literature. In fact, AI has the potential to complement human creativity and expand the boundaries of what is possible in storytelling. By analyzing vast amounts of data and identifying patterns in language and narrative structure, AI algorithms can offer new perspectives and insights that may not have been apparent to human authors alone.\n\nUltimately, the future of literature lies at the intersection of AI and humanity, where technology and creativity converge to inspire, challenge, and enrich our understanding of the world and ourselves. As we continue to navigate this dynamic landscape, it is essential to remember that while AI may enhance our capabilities as storytellers, it is our humanity that gives literature its enduring power to illuminate the human experience in all its complexity and beauty.",
+      "passageBold": [
+        [
+          1667,
+          1677
+        ]
+      ]
+    },
+    {
+      "number": 39,
+      "stem": "What does the passage suggest about the future of literature?",
+      "options": {
+        "A": "Literature will become dominated by AI-generated content.",
+        "B": "AI will dwarf human authors in the creation of literature.",
+        "C": "Human creativity and AI technology will collaborate in storytelling.",
+        "D": "Literature will lose its significance in the face of advancing technology.",
+        "E": "AI will completely alter the essence and purpose of literature."
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In the ever-evolving landscape of human civilization, literature has served as both a mirror reflecting our collective essence and a beacon guiding our exploration of the human experience. From the earliest cave paintings to the modern-day novels and poems that adorn bookstore shelves, literature has been a testament to our capacity for imagination, empathy, and introspection.\n\nIn recent years, the advent of artificial intelligence (AI) has sparked new conversations about the intersection of technology and humanity. As AI continues to advance, some have questioned its impact on literature and the role it may play in shaping our understanding of what it means to be human.\n\nAt its core, literature has always been a reflection of the human condition, exploring themes of love, loss, identity, and belonging. It is through literature that we find solace in times of sorrow, inspiration in moments of doubt, and connection with others who share our joys and struggles. Yet, as AI technologies become increasingly sophisticated, there are those who wonder whether machines can truly capture the essence of human experience in the same way that human authors can.\n\nWhile AI has shown remarkable abilities to generate text and even mimic the style of famous authors, there remains a fundamental difference between the output of a machine and the creative expression of a human mind. Literature is more than just words on a page; it is the product of lived experiences, emotions, and insights unique to each individual. It is the product of our humanity.\n\nHowever, this is not to say that AI has no place in the realm of literature. In fact, AI has the potential to complement human creativity and expand the boundaries of what is possible in storytelling. By analyzing vast amounts of data and identifying patterns in language and narrative structure, AI algorithms can offer new perspectives and insights that may not have been apparent to human authors alone.\n\nUltimately, the future of literature lies at the intersection of AI and humanity, where technology and creativity converge to inspire, challenge, and enrich our understanding of the world and ourselves. As we continue to navigate this dynamic landscape, it is essential to remember that while AI may enhance our capabilities as storytellers, it is our humanity that gives literature its enduring power to illuminate the human experience in all its complexity and beauty.",
+      "passageBold": [
+        [
+          1667,
+          1677
+        ]
+      ]
+    },
+    {
+      "number": 40,
+      "stem": "What does the word “complement” mean in the passage?",
+      "options": {
+        "A": "To compete against",
+        "B": "To eliminate completely",
+        "C": "To contradict with",
+        "D": "To generate from",
+        "E": "To combine well with"
+      },
+      "answer": "E",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In the ever-evolving landscape of human civilization, literature has served as both a mirror reflecting our collective essence and a beacon guiding our exploration of the human experience. From the earliest cave paintings to the modern-day novels and poems that adorn bookstore shelves, literature has been a testament to our capacity for imagination, empathy, and introspection.\n\nIn recent years, the advent of artificial intelligence (AI) has sparked new conversations about the intersection of technology and humanity. As AI continues to advance, some have questioned its impact on literature and the role it may play in shaping our understanding of what it means to be human.\n\nAt its core, literature has always been a reflection of the human condition, exploring themes of love, loss, identity, and belonging. It is through literature that we find solace in times of sorrow, inspiration in moments of doubt, and connection with others who share our joys and struggles. Yet, as AI technologies become increasingly sophisticated, there are those who wonder whether machines can truly capture the essence of human experience in the same way that human authors can.\n\nWhile AI has shown remarkable abilities to generate text and even mimic the style of famous authors, there remains a fundamental difference between the output of a machine and the creative expression of a human mind. Literature is more than just words on a page; it is the product of lived experiences, emotions, and insights unique to each individual. It is the product of our humanity.\n\nHowever, this is not to say that AI has no place in the realm of literature. In fact, AI has the potential to complement human creativity and expand the boundaries of what is possible in storytelling. By analyzing vast amounts of data and identifying patterns in language and narrative structure, AI algorithms can offer new perspectives and insights that may not have been apparent to human authors alone.\n\nUltimately, the future of literature lies at the intersection of AI and humanity, where technology and creativity converge to inspire, challenge, and enrich our understanding of the world and ourselves. As we continue to navigate this dynamic landscape, it is essential to remember that while AI may enhance our capabilities as storytellers, it is our humanity that gives literature its enduring power to illuminate the human experience in all its complexity and beauty.",
+      "passageBold": [
+        [
+          1667,
+          1677
+        ]
+      ],
+      "stemBold": [
+        [
+          20,
+          30
+        ]
+      ]
+    },
+    {
+      "number": 41,
+      "stem": "What is the best title for this passage?",
+      "options": {
+        "A": "The Physical and Emotional Toll of Volcanic Eruptions",
+        "B": "Volcanic Tourism Hotspots Around the World",
+        "C": "The Economic Benefits of Volcanic Activity",
+        "D": "Celebrating Volcano Culture in Indonesia",
+        "E": "Iceland's Most Famous Volcanic Eruptions"
+      },
+      "answer": "A",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Volcanic eruptions can wreak havoc, but some regions are more vulnerable than others. Indonesia has the most active volcanoes and the highest death tolls due to the prevalence of violent composite volcanoes like Mount Marapi, which killed 23 in late 2022. Composite volcanoes spew thick lava that hardens rapidly, creating steep, cone-shaped mountains prone to explosive eruptions. In contrast, shield volcanoes like those in Iceland produce fluid lava that flows farther, forming gentle slopes. This makes eruptions less catastrophic. – [1] –\n\nStill, Iceland is not immune to volcanic impacts. When the Laki fissure erupted in 1783-84, the resulting pollution and famine killed over 20% of Iceland's population. Today, Iceland utilizes technology to monitor volcanoes and warn residents of impending eruptions. – [2] – Seismometers detect tremors signaling magma movement while satellites measure landscape changes. While these systems facilitated evacuation prior to the 2021 Fagradalsfjall eruption near Reykjavik, avoiding loss of life, the eruption still forced hundreds of residents to move away from their homes. – [3] –\n\nFor communities living near volcanoes, establishing robust early warning systems and evacuation plans is crucial to reduce risk, as in Iceland. – [4] – Even when no lives are lost, longtime residents lament the destruction of their homes and way of life, as Grindavik native Siggeir experienced after the 1973 Eldfell eruption on Heimaey Island. Ultimately, while warning systems help communities physically survive eruptions, emotional and communal impacts still take a toll. – [5] –",
+      "passageUnderlines": [
+        [
+          0,
+          34
+        ]
+      ],
+      "passageBold": [
+        [
+          538,
+          541
+        ],
+        [
+          814,
+          817
+        ],
+        [
+          1122,
+          1125
+        ],
+        [
+          1275,
+          1278
+        ],
+        [
+          1608,
+          1611
+        ]
+      ]
+    },
+    {
+      "number": 42,
+      "stem": "To which of the positions marked [1], [2], [3], [4], and [5] does the following sentence best belong?\n\n“However, technology cannot eliminate emotional and cultural losses.”",
+      "options": {
+        "A": "[1]",
+        "B": "[2]",
+        "C": "[3]",
+        "D": "[4]",
+        "E": "[5]"
+      },
+      "answer": "D",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Volcanic eruptions can wreak havoc, but some regions are more vulnerable than others. Indonesia has the most active volcanoes and the highest death tolls due to the prevalence of violent composite volcanoes like Mount Marapi, which killed 23 in late 2022. Composite volcanoes spew thick lava that hardens rapidly, creating steep, cone-shaped mountains prone to explosive eruptions. In contrast, shield volcanoes like those in Iceland produce fluid lava that flows farther, forming gentle slopes. This makes eruptions less catastrophic. – [1] –\n\nStill, Iceland is not immune to volcanic impacts. When the Laki fissure erupted in 1783-84, the resulting pollution and famine killed over 20% of Iceland's population. Today, Iceland utilizes technology to monitor volcanoes and warn residents of impending eruptions. – [2] – Seismometers detect tremors signaling magma movement while satellites measure landscape changes. While these systems facilitated evacuation prior to the 2021 Fagradalsfjall eruption near Reykjavik, avoiding loss of life, the eruption still forced hundreds of residents to move away from their homes. – [3] –\n\nFor communities living near volcanoes, establishing robust early warning systems and evacuation plans is crucial to reduce risk, as in Iceland. – [4] – Even when no lives are lost, longtime residents lament the destruction of their homes and way of life, as Grindavik native Siggeir experienced after the 1973 Eldfell eruption on Heimaey Island. Ultimately, while warning systems help communities physically survive eruptions, emotional and communal impacts still take a toll. – [5] –",
+      "passageUnderlines": [
+        [
+          0,
+          34
+        ]
+      ],
+      "passageBold": [
+        [
+          538,
+          541
+        ],
+        [
+          814,
+          817
+        ],
+        [
+          1122,
+          1125
+        ],
+        [
+          1275,
+          1278
+        ],
+        [
+          1608,
+          1611
+        ]
+      ],
+      "stemBold": [
+        [
+          33,
+          36
+        ],
+        [
+          38,
+          41
+        ],
+        [
+          43,
+          46
+        ],
+        [
+          48,
+          51
+        ],
+        [
+          57,
+          60
+        ]
+      ]
+    },
+    {
+      "number": 43,
+      "stem": "What does the underlined sentence in Paragraph 1 mean?",
+      "options": {
+        "A": "Volcanic eruptions can reshape landscapes, alter ecosystems, and impact global climate.",
+        "B": "Volcanic eruptions can lead to extensive damage to coastal communities.",
+        "C": "Volcanic eruptions can cause widespread destruction and damage.",
+        "D": "Volcanic eruptions can release vast amounts of ash, gases, and molten lava.",
+        "E": "Volcanic eruptions can trigger secondary hazards such as lahars, and pyroclastic flows."
+      },
+      "answer": "C",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Volcanic eruptions can wreak havoc, but some regions are more vulnerable than others. Indonesia has the most active volcanoes and the highest death tolls due to the prevalence of violent composite volcanoes like Mount Marapi, which killed 23 in late 2022. Composite volcanoes spew thick lava that hardens rapidly, creating steep, cone-shaped mountains prone to explosive eruptions. In contrast, shield volcanoes like those in Iceland produce fluid lava that flows farther, forming gentle slopes. This makes eruptions less catastrophic. – [1] –\n\nStill, Iceland is not immune to volcanic impacts. When the Laki fissure erupted in 1783-84, the resulting pollution and famine killed over 20% of Iceland's population. Today, Iceland utilizes technology to monitor volcanoes and warn residents of impending eruptions. – [2] – Seismometers detect tremors signaling magma movement while satellites measure landscape changes. While these systems facilitated evacuation prior to the 2021 Fagradalsfjall eruption near Reykjavik, avoiding loss of life, the eruption still forced hundreds of residents to move away from their homes. – [3] –\n\nFor communities living near volcanoes, establishing robust early warning systems and evacuation plans is crucial to reduce risk, as in Iceland. – [4] – Even when no lives are lost, longtime residents lament the destruction of their homes and way of life, as Grindavik native Siggeir experienced after the 1973 Eldfell eruption on Heimaey Island. Ultimately, while warning systems help communities physically survive eruptions, emotional and communal impacts still take a toll. – [5] –",
+      "passageUnderlines": [
+        [
+          0,
+          34
+        ]
+      ],
+      "passageBold": [
+        [
+          538,
+          541
+        ],
+        [
+          814,
+          817
+        ],
+        [
+          1122,
+          1125
+        ],
+        [
+          1275,
+          1278
+        ],
+        [
+          1608,
+          1611
+        ]
+      ]
+    },
+    {
+      "number": 44,
+      "stem": "What is the main idea of Paragraph 2?",
+      "options": {
+        "A": "Despite mitigation, Iceland is still volcanic-risk prone.",
+        "B": "Unlike Indonesia, Iceland continues to face volcanic threats.",
+        "C": "Because of attempts to minimize dangers, Iceland is free from the risk of volcanic events.",
+        "D": "Apart from seismometers, Iceland use satellites to predict volcanic eruptions.",
+        "E": "Despite preventive measures, Iceland remains susceptible to earthquake hazards."
+      },
+      "answer": "A",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Volcanic eruptions can wreak havoc, but some regions are more vulnerable than others. Indonesia has the most active volcanoes and the highest death tolls due to the prevalence of violent composite volcanoes like Mount Marapi, which killed 23 in late 2022. Composite volcanoes spew thick lava that hardens rapidly, creating steep, cone-shaped mountains prone to explosive eruptions. In contrast, shield volcanoes like those in Iceland produce fluid lava that flows farther, forming gentle slopes. This makes eruptions less catastrophic. – [1] –\n\nStill, Iceland is not immune to volcanic impacts. When the Laki fissure erupted in 1783-84, the resulting pollution and famine killed over 20% of Iceland's population. Today, Iceland utilizes technology to monitor volcanoes and warn residents of impending eruptions. – [2] – Seismometers detect tremors signaling magma movement while satellites measure landscape changes. While these systems facilitated evacuation prior to the 2021 Fagradalsfjall eruption near Reykjavik, avoiding loss of life, the eruption still forced hundreds of residents to move away from their homes. – [3] –\n\nFor communities living near volcanoes, establishing robust early warning systems and evacuation plans is crucial to reduce risk, as in Iceland. – [4] – Even when no lives are lost, longtime residents lament the destruction of their homes and way of life, as Grindavik native Siggeir experienced after the 1973 Eldfell eruption on Heimaey Island. Ultimately, while warning systems help communities physically survive eruptions, emotional and communal impacts still take a toll. – [5] –",
+      "passageUnderlines": [
+        [
+          0,
+          34
+        ]
+      ],
+      "passageBold": [
+        [
+          538,
+          541
+        ],
+        [
+          814,
+          817
+        ],
+        [
+          1122,
+          1125
+        ],
+        [
+          1275,
+          1278
+        ],
+        [
+          1608,
+          1611
+        ]
+      ]
+    },
+    {
+      "number": 45,
+      "stem": "What does the passage tell us about the warning systems?",
+      "options": {
+        "A": "They do not reduce the impacts of shield volcanic eruptions.",
+        "B": "They may not fully address the emotional and communal impacts of volcanic eruptions.",
+        "C": "They effectively measure the pollution caused by volcanic eruptions.",
+        "D": "They help reduce residents’ laments about the destruction of their homes.",
+        "E": "They always provide sufficient notice or accurate information."
+      },
+      "answer": "B",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Volcanic eruptions can wreak havoc, but some regions are more vulnerable than others. Indonesia has the most active volcanoes and the highest death tolls due to the prevalence of violent composite volcanoes like Mount Marapi, which killed 23 in late 2022. Composite volcanoes spew thick lava that hardens rapidly, creating steep, cone-shaped mountains prone to explosive eruptions. In contrast, shield volcanoes like those in Iceland produce fluid lava that flows farther, forming gentle slopes. This makes eruptions less catastrophic. – [1] –\n\nStill, Iceland is not immune to volcanic impacts. When the Laki fissure erupted in 1783-84, the resulting pollution and famine killed over 20% of Iceland's population. Today, Iceland utilizes technology to monitor volcanoes and warn residents of impending eruptions. – [2] – Seismometers detect tremors signaling magma movement while satellites measure landscape changes. While these systems facilitated evacuation prior to the 2021 Fagradalsfjall eruption near Reykjavik, avoiding loss of life, the eruption still forced hundreds of residents to move away from their homes. – [3] –\n\nFor communities living near volcanoes, establishing robust early warning systems and evacuation plans is crucial to reduce risk, as in Iceland. – [4] – Even when no lives are lost, longtime residents lament the destruction of their homes and way of life, as Grindavik native Siggeir experienced after the 1973 Eldfell eruption on Heimaey Island. Ultimately, while warning systems help communities physically survive eruptions, emotional and communal impacts still take a toll. – [5] –",
+      "passageUnderlines": [
+        [
+          0,
+          34
+        ]
+      ],
+      "passageBold": [
+        [
+          538,
+          541
+        ],
+        [
+          814,
+          817
+        ],
+        [
+          1122,
+          1125
+        ],
+        [
+          1275,
+          1278
+        ],
+        [
+          1608,
+          1611
+        ]
+      ]
+    },
+    {
+      "number": 46,
+      "stem": "What is the main idea of this passage?",
+      "options": {
+        "A": "A successful negotiator should be equipped with skills of leading a conversation.",
+        "B": "The deviation in a conversation leads to the failure of negotiations.",
+        "C": "To understand what the other party feels is essential in negotiations.",
+        "D": "Negotiations is an important skill for real estate investors.",
+        "E": "A win-win situation can be achieved if a negotiator offers the least concessions."
+      },
+      "answer": "A",
+      "sourcePage": 10,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Knowing how to steer a conversation and gain the other party’s attention is an important skill required to become a negotiator. Negotiation is all about understanding the other side, identifying things of emotional value for each party, and trying to create a win-win situation by offering the least concessions.\n\nThis is why it has been observed that the power to negotiate is rarely one-sided, though this tends to deviate as the discussions progress. In any negotiation, it’s crucial to navigate key points strategically, ensuring your perspective is fulfilled rather than concluding the discussion in a one-sided manner. It is important to provide mutual respect and incorporate feedback in a negotiation.\n\nImagine the scenario. When negotiating for the beach house instead of the lake house from your parents, acknowledge their emotional ties to the beach house while emphasizing the value of the lake house. Consider their perspective, prioritizing their sentiment due to your emotional bond. Contrastingly, with a dealership, leverage your excellent credit history and existing car ownership to negotiate a better deal. Perhaps request additional benefits like free coatings and maintenance. Similarly, in negotiations, identify the other party's pain points and address them. For instance, as a real estate investor, understand a seller facing foreclosure and propose solutions like assuming their mortgage while transferring property ownership. This resolves their financial stress, benefiting both parties. Through such negotiations, you can acquire property without a down payment, fostering a win-win outcome. Negotiation, therefore, is a skill that is essential to be understood and utilized in every aspect of your life.\n\nThe important aspect of negotiation remains the same; each side has something unique to offer, against which a certain level of control and pressure is exerted. At the end of the day, a skill, product, or service is required, and the balance in the negotiation continues to shift throughout the negotiation process.",
+      "passageBold": [
+        [
+          1033,
+          1041
+        ]
+      ]
+    },
+    {
+      "number": 47,
+      "stem": "In the scenario described with negotiating for a beach house, what does the passage suggest?",
+      "options": {
+        "A": "Using emotional manipulation to sway the other party's decision",
+        "B": "Using empathy as well as reason to persuade the other party",
+        "C": "Disregarding the value of the lake house in favor of emotional appeal",
+        "D": "Avoiding discussion of emotional aspects to maintain control",
+        "E": "Leveraging personal emotional attachment to gain advantage in negotiations"
+      },
+      "answer": "B",
+      "sourcePage": 10,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Knowing how to steer a conversation and gain the other party’s attention is an important skill required to become a negotiator. Negotiation is all about understanding the other side, identifying things of emotional value for each party, and trying to create a win-win situation by offering the least concessions.\n\nThis is why it has been observed that the power to negotiate is rarely one-sided, though this tends to deviate as the discussions progress. In any negotiation, it’s crucial to navigate key points strategically, ensuring your perspective is fulfilled rather than concluding the discussion in a one-sided manner. It is important to provide mutual respect and incorporate feedback in a negotiation.\n\nImagine the scenario. When negotiating for the beach house instead of the lake house from your parents, acknowledge their emotional ties to the beach house while emphasizing the value of the lake house. Consider their perspective, prioritizing their sentiment due to your emotional bond. Contrastingly, with a dealership, leverage your excellent credit history and existing car ownership to negotiate a better deal. Perhaps request additional benefits like free coatings and maintenance. Similarly, in negotiations, identify the other party's pain points and address them. For instance, as a real estate investor, understand a seller facing foreclosure and propose solutions like assuming their mortgage while transferring property ownership. This resolves their financial stress, benefiting both parties. Through such negotiations, you can acquire property without a down payment, fostering a win-win outcome. Negotiation, therefore, is a skill that is essential to be understood and utilized in every aspect of your life.\n\nThe important aspect of negotiation remains the same; each side has something unique to offer, against which a certain level of control and pressure is exerted. At the end of the day, a skill, product, or service is required, and the balance in the negotiation continues to shift throughout the negotiation process.",
+      "passageBold": [
+        [
+          1033,
+          1041
+        ]
+      ]
+    },
+    {
+      "number": 48,
+      "stem": "What approach does the passage recommend for negotiating with a dealership to achieve a favorable outcome?",
+      "options": {
+        "A": "Insisting on immediate gratification without considering long-term benefits",
+        "B": "Exploring alternative options without addressing the dealership's perspective",
+        "C": "Strategically leveraging one's credit history and existing assets",
+        "D": "Employing aggressive tactics to overpower the dealership's stance",
+        "E": "Ignoring potential benefits offered by the dealership to maintain control"
+      },
+      "answer": "C",
+      "sourcePage": 10,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Knowing how to steer a conversation and gain the other party’s attention is an important skill required to become a negotiator. Negotiation is all about understanding the other side, identifying things of emotional value for each party, and trying to create a win-win situation by offering the least concessions.\n\nThis is why it has been observed that the power to negotiate is rarely one-sided, though this tends to deviate as the discussions progress. In any negotiation, it’s crucial to navigate key points strategically, ensuring your perspective is fulfilled rather than concluding the discussion in a one-sided manner. It is important to provide mutual respect and incorporate feedback in a negotiation.\n\nImagine the scenario. When negotiating for the beach house instead of the lake house from your parents, acknowledge their emotional ties to the beach house while emphasizing the value of the lake house. Consider their perspective, prioritizing their sentiment due to your emotional bond. Contrastingly, with a dealership, leverage your excellent credit history and existing car ownership to negotiate a better deal. Perhaps request additional benefits like free coatings and maintenance. Similarly, in negotiations, identify the other party's pain points and address them. For instance, as a real estate investor, understand a seller facing foreclosure and propose solutions like assuming their mortgage while transferring property ownership. This resolves their financial stress, benefiting both parties. Through such negotiations, you can acquire property without a down payment, fostering a win-win outcome. Negotiation, therefore, is a skill that is essential to be understood and utilized in every aspect of your life.\n\nThe important aspect of negotiation remains the same; each side has something unique to offer, against which a certain level of control and pressure is exerted. At the end of the day, a skill, product, or service is required, and the balance in the negotiation continues to shift throughout the negotiation process.",
+      "passageBold": [
+        [
+          1033,
+          1041
+        ]
+      ]
+    },
+    {
+      "number": 49,
+      "stem": "According to the passage, what is a potential outcome of successfully addressing the other party's pain points in negotiations?",
+      "options": {
+        "A": "Exacerbating the other party's concerns and escalating the conflict",
+        "B": "Generating mistrust and resentment, hindering future negotiations",
+        "C": "Ignoring the other party's perspective and imposing one's own terms",
+        "D": "Establishing a mutually beneficial agreement that resolves underlying issues",
+        "E": "Achieving dominance in the negotiation process through intimidation tactics"
+      },
+      "answer": "D",
+      "sourcePage": 10,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Knowing how to steer a conversation and gain the other party’s attention is an important skill required to become a negotiator. Negotiation is all about understanding the other side, identifying things of emotional value for each party, and trying to create a win-win situation by offering the least concessions.\n\nThis is why it has been observed that the power to negotiate is rarely one-sided, though this tends to deviate as the discussions progress. In any negotiation, it’s crucial to navigate key points strategically, ensuring your perspective is fulfilled rather than concluding the discussion in a one-sided manner. It is important to provide mutual respect and incorporate feedback in a negotiation.\n\nImagine the scenario. When negotiating for the beach house instead of the lake house from your parents, acknowledge their emotional ties to the beach house while emphasizing the value of the lake house. Consider their perspective, prioritizing their sentiment due to your emotional bond. Contrastingly, with a dealership, leverage your excellent credit history and existing car ownership to negotiate a better deal. Perhaps request additional benefits like free coatings and maintenance. Similarly, in negotiations, identify the other party's pain points and address them. For instance, as a real estate investor, understand a seller facing foreclosure and propose solutions like assuming their mortgage while transferring property ownership. This resolves their financial stress, benefiting both parties. Through such negotiations, you can acquire property without a down payment, fostering a win-win outcome. Negotiation, therefore, is a skill that is essential to be understood and utilized in every aspect of your life.\n\nThe important aspect of negotiation remains the same; each side has something unique to offer, against which a certain level of control and pressure is exerted. At the end of the day, a skill, product, or service is required, and the balance in the negotiation continues to shift throughout the negotiation process.",
+      "passageBold": [
+        [
+          1033,
+          1041
+        ]
+      ]
+    },
+    {
+      "number": 50,
+      "stem": "Choose the expression closest in meaning to “leverage”?",
+      "options": {
+        "A": "to exert power",
+        "B": "to gauge",
+        "C": "to obligate",
+        "D": "to proclaim",
+        "E": "to sacrifice"
+      },
+      "answer": "A",
+      "sourcePage": 11,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Knowing how to steer a conversation and gain the other party’s attention is an important skill required to become a negotiator. Negotiation is all about understanding the other side, identifying things of emotional value for each party, and trying to create a win-win situation by offering the least concessions.\n\nThis is why it has been observed that the power to negotiate is rarely one-sided, though this tends to deviate as the discussions progress. In any negotiation, it’s crucial to navigate key points strategically, ensuring your perspective is fulfilled rather than concluding the discussion in a one-sided manner. It is important to provide mutual respect and incorporate feedback in a negotiation.\n\nImagine the scenario. When negotiating for the beach house instead of the lake house from your parents, acknowledge their emotional ties to the beach house while emphasizing the value of the lake house. Consider their perspective, prioritizing their sentiment due to your emotional bond. Contrastingly, with a dealership, leverage your excellent credit history and existing car ownership to negotiate a better deal. Perhaps request additional benefits like free coatings and maintenance. Similarly, in negotiations, identify the other party's pain points and address them. For instance, as a real estate investor, understand a seller facing foreclosure and propose solutions like assuming their mortgage while transferring property ownership. This resolves their financial stress, benefiting both parties. Through such negotiations, you can acquire property without a down payment, fostering a win-win outcome. Negotiation, therefore, is a skill that is essential to be understood and utilized in every aspect of your life.\n\nThe important aspect of negotiation remains the same; each side has something unique to offer, against which a certain level of control and pressure is exerted. At the end of the day, a skill, product, or service is required, and the balance in the negotiation continues to shift throughout the negotiation process.",
+      "passageBold": [
+        [
+          1033,
+          1041
+        ]
+      ],
+      "stemBold": [
+        [
+          45,
+          53
+        ]
+      ]
+    },
+    {
+      "number": 51,
+      "type": "written",
+      "section": "作文題",
+      "points": 20,
+      "stem": "Write an essay of at least 200 words regarding the following sentences:\n\nGene modifying technologies hold immense potential for treating a wide range of human diseases. However, these powerful tools raise significant ethical concerns. Discuss both the potential benefits and drawbacks of using gene modifying for medical treatment.",
+      "options": {},
+      "answer": null,
+      "sourcePage": 11,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

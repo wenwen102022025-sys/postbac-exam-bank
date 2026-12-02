@@ -1,0 +1,649 @@
+{
+  "year": "111",
+  "school": "義守",
+  "subject": "英文",
+  "sourceFile": "111年/義守/英文.pdf",
+  "answerFile": "111年/義守/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "stem": "Dryness is one of the factors to make the eyes more _____ to infection.",
+      "options": {
+        "A": "intangible",
+        "B": "susceptible",
+        "C": "attainable",
+        "D": "subservient"
+      },
+      "answer": "B",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "stem": "Being pregnant with triplets caused her belly to _____ more than the average woman’s.",
+      "options": {
+        "A": "contend",
+        "B": "distend",
+        "C": "repudiate",
+        "D": "scribble"
+      },
+      "answer": "B",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "stem": "Deforestation as well as soil, air and water pollution are usually the main _____ of species endangerment.",
+      "options": {
+        "A": "exploitations",
+        "B": "culprits",
+        "C": "stigmas",
+        "D": "entailments"
+      },
+      "answer": "B",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "stem": "The waiter was fired from the restaurant after customers complained that he was _____ towards them.",
+      "options": {
+        "A": "obnoxious",
+        "B": "obscure",
+        "C": "commodious",
+        "D": "courteous"
+      },
+      "answer": "A",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "stem": "America’s high consumption of fast food has been _____ to the fact that people are often too busy to eat a properly balanced diet.",
+      "options": {
+        "A": "retributed",
+        "B": "contributed",
+        "C": "attributed",
+        "D": "distributed"
+      },
+      "answer": "C",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "stem": "Disney employees _____ a walkout yesterday in protest of the company’s response to Florida’s controversial Parental Rights in Education Law.",
+      "options": {
+        "A": "staged",
+        "B": "took",
+        "C": "obtained",
+        "D": "remained"
+      },
+      "answer": "A",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "stem": "Experts say that a mysterious virus has _____ the bovine population in some regions.",
+      "options": {
+        "A": "capitulated",
+        "B": "instigated",
+        "C": "castigated",
+        "D": "decimated"
+      },
+      "answer": "D",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "stem": "In Sweden many wives and husbands stay at home _____ to look after they children.",
+      "options": {
+        "A": "allegedly",
+        "B": "alteratively",
+        "C": "almightily",
+        "D": "alternately"
+      },
+      "answer": "D",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "stem": "This essay cannot give an _____ account of climate change; it focuses only on the risk to sea levels.",
+      "options": {
+        "A": "ubiquitous",
+        "B": "incomplete",
+        "C": "aliquot",
+        "D": "exhaustive"
+      },
+      "answer": "D",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "stem": "New staff have a _____ period of fourteen weeks before their contract is made permanent.",
+      "options": {
+        "A": "unconditional",
+        "B": "heuristic",
+        "C": "empirical",
+        "D": "probationary"
+      },
+      "answer": "D",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "stem": "Not only _____ generate energy, but it also produces fuel for other fission reactors.",
+      "options": {
+        "A": "a nuclear breeder reactor does",
+        "B": "it is a nuclear breeder reactor",
+        "C": "does a nuclear breeder reactor",
+        "D": "is a nuclear breeder reactor"
+      },
+      "answer": "C",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "stem": "The chairman requested that _____.",
+      "options": {
+        "A": "the member studied the problem more carefully",
+        "B": "the problem was more carefully studied",
+        "C": "with more carefulness the problem could be studied",
+        "D": "the member study the problem more carefully"
+      },
+      "answer": "D",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "stem": "He _____ have completed his work; otherwise, he wouldn’t be enjoying himself by the seaside.",
+      "options": {
+        "A": "should",
+        "B": "must",
+        "C": "wouldn’t",
+        "D": "can’t"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "stem": "He _____ the math examination if he had worked hard enough, but he didn’t.",
+      "options": {
+        "A": "would pass",
+        "B": "has passed",
+        "C": "would have passed",
+        "D": "passed"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "stem": "Before I met Simon, I _____ more than once that he was an expert at holdups and escapes.",
+      "options": {
+        "A": "have told",
+        "B": "had told",
+        "C": "have been told",
+        "D": "had been told"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "stem": "The senior librarian at the circulation desk promised to get the book for me _____ she could remember who last borrowed it.",
+      "options": {
+        "A": "ever since",
+        "B": "even if",
+        "C": "even though",
+        "D": "if only"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "stem": "The article opens and closes with descriptions of two news reports, each _____ one major point in contrast with the other.",
+      "options": {
+        "A": "makes",
+        "B": "made",
+        "C": "is to make",
+        "D": "making"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "stem": "The number of registered participants in this year's marathon was half _____.",
+      "options": {
+        "A": "of last year's",
+        "B": "those of last year's",
+        "C": "of those of last year",
+        "D": "that of last year’s"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "stem": "Many children, _____ parents are away working in big cities, are taken good care of in the village.",
+      "options": {
+        "A": "their",
+        "B": "whose",
+        "C": "where",
+        "D": "with whom"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "stem": "Kathrine _____ she would be late for the meeting. She _____ she was feeling ill.",
+      "options": {
+        "A": "told that…said that",
+        "B": "told that…said me that",
+        "C": "told me that…said that",
+        "D": "told me that… said me that"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "stem": "Choose the best answer for blank 21.",
+      "options": {
+        "A": "incensed",
+        "B": "nominated",
+        "C": "contemplated",
+        "D": "predicted"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The changes in globally averaged temperature that have occurred at the Earth’s surface over the past century are similar in size and timing to those __21__ by models that take into account the combined influences of human factors and solar variability. To __22__ the question of attribution requires the __23__ of more powerful and complex methods, beyond the use of global averages __24__ . New studies have focused on comparing maps or patterns of temperature change in __25__ and in models."
+    },
+    {
+      "number": 22,
+      "stem": "Choose the best answer for blank 22.",
+      "options": {
+        "A": "seize",
+        "B": "reciprocate",
+        "C": "probe",
+        "D": "perturb"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The changes in globally averaged temperature that have occurred at the Earth’s surface over the past century are similar in size and timing to those __21__ by models that take into account the combined influences of human factors and solar variability. To __22__ the question of attribution requires the __23__ of more powerful and complex methods, beyond the use of global averages __24__ . New studies have focused on comparing maps or patterns of temperature change in __25__ and in models."
+    },
+    {
+      "number": 23,
+      "stem": "Choose the best answer for blank 23.",
+      "options": {
+        "A": "application",
+        "B": "deviation",
+        "C": "retribution",
+        "D": "solicitation"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The changes in globally averaged temperature that have occurred at the Earth’s surface over the past century are similar in size and timing to those __21__ by models that take into account the combined influences of human factors and solar variability. To __22__ the question of attribution requires the __23__ of more powerful and complex methods, beyond the use of global averages __24__ . New studies have focused on comparing maps or patterns of temperature change in __25__ and in models."
+    },
+    {
+      "number": 24,
+      "stem": "Choose the best answer for blank 24.",
+      "options": {
+        "A": "along",
+        "B": "alone",
+        "C": "aloof",
+        "D": "apart"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The changes in globally averaged temperature that have occurred at the Earth’s surface over the past century are similar in size and timing to those __21__ by models that take into account the combined influences of human factors and solar variability. To __22__ the question of attribution requires the __23__ of more powerful and complex methods, beyond the use of global averages __24__ . New studies have focused on comparing maps or patterns of temperature change in __25__ and in models."
+    },
+    {
+      "number": 25,
+      "stem": "Choose the best answer for blank 25.",
+      "options": {
+        "A": "oblivion",
+        "B": "oligopolies",
+        "C": "obligations",
+        "D": "observations"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The changes in globally averaged temperature that have occurred at the Earth’s surface over the past century are similar in size and timing to those __21__ by models that take into account the combined influences of human factors and solar variability. To __22__ the question of attribution requires the __23__ of more powerful and complex methods, beyond the use of global averages __24__ . New studies have focused on comparing maps or patterns of temperature change in __25__ and in models."
+    },
+    {
+      "number": 26,
+      "stem": "Choose the best answer for blank 26.",
+      "options": {
+        "A": "the full extent of",
+        "B": "is the full degree of",
+        "C": "the full degree",
+        "D": "the whole extent for"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "It is difficult to even imagine what __26__ the devastation would be if a solar super storm destroyed all of our electrical grids. How long would this last? No one is sure of the time frame, but we could be without electricity for weeks __27__ . A solar super storm would __28__ havoc on our banking system. No one would be able to use credit cards. Commerce and trade as we know it would completely disappear. The ability to buy food or gas using a credit card would come to __29__ . Almost everyone on the planet would be caught off guard since, in this modern age, it is rare to carry large amounts cash. If this __30__ a science fiction story, an action hero might save the day. In this case, the heroes might be the satellites that accurately predict the storm!"
+    },
+    {
+      "number": 27,
+      "stem": "Choose the best answer for blank 27.",
+      "options": {
+        "A": "in end",
+        "B": "on end",
+        "C": "at the end",
+        "D": "from end to end"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "It is difficult to even imagine what __26__ the devastation would be if a solar super storm destroyed all of our electrical grids. How long would this last? No one is sure of the time frame, but we could be without electricity for weeks __27__ . A solar super storm would __28__ havoc on our banking system. No one would be able to use credit cards. Commerce and trade as we know it would completely disappear. The ability to buy food or gas using a credit card would come to __29__ . Almost everyone on the planet would be caught off guard since, in this modern age, it is rare to carry large amounts cash. If this __30__ a science fiction story, an action hero might save the day. In this case, the heroes might be the satellites that accurately predict the storm!"
+    },
+    {
+      "number": 28,
+      "stem": "Choose the best answer for blank 28.",
+      "options": {
+        "A": "wrench",
+        "B": "wreck",
+        "C": "wreak",
+        "D": "wreathe"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "It is difficult to even imagine what __26__ the devastation would be if a solar super storm destroyed all of our electrical grids. How long would this last? No one is sure of the time frame, but we could be without electricity for weeks __27__ . A solar super storm would __28__ havoc on our banking system. No one would be able to use credit cards. Commerce and trade as we know it would completely disappear. The ability to buy food or gas using a credit card would come to __29__ . Almost everyone on the planet would be caught off guard since, in this modern age, it is rare to carry large amounts cash. If this __30__ a science fiction story, an action hero might save the day. In this case, the heroes might be the satellites that accurately predict the storm!"
+    },
+    {
+      "number": 29,
+      "stem": "Choose the best answer for blank 29.",
+      "options": {
+        "A": "a culmination",
+        "B": "an anchor",
+        "C": "an interval",
+        "D": "a halt"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "It is difficult to even imagine what __26__ the devastation would be if a solar super storm destroyed all of our electrical grids. How long would this last? No one is sure of the time frame, but we could be without electricity for weeks __27__ . A solar super storm would __28__ havoc on our banking system. No one would be able to use credit cards. Commerce and trade as we know it would completely disappear. The ability to buy food or gas using a credit card would come to __29__ . Almost everyone on the planet would be caught off guard since, in this modern age, it is rare to carry large amounts cash. If this __30__ a science fiction story, an action hero might save the day. In this case, the heroes might be the satellites that accurately predict the storm!"
+    },
+    {
+      "number": 30,
+      "stem": "Choose the best answer for blank 30.",
+      "options": {
+        "A": "had been",
+        "B": "has been",
+        "C": "was",
+        "D": "were"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "It is difficult to even imagine what __26__ the devastation would be if a solar super storm destroyed all of our electrical grids. How long would this last? No one is sure of the time frame, but we could be without electricity for weeks __27__ . A solar super storm would __28__ havoc on our banking system. No one would be able to use credit cards. Commerce and trade as we know it would completely disappear. The ability to buy food or gas using a credit card would come to __29__ . Almost everyone on the planet would be caught off guard since, in this modern age, it is rare to carry large amounts cash. If this __30__ a science fiction story, an action hero might save the day. In this case, the heroes might be the satellites that accurately predict the storm!"
+    },
+    {
+      "number": 31,
+      "stem": "Which of the following statements about Parkinson’s disease can be best supported by the article?",
+      "options": {
+        "A": "Parkinson’s disease will become one of the leading causes of death for the old people.",
+        "B": "Parkinson’s disease is not entirely one of the aged, as more than half of the patients are young people.",
+        "C": "Parkinson’s disease first appeared in the 19th century.",
+        "D": "Parkinson’s disease is both a neurological disorder and a contagious illness."
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Parkinson’s disease, first described in the early 1800s by British physician James Parkinson as “shaking palsy,” is among the most prevalent neurological disorders. According to the United Nations, at least four million people worldwide have it; in North America, estimates run from 500,000 to one million, with about 50,000 diagnosed every year. These figures are expected to double by 2040 as the world’s elderly population grows; indeed, Parkinson’s and other neurodegenerative illnesses common in the elderly (such as Alzheimer’s and amyotrophic lateral sclerosis) are on their way to overtaking cancer as a leading cause of death. But the disease is not entirely one of the aged: 50 percent of patients acquire it after age 60; the other half are affected before then. Furthermore, better diagnosis has made experts increasingly aware that the disorder can attack those younger than 40.\n\nSo far researchers and clinicians have found no way to slow, stop or prevent Parkinson’s. Although treatments do exist, including drugs and deep-brain stimulation, these therapies alleviate symptoms, not causes. In recent years, however, several promising developments have occurred. In particular, investigators who study the role proteins play have linked miscreant proteins to genetic underpinnings of the disease. Such findings are feeding optimism that fresh angles of attack can be identified.\n\nAs its 19th-century name suggests and as many people know from the educational efforts of prominent Parkinson’s sufferers such as Janet Reno, Muhammad Ali and Michael J. Fox—the disease is characterized by movement disorders. Tremor in the hands, arms and elsewhere, limb rigidity, slowness of movement, and impaired balance and coordination are among the disease’s hallmarks. In addition, some patients have trouble walking, talking, sleeping, urinating and performing sexually.\n\nThese impairments result from neurons dying. Although the victim cells are found throughout the brain, those producing the neurotransmitter dopamine in a region called the substantia nigra are particularly hard-hit. These dopaminergic nerve cells are key components of the basal ganglia, a complex circuit deep within the brain that fine-tunes and coordinates movement. Initially the brain can function normally as it loses dopaminergic neurons in the substantia nigra, even though it cannot replace the dead cells. But when half or more of these specialized cells disappear, the brain can no longer cover for them. The deficit then produces the same effect that losing air traffic control does at a major airport. Delay, false starts, cancellations and, ultimately, chaos pervade as parts of the brain involved in motor control—the thalamus, basal ganglia and cerebral cortex—no longer function as an integrated and orchestrated unit."
+    },
+    {
+      "number": 32,
+      "stem": "As per paragraph two beginning with “So far researchers and clinicians…”, the author suggests that the developments in the study of Parkinson’s disease can help _____.",
+      "options": {
+        "A": "prevent Parkinson’s",
+        "B": "alleviate the causes of Parkinson’s",
+        "C": "find new avenues for treatment of Parkinson's",
+        "D": "exasperate Parkinson’s"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Parkinson’s disease, first described in the early 1800s by British physician James Parkinson as “shaking palsy,” is among the most prevalent neurological disorders. According to the United Nations, at least four million people worldwide have it; in North America, estimates run from 500,000 to one million, with about 50,000 diagnosed every year. These figures are expected to double by 2040 as the world’s elderly population grows; indeed, Parkinson’s and other neurodegenerative illnesses common in the elderly (such as Alzheimer’s and amyotrophic lateral sclerosis) are on their way to overtaking cancer as a leading cause of death. But the disease is not entirely one of the aged: 50 percent of patients acquire it after age 60; the other half are affected before then. Furthermore, better diagnosis has made experts increasingly aware that the disorder can attack those younger than 40.\n\nSo far researchers and clinicians have found no way to slow, stop or prevent Parkinson’s. Although treatments do exist, including drugs and deep-brain stimulation, these therapies alleviate symptoms, not causes. In recent years, however, several promising developments have occurred. In particular, investigators who study the role proteins play have linked miscreant proteins to genetic underpinnings of the disease. Such findings are feeding optimism that fresh angles of attack can be identified.\n\nAs its 19th-century name suggests and as many people know from the educational efforts of prominent Parkinson’s sufferers such as Janet Reno, Muhammad Ali and Michael J. Fox—the disease is characterized by movement disorders. Tremor in the hands, arms and elsewhere, limb rigidity, slowness of movement, and impaired balance and coordination are among the disease’s hallmarks. In addition, some patients have trouble walking, talking, sleeping, urinating and performing sexually.\n\nThese impairments result from neurons dying. Although the victim cells are found throughout the brain, those producing the neurotransmitter dopamine in a region called the substantia nigra are particularly hard-hit. These dopaminergic nerve cells are key components of the basal ganglia, a complex circuit deep within the brain that fine-tunes and coordinates movement. Initially the brain can function normally as it loses dopaminergic neurons in the substantia nigra, even though it cannot replace the dead cells. But when half or more of these specialized cells disappear, the brain can no longer cover for them. The deficit then produces the same effect that losing air traffic control does at a major airport. Delay, false starts, cancellations and, ultimately, chaos pervade as parts of the brain involved in motor control—the thalamus, basal ganglia and cerebral cortex—no longer function as an integrated and orchestrated unit."
+    },
+    {
+      "number": 33,
+      "stem": "According to the article, what causes Parkinson’s disease?",
+      "options": {
+        "A": "The dopaminergic nerve cells are impaired by the victim cells.",
+        "B": "The dopaminergic nerve cells can no longer coordinate movement.",
+        "C": "There are tumors in the brain.",
+        "D": "There are opulent dopaminergic neurons in the brain"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Parkinson’s disease, first described in the early 1800s by British physician James Parkinson as “shaking palsy,” is among the most prevalent neurological disorders. According to the United Nations, at least four million people worldwide have it; in North America, estimates run from 500,000 to one million, with about 50,000 diagnosed every year. These figures are expected to double by 2040 as the world’s elderly population grows; indeed, Parkinson’s and other neurodegenerative illnesses common in the elderly (such as Alzheimer’s and amyotrophic lateral sclerosis) are on their way to overtaking cancer as a leading cause of death. But the disease is not entirely one of the aged: 50 percent of patients acquire it after age 60; the other half are affected before then. Furthermore, better diagnosis has made experts increasingly aware that the disorder can attack those younger than 40.\n\nSo far researchers and clinicians have found no way to slow, stop or prevent Parkinson’s. Although treatments do exist, including drugs and deep-brain stimulation, these therapies alleviate symptoms, not causes. In recent years, however, several promising developments have occurred. In particular, investigators who study the role proteins play have linked miscreant proteins to genetic underpinnings of the disease. Such findings are feeding optimism that fresh angles of attack can be identified.\n\nAs its 19th-century name suggests and as many people know from the educational efforts of prominent Parkinson’s sufferers such as Janet Reno, Muhammad Ali and Michael J. Fox—the disease is characterized by movement disorders. Tremor in the hands, arms and elsewhere, limb rigidity, slowness of movement, and impaired balance and coordination are among the disease’s hallmarks. In addition, some patients have trouble walking, talking, sleeping, urinating and performing sexually.\n\nThese impairments result from neurons dying. Although the victim cells are found throughout the brain, those producing the neurotransmitter dopamine in a region called the substantia nigra are particularly hard-hit. These dopaminergic nerve cells are key components of the basal ganglia, a complex circuit deep within the brain that fine-tunes and coordinates movement. Initially the brain can function normally as it loses dopaminergic neurons in the substantia nigra, even though it cannot replace the dead cells. But when half or more of these specialized cells disappear, the brain can no longer cover for them. The deficit then produces the same effect that losing air traffic control does at a major airport. Delay, false starts, cancellations and, ultimately, chaos pervade as parts of the brain involved in motor control—the thalamus, basal ganglia and cerebral cortex—no longer function as an integrated and orchestrated unit."
+    },
+    {
+      "number": 34,
+      "stem": "Janet Reno and Michael J. Fox are mentioned in the passage because _____.",
+      "options": {
+        "A": "they were experts on Parkinson’s disease",
+        "B": "they made great efforts to reconcile with Parkinson’s disease",
+        "C": "they succeeded in fighting Parkinson’s disease",
+        "D": "they were well-known sufferers of Parkinson’s disease"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Parkinson’s disease, first described in the early 1800s by British physician James Parkinson as “shaking palsy,” is among the most prevalent neurological disorders. According to the United Nations, at least four million people worldwide have it; in North America, estimates run from 500,000 to one million, with about 50,000 diagnosed every year. These figures are expected to double by 2040 as the world’s elderly population grows; indeed, Parkinson’s and other neurodegenerative illnesses common in the elderly (such as Alzheimer’s and amyotrophic lateral sclerosis) are on their way to overtaking cancer as a leading cause of death. But the disease is not entirely one of the aged: 50 percent of patients acquire it after age 60; the other half are affected before then. Furthermore, better diagnosis has made experts increasingly aware that the disorder can attack those younger than 40.\n\nSo far researchers and clinicians have found no way to slow, stop or prevent Parkinson’s. Although treatments do exist, including drugs and deep-brain stimulation, these therapies alleviate symptoms, not causes. In recent years, however, several promising developments have occurred. In particular, investigators who study the role proteins play have linked miscreant proteins to genetic underpinnings of the disease. Such findings are feeding optimism that fresh angles of attack can be identified.\n\nAs its 19th-century name suggests and as many people know from the educational efforts of prominent Parkinson’s sufferers such as Janet Reno, Muhammad Ali and Michael J. Fox—the disease is characterized by movement disorders. Tremor in the hands, arms and elsewhere, limb rigidity, slowness of movement, and impaired balance and coordination are among the disease’s hallmarks. In addition, some patients have trouble walking, talking, sleeping, urinating and performing sexually.\n\nThese impairments result from neurons dying. Although the victim cells are found throughout the brain, those producing the neurotransmitter dopamine in a region called the substantia nigra are particularly hard-hit. These dopaminergic nerve cells are key components of the basal ganglia, a complex circuit deep within the brain that fine-tunes and coordinates movement. Initially the brain can function normally as it loses dopaminergic neurons in the substantia nigra, even though it cannot replace the dead cells. But when half or more of these specialized cells disappear, the brain can no longer cover for them. The deficit then produces the same effect that losing air traffic control does at a major airport. Delay, false starts, cancellations and, ultimately, chaos pervade as parts of the brain involved in motor control—the thalamus, basal ganglia and cerebral cortex—no longer function as an integrated and orchestrated unit."
+    },
+    {
+      "number": 35,
+      "stem": "The primary purpose of this article is to _____.",
+      "options": {
+        "A": "analyze what causes Parkinson’s disease",
+        "B": "demonstrate how to prevent Parkinson’s disease",
+        "C": "warn the young people of the danger of Parkinson’s disease",
+        "D": "present new movements in the study of Parkinson’s disease"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Parkinson’s disease, first described in the early 1800s by British physician James Parkinson as “shaking palsy,” is among the most prevalent neurological disorders. According to the United Nations, at least four million people worldwide have it; in North America, estimates run from 500,000 to one million, with about 50,000 diagnosed every year. These figures are expected to double by 2040 as the world’s elderly population grows; indeed, Parkinson’s and other neurodegenerative illnesses common in the elderly (such as Alzheimer’s and amyotrophic lateral sclerosis) are on their way to overtaking cancer as a leading cause of death. But the disease is not entirely one of the aged: 50 percent of patients acquire it after age 60; the other half are affected before then. Furthermore, better diagnosis has made experts increasingly aware that the disorder can attack those younger than 40.\n\nSo far researchers and clinicians have found no way to slow, stop or prevent Parkinson’s. Although treatments do exist, including drugs and deep-brain stimulation, these therapies alleviate symptoms, not causes. In recent years, however, several promising developments have occurred. In particular, investigators who study the role proteins play have linked miscreant proteins to genetic underpinnings of the disease. Such findings are feeding optimism that fresh angles of attack can be identified.\n\nAs its 19th-century name suggests and as many people know from the educational efforts of prominent Parkinson’s sufferers such as Janet Reno, Muhammad Ali and Michael J. Fox—the disease is characterized by movement disorders. Tremor in the hands, arms and elsewhere, limb rigidity, slowness of movement, and impaired balance and coordination are among the disease’s hallmarks. In addition, some patients have trouble walking, talking, sleeping, urinating and performing sexually.\n\nThese impairments result from neurons dying. Although the victim cells are found throughout the brain, those producing the neurotransmitter dopamine in a region called the substantia nigra are particularly hard-hit. These dopaminergic nerve cells are key components of the basal ganglia, a complex circuit deep within the brain that fine-tunes and coordinates movement. Initially the brain can function normally as it loses dopaminergic neurons in the substantia nigra, even though it cannot replace the dead cells. But when half or more of these specialized cells disappear, the brain can no longer cover for them. The deficit then produces the same effect that losing air traffic control does at a major airport. Delay, false starts, cancellations and, ultimately, chaos pervade as parts of the brain involved in motor control—the thalamus, basal ganglia and cerebral cortex—no longer function as an integrated and orchestrated unit."
+    },
+    {
+      "number": 36,
+      "stem": "“The vastness of the Pacific Ocean seemed to be stretching wider” may imply that",
+      "options": {
+        "A": "the factories producing his products are 8,000 miles away in China.",
+        "B": "the distance is traversable.",
+        "C": "the ordered products might not arrive in time.",
+        "D": "there will be a sputter of gunfire."
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Hagan Walker contemplated the geography of the planet and felt pangs of agitation. The vastness of the Pacific Ocean seemed to be stretching wider.\n\nHis start-up company, Glo, makes novelty items — plastic cubes that light up when dropped in water. He started the business six years ago in the compact town of Starkville, Miss., while relying on factories 8,000 miles away in China to make his products. That distance suddenly felt unbridgeable.\n\nIt was December 2020, nearly a year into the pandemic, and China’s industrial might was sputtering. The factory making Glo’s next order in the Chinese city of Ningbo warned him that the costs of key materials like plastic were soaring. The shipping industry was straining under an overwhelming flow of goods from Chinese plants to American consumers. Booking a shipping container seemed akin to trying to catch a unicorn. Calm and reserved, Mr. Walker, then 28, was generally comfortable with risk.\n\nIn 2016, fresh from Mississippi State University with an engineering degree, he turned down a job at Tesla that would have paid him $130,000 a year. Instead, he opted to remain in Starkville, his college town, to start his own business. Yet he was increasingly worried that his next order would not make it to his warehouse in Mississippi in time for Christmas — still a year away. “I was scared,” Mr. Walker said matter-of-factly. “I was willing to pay pretty much whatever.”\n\nBy now, the disruptions to the supply chain are widely known. The still unfolding turmoil has been amplified by Russia’s invasion of Ukraine along with fresh COVID lockdowns imposed in China. Yet the story of how a single container made it from coastal China to central Mississippi shows the complexity of the troubles — a condition unlikely to give way to normalcy anytime soon.\n\nThe order that Mr. Walker placed for the Christmas season just past was the most important in Glo’s brief history. His light-up cubes had begun as a playful way to garnish a cocktail. They had since evolved into the glowing midsection for a variety of children’s bath toys. The company had recently forged ties with a giant in children’s education and entertainment — Sesame Street. This order represented the debut offerings of this partnership. Glo was to produce thousands of light-up dolls in the incarnation of Elmo, the Sesame Street icon, plus thousands more for a new character named Julia."
+    },
+    {
+      "number": 37,
+      "stem": "Which of the following does the author compare the difficulties of getting products shipped to?",
+      "options": {
+        "A": "Capturing a legendary creature.",
+        "B": "The distance between Starkville and the factories in China.",
+        "C": "The complexity of troubles starting a company.",
+        "D": "None of the above."
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Hagan Walker contemplated the geography of the planet and felt pangs of agitation. The vastness of the Pacific Ocean seemed to be stretching wider.\n\nHis start-up company, Glo, makes novelty items — plastic cubes that light up when dropped in water. He started the business six years ago in the compact town of Starkville, Miss., while relying on factories 8,000 miles away in China to make his products. That distance suddenly felt unbridgeable.\n\nIt was December 2020, nearly a year into the pandemic, and China’s industrial might was sputtering. The factory making Glo’s next order in the Chinese city of Ningbo warned him that the costs of key materials like plastic were soaring. The shipping industry was straining under an overwhelming flow of goods from Chinese plants to American consumers. Booking a shipping container seemed akin to trying to catch a unicorn. Calm and reserved, Mr. Walker, then 28, was generally comfortable with risk.\n\nIn 2016, fresh from Mississippi State University with an engineering degree, he turned down a job at Tesla that would have paid him $130,000 a year. Instead, he opted to remain in Starkville, his college town, to start his own business. Yet he was increasingly worried that his next order would not make it to his warehouse in Mississippi in time for Christmas — still a year away. “I was scared,” Mr. Walker said matter-of-factly. “I was willing to pay pretty much whatever.”\n\nBy now, the disruptions to the supply chain are widely known. The still unfolding turmoil has been amplified by Russia’s invasion of Ukraine along with fresh COVID lockdowns imposed in China. Yet the story of how a single container made it from coastal China to central Mississippi shows the complexity of the troubles — a condition unlikely to give way to normalcy anytime soon.\n\nThe order that Mr. Walker placed for the Christmas season just past was the most important in Glo’s brief history. His light-up cubes had begun as a playful way to garnish a cocktail. They had since evolved into the glowing midsection for a variety of children’s bath toys. The company had recently forged ties with a giant in children’s education and entertainment — Sesame Street. This order represented the debut offerings of this partnership. Glo was to produce thousands of light-up dolls in the incarnation of Elmo, the Sesame Street icon, plus thousands more for a new character named Julia."
+    },
+    {
+      "number": 38,
+      "stem": "What is the purpose of describing Mr. Walker as “calm and reserved”?",
+      "options": {
+        "A": "To give a general description of his personality.",
+        "B": "To bring out the severity of the shipping problems by contrast.",
+        "C": "To pay him homage.",
+        "D": "To offer a vivid depiction of the protagonist."
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Hagan Walker contemplated the geography of the planet and felt pangs of agitation. The vastness of the Pacific Ocean seemed to be stretching wider.\n\nHis start-up company, Glo, makes novelty items — plastic cubes that light up when dropped in water. He started the business six years ago in the compact town of Starkville, Miss., while relying on factories 8,000 miles away in China to make his products. That distance suddenly felt unbridgeable.\n\nIt was December 2020, nearly a year into the pandemic, and China’s industrial might was sputtering. The factory making Glo’s next order in the Chinese city of Ningbo warned him that the costs of key materials like plastic were soaring. The shipping industry was straining under an overwhelming flow of goods from Chinese plants to American consumers. Booking a shipping container seemed akin to trying to catch a unicorn. Calm and reserved, Mr. Walker, then 28, was generally comfortable with risk.\n\nIn 2016, fresh from Mississippi State University with an engineering degree, he turned down a job at Tesla that would have paid him $130,000 a year. Instead, he opted to remain in Starkville, his college town, to start his own business. Yet he was increasingly worried that his next order would not make it to his warehouse in Mississippi in time for Christmas — still a year away. “I was scared,” Mr. Walker said matter-of-factly. “I was willing to pay pretty much whatever.”\n\nBy now, the disruptions to the supply chain are widely known. The still unfolding turmoil has been amplified by Russia’s invasion of Ukraine along with fresh COVID lockdowns imposed in China. Yet the story of how a single container made it from coastal China to central Mississippi shows the complexity of the troubles — a condition unlikely to give way to normalcy anytime soon.\n\nThe order that Mr. Walker placed for the Christmas season just past was the most important in Glo’s brief history. His light-up cubes had begun as a playful way to garnish a cocktail. They had since evolved into the glowing midsection for a variety of children’s bath toys. The company had recently forged ties with a giant in children’s education and entertainment — Sesame Street. This order represented the debut offerings of this partnership. Glo was to produce thousands of light-up dolls in the incarnation of Elmo, the Sesame Street icon, plus thousands more for a new character named Julia."
+    },
+    {
+      "number": 39,
+      "stem": "What is the most likely age, as judged from the reading, of Mr. Walker now (in 2022)?",
+      "options": {
+        "A": "28",
+        "B": "30",
+        "C": "32",
+        "D": "34"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Hagan Walker contemplated the geography of the planet and felt pangs of agitation. The vastness of the Pacific Ocean seemed to be stretching wider.\n\nHis start-up company, Glo, makes novelty items — plastic cubes that light up when dropped in water. He started the business six years ago in the compact town of Starkville, Miss., while relying on factories 8,000 miles away in China to make his products. That distance suddenly felt unbridgeable.\n\nIt was December 2020, nearly a year into the pandemic, and China’s industrial might was sputtering. The factory making Glo’s next order in the Chinese city of Ningbo warned him that the costs of key materials like plastic were soaring. The shipping industry was straining under an overwhelming flow of goods from Chinese plants to American consumers. Booking a shipping container seemed akin to trying to catch a unicorn. Calm and reserved, Mr. Walker, then 28, was generally comfortable with risk.\n\nIn 2016, fresh from Mississippi State University with an engineering degree, he turned down a job at Tesla that would have paid him $130,000 a year. Instead, he opted to remain in Starkville, his college town, to start his own business. Yet he was increasingly worried that his next order would not make it to his warehouse in Mississippi in time for Christmas — still a year away. “I was scared,” Mr. Walker said matter-of-factly. “I was willing to pay pretty much whatever.”\n\nBy now, the disruptions to the supply chain are widely known. The still unfolding turmoil has been amplified by Russia’s invasion of Ukraine along with fresh COVID lockdowns imposed in China. Yet the story of how a single container made it from coastal China to central Mississippi shows the complexity of the troubles — a condition unlikely to give way to normalcy anytime soon.\n\nThe order that Mr. Walker placed for the Christmas season just past was the most important in Glo’s brief history. His light-up cubes had begun as a playful way to garnish a cocktail. They had since evolved into the glowing midsection for a variety of children’s bath toys. The company had recently forged ties with a giant in children’s education and entertainment — Sesame Street. This order represented the debut offerings of this partnership. Glo was to produce thousands of light-up dolls in the incarnation of Elmo, the Sesame Street icon, plus thousands more for a new character named Julia."
+    },
+    {
+      "number": 40,
+      "stem": "Which of the following is NOT mentioned or implied as a contributor to the current breakdown of globalization?",
+      "options": {
+        "A": "Russia’s invasion of Ukraine.",
+        "B": "COVID lockdowns imposed in China.",
+        "C": "Availability of shipping containers.",
+        "D": "The plummeting costs of key materials like plastic."
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          26,
+          29
+        ]
+      ],
+      "passage": "Hagan Walker contemplated the geography of the planet and felt pangs of agitation. The vastness of the Pacific Ocean seemed to be stretching wider.\n\nHis start-up company, Glo, makes novelty items — plastic cubes that light up when dropped in water. He started the business six years ago in the compact town of Starkville, Miss., while relying on factories 8,000 miles away in China to make his products. That distance suddenly felt unbridgeable.\n\nIt was December 2020, nearly a year into the pandemic, and China’s industrial might was sputtering. The factory making Glo’s next order in the Chinese city of Ningbo warned him that the costs of key materials like plastic were soaring. The shipping industry was straining under an overwhelming flow of goods from Chinese plants to American consumers. Booking a shipping container seemed akin to trying to catch a unicorn. Calm and reserved, Mr. Walker, then 28, was generally comfortable with risk.\n\nIn 2016, fresh from Mississippi State University with an engineering degree, he turned down a job at Tesla that would have paid him $130,000 a year. Instead, he opted to remain in Starkville, his college town, to start his own business. Yet he was increasingly worried that his next order would not make it to his warehouse in Mississippi in time for Christmas — still a year away. “I was scared,” Mr. Walker said matter-of-factly. “I was willing to pay pretty much whatever.”\n\nBy now, the disruptions to the supply chain are widely known. The still unfolding turmoil has been amplified by Russia’s invasion of Ukraine along with fresh COVID lockdowns imposed in China. Yet the story of how a single container made it from coastal China to central Mississippi shows the complexity of the troubles — a condition unlikely to give way to normalcy anytime soon.\n\nThe order that Mr. Walker placed for the Christmas season just past was the most important in Glo’s brief history. His light-up cubes had begun as a playful way to garnish a cocktail. They had since evolved into the glowing midsection for a variety of children’s bath toys. The company had recently forged ties with a giant in children’s education and entertainment — Sesame Street. This order represented the debut offerings of this partnership. Glo was to produce thousands of light-up dolls in the incarnation of Elmo, the Sesame Street icon, plus thousands more for a new character named Julia."
+    },
+    {
+      "number": 41,
+      "type": "written",
+      "section": "作文題",
+      "points": 20,
+      "stem": "According to the International Rescue Committee, a global humanitarian aid group, Russia’s invasion of Ukraine has uprooted people on a speed and scale not seen since World War II. According to the statistics from the United Nations, more than 4 million Ukrainians have fled the country. Please write an essay to state your personal views on the issues that refugees may encounter in at least 250 words in English.",
+      "options": {},
+      "answer": null,
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

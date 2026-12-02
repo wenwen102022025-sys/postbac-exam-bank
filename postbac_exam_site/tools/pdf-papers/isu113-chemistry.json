@@ -1,0 +1,859 @@
+{
+  "year": "113",
+  "school": "義守",
+  "subject": "化學",
+  "sourceFile": "113年/義守/化學.pdf",
+  "answerFile": "113年/義守/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 1,
+      "stem": "在 32.0 ℃和 1.00 atm下，體積為 3.16 L的容器中含有 9.33克未知氣體，則氣體的分子量是多少？",
+      "options": {
+        "A": "66.1 g/mol",
+        "B": "74.0 g/mol",
+        "C": "81.4 g/mol",
+        "D": "144 g/mol"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 1,
+      "stem": "乙醇（C₂H₅OH），正被推廣為清淨燃料，並作為許多汽油混合物的添加劑。計算乙醇燃燒的標準反應焓 ΔH°ᵣₓₙ。\nΔH°ꜰ[C₂H₅OH(l)] = −277.7 kJ/mol；ΔH°ꜰ[CO₂(g)] = −393.5 kJ/mol；ΔH°ꜰ[H₂O(g)] = −241.8 kJ/mol",
+      "options": {
+        "A": "-1234.7 kJ",
+        "B": "357.6 kJ",
+        "C": "-357.6 kJ",
+        "D": "1234.7 kJ"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "sourcePage": 1,
+      "stem": "丙酮可以通過將氫添加到碳–氧雙鍵轉化為異丙醇。使用給定的鍵能，計算反應焓。",
+      "options": {
+        "A": "-484 kJ",
+        "B": "484 kJ",
+        "C": "-48 kJ",
+        "D": "48 kJ"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-03.png"
+      ]
+    },
+    {
+      "number": 4,
+      "sourcePage": 1,
+      "stem": "根據分子軌域(molecular orbital)理論，以下關於 NO⁺的哪個敘述是正確的？",
+      "options": {
+        "A": "NO⁺的鍵數(bond order)為 2且為順磁性(paramagnetic)。",
+        "B": "NO⁺的鍵數(bond order)為 2且為抗磁性(diamagnetic)。",
+        "C": "NO⁺的鍵數(bond order)為 3且為順磁性(paramagnetic)。",
+        "D": "NO⁺的鍵數(bond order)為 3且為抗磁性(diamagnetic)。"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "sourcePage": 1,
+      "stem": "在 25 ℃時，甲烷在苯中的亨利定律常數（k）為 9.88 × 10⁻² mol/(L· atm)。如果甲烷的分壓為 1.48 atm， 那麼將有多少克的 CH₄ 溶解在 3.00升的苯中？",
+      "options": {
+        "A": "1.46 g",
+        "B": "2.34 g",
+        "C": "4.83 g",
+        "D": "7.02 g"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 1,
+      "stem": "肉桂醛（Cinnamaldehyde，分子量= 132.15 g/mol）用作調味劑，必須添加多少克肉桂醛到 175 克乙醇中，以得到沸點為 82.7 ℃的溶液？(純乙醇的沸點 = 78.5 ℃，Kb = 1.22 ℃/m)",
+      "options": {
+        "A": "79.6 g",
+        "B": "78.5 g",
+        "C": "76.2 g",
+        "D": "67.8 g"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 1,
+      "stem": "已知 CO(g) + Cl₂(g) ⇌ COCl₂(g)，其平衡常數 Kₚ 和 K꜀ 之間的關係為 Kₚ =",
+      "options": {
+        "A": "K꜀RT",
+        "B": "K꜀/(RT)",
+        "C": "K꜀(RT)²",
+        "D": "K꜀/(RT)²"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 2,
+      "stem": "反應A → B全反應是一級反應，相對於反應物 A也是一級反應。若將A的初始濃度加倍的結果將會",
+      "options": {
+        "A": "縮短反應的半衰期。",
+        "B": "減小反應的速率常數。",
+        "C": "縮短達到平衡所需的時間。",
+        "D": "使初始速率加倍。"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "sourcePage": 2,
+      "stem": "有一反應：2A + B + 2C → D + E\n以下是在恆定溫度下收集的初始速率資料，所有單位均為任意單位，則此反應的正確速率定律式為？",
+      "options": {
+        "A": "Rate = k[A][B][C]",
+        "B": "Rate = k[A]²[B][C]",
+        "C": "Rate = k[A]²[B][C]⁻¹",
+        "D": "Rate = k[A][B]²[C]⁻¹"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-09.png"
+      ]
+    },
+    {
+      "number": 10,
+      "sourcePage": 2,
+      "stem": "以下異檸檬酸 (isocitric acid)結構的R,S 配置是什麼？",
+      "options": {
+        "A": "2R, 3R",
+        "B": "2R, 3S",
+        "C": "2S, 3R",
+        "D": "2S, 3S"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-10.png"
+      ]
+    },
+    {
+      "number": 11,
+      "sourcePage": 2,
+      "stem": "關於立體異構物的哪些敘述是正確的？\n(I) enantiomers 和diastereomers具有相同的物性。\n(II) R and S enantiomers 50/50的混合物被稱為 racemic mixtures。\n(III) meso isomers使偏極化光的平面發生旋轉。\n(IV) dextrorotatory compounds讓偏極化光的平面向右旋轉。",
+      "options": {
+        "A": "I, II",
+        "B": "II, III",
+        "C": "II, IV",
+        "D": "III, IV"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 2,
+      "stem": "以下反應的產物是什麼？",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-12.png"
+      ]
+    },
+    {
+      "number": 13,
+      "sourcePage": 3,
+      "stem": "下列結構的 IUPAC 名稱，哪些是正確的？",
+      "options": {
+        "A": "I, II",
+        "B": "III, IV",
+        "C": "II, III",
+        "D": "I, IV"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-13.png"
+      ]
+    },
+    {
+      "number": 14,
+      "sourcePage": 3,
+      "stem": "以下一系列反應形成的最終反應產物是哪些？",
+      "options": {
+        "A": "I and II",
+        "B": "III and IV",
+        "C": "I and IV",
+        "D": "II and III"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-14.png"
+      ]
+    },
+    {
+      "number": 15,
+      "sourcePage": 3,
+      "stem": "以下反應的產物，哪一項是其正確的 IUPAC 名稱？",
+      "options": {
+        "A": "cis-2-methyl-5-heptene",
+        "B": "trans-2-methyl-5-heptene",
+        "C": "cis-6-methyl-2-heptene",
+        "D": "trans-6-methyl-2-heptene"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-15.png"
+      ]
+    },
+    {
+      "number": 16,
+      "sourcePage": 3,
+      "stem": "下列反應的主產物是什麼？",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-16.png"
+      ]
+    },
+    {
+      "number": 17,
+      "sourcePage": 4,
+      "stem": "以下一系列反應的產物是什麼？",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-17.png"
+      ]
+    },
+    {
+      "number": 18,
+      "sourcePage": 4,
+      "stem": "下列反應的主產物是什麼？",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-18.png"
+      ]
+    },
+    {
+      "number": 19,
+      "sourcePage": 4,
+      "stem": "化合物 C₃H₆Cl₂ 的質子 NMR 光譜有一五重態（pentet）的分裂，位於 δ 2.19，和三重態（triplet）的分裂，位於 δ 3.72，其相對強度的比值 1:2。下面哪個化合物的光譜數據最符合？",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-19.png"
+      ]
+    },
+    {
+      "number": 20,
+      "sourcePage": 4,
+      "stem": "ClF₃ 的幾何形狀為何？",
+      "options": {
+        "A": "T字型",
+        "B": "平面三角形",
+        "C": "三角錐",
+        "D": "正四面體"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 4,
+      "stem": "在任何溫度下，下列何者必為自發反應？",
+      "options": {
+        "A": "ΔH > 0, ΔS > 0",
+        "B": "ΔH = 0, ΔS < 0",
+        "C": "ΔH > 0, ΔS = 0",
+        "D": "ΔH < 0, ΔS > 0"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 4,
+      "stem": "依據波耳(Bohr)原子模型，下列何者半徑最大？",
+      "options": {
+        "A": "H（n = 3）",
+        "B": "He⁺（n = 4）",
+        "C": "Li²⁺（n = 3）",
+        "D": "Be³⁺（n = 4）"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 4,
+      "stem": "一級反應的速率常數和半生期的乘積等於",
+      "options": {
+        "A": "反應速率",
+        "B": "1",
+        "C": "ln10",
+        "D": "以上皆非"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 4,
+      "stem": "25 ℃時，純水的蒸氣壓為 23.8 torr；若要將蒸氣壓改變為 22.8 torr，則需要添加多少量的葡萄糖到 500.0 克的水中？（葡萄糖分子量 = 180 g/mol）",
+      "options": {
+        "A": "21.9 g",
+        "B": "219 g",
+        "C": "180 g",
+        "D": "621 g"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 5,
+      "stem": "酸催化脫水反應中，下列何者反應最快？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-25.png"
+      ]
+    },
+    {
+      "number": 26,
+      "sourcePage": 5,
+      "stem": "下列哪一組起始物所進行的反應會產生此過渡態 (transition state)？",
+      "options": {
+        "A": "1-propanol + HBr",
+        "B": "1-bromopropane + OH⁻",
+        "C": "propene + HOBr",
+        "D": "propene + peroxide + HBr"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-26.png"
+      ]
+    },
+    {
+      "number": 27,
+      "sourcePage": 5,
+      "stem": "依圖所示的反應，哪些是正確產物？",
+      "options": {
+        "A": "只有II 和 IV",
+        "B": "只有 III",
+        "C": "只有 I和 III",
+        "D": "以上皆非"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-27.png"
+      ]
+    },
+    {
+      "number": 28,
+      "sourcePage": 5,
+      "stem": "H₂的方均根速率(root mean square speed)是He的幾倍？(H = 1, He = 4)",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "1/2",
+        "D": "以上皆非"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 5,
+      "stem": "下列反應的產物為何？",
+      "options": {
+        "A": "2-methyl-1-pentene",
+        "B": "2-methyl-2-propyloxirane",
+        "C": "4-methyl-1-pentene",
+        "D": "以上皆非"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-29.png"
+      ]
+    },
+    {
+      "number": 30,
+      "sourcePage": 5,
+      "stem": "圖中由起始物得到目標化合物的最佳合成方法是？",
+      "options": {
+        "A": "(1) Mg, Et₂O (2) CO₂ (3) H₂O, H⁺ (4) MeONa",
+        "B": "(1) NaOH (2) Mg, Et₂O (3) CO₂ (4) H₂O, H⁺ (5) MeI",
+        "C": "(1) MeONa (2) Mg, Et₂O (3) CO₂ (4) H₂O, H⁺",
+        "D": "(1) MeONa (2) KCN, DMSO (3) H₂O, H₂SO₄, heat"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-30.png"
+      ]
+    },
+    {
+      "number": 31,
+      "sourcePage": 6,
+      "stem": "圖中反應的 A 試劑為何？",
+      "options": {
+        "A": "HCO₂Et",
+        "B": "(EtO)₂C=O",
+        "C": "EtO₂CCO₂Et",
+        "D": "CH₃CO₂Et"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-31.png"
+      ]
+    },
+    {
+      "number": 32,
+      "sourcePage": 6,
+      "stem": "下列何者聚合可生成雜排(atactic)、同排(isotactic)及對排(syndiotactic)聚合物？",
+      "options": {
+        "A": "H₂C=CH₂",
+        "B": "H₂C=CHCl",
+        "C": "H₂C=CCl₂",
+        "D": "Cl₂C=CCl₂"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "sourcePage": 6,
+      "stem": "下圖所示化合物 I~V： 請問下列哪一個答案可以正確地歸類為芳香族化合物？",
+      "options": {
+        "A": "I, II",
+        "B": "I, III",
+        "C": "I, II, IV",
+        "D": "II, III, V"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-33.png"
+      ]
+    },
+    {
+      "number": 34,
+      "sourcePage": 6,
+      "stem": "下列化合物在加熱的條件下和甲醇進行一級親核性取代反應 (SN₁ )的相對反應速率遞增的順序排列為何？",
+      "options": {
+        "A": "2 < 3 < 4 < 1 < 5",
+        "B": "3 < 2 < 4 < 5 < 1",
+        "C": "5 < 4 < 3 < 2 < 1",
+        "D": "2 < 3 < 4 < 5 < 1"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-34.png"
+      ]
+    },
+    {
+      "number": 35,
+      "sourcePage": 6,
+      "stem": "用濃 H₂SO₄ 將未知醇脫水會形成下列三種烯類產物。請問此未知醇可能的結構為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-35.png"
+      ]
+    },
+    {
+      "number": 36,
+      "sourcePage": 6,
+      "stem": "順式-3,4-二甲基環丁烯在照光的條件下會進行開環反應，請問反應後會得到什麼主產物？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-36.png"
+      ]
+    },
+    {
+      "number": 37,
+      "sourcePage": 7,
+      "stem": "下列哪一個分子不是內消旋化合物 (meso compound)？",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-37.png"
+      ]
+    },
+    {
+      "number": 38,
+      "sourcePage": 7,
+      "stem": "下列反應會得到什麼主產物？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-38.png"
+      ]
+    },
+    {
+      "number": 39,
+      "sourcePage": 7,
+      "stem": "完成以下反應所需的試劑為何？",
+      "options": {
+        "A": "1. BH₃.THF / 2. H₂O₂, HO⁻",
+        "B": "H₂O, H₂SO₄",
+        "C": "1. CH₃CO₃H / 2. H⁺, H₂O",
+        "D": "OsO₄, H₂O₂"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-39.png"
+      ]
+    },
+    {
+      "number": 40,
+      "sourcePage": 7,
+      "stem": "下列反應會得到什麼主產物？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-40.png"
+      ]
+    },
+    {
+      "number": 41,
+      "sourcePage": 8,
+      "stem": "下列反應的主產物是什麼？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-41.png"
+      ]
+    },
+    {
+      "number": 42,
+      "sourcePage": 8,
+      "stem": "下列反應會得到什麼主產物？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-42.png"
+      ]
+    },
+    {
+      "number": 43,
+      "sourcePage": 8,
+      "stem": "下列反應會得到什麼主產物？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-43.png"
+      ]
+    },
+    {
+      "number": 44,
+      "sourcePage": 8,
+      "stem": "下列反應會得到什麼主產物？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-44.png"
+      ]
+    },
+    {
+      "number": 45,
+      "sourcePage": 8,
+      "stem": "下列反應會得到什麼主產物？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-45.png"
+      ]
+    },
+    {
+      "number": 46,
+      "sourcePage": 9,
+      "stem": "下列哪一組化合物理論上可以透過蒸餾 (distillation)分離？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-46.png"
+      ]
+    },
+    {
+      "number": 47,
+      "sourcePage": 9,
+      "stem": "下列有關 O₂與 NO 的分子軌域能階圖的敘述，何項為正確？\nI. 兩者皆具有順磁性 (paramagnetic)\nII. O₂的化學鍵強度大於 NO 的化學鍵強度\nIII. NO是同核雙原子分子\nIV. NO的電子游離能小於NO⁺的電子游離能",
+      "options": {
+        "A": "I 與IV 為正確",
+        "B": "I 與 II為正確",
+        "C": "II 與III為正確",
+        "D": "僅 I正確"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "sourcePage": 9,
+      "stem": "立體異構物 I 和 II 在乙醇中用乙醇鈉處理後進行 E2消除反應。其中一種異構物的反應速率比另一種異構物快約 500倍。且一個異構物得到 X 為單一產物，而另一個異構物得到 Y 和 X。請問下列哪一個敘述為正確？",
+      "options": {
+        "A": "II reacts faster and gives both Y and X",
+        "B": "II reacts faster and gives only X",
+        "C": "I reacts faster and gives both Y and X",
+        "D": "I reacts faster and gives only Y"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-48.png"
+      ]
+    },
+    {
+      "number": 49,
+      "sourcePage": 9,
+      "stem": "給出下列反應在 25 ℃ 時的平衡常數，請問於 25 ℃ 時，AgBr 在 1.0 M 的 NH₃水溶液中的溶解度？",
+      "options": {
+        "A": "7.1×10⁻³ M",
+        "B": "3.0×10⁻³ M",
+        "C": "1.0×10⁻³ M",
+        "D": "7.1×10⁻⁷ M"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu113-chem-49.png"
+      ]
+    },
+    {
+      "number": 50,
+      "sourcePage": 9,
+      "stem": "三種結構異構物：2-methylbut-1-ene、2-methylbut-2-ene和3-methylbut-1-ene。當這些烯類進行氫化 （H₂、Pt）時，都會產生單一產物。 請問這些產物之間的結構關係為何？",
+      "options": {
+        "A": "cis-trans isomers",
+        "B": "identical",
+        "C": "diastereomers",
+        "D": "enantiomers"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

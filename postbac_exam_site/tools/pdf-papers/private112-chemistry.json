@@ -1,0 +1,805 @@
+{
+  "year": "112",
+  "school": "私醫",
+  "subject": "化學",
+  "sourceFile": "112年/私醫/化學.pdf",
+  "answerFile": "112年/私醫/答案.pdf",
+  "answerPage": 2,
+  "questions": [
+    {
+      "number": 1,
+      "stem": "考慮電化學電池：Pt │ Pu³⁺(aq), Pu⁴⁺(aq) ║ Cl₂(g) │ Cl⁻(aq) │ Pt，假設標準電池電位為 0.35 V，氯的標準還原電位為 1.36 V，那麼標準還原電位 E°(Pu⁴⁺/Pu³⁺) 是多少？",
+      "options": {
+        "A": "1.01 V",
+        "B": "2.37 V",
+        "C": "1.71 V",
+        "D": "−1.71 V"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "stem": "根據 VSEPR（valence shell electron-pair repulsion）理論，預測 AsF₄⁻ 離子中實際 F–As–F 鍵角為何？",
+      "options": {
+        "A": "109.5°",
+        "B": "90° 和 120°",
+        "C": "180°",
+        "D": "< 90°、< 120° 和 < 180°"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "stem": "下列何種液體在其正常沸點下的蒸氣壓最高？",
+      "options": {
+        "A": "benzene, bp = 80 °C",
+        "B": "water, bp = 100 °C",
+        "C": "ethanol, bp = 78 °C",
+        "D": "每種液體在其正常沸點下的蒸氣壓都是相同的。"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "stem": "以下分子中哪一個不能作為加成聚合物的單體？",
+      "options": {
+        "A": "H₂C=C(CH₃)–CH=CH₂",
+        "B": "H₃C–C(=O)–OH",
+        "C": "ClCH=CH₂",
+        "D": "H₂C=CH–CN"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          8,
+          10
+        ]
+      ],
+      "originalImages": [
+        "assets/private112-chem-04.png"
+      ]
+    },
+    {
+      "number": 5,
+      "stem": "下列離子中哪個會吸收最長波長的光？",
+      "options": {
+        "A": "[CoF₆]⁴⁻",
+        "B": "[Co(en)₃]²⁺",
+        "C": "[Co(NH₃)₆]²⁺",
+        "D": "[Co(CN)₆]⁴⁻"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "stem": "氫的同位素氚（³H）可做為酒年代的推算，如果氚含量是新酒的 25%，若氚的半衰期為 12.5 年，那麼這一瓶酒有多久時間？",
+      "options": {
+        "A": "0.25 年",
+        "B": "25 年",
+        "C": "38 年",
+        "D": "125 年"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "stem": "使用以下資料計算液體甲醇 CH₃OH(ℓ) 的標準生成焓？\nC(graphite) + O₂(g) → CO₂(g)　ΔH° = −393.5 kJ/mol\nH₂(g) + (1/2)O₂(g) → H₂O(ℓ)　ΔH° = −285.8 kJ/mol\nCH₃OH(ℓ) + (3/2)O₂(g) → CO₂(g) + 2H₂O(ℓ)　ΔH° = −726.4 kJ/mol",
+      "options": {
+        "A": "−238.7 kJ/mol",
+        "B": "−1,691.5 kJ/mol",
+        "C": "47.1 kJ/mol",
+        "D": "−47.1 kJ/mol"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "stem": "18 克的氫氣與 96 克的氧氣進行反應可生成多少克的水？",
+      "options": {
+        "A": "32 克",
+        "B": "54 克",
+        "C": "108 克",
+        "D": "162 克"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "stem": "氯酸鉀（KClO₃）分子量為 122.5 g/mol，經高溫加熱會產生氯化鉀（KCl）以及氧氣，現有氯酸鉀 245 克加熱產生 72 克氧氣，請問反應的產率是多少？",
+      "options": {
+        "A": "100%",
+        "B": "90%",
+        "C": "80%",
+        "D": "75%"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "stem": "某鹽類 MₓAᵧ 在 25 °C 下對純水的溶解度為 1.0 × 10⁻² mol/L，此鹽類飽和水溶液的滲透壓（osmotic pressure）為 1.22 atm，若此溶液為理想溶液，則 x 與 y 的數字分別為何？",
+      "options": {
+        "A": "x = 1, y = 3",
+        "B": "x = 2, y = 3",
+        "C": "x = 2, y = 5",
+        "D": "x = 1, y = 1"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "stem": "鐵元素會堆積形成體心立方（body-center cubic）晶體，請問在一個單位晶格內有幾個鐵原子？",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "stem": "有一個氣相反應方程式為 2A ⇌ 2B + C，在溫度為 300 K 時反應平衡常數 K꜀ = 10，請問相同溫度下的平衡常數 Kₚ =？",
+      "options": {
+        "A": "10",
+        "B": "80",
+        "C": "246.3",
+        "D": "6,051.6"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "stem": "步行蟲科甲蟲遭遇敵人時會從尾部噴灑出對苯二酚 [C₆H₄(OH)₂] 以及雙氧水（H₂O₂），反應方程式為 C₆H₄(OH)₂(aq) + H₂O₂(aq) → C₆H₄O₂(aq) + 2H₂O(ℓ)；此方程式的反應熱 ΔH° 為何？請參照以下方程式\nC₆H₄(OH)₂(aq) → C₆H₄O₂(aq) + H₂(g)　ΔH° = 177 kJ/mol\nH₂O(ℓ) + (1/2)O₂(g) → H₂O₂(aq)　ΔH° = 94.6 kJ/mol\nH₂(g) + (1/2)O₂(g) → H₂O(ℓ)　ΔH° = −286 kJ/mol",
+      "options": {
+        "A": "−14.4 kJ/mol",
+        "B": "−203.6 kJ/mol",
+        "C": "14.4 kJ/mol",
+        "D": "368.4 kJ/mol"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "stem": "鋅銅電池反應式為 Zn(s) + Cu²⁺(1 M) → Zn²⁺(1 M) + Cu(s)，E°(cathode) = 0.34 V；E°(anode) = −0.76 V，請計算上述反應式的 ΔG°？",
+      "options": {
+        "A": "2.53 kJ/mol",
+        "B": "−2.53 kJ/mol",
+        "C": "212.3 kJ/mol",
+        "D": "−212.3 kJ/mol"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "stem": "兩個金屬錯合物 [Fe(CN)₆]³⁻ 及 [Cr(H₂O)₆]²⁺ 的中心金屬所含不成對電子的數目總和是？",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "stem": "據報導，1995 年化學家合成一種分子式為 C₂₀₀H₂₀₀ 含多個碳－碳參鍵的鏈狀烴，則分子中含碳－碳參鍵最多可以是多少個？",
+      "options": {
+        "A": "49 個",
+        "B": "50 個",
+        "C": "51 個",
+        "D": "101 個"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "stem": "難溶性鹽類 M(OH)₃（Kₛₚ = 1.6 × 10⁻³⁹）溶解在水中後，其溶液的氫氧根離子濃度為多少 M？",
+      "options": {
+        "A": "8.8 × 10⁻¹¹",
+        "B": "1.0 × 10⁻⁷",
+        "C": "1.0 × 10⁻⁹",
+        "D": "2.0 × 10⁻¹⁰"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "stem": "利用 H⁺ 或 H₂O 完成下列化學反應的淨離子方程式（net ionic equation），平衡後淨離子方程式中反應物和生成物的係數總和為多少？\nHNO₂ + MnO₄⁻ → NO₃⁻ + Mn²⁺",
+      "options": {
+        "A": "12",
+        "B": "16",
+        "C": "18",
+        "D": "20"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "stem": "重金屬元素，如 Pb²⁺ 或 Hg²⁺ 會造成蛋白質變性（denature），主要原因是這些重金屬會與蛋白質的何處作用？",
+      "options": {
+        "A": "與脯氨酸（proline）的片段作用",
+        "B": "與酪氨酸（tyrosine）上的 OH 官能基作用",
+        "C": "與半胱氨酸（cysteine）上的 SH 官能基作用",
+        "D": "與麩醯胺酸（glutamine）上的 NH₂ 官能基作用"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "stem": "將 0.5 M 的 NaOH 水溶液與 0.5 M 的弱酸（HA, Kₐ = 1.0 × 10⁻⁶）水溶液以等體積混合後，溶液中各離子濃度大小順序，下列何者正確？",
+      "options": {
+        "A": "[A⁻] > [Na⁺] > [H⁺] > [OH⁻]",
+        "B": "[Na⁺] > [A⁻] > [H⁺] > [OH⁻]",
+        "C": "[Na⁺] > [A⁻] > [OH⁻] > [H⁺]",
+        "D": "[A⁻] > [OH⁻] > [Na⁺] > [H⁺]"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "stem": "下列何種性質與量子數（quantum number）n 的值有關？",
+      "options": {
+        "A": "單一原子軌域中的電子數",
+        "B": "原子軌域的能量",
+        "C": "原子軌域的方向",
+        "D": "原子軌域的形狀"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "stem": "在氣體行為的分子動力學理論中，關於氣體分子的假設敘述下列何者正確？",
+      "options": {
+        "A": "氣體分子在容器內分子間彼此的距離很近",
+        "B": "氣體分子的運動是隨機方向且快速移動",
+        "C": "氣體分子間彼此會有很強的吸引力",
+        "D": "氣體分子的運動動能與攝氏溫度有相等的關聯性"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "stem": "下列何者不具有分子內氫鍵（intramolecular hydrogen bond）？",
+      "options": {
+        "A": "o-nitrobenzoic acid",
+        "B": "1,2-dihydroxybenzene",
+        "C": "2-hydroxybenzoic acid",
+        "D": "trans-butenedioic acid"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "number": 24,
+      "stem": "下圖分子軌域何者是 1,3,5-hexatriene 的 HOMO（highest occupied molecular orbital）和 LUMO（lowest unoccupied molecular orbital）？",
+      "options": {
+        "A": "I 是 HOMO，V 是 LUMO",
+        "B": "II 是 HOMO，III 是 LUMO",
+        "C": "III 是 HOMO，IV 是 LUMO",
+        "D": "IV 是 HOMO，III 是 LUMO"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private112-chem-24.png"
+      ]
+    },
+    {
+      "number": 25,
+      "stem": "參考以下相圖並解釋說明從 C 點到 D 點時所發生的過程變化。",
+      "options": {
+        "A": "隨著溫度的增加同時伴隨著物質相的變化由固態轉變為氣態",
+        "B": "隨著溫度的增加同時伴隨著物質相的變化由固態轉變為液態",
+        "C": "隨著溫度的增加物質相的變化沒有任何改變",
+        "D": "隨著溫度的增加超過臨界點"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private112-chem-25.png"
+      ]
+    },
+    {
+      "number": 26,
+      "stem": "維他命 C 分子具有出色的抗氧化力，其結構如下：\n該分子共有幾個孤對電子對（lone pairs）？",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "12"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private112-chem-26.png"
+      ]
+    },
+    {
+      "number": 27,
+      "stem": "請問以下何種氣體之擴散速率最接近氯氣（Cl₂）擴散速率的兩倍？",
+      "options": {
+        "A": "NH₃",
+        "B": "CO",
+        "C": "CO₂",
+        "D": "Br₂"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "stem": "下列何者屬於最弱的分子間作用力？",
+      "options": {
+        "A": "偶極-偶極作用力",
+        "B": "誘導偶極作用力",
+        "C": "倫敦分散力",
+        "D": "氫鍵作用力"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "stem": "當一特定反應之反應商（Q, reaction quotient）遠大於該反應之平衡常數時，以下敘述何者正確？",
+      "options": {
+        "A": "反應系統中之反應物濃度很高，反應朝右",
+        "B": "反應系統中之反應物濃度很低，反應朝右",
+        "C": "反應系統中之產物濃度很高，反應朝左",
+        "D": "反應系統中之產物濃度很低，反應朝左"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "stem": "針對一特定反應，何種情況下該反應在任何溫度皆為自發反應？",
+      "options": {
+        "A": "該反應之焓（enthalpy）變化為負值且熵（entropy）變化為正值",
+        "B": "該反應之焓變化為負值且熵變化亦為負值",
+        "C": "該反應之焓變化為正值且熵變化為負值",
+        "D": "該反應之焓變化為正值且熵變化亦為正值"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "stem": "下列關於離子選擇電極（ion-selective electrode）的敘述何者有誤？",
+      "options": {
+        "A": "使用單晶 lanthanum(III) fluoride（LaF₃）作為電極可用於鑭系元素的濃度偵測",
+        "B": "固態硫化銀（Ag₂S）電極可同時量測銀與硫元素",
+        "C": "用於量測 pH 值的玻璃電極是世界第一款離子選擇性電極",
+        "D": "含氧化鋁的玻璃電極可用於鈉離子的量測"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          40,
+          42
+        ]
+      ]
+    },
+    {
+      "number": 32,
+      "stem": "考慮反應：[Pt(NH₃)₅Cl]³⁺ + Cl⁻ → [Pt(NH₃)₄Cl₂]²⁺ + NH₃\n該產物中順-反異構體的比例（cis-form : trans-form）應為下列何者？",
+      "options": {
+        "A": "1 : 2",
+        "B": "2 : 1",
+        "C": "1 : 4",
+        "D": "4 : 1"
+      },
+      "answer": "D",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "stem": "已知順鉑（cisplatin, Pt(NH₃)₂Cl₂）含有高毒性 Pt(II) 是一個臨床廣泛使用的癌症化療藥物，一種前體藥物（prodrug）[Pt(CH₃COO)Cl₂(NH₃)₂(OH)] 比起順鉑展現更優異的療效與安全性，試問該前體藥物含有多少 d 電子？",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "stem": "兩性分子磷脂（phospholipid）是構成細胞膜的重要組成，試問磷脂結構中何種組成貢獻該分子的疏水特性？",
+      "options": {
+        "A": "甘油",
+        "B": "脂肪酸",
+        "C": "磷酸根",
+        "D": "膽鹼"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 35,
+      "stem": "下列何者的標準反應焓 ΔH°(rxn) 恰好等於其產物的標準生成焓 ΔH°(f)？",
+      "options": {
+        "A": "N₂(g) + O₃(g) → N₂O₃(g)",
+        "B": "3Mg(s) + N₂(g) → Mg₃N₂(s)",
+        "C": "C(diamond) + O₂(g) → CO₂(g)",
+        "D": "C₂H₂(g) + H₂(g) → C₂H₄(g)"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "stem": "液體 A 的蒸氣壓為 x，液體 B 的蒸氣壓為 y。若兩液體混合後，其飽和蒸汽中有 20% 是 A，則混合溶液中 A 的莫爾分率是多少？假設 x > y",
+      "options": {
+        "A": "0.2y / (0.8x + 0.2y)",
+        "B": "0.8y / (0.2x + 0.8y)",
+        "C": "0.2x / (0.2x + 0.8y)",
+        "D": "0.8x / (0.8x + 0.2y)"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 37,
+      "stem": "²³⁸₉₂U 經過一連串的 α 與 β 核衰退最後產生穩定的 ²⁰⁶₈₂Pb 原子。此過程中不會產生下列哪一個原子核？",
+      "options": {
+        "A": "Po-218",
+        "B": "Th-234",
+        "C": "Pu-239",
+        "D": "Ra-226"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          46,
+          48
+        ]
+      ]
+    },
+    {
+      "number": 38,
+      "stem": "心臟與動脈的醫學診斷會使用何種放射性元素？",
+      "options": {
+        "A": "thallium-201",
+        "B": "thorium-234",
+        "C": "radium-226",
+        "D": "cobalt-60"
+      },
+      "answer": "A",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "stem": "二價陽離子 M²⁺ 在溶液中與氨（NH₃）形成錯離子的反應式如下：\nM²⁺(aq) + NH₃(aq) ⇌ [M(NH₃)]²⁺(aq)　K₁ = 10²\n[M(NH₃)]²⁺(aq) + NH₃(aq) ⇌ [M(NH₃)₂]²⁺(aq)　K₂ = 10³\n[M(NH₃)₂]²⁺(aq) + NH₃(aq) ⇌ [M(NH₃)₃]²⁺(aq)　K₃ = 10²\n在一公升濃度為 15 M 的氨水溶液中，加入 1.0 × 10⁻³ 莫爾的 M²⁺ 離子，反應平衡時，[M(NH₃)₂]²⁺ 的濃度是多少？",
+      "options": {
+        "A": "6.7 × 10⁻¹²",
+        "B": "6.7 × 10⁻⁷",
+        "C": "3.0 × 10⁻¹⁴",
+        "D": "1.0 × 10⁻³"
+      },
+      "answer": "B",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "stem": "下列何種金屬離子，在八面體的錯合物中，無 high spin 與 low spin 的狀態差別？",
+      "options": {
+        "A": "V²⁺",
+        "B": "Cr²⁺",
+        "C": "Mn²⁺",
+        "D": "Co³⁺"
+      },
+      "answer": "A",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "stem": "若 N₂O 的分解反應為一級反應，其反應速率常數 k = 3.40 s⁻¹，此反應的半衰期是多少？",
+      "options": {
+        "A": "0.204",
+        "B": "0.491",
+        "C": "0.236",
+        "D": "0.294"
+      },
+      "answer": "A",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "stem": "關於醣類的性質敘述，何者正確？",
+      "options": {
+        "A": "因果糖的分子結構不含醛基，故果糖不與斐林試液反應",
+        "B": "蔗糖能與斐林試液反應，但麥芽糖水溶液則不能",
+        "C": "麥芽糖可使硝酸銀的氨水溶液析出銀，而成銀鏡",
+        "D": "雙醣類分子式恰為單醣分子式的 2 倍"
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "stem": "市售「非阿司匹靈」的止痛劑或感冒藥通常含乙醯胺苯酚。此化合物經水解作用，最可能得到的產物為何？",
+      "options": {
+        "A": "乙醯胺、苯酚",
+        "B": "乙酸、苯酚",
+        "C": "乙酸、對胺基苯酚",
+        "D": "乙胺、對羥基苯甲酸"
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 44,
+      "stem": "下列哪幾種實驗的結果組合後可以決定電子質量？（甲）拉塞福（Rutherford）的 α 粒子散射實驗；（乙）湯木生（Thomson）的陰極射線實驗；（丙）侖琴（Röntgen）的 X-射線實驗；（丁）米立坎（Millikan）的油滴實驗。",
+      "options": {
+        "A": "甲乙丙丁",
+        "B": "甲乙丙",
+        "C": "乙丁",
+        "D": "丙丁"
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 45,
+      "stem": "關於「核的穩定性」，Mattauch’s rule 提出，兩原子序相鄰的元素，如同位素的質量數相同，則這兩個同位素都不穩定。現已知 ₄₂Mo 的穩定同位素的質量數有 92、94、95、96、97、98、100。₄₄Ru 的穩定同位素的質量數有 96、98、99、100、101、102、104。如果 ₄₃Tc 可能存在兩種穩定的同位素，試找出合理的質量數為何？",
+      "options": {
+        "A": "93、96",
+        "B": "96、98",
+        "C": "99、103",
+        "D": "93、103"
+      },
+      "answer": "D",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "stem": "三支試管分別裝有稀鹽酸、氫氧化鈉溶液及氯化鈉水溶液，已知各溶液的濃度均為 0.1 M，但標籤已脫落無法辨認。今將三支試管分別標示為甲、乙、丙後，從事實驗以找出各試管是何種溶液。實驗結果如下：\n(1) 各以紅色石蕊試紙檢驗時只有甲試管變藍色。\n(2) 加入藍色溴瑞香草酚藍（BTB）於丙試管時，變黃色。\n(3) 試管甲與試管丙的水溶液等量混合後，上述兩種指示劑都不變色，加熱蒸發水分後得白色晶體。\n試問甲試管、乙試管、丙試管所含的物質依序為下列哪一項？",
+      "options": {
+        "A": "鹽酸、氯化鈉、氫氧化鈉",
+        "B": "氫氧化鈉、氯化鈉、鹽酸",
+        "C": "氯化鈉、鹽酸、氫氧化鈉",
+        "D": "鹽酸、氫氧化鈉、氯化鈉"
+      },
+      "answer": "B",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          216,
+          218
+        ]
+      ]
+    },
+    {
+      "number": 47,
+      "stem": "附圖為電解 CuCl₂ 溶液的裝置，其中 c、d 為石墨電極，下列敘述何者正確？",
+      "options": {
+        "A": "a 為陽極、b 為陰極",
+        "B": "c 為負極、d 為正極",
+        "C": "電解過程中，d 電極質量增加",
+        "D": "電解過程中，溶液中的氯離子濃度不變"
+      },
+      "answer": "C",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private112-chem-47.png"
+      ]
+    },
+    {
+      "number": 48,
+      "stem": "下列碳氫化合物中，何種是最好之氣缸引擎燃料？",
+      "options": {
+        "A": "正辛烷",
+        "B": "2-甲基庚烷",
+        "C": "2,2-二甲基己烷",
+        "D": "2,2,4-三甲基戊烷"
+      },
+      "answer": "D",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "stem": "代糖中的阿斯巴甜其化學結構與下列何種物質相似？",
+      "options": {
+        "A": "蛋白質",
+        "B": "脂肪",
+        "C": "維生素",
+        "D": "醣"
+      },
+      "answer": "A",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "stem": "K₂[CoCl₄] 溶於水時，藍色的 [CoCl₄]²⁻ 逐漸變為桃紅色的 [Co(H₂O)₆]²⁺，設 [CoCl₄]²⁻ 未變色前溶液沸點為 100.156 °C，完成變化後沸點應為攝氏幾度？",
+      "options": {
+        "A": "100.156",
+        "B": "100.208",
+        "C": "100.260",
+        "D": "100.364"
+      },
+      "answer": "D",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

@@ -1,0 +1,820 @@
+{
+  "year": "113",
+  "school": "中國醫",
+  "subject": "英文",
+  "sourceFile": "113年/中國醫/英文.pdf",
+  "answerFile": "113年/中國醫/答案.pdf",
+  "answerPage": 3,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "stem": "The whole village was _____ by the tsunami.",
+      "options": {
+        "A": "infatuated",
+        "B": "indulged",
+        "C": "indisposed",
+        "D": "inundated"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "stem": "He was constantly persecuted by his _____ enemies.",
+      "options": {
+        "A": "implacable",
+        "B": "impercipient",
+        "C": "impaired",
+        "D": "impermeable"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "stem": "The judge told the man to _____ from threatening his wife.",
+      "options": {
+        "A": "desist",
+        "B": "swindle",
+        "C": "canonize",
+        "D": "grudge"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "stem": "John told his roommates he’d meet them in the mall. Just kept their eyes _____.",
+      "options": {
+        "A": "peeved",
+        "B": "peeled",
+        "C": "perched",
+        "D": "piled"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "sourcePage": 2,
+      "stem": "At the sound of the bells, the corps moved _____ toward the cafeteria doors at the end of the building.",
+      "options": {
+        "A": "en croute",
+        "B": "en clair",
+        "C": "en masse",
+        "D": "en brosse"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 2,
+      "stem": "Plato, an important philosopher, is primarily known because he wrote down Socrates’s _____ conversations. It is through Plato’s record of these conversations that Socrates’s teachings have survived and continue to enlighten seekers of wisdom.",
+      "options": {
+        "A": "prosaic",
+        "B": "grating",
+        "C": "mercurial",
+        "D": "didactic"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 2,
+      "stem": "Although the twins look identical, they have widely _____ opinions on almost every topic under the sun.",
+      "options": {
+        "A": "disconsolate",
+        "B": "disconnected",
+        "C": "divergent",
+        "D": "distinguished"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 2,
+      "stem": "The professor is a noteworthy intellect, and as a teacher she shows more _____ than her colleagues, whose teaching strategies are maladroit.",
+      "options": {
+        "A": "excess",
+        "B": "prowess",
+        "C": "profligacy",
+        "D": "orthodoxies"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "sourcePage": 2,
+      "stem": "I felt an _____ with the writer from his descriptions of a world that seemed to have a great deal in common with my own.",
+      "options": {
+        "A": "apathy",
+        "B": "adherence",
+        "C": "affinity",
+        "D": "acknowledgement"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "sourcePage": 2,
+      "stem": "Although tranquilizers usually have a _____ effect, this is not always the case, especially when the abuse of these drugs results in a failure to induce the much-desired sleep.",
+      "options": {
+        "A": "soporific",
+        "B": "coruscating",
+        "C": "debilitating",
+        "D": "sedulous"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 3,
+      "stem": "_____ he cannot afford a car, Thomas rides a bicycle to commute daily to work.",
+      "options": {
+        "A": "Unless",
+        "B": "Though",
+        "C": "Whereas",
+        "D": "Because"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 3,
+      "stem": "_____ I get your call, I will leave.",
+      "options": {
+        "A": "As soon as",
+        "B": "At times",
+        "C": "As though",
+        "D": "No sooner"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 3,
+      "stem": "Bacterial spores germinate and sprout _____ favorable conditions of temperature and food supply.",
+      "options": {
+        "A": "when encountering of",
+        "B": "when they encounter",
+        "C": "when they will encounter",
+        "D": "when they encounter of"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 3,
+      "stem": "North Carolina is well known not only for the Great Smoky Mountains Natural Park _____ for the Cherokee Indian Settlements.",
+      "options": {
+        "A": "also",
+        "B": "in addition",
+        "C": "but also",
+        "D": "moreover"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 3,
+      "stem": "Fire-resistant materials are used to retard _____ of modem aircraft in case of accidents.",
+      "options": {
+        "A": "a damage about the passenger cabin",
+        "B": "that damages to the passenger cabin",
+        "C": "damage to the passenger cabin",
+        "D": "in passenger cabin’s damages"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 3,
+      "stem": "With a few exceptions the members of the Commission of European Contract Law have been academics, but many of the academics are also _____ lawyers.",
+      "options": {
+        "A": "practicum",
+        "B": "practicing",
+        "C": "practiced",
+        "D": "practical"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 3,
+      "stem": "Actually, it is not very important for you to attend any of the _____ exhibitions.",
+      "options": {
+        "A": "vended",
+        "B": "vending",
+        "C": "vendor",
+        "D": "vent"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 3,
+      "stem": "Before they could borrow a large sum of money to buy a house, first-time home buyers had to make sure they had enough money to be able to make a _____ payment.",
+      "options": {
+        "A": "down",
+        "B": "base",
+        "C": "low",
+        "D": "high"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 3,
+      "stem": "This is most embarrassing. I can’t pay the bill for my meal. I’m afraid _____.",
+      "options": {
+        "A": "I’ve forgot my wallet at home",
+        "B": "I’ve left my wallet at home",
+        "C": "I’ve abandoned my wallet at home",
+        "D": "I’ve quit my wallet at home"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 3,
+      "stem": "That’s really not my concern at all and I’m certainly not _____ the business of telling others what to do.",
+      "options": {
+        "A": "in",
+        "B": "out",
+        "C": "through",
+        "D": "by"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 21.",
+      "options": {
+        "A": "of",
+        "B": "on",
+        "C": "in",
+        "D": "to"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The intuitive system at Amazon Fresh and Amazon Go stores allows customers to simply pick up an item and leave without traditional checkout. This system, called “Just Walk Out,” uses sensors and artificial intelligence (AI) to calculate purchases, and customers are automatically billed. However, in April, reports claimed that the system did not use AI but relied __21__ 1,000 employees in India to manually verify nearly three-quarters of the transactions. Amazon quickly denied these reports, asserting that Indian employees only evaluated the system and that human reviewers were standard for ensuring accuracy in AI systems.\n\nThis situation highlights a growing issue: companies making grand claims about using AI, a practice __22__ “AI washing,” akin to “greenwashing” in environmental claims. It’s essential to understand what AI truly means. Though lacking a precise definition, AI refers to computers learning and solving problems after __23__ training. One prominent type of AI is generative AI, which creates new contents like conversations, music scores, or pictures.\n\nAI washing takes many forms. Some companies exaggerate their AI capabilities, while others merely incorporate AI chatbots into non-AI software. According to a tech investment fund company, only 10% of tech startups mentioned AI in their __24__ in 2022, but this rose to 25% in 2023 and is expected to exceed a third in 2024. Competition for funding drives companies to overstate their AI capabilities. Another tech investment firm found that 40% of companies claiming to be “AI-enabled” in 2019 did not actually use AI. The problem persists today, with companies buying “AI capabilities” but only adding chatbots to non-intelligent products.\n\nAn expert highlighted that the lack of a unified definition of AI contributes to AI washing. This __25__ allows for inflated claims about AI, leading to overvalued technology and unmet expectations, eroding trust in genuine AI innovations. Regulators, such as the US Securities and Exchange Commission, are beginning to address this issue, charging firms for making false AI-related claims."
+    },
+    {
+      "number": 22,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 22.",
+      "options": {
+        "A": "dubs",
+        "B": "dub",
+        "C": "dubbing",
+        "D": "dubbed"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The intuitive system at Amazon Fresh and Amazon Go stores allows customers to simply pick up an item and leave without traditional checkout. This system, called “Just Walk Out,” uses sensors and artificial intelligence (AI) to calculate purchases, and customers are automatically billed. However, in April, reports claimed that the system did not use AI but relied __21__ 1,000 employees in India to manually verify nearly three-quarters of the transactions. Amazon quickly denied these reports, asserting that Indian employees only evaluated the system and that human reviewers were standard for ensuring accuracy in AI systems.\n\nThis situation highlights a growing issue: companies making grand claims about using AI, a practice __22__ “AI washing,” akin to “greenwashing” in environmental claims. It’s essential to understand what AI truly means. Though lacking a precise definition, AI refers to computers learning and solving problems after __23__ training. One prominent type of AI is generative AI, which creates new contents like conversations, music scores, or pictures.\n\nAI washing takes many forms. Some companies exaggerate their AI capabilities, while others merely incorporate AI chatbots into non-AI software. According to a tech investment fund company, only 10% of tech startups mentioned AI in their __24__ in 2022, but this rose to 25% in 2023 and is expected to exceed a third in 2024. Competition for funding drives companies to overstate their AI capabilities. Another tech investment firm found that 40% of companies claiming to be “AI-enabled” in 2019 did not actually use AI. The problem persists today, with companies buying “AI capabilities” but only adding chatbots to non-intelligent products.\n\nAn expert highlighted that the lack of a unified definition of AI contributes to AI washing. This __25__ allows for inflated claims about AI, leading to overvalued technology and unmet expectations, eroding trust in genuine AI innovations. Regulators, such as the US Securities and Exchange Commission, are beginning to address this issue, charging firms for making false AI-related claims."
+    },
+    {
+      "number": 23,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 23.",
+      "options": {
+        "A": "extensive",
+        "B": "intransitive",
+        "C": "adoptive",
+        "D": "vindictive"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The intuitive system at Amazon Fresh and Amazon Go stores allows customers to simply pick up an item and leave without traditional checkout. This system, called “Just Walk Out,” uses sensors and artificial intelligence (AI) to calculate purchases, and customers are automatically billed. However, in April, reports claimed that the system did not use AI but relied __21__ 1,000 employees in India to manually verify nearly three-quarters of the transactions. Amazon quickly denied these reports, asserting that Indian employees only evaluated the system and that human reviewers were standard for ensuring accuracy in AI systems.\n\nThis situation highlights a growing issue: companies making grand claims about using AI, a practice __22__ “AI washing,” akin to “greenwashing” in environmental claims. It’s essential to understand what AI truly means. Though lacking a precise definition, AI refers to computers learning and solving problems after __23__ training. One prominent type of AI is generative AI, which creates new contents like conversations, music scores, or pictures.\n\nAI washing takes many forms. Some companies exaggerate their AI capabilities, while others merely incorporate AI chatbots into non-AI software. According to a tech investment fund company, only 10% of tech startups mentioned AI in their __24__ in 2022, but this rose to 25% in 2023 and is expected to exceed a third in 2024. Competition for funding drives companies to overstate their AI capabilities. Another tech investment firm found that 40% of companies claiming to be “AI-enabled” in 2019 did not actually use AI. The problem persists today, with companies buying “AI capabilities” but only adding chatbots to non-intelligent products.\n\nAn expert highlighted that the lack of a unified definition of AI contributes to AI washing. This __25__ allows for inflated claims about AI, leading to overvalued technology and unmet expectations, eroding trust in genuine AI innovations. Regulators, such as the US Securities and Exchange Commission, are beginning to address this issue, charging firms for making false AI-related claims."
+    },
+    {
+      "number": 24,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 24.",
+      "options": {
+        "A": "baskets",
+        "B": "retreats",
+        "C": "pitches",
+        "D": "gutters"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The intuitive system at Amazon Fresh and Amazon Go stores allows customers to simply pick up an item and leave without traditional checkout. This system, called “Just Walk Out,” uses sensors and artificial intelligence (AI) to calculate purchases, and customers are automatically billed. However, in April, reports claimed that the system did not use AI but relied __21__ 1,000 employees in India to manually verify nearly three-quarters of the transactions. Amazon quickly denied these reports, asserting that Indian employees only evaluated the system and that human reviewers were standard for ensuring accuracy in AI systems.\n\nThis situation highlights a growing issue: companies making grand claims about using AI, a practice __22__ “AI washing,” akin to “greenwashing” in environmental claims. It’s essential to understand what AI truly means. Though lacking a precise definition, AI refers to computers learning and solving problems after __23__ training. One prominent type of AI is generative AI, which creates new contents like conversations, music scores, or pictures.\n\nAI washing takes many forms. Some companies exaggerate their AI capabilities, while others merely incorporate AI chatbots into non-AI software. According to a tech investment fund company, only 10% of tech startups mentioned AI in their __24__ in 2022, but this rose to 25% in 2023 and is expected to exceed a third in 2024. Competition for funding drives companies to overstate their AI capabilities. Another tech investment firm found that 40% of companies claiming to be “AI-enabled” in 2019 did not actually use AI. The problem persists today, with companies buying “AI capabilities” but only adding chatbots to non-intelligent products.\n\nAn expert highlighted that the lack of a unified definition of AI contributes to AI washing. This __25__ allows for inflated claims about AI, leading to overvalued technology and unmet expectations, eroding trust in genuine AI innovations. Regulators, such as the US Securities and Exchange Commission, are beginning to address this issue, charging firms for making false AI-related claims."
+    },
+    {
+      "number": 25,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 25.",
+      "options": {
+        "A": "rigorism",
+        "B": "ambiguity",
+        "C": "heterodoxy",
+        "D": "dogmatism"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The intuitive system at Amazon Fresh and Amazon Go stores allows customers to simply pick up an item and leave without traditional checkout. This system, called “Just Walk Out,” uses sensors and artificial intelligence (AI) to calculate purchases, and customers are automatically billed. However, in April, reports claimed that the system did not use AI but relied __21__ 1,000 employees in India to manually verify nearly three-quarters of the transactions. Amazon quickly denied these reports, asserting that Indian employees only evaluated the system and that human reviewers were standard for ensuring accuracy in AI systems.\n\nThis situation highlights a growing issue: companies making grand claims about using AI, a practice __22__ “AI washing,” akin to “greenwashing” in environmental claims. It’s essential to understand what AI truly means. Though lacking a precise definition, AI refers to computers learning and solving problems after __23__ training. One prominent type of AI is generative AI, which creates new contents like conversations, music scores, or pictures.\n\nAI washing takes many forms. Some companies exaggerate their AI capabilities, while others merely incorporate AI chatbots into non-AI software. According to a tech investment fund company, only 10% of tech startups mentioned AI in their __24__ in 2022, but this rose to 25% in 2023 and is expected to exceed a third in 2024. Competition for funding drives companies to overstate their AI capabilities. Another tech investment firm found that 40% of companies claiming to be “AI-enabled” in 2019 did not actually use AI. The problem persists today, with companies buying “AI capabilities” but only adding chatbots to non-intelligent products.\n\nAn expert highlighted that the lack of a unified definition of AI contributes to AI washing. This __25__ allows for inflated claims about AI, leading to overvalued technology and unmet expectations, eroding trust in genuine AI innovations. Regulators, such as the US Securities and Exchange Commission, are beginning to address this issue, charging firms for making false AI-related claims."
+    },
+    {
+      "number": 26,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 26.",
+      "options": {
+        "A": "rather",
+        "B": "since",
+        "C": "because",
+        "D": "inasmuch"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The status of images in the history of many religions and in modern media is mostly an embattled one. It is mainly because images are thought to be untrustworthy: They lie, cheat, and steal. Whether in Socrates or in the many critiques of images mounted by Jewish, Muslim, or Christian writers, by Hindu reformers or by Marxist revolutionaries, suspicions circle around a tenacious distrust of images. Images lie __26__ as they selectively tell the truth, exaggerating aspects of it, or distorting __27__ they portray into whatever priests, tyrants, or merchants want pliant viewers to believe. Images dupe the unsuspecting, lulling them into views or opinions that are untrue. And images steal belief from words, the revealed medium of divine self-revelation in the so-called religions of the book. As Socrates might have put it, images rob belief in the logical procedure of discourse—the __28__ movement of intellectual inquiry from opinion to truth, cheating reason of its rightful place in ascertaining the truth of a matter.\n\nYet the distrust of images presumes something deeper about them. Images work their magic by a subtle and often irresistible effect on the body: provoking fear, envy, pride, desire, obsession, rage—all the strong feelings and passions that grip the chest or rise in the blood, creep over the flesh, __29__ as tears in the eyes. Images appeal to and rely on the body. It is precisely this that philosophers, teachers, moralists, clergy, and parents have resented about the power of images. Images are understood to traffic in the body’s energies and to threaten to __30__ the strictures of thought and conscience that moral authorities work hard to nurture and inculcate."
+    },
+    {
+      "number": 27,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 27.",
+      "options": {
+        "A": "which",
+        "B": "what",
+        "C": "this",
+        "D": "that"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The status of images in the history of many religions and in modern media is mostly an embattled one. It is mainly because images are thought to be untrustworthy: They lie, cheat, and steal. Whether in Socrates or in the many critiques of images mounted by Jewish, Muslim, or Christian writers, by Hindu reformers or by Marxist revolutionaries, suspicions circle around a tenacious distrust of images. Images lie __26__ as they selectively tell the truth, exaggerating aspects of it, or distorting __27__ they portray into whatever priests, tyrants, or merchants want pliant viewers to believe. Images dupe the unsuspecting, lulling them into views or opinions that are untrue. And images steal belief from words, the revealed medium of divine self-revelation in the so-called religions of the book. As Socrates might have put it, images rob belief in the logical procedure of discourse—the __28__ movement of intellectual inquiry from opinion to truth, cheating reason of its rightful place in ascertaining the truth of a matter.\n\nYet the distrust of images presumes something deeper about them. Images work their magic by a subtle and often irresistible effect on the body: provoking fear, envy, pride, desire, obsession, rage—all the strong feelings and passions that grip the chest or rise in the blood, creep over the flesh, __29__ as tears in the eyes. Images appeal to and rely on the body. It is precisely this that philosophers, teachers, moralists, clergy, and parents have resented about the power of images. Images are understood to traffic in the body’s energies and to threaten to __30__ the strictures of thought and conscience that moral authorities work hard to nurture and inculcate."
+    },
+    {
+      "number": 28,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 28.",
+      "options": {
+        "A": "progressive",
+        "B": "transgressive",
+        "C": "reflexive",
+        "D": "repressive"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The status of images in the history of many religions and in modern media is mostly an embattled one. It is mainly because images are thought to be untrustworthy: They lie, cheat, and steal. Whether in Socrates or in the many critiques of images mounted by Jewish, Muslim, or Christian writers, by Hindu reformers or by Marxist revolutionaries, suspicions circle around a tenacious distrust of images. Images lie __26__ as they selectively tell the truth, exaggerating aspects of it, or distorting __27__ they portray into whatever priests, tyrants, or merchants want pliant viewers to believe. Images dupe the unsuspecting, lulling them into views or opinions that are untrue. And images steal belief from words, the revealed medium of divine self-revelation in the so-called religions of the book. As Socrates might have put it, images rob belief in the logical procedure of discourse—the __28__ movement of intellectual inquiry from opinion to truth, cheating reason of its rightful place in ascertaining the truth of a matter.\n\nYet the distrust of images presumes something deeper about them. Images work their magic by a subtle and often irresistible effect on the body: provoking fear, envy, pride, desire, obsession, rage—all the strong feelings and passions that grip the chest or rise in the blood, creep over the flesh, __29__ as tears in the eyes. Images appeal to and rely on the body. It is precisely this that philosophers, teachers, moralists, clergy, and parents have resented about the power of images. Images are understood to traffic in the body’s energies and to threaten to __30__ the strictures of thought and conscience that moral authorities work hard to nurture and inculcate."
+    },
+    {
+      "number": 29,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 29.",
+      "options": {
+        "A": "clear up",
+        "B": "match up",
+        "C": "well up",
+        "D": "sign up"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The status of images in the history of many religions and in modern media is mostly an embattled one. It is mainly because images are thought to be untrustworthy: They lie, cheat, and steal. Whether in Socrates or in the many critiques of images mounted by Jewish, Muslim, or Christian writers, by Hindu reformers or by Marxist revolutionaries, suspicions circle around a tenacious distrust of images. Images lie __26__ as they selectively tell the truth, exaggerating aspects of it, or distorting __27__ they portray into whatever priests, tyrants, or merchants want pliant viewers to believe. Images dupe the unsuspecting, lulling them into views or opinions that are untrue. And images steal belief from words, the revealed medium of divine self-revelation in the so-called religions of the book. As Socrates might have put it, images rob belief in the logical procedure of discourse—the __28__ movement of intellectual inquiry from opinion to truth, cheating reason of its rightful place in ascertaining the truth of a matter.\n\nYet the distrust of images presumes something deeper about them. Images work their magic by a subtle and often irresistible effect on the body: provoking fear, envy, pride, desire, obsession, rage—all the strong feelings and passions that grip the chest or rise in the blood, creep over the flesh, __29__ as tears in the eyes. Images appeal to and rely on the body. It is precisely this that philosophers, teachers, moralists, clergy, and parents have resented about the power of images. Images are understood to traffic in the body’s energies and to threaten to __30__ the strictures of thought and conscience that moral authorities work hard to nurture and inculcate."
+    },
+    {
+      "number": 30,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 30.",
+      "options": {
+        "A": "overturn",
+        "B": "overdo",
+        "C": "overlap",
+        "D": "overcrowd"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The status of images in the history of many religions and in modern media is mostly an embattled one. It is mainly because images are thought to be untrustworthy: They lie, cheat, and steal. Whether in Socrates or in the many critiques of images mounted by Jewish, Muslim, or Christian writers, by Hindu reformers or by Marxist revolutionaries, suspicions circle around a tenacious distrust of images. Images lie __26__ as they selectively tell the truth, exaggerating aspects of it, or distorting __27__ they portray into whatever priests, tyrants, or merchants want pliant viewers to believe. Images dupe the unsuspecting, lulling them into views or opinions that are untrue. And images steal belief from words, the revealed medium of divine self-revelation in the so-called religions of the book. As Socrates might have put it, images rob belief in the logical procedure of discourse—the __28__ movement of intellectual inquiry from opinion to truth, cheating reason of its rightful place in ascertaining the truth of a matter.\n\nYet the distrust of images presumes something deeper about them. Images work their magic by a subtle and often irresistible effect on the body: provoking fear, envy, pride, desire, obsession, rage—all the strong feelings and passions that grip the chest or rise in the blood, creep over the flesh, __29__ as tears in the eyes. Images appeal to and rely on the body. It is precisely this that philosophers, teachers, moralists, clergy, and parents have resented about the power of images. Images are understood to traffic in the body’s energies and to threaten to __30__ the strictures of thought and conscience that moral authorities work hard to nurture and inculcate."
+    },
+    {
+      "number": 31,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 31.",
+      "options": {
+        "A": "attaching",
+        "B": "tethering",
+        "C": "hitching",
+        "D": "lifting"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Historically, Bristleworms have had a bad reputation among saltwater aquarium aficionados. These marine worms usually enter the hobbyist’s aquarium by __31__ a ride on a piece of coral. Once established, they become part of the tank’s ecosystem. Bristleworms range greatly in size. The smallest ones are about an inch long, and the large ones can grow to over 20 inches, although, being segmented, their bodies are often __32__ and so not usually seen at their greatest extent. Literature has frequently __33__ that bristleworms are harmful, asserting that they eat clams, anemones and even oral fish. However, most enthusiasts now conclude that small bristleworms __34__ no threat, and are merely scavengers, clearing the tank from detritus and carcasses of animals that are already dead. However, larger worms, particularly those of the species known as fireworms, are __35__ eaters and can do irreparable damage. These worms are better removed, although this is a challenge in itself, as the worms are nocturnal and sensitive to light, and will go into hiding at the slightest disturbance."
+    },
+    {
+      "number": 32,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 32.",
+      "options": {
+        "A": "retracted",
+        "B": "reconciled",
+        "C": "revolted",
+        "D": "refrained"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Historically, Bristleworms have had a bad reputation among saltwater aquarium aficionados. These marine worms usually enter the hobbyist’s aquarium by __31__ a ride on a piece of coral. Once established, they become part of the tank’s ecosystem. Bristleworms range greatly in size. The smallest ones are about an inch long, and the large ones can grow to over 20 inches, although, being segmented, their bodies are often __32__ and so not usually seen at their greatest extent. Literature has frequently __33__ that bristleworms are harmful, asserting that they eat clams, anemones and even oral fish. However, most enthusiasts now conclude that small bristleworms __34__ no threat, and are merely scavengers, clearing the tank from detritus and carcasses of animals that are already dead. However, larger worms, particularly those of the species known as fireworms, are __35__ eaters and can do irreparable damage. These worms are better removed, although this is a challenge in itself, as the worms are nocturnal and sensitive to light, and will go into hiding at the slightest disturbance."
+    },
+    {
+      "number": 33,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 33.",
+      "options": {
+        "A": "agitated",
+        "B": "precluded",
+        "C": "contended",
+        "D": "revoked"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Historically, Bristleworms have had a bad reputation among saltwater aquarium aficionados. These marine worms usually enter the hobbyist’s aquarium by __31__ a ride on a piece of coral. Once established, they become part of the tank’s ecosystem. Bristleworms range greatly in size. The smallest ones are about an inch long, and the large ones can grow to over 20 inches, although, being segmented, their bodies are often __32__ and so not usually seen at their greatest extent. Literature has frequently __33__ that bristleworms are harmful, asserting that they eat clams, anemones and even oral fish. However, most enthusiasts now conclude that small bristleworms __34__ no threat, and are merely scavengers, clearing the tank from detritus and carcasses of animals that are already dead. However, larger worms, particularly those of the species known as fireworms, are __35__ eaters and can do irreparable damage. These worms are better removed, although this is a challenge in itself, as the worms are nocturnal and sensitive to light, and will go into hiding at the slightest disturbance."
+    },
+    {
+      "number": 34,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 34.",
+      "options": {
+        "A": "take",
+        "B": "pose",
+        "C": "bear",
+        "D": "contain"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Historically, Bristleworms have had a bad reputation among saltwater aquarium aficionados. These marine worms usually enter the hobbyist’s aquarium by __31__ a ride on a piece of coral. Once established, they become part of the tank’s ecosystem. Bristleworms range greatly in size. The smallest ones are about an inch long, and the large ones can grow to over 20 inches, although, being segmented, their bodies are often __32__ and so not usually seen at their greatest extent. Literature has frequently __33__ that bristleworms are harmful, asserting that they eat clams, anemones and even oral fish. However, most enthusiasts now conclude that small bristleworms __34__ no threat, and are merely scavengers, clearing the tank from detritus and carcasses of animals that are already dead. However, larger worms, particularly those of the species known as fireworms, are __35__ eaters and can do irreparable damage. These worms are better removed, although this is a challenge in itself, as the worms are nocturnal and sensitive to light, and will go into hiding at the slightest disturbance."
+    },
+    {
+      "number": 35,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 35.",
+      "options": {
+        "A": "mendacious",
+        "B": "capricious",
+        "C": "auspicious",
+        "D": "voracious"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Historically, Bristleworms have had a bad reputation among saltwater aquarium aficionados. These marine worms usually enter the hobbyist’s aquarium by __31__ a ride on a piece of coral. Once established, they become part of the tank’s ecosystem. Bristleworms range greatly in size. The smallest ones are about an inch long, and the large ones can grow to over 20 inches, although, being segmented, their bodies are often __32__ and so not usually seen at their greatest extent. Literature has frequently __33__ that bristleworms are harmful, asserting that they eat clams, anemones and even oral fish. However, most enthusiasts now conclude that small bristleworms __34__ no threat, and are merely scavengers, clearing the tank from detritus and carcasses of animals that are already dead. However, larger worms, particularly those of the species known as fireworms, are __35__ eaters and can do irreparable damage. These worms are better removed, although this is a challenge in itself, as the worms are nocturnal and sensitive to light, and will go into hiding at the slightest disturbance."
+    },
+    {
+      "number": 36,
+      "sourcePage": 6,
+      "stem": "Choose the best answer for blank 36.",
+      "options": {
+        "A": "egoism",
+        "B": "aphorism",
+        "C": "altruism",
+        "D": "elitism"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "All education systems may ultimately be judged in terms of equality of opportunity. This is often referred to in the debates over selective versus comprehensive schooling. The main issue is whether everyone has the same opportunities for educational achievement or whether __36__ of one sort or another is __37__ the system. League tables for schools and colleges may actually help unintentionally to __38__ inequalities, while claiming to promote the raising of standards. Inevitably, league tables divide educational institutions into good and bad, successful and failing, resulting in a two-tier system, or at least that is how the public __39__ it. The ability of better-off parents and well-endowed schools to push children towards the institutions at the top of the league may, in the long term, have the effect of depressing opportunity for the less well-off or for children from home environments that do not provide the push and motivation to excel. Financial support of different kinds can help to make educational opportunity more equal. There are, for example, scholarships or bursaries that make it possible for less __40__ youngsters to afford tertiary education. Student loans allow undergraduates to pay for their tuition fees and living expenses while they are studying. But few would claim that real equality of opportunity has been achieved."
+    },
+    {
+      "number": 37,
+      "sourcePage": 6,
+      "stem": "Choose the best answer for blank 37.",
+      "options": {
+        "A": "inextricable for",
+        "B": "inherent in",
+        "C": "irrevocable of",
+        "D": "irresistible to"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "All education systems may ultimately be judged in terms of equality of opportunity. This is often referred to in the debates over selective versus comprehensive schooling. The main issue is whether everyone has the same opportunities for educational achievement or whether __36__ of one sort or another is __37__ the system. League tables for schools and colleges may actually help unintentionally to __38__ inequalities, while claiming to promote the raising of standards. Inevitably, league tables divide educational institutions into good and bad, successful and failing, resulting in a two-tier system, or at least that is how the public __39__ it. The ability of better-off parents and well-endowed schools to push children towards the institutions at the top of the league may, in the long term, have the effect of depressing opportunity for the less well-off or for children from home environments that do not provide the push and motivation to excel. Financial support of different kinds can help to make educational opportunity more equal. There are, for example, scholarships or bursaries that make it possible for less __40__ youngsters to afford tertiary education. Student loans allow undergraduates to pay for their tuition fees and living expenses while they are studying. But few would claim that real equality of opportunity has been achieved."
+    },
+    {
+      "number": 38,
+      "sourcePage": 6,
+      "stem": "Choose the best answer for blank 38.",
+      "options": {
+        "A": "permeate",
+        "B": "perpetrate",
+        "C": "perpetuate",
+        "D": "palliate"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "All education systems may ultimately be judged in terms of equality of opportunity. This is often referred to in the debates over selective versus comprehensive schooling. The main issue is whether everyone has the same opportunities for educational achievement or whether __36__ of one sort or another is __37__ the system. League tables for schools and colleges may actually help unintentionally to __38__ inequalities, while claiming to promote the raising of standards. Inevitably, league tables divide educational institutions into good and bad, successful and failing, resulting in a two-tier system, or at least that is how the public __39__ it. The ability of better-off parents and well-endowed schools to push children towards the institutions at the top of the league may, in the long term, have the effect of depressing opportunity for the less well-off or for children from home environments that do not provide the push and motivation to excel. Financial support of different kinds can help to make educational opportunity more equal. There are, for example, scholarships or bursaries that make it possible for less __40__ youngsters to afford tertiary education. Student loans allow undergraduates to pay for their tuition fees and living expenses while they are studying. But few would claim that real equality of opportunity has been achieved."
+    },
+    {
+      "number": 39,
+      "sourcePage": 6,
+      "stem": "Choose the best answer for blank 39.",
+      "options": {
+        "A": "perceives",
+        "B": "aggravates",
+        "C": "persists",
+        "D": "aggregates"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "All education systems may ultimately be judged in terms of equality of opportunity. This is often referred to in the debates over selective versus comprehensive schooling. The main issue is whether everyone has the same opportunities for educational achievement or whether __36__ of one sort or another is __37__ the system. League tables for schools and colleges may actually help unintentionally to __38__ inequalities, while claiming to promote the raising of standards. Inevitably, league tables divide educational institutions into good and bad, successful and failing, resulting in a two-tier system, or at least that is how the public __39__ it. The ability of better-off parents and well-endowed schools to push children towards the institutions at the top of the league may, in the long term, have the effect of depressing opportunity for the less well-off or for children from home environments that do not provide the push and motivation to excel. Financial support of different kinds can help to make educational opportunity more equal. There are, for example, scholarships or bursaries that make it possible for less __40__ youngsters to afford tertiary education. Student loans allow undergraduates to pay for their tuition fees and living expenses while they are studying. But few would claim that real equality of opportunity has been achieved."
+    },
+    {
+      "number": 40,
+      "sourcePage": 6,
+      "stem": "Choose the best answer for blank 40.",
+      "options": {
+        "A": "overthrown",
+        "B": "prejudiced",
+        "C": "oppressed",
+        "D": "privileged"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "All education systems may ultimately be judged in terms of equality of opportunity. This is often referred to in the debates over selective versus comprehensive schooling. The main issue is whether everyone has the same opportunities for educational achievement or whether __36__ of one sort or another is __37__ the system. League tables for schools and colleges may actually help unintentionally to __38__ inequalities, while claiming to promote the raising of standards. Inevitably, league tables divide educational institutions into good and bad, successful and failing, resulting in a two-tier system, or at least that is how the public __39__ it. The ability of better-off parents and well-endowed schools to push children towards the institutions at the top of the league may, in the long term, have the effect of depressing opportunity for the less well-off or for children from home environments that do not provide the push and motivation to excel. Financial support of different kinds can help to make educational opportunity more equal. There are, for example, scholarships or bursaries that make it possible for less __40__ youngsters to afford tertiary education. Student loans allow undergraduates to pay for their tuition fees and living expenses while they are studying. But few would claim that real equality of opportunity has been achieved."
+    },
+    {
+      "number": 41,
+      "sourcePage": 7,
+      "stem": "How did Rome’s early development differ from that of Greece?",
+      "options": {
+        "A": "Rome grew from a single organism, while Greece grew from scattered cities.",
+        "B": "Rome expanded by sea, while Greece expanded by land.",
+        "C": "Rome was influenced by many cultures, while Greece was isolated.",
+        "D": "Rome had a democratic system, while Greece was ruled by monarchs."
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "There is a quality of cohesiveness about the Roman world that applied neither to Greece nor perhaps to any other civilization, ancient or modern. Like the stones of a Roman wall, which were held together both by the regularity of the design and by that peculiarly powerful Roman cement, so the various parts of the Roman realm were bonded into a massive, monolithic entity by physical, organizational, and psychological controls. The physical bonds included the network of military garrisons, which were stationed in every province, and the network of stone-built roads that linked the provinces with Rome. The organizational bonds were based on the common principles of law and administration and on the universal army of officials who enforced common standards of conduct. The psychological controls were built on fear and punishment—on the absolute certainty that anyone or anything that threatened the authority of Rome would be utterly destroyed.\n\nThe source of Roman obsession with unity and cohesion may well have been the pattern of Rome’s early development. Whereas Greece had grown from scores of scattered cities, Rome grew from one single organism. While the Greek world had expanded along the Mediterranean sea lanes, the Roman world was assembled by territorial conquest. Of course, the contrast is not quite so stark: in Alexander the Great, the Greeks had found the greatest territorial conqueror of all time, and the Romans, once they moved outside Italy, did not fail to learn the lessons of sea power. Yet the essential difference is undeniable. The key to the Greek world lay in its high-powered ships; the key to Roman power lay in its marching legions. The Greeks were wedded to the sea; the Romans, to the land. The Greek was a sailor at heart; the Roman, a landsman.\n\nCertainly, in trying to explain the Roman phenomenon, one would have to place great emphasis on this almost animal instinct for the territorial imperative. Roman priorities lay in the organization, exploitation, and defense of their territory. In all probability, it was the fertile plain of Latium, where the Latins who founded Rome originated, that created the habits and skills of landed settlement, landed property, landed economy, landed administration, and a land-based society. From this arose the Roman genius for military organization and orderly government. In turn, a deep attachment to the land and to the stability of rural life fostered the Roman virtues: gravitas, a sense of responsibility; pietas, a sense of devotion to family and country; and justitia, a sense of the natural order.\n\nModern attitudes to Roman civilization range from the infinitely impressed to the thoroughly disgusted. As always, there are the power worshippers, especially among historians, who are predisposed to admire whatever is strong and who feel more attracted to the might of Rome than to the subtlety of Greece. At the same time, there is a solid body of opinion that dislikes Rome. For many, Rome is, at best, the imitator and the continuator of Greece on a larger scale. Greek civilization had quality; Rome, mere quantity. Greece was original; Rome, derivative. Greece had style; Rome had money. Greece was the inventor; Rome, the research and development division. Such indeed was the opinion of some of the more intellectual Romans. “Had the Greeks held novelty in such disdain as we,” asked Horace in his Epistles, “what work of ancient date would now exist?”\n\nRome’s debt to Greece was enormous. The Romans adopted Greek religion and moral philosophy. In literature, Greek writers were consciously used as models by their Latin successors. It was absolutely accepted that an educated Roman should be fluent in Greek. In speculative philosophy and the sciences, the Romans made virtually no advance on early achievements.\n\nYet it would be wrong to suggest that Rome was somehow a junior partner in Greco-Roman civilization. The Roman genius was projected into new spheres—especially into those of law, military organization, administration, and engineering. Moreover, the tensions that arose within the Roman state produced literary and artistic sensibilities of the highest order. It was no accident that many leading Roman soldiers and statesmen were writers of high caliber."
+    },
+    {
+      "number": 42,
+      "sourcePage": 8,
+      "stem": "What does Horace’s question in the passage imply about Roman attitudes?",
+      "options": {
+        "A": "Romans valued novelty more than Greeks.",
+        "B": "Romans were more creative than Greeks.",
+        "C": "Romans preserved Greek works better than Greeks.",
+        "D": "Romans held novelty in disdain compared to Greeks."
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "There is a quality of cohesiveness about the Roman world that applied neither to Greece nor perhaps to any other civilization, ancient or modern. Like the stones of a Roman wall, which were held together both by the regularity of the design and by that peculiarly powerful Roman cement, so the various parts of the Roman realm were bonded into a massive, monolithic entity by physical, organizational, and psychological controls. The physical bonds included the network of military garrisons, which were stationed in every province, and the network of stone-built roads that linked the provinces with Rome. The organizational bonds were based on the common principles of law and administration and on the universal army of officials who enforced common standards of conduct. The psychological controls were built on fear and punishment—on the absolute certainty that anyone or anything that threatened the authority of Rome would be utterly destroyed.\n\nThe source of Roman obsession with unity and cohesion may well have been the pattern of Rome’s early development. Whereas Greece had grown from scores of scattered cities, Rome grew from one single organism. While the Greek world had expanded along the Mediterranean sea lanes, the Roman world was assembled by territorial conquest. Of course, the contrast is not quite so stark: in Alexander the Great, the Greeks had found the greatest territorial conqueror of all time, and the Romans, once they moved outside Italy, did not fail to learn the lessons of sea power. Yet the essential difference is undeniable. The key to the Greek world lay in its high-powered ships; the key to Roman power lay in its marching legions. The Greeks were wedded to the sea; the Romans, to the land. The Greek was a sailor at heart; the Roman, a landsman.\n\nCertainly, in trying to explain the Roman phenomenon, one would have to place great emphasis on this almost animal instinct for the territorial imperative. Roman priorities lay in the organization, exploitation, and defense of their territory. In all probability, it was the fertile plain of Latium, where the Latins who founded Rome originated, that created the habits and skills of landed settlement, landed property, landed economy, landed administration, and a land-based society. From this arose the Roman genius for military organization and orderly government. In turn, a deep attachment to the land and to the stability of rural life fostered the Roman virtues: gravitas, a sense of responsibility; pietas, a sense of devotion to family and country; and justitia, a sense of the natural order.\n\nModern attitudes to Roman civilization range from the infinitely impressed to the thoroughly disgusted. As always, there are the power worshippers, especially among historians, who are predisposed to admire whatever is strong and who feel more attracted to the might of Rome than to the subtlety of Greece. At the same time, there is a solid body of opinion that dislikes Rome. For many, Rome is, at best, the imitator and the continuator of Greece on a larger scale. Greek civilization had quality; Rome, mere quantity. Greece was original; Rome, derivative. Greece had style; Rome had money. Greece was the inventor; Rome, the research and development division. Such indeed was the opinion of some of the more intellectual Romans. “Had the Greeks held novelty in such disdain as we,” asked Horace in his Epistles, “what work of ancient date would now exist?”\n\nRome’s debt to Greece was enormous. The Romans adopted Greek religion and moral philosophy. In literature, Greek writers were consciously used as models by their Latin successors. It was absolutely accepted that an educated Roman should be fluent in Greek. In speculative philosophy and the sciences, the Romans made virtually no advance on early achievements.\n\nYet it would be wrong to suggest that Rome was somehow a junior partner in Greco-Roman civilization. The Roman genius was projected into new spheres—especially into those of law, military organization, administration, and engineering. Moreover, the tensions that arose within the Roman state produced literary and artistic sensibilities of the highest order. It was no accident that many leading Roman soldiers and statesmen were writers of high caliber."
+    },
+    {
+      "number": 43,
+      "sourcePage": 8,
+      "stem": "What is the main idea of the passage?",
+      "options": {
+        "A": "To compare and contrast the military strengths of ancient Rome and Greece",
+        "B": "To argue that Roman civilization was superior to Greek civilization in all aspects",
+        "C": "To explore the unique cohesiveness of Roman civilization while acknowledging its debt to Greece",
+        "D": "To explain why modern historians prefer studying Rome over Greece"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "There is a quality of cohesiveness about the Roman world that applied neither to Greece nor perhaps to any other civilization, ancient or modern. Like the stones of a Roman wall, which were held together both by the regularity of the design and by that peculiarly powerful Roman cement, so the various parts of the Roman realm were bonded into a massive, monolithic entity by physical, organizational, and psychological controls. The physical bonds included the network of military garrisons, which were stationed in every province, and the network of stone-built roads that linked the provinces with Rome. The organizational bonds were based on the common principles of law and administration and on the universal army of officials who enforced common standards of conduct. The psychological controls were built on fear and punishment—on the absolute certainty that anyone or anything that threatened the authority of Rome would be utterly destroyed.\n\nThe source of Roman obsession with unity and cohesion may well have been the pattern of Rome’s early development. Whereas Greece had grown from scores of scattered cities, Rome grew from one single organism. While the Greek world had expanded along the Mediterranean sea lanes, the Roman world was assembled by territorial conquest. Of course, the contrast is not quite so stark: in Alexander the Great, the Greeks had found the greatest territorial conqueror of all time, and the Romans, once they moved outside Italy, did not fail to learn the lessons of sea power. Yet the essential difference is undeniable. The key to the Greek world lay in its high-powered ships; the key to Roman power lay in its marching legions. The Greeks were wedded to the sea; the Romans, to the land. The Greek was a sailor at heart; the Roman, a landsman.\n\nCertainly, in trying to explain the Roman phenomenon, one would have to place great emphasis on this almost animal instinct for the territorial imperative. Roman priorities lay in the organization, exploitation, and defense of their territory. In all probability, it was the fertile plain of Latium, where the Latins who founded Rome originated, that created the habits and skills of landed settlement, landed property, landed economy, landed administration, and a land-based society. From this arose the Roman genius for military organization and orderly government. In turn, a deep attachment to the land and to the stability of rural life fostered the Roman virtues: gravitas, a sense of responsibility; pietas, a sense of devotion to family and country; and justitia, a sense of the natural order.\n\nModern attitudes to Roman civilization range from the infinitely impressed to the thoroughly disgusted. As always, there are the power worshippers, especially among historians, who are predisposed to admire whatever is strong and who feel more attracted to the might of Rome than to the subtlety of Greece. At the same time, there is a solid body of opinion that dislikes Rome. For many, Rome is, at best, the imitator and the continuator of Greece on a larger scale. Greek civilization had quality; Rome, mere quantity. Greece was original; Rome, derivative. Greece had style; Rome had money. Greece was the inventor; Rome, the research and development division. Such indeed was the opinion of some of the more intellectual Romans. “Had the Greeks held novelty in such disdain as we,” asked Horace in his Epistles, “what work of ancient date would now exist?”\n\nRome’s debt to Greece was enormous. The Romans adopted Greek religion and moral philosophy. In literature, Greek writers were consciously used as models by their Latin successors. It was absolutely accepted that an educated Roman should be fluent in Greek. In speculative philosophy and the sciences, the Romans made virtually no advance on early achievements.\n\nYet it would be wrong to suggest that Rome was somehow a junior partner in Greco-Roman civilization. The Roman genius was projected into new spheres—especially into those of law, military organization, administration, and engineering. Moreover, the tensions that arose within the Roman state produced literary and artistic sensibilities of the highest order. It was no accident that many leading Roman soldiers and statesmen were writers of high caliber."
+    },
+    {
+      "number": 44,
+      "sourcePage": 8,
+      "stem": "Which of the following statements is NOT true according to the passage?",
+      "options": {
+        "A": "The Romans made significant advancements in military organization.",
+        "B": "The Romans completely rejected Greek culture and ideas.",
+        "C": "Greek writers were used as models by Latin authors.",
+        "D": "Roman soldiers and statesmen were often skilled writers."
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "There is a quality of cohesiveness about the Roman world that applied neither to Greece nor perhaps to any other civilization, ancient or modern. Like the stones of a Roman wall, which were held together both by the regularity of the design and by that peculiarly powerful Roman cement, so the various parts of the Roman realm were bonded into a massive, monolithic entity by physical, organizational, and psychological controls. The physical bonds included the network of military garrisons, which were stationed in every province, and the network of stone-built roads that linked the provinces with Rome. The organizational bonds were based on the common principles of law and administration and on the universal army of officials who enforced common standards of conduct. The psychological controls were built on fear and punishment—on the absolute certainty that anyone or anything that threatened the authority of Rome would be utterly destroyed.\n\nThe source of Roman obsession with unity and cohesion may well have been the pattern of Rome’s early development. Whereas Greece had grown from scores of scattered cities, Rome grew from one single organism. While the Greek world had expanded along the Mediterranean sea lanes, the Roman world was assembled by territorial conquest. Of course, the contrast is not quite so stark: in Alexander the Great, the Greeks had found the greatest territorial conqueror of all time, and the Romans, once they moved outside Italy, did not fail to learn the lessons of sea power. Yet the essential difference is undeniable. The key to the Greek world lay in its high-powered ships; the key to Roman power lay in its marching legions. The Greeks were wedded to the sea; the Romans, to the land. The Greek was a sailor at heart; the Roman, a landsman.\n\nCertainly, in trying to explain the Roman phenomenon, one would have to place great emphasis on this almost animal instinct for the territorial imperative. Roman priorities lay in the organization, exploitation, and defense of their territory. In all probability, it was the fertile plain of Latium, where the Latins who founded Rome originated, that created the habits and skills of landed settlement, landed property, landed economy, landed administration, and a land-based society. From this arose the Roman genius for military organization and orderly government. In turn, a deep attachment to the land and to the stability of rural life fostered the Roman virtues: gravitas, a sense of responsibility; pietas, a sense of devotion to family and country; and justitia, a sense of the natural order.\n\nModern attitudes to Roman civilization range from the infinitely impressed to the thoroughly disgusted. As always, there are the power worshippers, especially among historians, who are predisposed to admire whatever is strong and who feel more attracted to the might of Rome than to the subtlety of Greece. At the same time, there is a solid body of opinion that dislikes Rome. For many, Rome is, at best, the imitator and the continuator of Greece on a larger scale. Greek civilization had quality; Rome, mere quantity. Greece was original; Rome, derivative. Greece had style; Rome had money. Greece was the inventor; Rome, the research and development division. Such indeed was the opinion of some of the more intellectual Romans. “Had the Greeks held novelty in such disdain as we,” asked Horace in his Epistles, “what work of ancient date would now exist?”\n\nRome’s debt to Greece was enormous. The Romans adopted Greek religion and moral philosophy. In literature, Greek writers were consciously used as models by their Latin successors. It was absolutely accepted that an educated Roman should be fluent in Greek. In speculative philosophy and the sciences, the Romans made virtually no advance on early achievements.\n\nYet it would be wrong to suggest that Rome was somehow a junior partner in Greco-Roman civilization. The Roman genius was projected into new spheres—especially into those of law, military organization, administration, and engineering. Moreover, the tensions that arose within the Roman state produced literary and artistic sensibilities of the highest order. It was no accident that many leading Roman soldiers and statesmen were writers of high caliber."
+    },
+    {
+      "number": 45,
+      "sourcePage": 8,
+      "stem": "Which of the following is the best title for the passage?",
+      "options": {
+        "A": "Mighty Kingdom: The Military Superiority of Ancient Rome",
+        "B": "Greco-Roman Pantnership: Greek Influence on Roman Literature and Philosophy",
+        "C": "Roman Civilization: Cohesion, Control, and Greco-Roman Cultural Heritage",
+        "D": "Paradigm Shift: The Decline of Greek Civilization and the Rise of Rome"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "There is a quality of cohesiveness about the Roman world that applied neither to Greece nor perhaps to any other civilization, ancient or modern. Like the stones of a Roman wall, which were held together both by the regularity of the design and by that peculiarly powerful Roman cement, so the various parts of the Roman realm were bonded into a massive, monolithic entity by physical, organizational, and psychological controls. The physical bonds included the network of military garrisons, which were stationed in every province, and the network of stone-built roads that linked the provinces with Rome. The organizational bonds were based on the common principles of law and administration and on the universal army of officials who enforced common standards of conduct. The psychological controls were built on fear and punishment—on the absolute certainty that anyone or anything that threatened the authority of Rome would be utterly destroyed.\n\nThe source of Roman obsession with unity and cohesion may well have been the pattern of Rome’s early development. Whereas Greece had grown from scores of scattered cities, Rome grew from one single organism. While the Greek world had expanded along the Mediterranean sea lanes, the Roman world was assembled by territorial conquest. Of course, the contrast is not quite so stark: in Alexander the Great, the Greeks had found the greatest territorial conqueror of all time, and the Romans, once they moved outside Italy, did not fail to learn the lessons of sea power. Yet the essential difference is undeniable. The key to the Greek world lay in its high-powered ships; the key to Roman power lay in its marching legions. The Greeks were wedded to the sea; the Romans, to the land. The Greek was a sailor at heart; the Roman, a landsman.\n\nCertainly, in trying to explain the Roman phenomenon, one would have to place great emphasis on this almost animal instinct for the territorial imperative. Roman priorities lay in the organization, exploitation, and defense of their territory. In all probability, it was the fertile plain of Latium, where the Latins who founded Rome originated, that created the habits and skills of landed settlement, landed property, landed economy, landed administration, and a land-based society. From this arose the Roman genius for military organization and orderly government. In turn, a deep attachment to the land and to the stability of rural life fostered the Roman virtues: gravitas, a sense of responsibility; pietas, a sense of devotion to family and country; and justitia, a sense of the natural order.\n\nModern attitudes to Roman civilization range from the infinitely impressed to the thoroughly disgusted. As always, there are the power worshippers, especially among historians, who are predisposed to admire whatever is strong and who feel more attracted to the might of Rome than to the subtlety of Greece. At the same time, there is a solid body of opinion that dislikes Rome. For many, Rome is, at best, the imitator and the continuator of Greece on a larger scale. Greek civilization had quality; Rome, mere quantity. Greece was original; Rome, derivative. Greece had style; Rome had money. Greece was the inventor; Rome, the research and development division. Such indeed was the opinion of some of the more intellectual Romans. “Had the Greeks held novelty in such disdain as we,” asked Horace in his Epistles, “what work of ancient date would now exist?”\n\nRome’s debt to Greece was enormous. The Romans adopted Greek religion and moral philosophy. In literature, Greek writers were consciously used as models by their Latin successors. It was absolutely accepted that an educated Roman should be fluent in Greek. In speculative philosophy and the sciences, the Romans made virtually no advance on early achievements.\n\nYet it would be wrong to suggest that Rome was somehow a junior partner in Greco-Roman civilization. The Roman genius was projected into new spheres—especially into those of law, military organization, administration, and engineering. Moreover, the tensions that arose within the Roman state produced literary and artistic sensibilities of the highest order. It was no accident that many leading Roman soldiers and statesmen were writers of high caliber."
+    },
+    {
+      "number": 46,
+      "sourcePage": 10,
+      "stem": "What is the main focus of the reading material?",
+      "options": {
+        "A": "The process of FDA approval for AI technologies",
+        "B": "The development of new AI algorithms for healthcare",
+        "C": "The role of traditional decision support systems in healthcare",
+        "D": "The potential and challenges of AI in patient safety"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Artificial intelligence (AI) has the potential to transform healthcare decision-making but also introduces novel challenges in patient safety. AI-embedded clinical decision support (CDS) can improve diagnosis, including the identification of rare diseases, and offer higher-value treatment options. However, it can also create harm. For example, AI performance may change when applied to different populations, instead of those originally tested, potentially leading to incorrect diagnoses or treatments for certain demographic groups. Additionally, improper training can result in clinicians misusing AI, thus endangering patient safety. Moreover, implementation of new healthcare technology can improve safety but may also increase medical errors. Likewise, traditional decision support systems have resulted in alert fatigue, leading to medical errors. However, medical education has been lacking in training individuals on integrating AI algorithms into medical decisions. Thus, implementation science and quality improvement programs are required to emphasize the importance of developing plans and using simulation to mitigate potential harms.\n\nThe National Academies of Medicine (NAM) defines patient safety as “the prevention of harm to patients.” Despite two decades of focus, the effectiveness of patient safety efforts remains debated among experts. On October 30, 2023, President Biden issued an executive order on AI, mandating federal agencies to develop standards for AI applications in healthcare. The Department of Health and Human Services (HHS) created a task force to ensure that AI deployment reduces patient harm and encourages continuous learning. This includes roles for the US Food and Drug Administration (FDA) in software approval, the Office of the National Coordinator (ONC) for AI inclusion in electronic health records, and the Office for Civil Rights (OCR) to ensure AI algorithms not violating civil rights.\n\nThe requirement for hospitals to ensure patient safety is a condition of participation (CoP) in Medicare and Medicaid, as by the Centers for Medicare & Medicaid Services (CMS). Section 1861(e) of the Social Security Act authorizes the Secretary to impose additional requirements if necessary for health and safety. This involves investigating harms to determine if policies and procedures effectively protect patients and whether these measures minimize harm while maximizing safety. CMS, State Survey Agencies, or Accrediting Organizations investigate reports of abuse, neglect, or noncompliance with health and safety standards. They also investigate critical events such as unexpected deaths or serious injuries. Hospitals are obligated to conduct a Quality Assessment and Performance Improvement (QAPI) activity if harm occurs. Although there is no separate statutory authority to regulate AI in clinical care, CoPs for hospitals already require policies and procedures for AI use, detailing qualifications and responsibilities of users and those monitoring safety issues. Principles such as safety, transparency, accountability, equity, fairness, and usefulness should guide AI and governors to ensure trustworthy solutions in patient care.\n\nThe Biden-Harris administration’s Executive Order calls for national standards for trustworthy AI, developed through public-private partnerships. Local AI governance should provide organizational transparency on which AI solutions are used on which patient populations to avoid safety issues and inconsistent use. When organizations do not have the appropriate technical expertise to assure that AI is used appropriately, they can rely on independent entities such as the proposed assurance laboratories.\n\nThe CoPs also mandate governance structures to monitor safety events. When patient harm is reported, the hospital should determine if the patient was harmed through a medical error or had a poor outcome and whether the application of an AI tool or algorithm was a contributing factor in the harm a patient experienced. Although new AI regulations have been suggested, the CoPs already empower CMS and accrediting organizations to regulate AI at the bedside. If AI is a potential cause of harm, hospitals must identify if the issue lies with the algorithm, hospital policies and procedures, or staff training.\n\nCMS can investigate hospitals and require corrective action plans if their processes and procedures do not protect patient safety. If an error is due to an intrinsic algorithm flaw, safety incidents, including non-harmful errors, should be reported to the manufacturer, with risks managed by the implementer. Poor implementation issues must be addressed through the QAPI process, and safety risks reported to the manufacturer. FDA-cleared AI technologies require medical harm reporting to the FDA and manufacturer. As for non-FDA-cleared AI technology, it will be important for the health care ecosystem to think about the mechanism to report AI-influenced medical errors, with QAPI findings reported back to the FDA and manufacturer. CMS and HHS must use their existing authority under the CoPs to ensure safe AI implementation in hospitals, with algorithm assessment left to the FDA and other bodies. While AI has the potential to improve patient outcomes and care, the critical goal is to employ AI in enhancing safety, not in creating new sources of medical harm without a clear mechanism for continuously improving and learning from any medical errors.",
+      "passageUnderlines": [
+        [
+          3709,
+          3716
+        ]
+      ]
+    },
+    {
+      "number": 47,
+      "sourcePage": 10,
+      "stem": "Which of the following statements is NOT true according to the passage?",
+      "options": {
+        "A": "Both FDA-cleared and non-FDA-cleared AI technology requires a mechanism to report AI-influenced medical errors back to the manufacturer.",
+        "B": "Both AI and governors should be guided under the principles of safety, transparency, accountability, equity, fairness & usefulness.",
+        "C": "Both traditional decision support systems and the implementation of new healthcare technology would contribute to medical errors.",
+        "D": "Both hospitals and manufacturers must identity whether algorithm, staff training, and policies & procedures are regulated to prevent harm."
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Artificial intelligence (AI) has the potential to transform healthcare decision-making but also introduces novel challenges in patient safety. AI-embedded clinical decision support (CDS) can improve diagnosis, including the identification of rare diseases, and offer higher-value treatment options. However, it can also create harm. For example, AI performance may change when applied to different populations, instead of those originally tested, potentially leading to incorrect diagnoses or treatments for certain demographic groups. Additionally, improper training can result in clinicians misusing AI, thus endangering patient safety. Moreover, implementation of new healthcare technology can improve safety but may also increase medical errors. Likewise, traditional decision support systems have resulted in alert fatigue, leading to medical errors. However, medical education has been lacking in training individuals on integrating AI algorithms into medical decisions. Thus, implementation science and quality improvement programs are required to emphasize the importance of developing plans and using simulation to mitigate potential harms.\n\nThe National Academies of Medicine (NAM) defines patient safety as “the prevention of harm to patients.” Despite two decades of focus, the effectiveness of patient safety efforts remains debated among experts. On October 30, 2023, President Biden issued an executive order on AI, mandating federal agencies to develop standards for AI applications in healthcare. The Department of Health and Human Services (HHS) created a task force to ensure that AI deployment reduces patient harm and encourages continuous learning. This includes roles for the US Food and Drug Administration (FDA) in software approval, the Office of the National Coordinator (ONC) for AI inclusion in electronic health records, and the Office for Civil Rights (OCR) to ensure AI algorithms not violating civil rights.\n\nThe requirement for hospitals to ensure patient safety is a condition of participation (CoP) in Medicare and Medicaid, as by the Centers for Medicare & Medicaid Services (CMS). Section 1861(e) of the Social Security Act authorizes the Secretary to impose additional requirements if necessary for health and safety. This involves investigating harms to determine if policies and procedures effectively protect patients and whether these measures minimize harm while maximizing safety. CMS, State Survey Agencies, or Accrediting Organizations investigate reports of abuse, neglect, or noncompliance with health and safety standards. They also investigate critical events such as unexpected deaths or serious injuries. Hospitals are obligated to conduct a Quality Assessment and Performance Improvement (QAPI) activity if harm occurs. Although there is no separate statutory authority to regulate AI in clinical care, CoPs for hospitals already require policies and procedures for AI use, detailing qualifications and responsibilities of users and those monitoring safety issues. Principles such as safety, transparency, accountability, equity, fairness, and usefulness should guide AI and governors to ensure trustworthy solutions in patient care.\n\nThe Biden-Harris administration’s Executive Order calls for national standards for trustworthy AI, developed through public-private partnerships. Local AI governance should provide organizational transparency on which AI solutions are used on which patient populations to avoid safety issues and inconsistent use. When organizations do not have the appropriate technical expertise to assure that AI is used appropriately, they can rely on independent entities such as the proposed assurance laboratories.\n\nThe CoPs also mandate governance structures to monitor safety events. When patient harm is reported, the hospital should determine if the patient was harmed through a medical error or had a poor outcome and whether the application of an AI tool or algorithm was a contributing factor in the harm a patient experienced. Although new AI regulations have been suggested, the CoPs already empower CMS and accrediting organizations to regulate AI at the bedside. If AI is a potential cause of harm, hospitals must identify if the issue lies with the algorithm, hospital policies and procedures, or staff training.\n\nCMS can investigate hospitals and require corrective action plans if their processes and procedures do not protect patient safety. If an error is due to an intrinsic algorithm flaw, safety incidents, including non-harmful errors, should be reported to the manufacturer, with risks managed by the implementer. Poor implementation issues must be addressed through the QAPI process, and safety risks reported to the manufacturer. FDA-cleared AI technologies require medical harm reporting to the FDA and manufacturer. As for non-FDA-cleared AI technology, it will be important for the health care ecosystem to think about the mechanism to report AI-influenced medical errors, with QAPI findings reported back to the FDA and manufacturer. CMS and HHS must use their existing authority under the CoPs to ensure safe AI implementation in hospitals, with algorithm assessment left to the FDA and other bodies. While AI has the potential to improve patient outcomes and care, the critical goal is to employ AI in enhancing safety, not in creating new sources of medical harm without a clear mechanism for continuously improving and learning from any medical errors.",
+      "passageUnderlines": [
+        [
+          3709,
+          3716
+        ]
+      ]
+    },
+    {
+      "number": 48,
+      "sourcePage": 10,
+      "stem": "What does the word “mandate” most nearly mean as used in the text?",
+      "options": {
+        "A": "commission",
+        "B": "attenuate",
+        "C": "concede",
+        "D": "reciprocate"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Artificial intelligence (AI) has the potential to transform healthcare decision-making but also introduces novel challenges in patient safety. AI-embedded clinical decision support (CDS) can improve diagnosis, including the identification of rare diseases, and offer higher-value treatment options. However, it can also create harm. For example, AI performance may change when applied to different populations, instead of those originally tested, potentially leading to incorrect diagnoses or treatments for certain demographic groups. Additionally, improper training can result in clinicians misusing AI, thus endangering patient safety. Moreover, implementation of new healthcare technology can improve safety but may also increase medical errors. Likewise, traditional decision support systems have resulted in alert fatigue, leading to medical errors. However, medical education has been lacking in training individuals on integrating AI algorithms into medical decisions. Thus, implementation science and quality improvement programs are required to emphasize the importance of developing plans and using simulation to mitigate potential harms.\n\nThe National Academies of Medicine (NAM) defines patient safety as “the prevention of harm to patients.” Despite two decades of focus, the effectiveness of patient safety efforts remains debated among experts. On October 30, 2023, President Biden issued an executive order on AI, mandating federal agencies to develop standards for AI applications in healthcare. The Department of Health and Human Services (HHS) created a task force to ensure that AI deployment reduces patient harm and encourages continuous learning. This includes roles for the US Food and Drug Administration (FDA) in software approval, the Office of the National Coordinator (ONC) for AI inclusion in electronic health records, and the Office for Civil Rights (OCR) to ensure AI algorithms not violating civil rights.\n\nThe requirement for hospitals to ensure patient safety is a condition of participation (CoP) in Medicare and Medicaid, as by the Centers for Medicare & Medicaid Services (CMS). Section 1861(e) of the Social Security Act authorizes the Secretary to impose additional requirements if necessary for health and safety. This involves investigating harms to determine if policies and procedures effectively protect patients and whether these measures minimize harm while maximizing safety. CMS, State Survey Agencies, or Accrediting Organizations investigate reports of abuse, neglect, or noncompliance with health and safety standards. They also investigate critical events such as unexpected deaths or serious injuries. Hospitals are obligated to conduct a Quality Assessment and Performance Improvement (QAPI) activity if harm occurs. Although there is no separate statutory authority to regulate AI in clinical care, CoPs for hospitals already require policies and procedures for AI use, detailing qualifications and responsibilities of users and those monitoring safety issues. Principles such as safety, transparency, accountability, equity, fairness, and usefulness should guide AI and governors to ensure trustworthy solutions in patient care.\n\nThe Biden-Harris administration’s Executive Order calls for national standards for trustworthy AI, developed through public-private partnerships. Local AI governance should provide organizational transparency on which AI solutions are used on which patient populations to avoid safety issues and inconsistent use. When organizations do not have the appropriate technical expertise to assure that AI is used appropriately, they can rely on independent entities such as the proposed assurance laboratories.\n\nThe CoPs also mandate governance structures to monitor safety events. When patient harm is reported, the hospital should determine if the patient was harmed through a medical error or had a poor outcome and whether the application of an AI tool or algorithm was a contributing factor in the harm a patient experienced. Although new AI regulations have been suggested, the CoPs already empower CMS and accrediting organizations to regulate AI at the bedside. If AI is a potential cause of harm, hospitals must identify if the issue lies with the algorithm, hospital policies and procedures, or staff training.\n\nCMS can investigate hospitals and require corrective action plans if their processes and procedures do not protect patient safety. If an error is due to an intrinsic algorithm flaw, safety incidents, including non-harmful errors, should be reported to the manufacturer, with risks managed by the implementer. Poor implementation issues must be addressed through the QAPI process, and safety risks reported to the manufacturer. FDA-cleared AI technologies require medical harm reporting to the FDA and manufacturer. As for non-FDA-cleared AI technology, it will be important for the health care ecosystem to think about the mechanism to report AI-influenced medical errors, with QAPI findings reported back to the FDA and manufacturer. CMS and HHS must use their existing authority under the CoPs to ensure safe AI implementation in hospitals, with algorithm assessment left to the FDA and other bodies. While AI has the potential to improve patient outcomes and care, the critical goal is to employ AI in enhancing safety, not in creating new sources of medical harm without a clear mechanism for continuously improving and learning from any medical errors.",
+      "passageUnderlines": [
+        [
+          3709,
+          3716
+        ]
+      ]
+    },
+    {
+      "number": 49,
+      "sourcePage": 10,
+      "stem": "What is the author’s likely intention in discussing the importance of developing plans and using simulation in healthcare technology implementation?",
+      "options": {
+        "A": "To argue for the use of AI in healthcare without proper regulation",
+        "B": "To show that simulation is unnecessary in AI implementation",
+        "C": "To promote AI as important as traditional decision support systems",
+        "D": "To highlight the need for proper preparation to reduce potential harms"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Artificial intelligence (AI) has the potential to transform healthcare decision-making but also introduces novel challenges in patient safety. AI-embedded clinical decision support (CDS) can improve diagnosis, including the identification of rare diseases, and offer higher-value treatment options. However, it can also create harm. For example, AI performance may change when applied to different populations, instead of those originally tested, potentially leading to incorrect diagnoses or treatments for certain demographic groups. Additionally, improper training can result in clinicians misusing AI, thus endangering patient safety. Moreover, implementation of new healthcare technology can improve safety but may also increase medical errors. Likewise, traditional decision support systems have resulted in alert fatigue, leading to medical errors. However, medical education has been lacking in training individuals on integrating AI algorithms into medical decisions. Thus, implementation science and quality improvement programs are required to emphasize the importance of developing plans and using simulation to mitigate potential harms.\n\nThe National Academies of Medicine (NAM) defines patient safety as “the prevention of harm to patients.” Despite two decades of focus, the effectiveness of patient safety efforts remains debated among experts. On October 30, 2023, President Biden issued an executive order on AI, mandating federal agencies to develop standards for AI applications in healthcare. The Department of Health and Human Services (HHS) created a task force to ensure that AI deployment reduces patient harm and encourages continuous learning. This includes roles for the US Food and Drug Administration (FDA) in software approval, the Office of the National Coordinator (ONC) for AI inclusion in electronic health records, and the Office for Civil Rights (OCR) to ensure AI algorithms not violating civil rights.\n\nThe requirement for hospitals to ensure patient safety is a condition of participation (CoP) in Medicare and Medicaid, as by the Centers for Medicare & Medicaid Services (CMS). Section 1861(e) of the Social Security Act authorizes the Secretary to impose additional requirements if necessary for health and safety. This involves investigating harms to determine if policies and procedures effectively protect patients and whether these measures minimize harm while maximizing safety. CMS, State Survey Agencies, or Accrediting Organizations investigate reports of abuse, neglect, or noncompliance with health and safety standards. They also investigate critical events such as unexpected deaths or serious injuries. Hospitals are obligated to conduct a Quality Assessment and Performance Improvement (QAPI) activity if harm occurs. Although there is no separate statutory authority to regulate AI in clinical care, CoPs for hospitals already require policies and procedures for AI use, detailing qualifications and responsibilities of users and those monitoring safety issues. Principles such as safety, transparency, accountability, equity, fairness, and usefulness should guide AI and governors to ensure trustworthy solutions in patient care.\n\nThe Biden-Harris administration’s Executive Order calls for national standards for trustworthy AI, developed through public-private partnerships. Local AI governance should provide organizational transparency on which AI solutions are used on which patient populations to avoid safety issues and inconsistent use. When organizations do not have the appropriate technical expertise to assure that AI is used appropriately, they can rely on independent entities such as the proposed assurance laboratories.\n\nThe CoPs also mandate governance structures to monitor safety events. When patient harm is reported, the hospital should determine if the patient was harmed through a medical error or had a poor outcome and whether the application of an AI tool or algorithm was a contributing factor in the harm a patient experienced. Although new AI regulations have been suggested, the CoPs already empower CMS and accrediting organizations to regulate AI at the bedside. If AI is a potential cause of harm, hospitals must identify if the issue lies with the algorithm, hospital policies and procedures, or staff training.\n\nCMS can investigate hospitals and require corrective action plans if their processes and procedures do not protect patient safety. If an error is due to an intrinsic algorithm flaw, safety incidents, including non-harmful errors, should be reported to the manufacturer, with risks managed by the implementer. Poor implementation issues must be addressed through the QAPI process, and safety risks reported to the manufacturer. FDA-cleared AI technologies require medical harm reporting to the FDA and manufacturer. As for non-FDA-cleared AI technology, it will be important for the health care ecosystem to think about the mechanism to report AI-influenced medical errors, with QAPI findings reported back to the FDA and manufacturer. CMS and HHS must use their existing authority under the CoPs to ensure safe AI implementation in hospitals, with algorithm assessment left to the FDA and other bodies. While AI has the potential to improve patient outcomes and care, the critical goal is to employ AI in enhancing safety, not in creating new sources of medical harm without a clear mechanism for continuously improving and learning from any medical errors.",
+      "passageUnderlines": [
+        [
+          3709,
+          3716
+        ]
+      ]
+    },
+    {
+      "number": 50,
+      "sourcePage": 10,
+      "stem": "What would be the most suitable title for the article?",
+      "options": {
+        "A": "The Evolution of AI in Clinical Diagnostics",
+        "B": "AI and Patient Safety: Opportunities and Risks",
+        "C": "Traditional Decision Support Systems in Healthcare",
+        "D": "FDA Regulations on AI Technologies"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Artificial intelligence (AI) has the potential to transform healthcare decision-making but also introduces novel challenges in patient safety. AI-embedded clinical decision support (CDS) can improve diagnosis, including the identification of rare diseases, and offer higher-value treatment options. However, it can also create harm. For example, AI performance may change when applied to different populations, instead of those originally tested, potentially leading to incorrect diagnoses or treatments for certain demographic groups. Additionally, improper training can result in clinicians misusing AI, thus endangering patient safety. Moreover, implementation of new healthcare technology can improve safety but may also increase medical errors. Likewise, traditional decision support systems have resulted in alert fatigue, leading to medical errors. However, medical education has been lacking in training individuals on integrating AI algorithms into medical decisions. Thus, implementation science and quality improvement programs are required to emphasize the importance of developing plans and using simulation to mitigate potential harms.\n\nThe National Academies of Medicine (NAM) defines patient safety as “the prevention of harm to patients.” Despite two decades of focus, the effectiveness of patient safety efforts remains debated among experts. On October 30, 2023, President Biden issued an executive order on AI, mandating federal agencies to develop standards for AI applications in healthcare. The Department of Health and Human Services (HHS) created a task force to ensure that AI deployment reduces patient harm and encourages continuous learning. This includes roles for the US Food and Drug Administration (FDA) in software approval, the Office of the National Coordinator (ONC) for AI inclusion in electronic health records, and the Office for Civil Rights (OCR) to ensure AI algorithms not violating civil rights.\n\nThe requirement for hospitals to ensure patient safety is a condition of participation (CoP) in Medicare and Medicaid, as by the Centers for Medicare & Medicaid Services (CMS). Section 1861(e) of the Social Security Act authorizes the Secretary to impose additional requirements if necessary for health and safety. This involves investigating harms to determine if policies and procedures effectively protect patients and whether these measures minimize harm while maximizing safety. CMS, State Survey Agencies, or Accrediting Organizations investigate reports of abuse, neglect, or noncompliance with health and safety standards. They also investigate critical events such as unexpected deaths or serious injuries. Hospitals are obligated to conduct a Quality Assessment and Performance Improvement (QAPI) activity if harm occurs. Although there is no separate statutory authority to regulate AI in clinical care, CoPs for hospitals already require policies and procedures for AI use, detailing qualifications and responsibilities of users and those monitoring safety issues. Principles such as safety, transparency, accountability, equity, fairness, and usefulness should guide AI and governors to ensure trustworthy solutions in patient care.\n\nThe Biden-Harris administration’s Executive Order calls for national standards for trustworthy AI, developed through public-private partnerships. Local AI governance should provide organizational transparency on which AI solutions are used on which patient populations to avoid safety issues and inconsistent use. When organizations do not have the appropriate technical expertise to assure that AI is used appropriately, they can rely on independent entities such as the proposed assurance laboratories.\n\nThe CoPs also mandate governance structures to monitor safety events. When patient harm is reported, the hospital should determine if the patient was harmed through a medical error or had a poor outcome and whether the application of an AI tool or algorithm was a contributing factor in the harm a patient experienced. Although new AI regulations have been suggested, the CoPs already empower CMS and accrediting organizations to regulate AI at the bedside. If AI is a potential cause of harm, hospitals must identify if the issue lies with the algorithm, hospital policies and procedures, or staff training.\n\nCMS can investigate hospitals and require corrective action plans if their processes and procedures do not protect patient safety. If an error is due to an intrinsic algorithm flaw, safety incidents, including non-harmful errors, should be reported to the manufacturer, with risks managed by the implementer. Poor implementation issues must be addressed through the QAPI process, and safety risks reported to the manufacturer. FDA-cleared AI technologies require medical harm reporting to the FDA and manufacturer. As for non-FDA-cleared AI technology, it will be important for the health care ecosystem to think about the mechanism to report AI-influenced medical errors, with QAPI findings reported back to the FDA and manufacturer. CMS and HHS must use their existing authority under the CoPs to ensure safe AI implementation in hospitals, with algorithm assessment left to the FDA and other bodies. While AI has the potential to improve patient outcomes and care, the critical goal is to employ AI in enhancing safety, not in creating new sources of medical harm without a clear mechanism for continuously improving and learning from any medical errors.",
+      "passageUnderlines": [
+        [
+          3709,
+          3716
+        ]
+      ]
+    }
+  ]
+}

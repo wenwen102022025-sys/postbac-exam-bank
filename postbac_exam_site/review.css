@@ -17,6 +17,8 @@ body { background:radial-gradient(circle at 50% -10%,var(--glow),transparent 34r
 .note { white-space:pre-wrap; overflow-wrap:anywhere; }
 .source-reference { color:var(--ink); text-underline-offset:3px; }
 .stem { white-space:pre-wrap; overflow-wrap:anywhere; }
+.written { display:block; margin:12px 0; }
+.written textarea { display:block; width:100%; margin-top:6px; padding:10px; color:var(--ink); background:var(--option); border:1px solid var(--line); border-radius:8px; font:inherit; resize:vertical; }
 .passage { margin-top:14px; padding:10px 12px; border:1px solid var(--line); border-radius:8px; }
 .passage summary { cursor:pointer; font-weight:700; }
 .passage p { margin:.8em 0 0; white-space:pre-wrap; }

@@ -1,0 +1,862 @@
+{
+  "year": "111",
+  "school": "私醫",
+  "subject": "英文",
+  "sourceFile": "111年/私醫/英文.pdf",
+  "answerFile": "111年/私醫/答案.pdf",
+  "answerPage": 3,
+  "questions": [
+    {
+      "number": 1,
+      "stem": "The play which had been _____ for children became a popular blockbuster movie.",
+      "options": {
+        "A": "adapted",
+        "B": "oppressed",
+        "C": "exceeded",
+        "D": "pierced"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "stem": "It is sad to see the bodies of hundreds of blue penguins wash ashore in New Zealand. Conservation officials believe mass die-offs are becoming more frequent as climate crisis _____ food chains.",
+      "options": {
+        "A": "disrupts",
+        "B": "dissuades",
+        "C": "dignifies",
+        "D": "speculates"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "stem": "When you are in a bad mood, you look morosely _____.",
+      "options": {
+        "A": "consecutive",
+        "B": "prevenient",
+        "C": "incremental",
+        "D": "grumpy"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "stem": "This is captain speaking: we are currently flying at an _____ of 15,000 meters.",
+      "options": {
+        "A": "altitude",
+        "B": "amplitude",
+        "C": "aptitude",
+        "D": "attitude"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "stem": "Teachers must be aware of children’s level of emotional maturity as well as their _____ abilities to select appropriate materials.",
+      "options": {
+        "A": "inconclusive",
+        "B": "negative",
+        "C": "cognitive",
+        "D": "stainless"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "stem": "Among those daring barnstormers was Bessie Coleman, the first licensed African-American pilot. Coleman was born in Texas in 1892, only a few years after the abolition of slavery.",
+      "options": {
+        "A": "abundance",
+        "B": "inventory",
+        "C": "revocation",
+        "D": "compulsion"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          157,
+          166
+        ]
+      ]
+    },
+    {
+      "number": 7,
+      "stem": "Instead of giving students a barrage of information, teachers aim to give students multiple opportunities to interact with fewer concepts in more ways.",
+      "options": {
+        "A": "barrenness",
+        "B": "succession",
+        "C": "cavity",
+        "D": "discontinuity"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          29,
+          36
+        ]
+      ]
+    },
+    {
+      "number": 8,
+      "stem": "Alzheimer’s is a disease that causes brain cells to deteriorate and eventually die.",
+      "options": {
+        "A": "enliven",
+        "B": "embellish",
+        "C": "decorate",
+        "D": "worsen"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          52,
+          63
+        ]
+      ]
+    },
+    {
+      "number": 9,
+      "stem": "It began with the mundane problem of spoiled wine. Wine—making was an important industry in France, and the problem of spoilage was a costly one.",
+      "options": {
+        "A": "baneful",
+        "B": "parlous",
+        "C": "incomparable",
+        "D": "common"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          18,
+          25
+        ]
+      ]
+    },
+    {
+      "number": 10,
+      "stem": "These trends have required young people to accumulate significant work experience and educational credentials in order to earn enough to support a family.",
+      "options": {
+        "A": "certificates",
+        "B": "creeds",
+        "C": "crashes",
+        "D": "crazes"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          98,
+          109
+        ]
+      ]
+    },
+    {
+      "number": 11,
+      "stem": "_____ to get into college that she decided to start blogging about it.",
+      "options": {
+        "A": "Difficult it was so",
+        "B": "It so was difficult",
+        "C": "It difficult was so",
+        "D": "So difficult was it"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "stem": "_____ in Africa as a volunteer, she understood the real impact of poverty.",
+      "options": {
+        "A": "Have been working",
+        "B": "Having worked",
+        "C": "Had working",
+        "D": "Had been working"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "stem": "_____ condemning someone to a suffering or undignified death, euthanasia allows patients to experience a dignified death.",
+      "options": {
+        "A": "Therefore",
+        "B": "In spite of",
+        "C": "Likewise",
+        "D": "Instead of"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "stem": "If the house were bigger, we _____ room for that nice sofa.",
+      "options": {
+        "A": "will have",
+        "B": "would have",
+        "C": "have",
+        "D": "had"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "stem": "He _____ the urological unit for an enlarged prostate last night.",
+      "options": {
+        "A": "admitted to",
+        "B": "was admitted to",
+        "C": "is admitted himself",
+        "D": "is admitted"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "stem": "_____ by the lack of interest in his proposal, he proceeded to put forward his alternative idea.",
+      "options": {
+        "A": "Discouraging",
+        "B": "Had discouraged",
+        "C": "Was discouraged",
+        "D": "Discouraged"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "stem": "She is the author _____ self-help book is gaining global recognition.",
+      "options": {
+        "A": "whose",
+        "B": "whom",
+        "C": "who",
+        "D": "which"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "stem": "Nowadays the video interviews are becoming _____ popular in the recruitment process.",
+      "options": {
+        "A": "increasing",
+        "B": "increase",
+        "C": "increasingly",
+        "D": "increased"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "stem": "By the time his boss _____ back from Singapore, he will already have finished the project.",
+      "options": {
+        "A": "gets",
+        "B": "got",
+        "C": "will get",
+        "D": "gotten"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "stem": "The owner of the monkey has been criticized _____ the animal to a small cage.",
+      "options": {
+        "A": "confines",
+        "B": "had confined",
+        "C": "for confining",
+        "D": "may confine"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "stem": "Choose the best answer for blank 21.",
+      "options": {
+        "A": "antisepsis",
+        "B": "antiknock",
+        "C": "antihero",
+        "D": "antipathy"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "An equally significant breakthrough resulting from Pasteur’s work was the idea of __21__ —killing bacteria on surgical instruments and other surfaces rather than introducing them into a patient’s body during surgery. After several years of hard work, Louis Pasteur’s long career __22__ in an enormously significant contribution to humankind—the vaccine. The concept of vaccination had existed at least since the end of the 18th century, when the English physician Edward Jenner noticed that people who had come down with a disease from cattle called cowpox were less likely to __23__ smallpox. Jenner began to introduce material from infected cows into people, with some positive results. Pasteur pursued Jenner’s idea and took one step forward by studying fowl cholera, a disease fatal to chickens. His experiments were interrupted by a summer vacation, and when Pasteur returned to the laboratory, he found that his cholera cultures were no longer lethal. In addition, he found that chickens __24__ this new weakened strain of the disease were not killed when they were later exposed to a lethal cholera culture. Pasteur’s work with weakened forms of diseases soon resulted in a vaccine against rabies. The vaccine famously saved the life of a shepherd boy named Joseph Meister when it __25__ after an attack by a rabid dog. Eventually, the knowledge that microscopic germs were the source of disease and infection led to vaccines to fight typhus, polio, measles, and other deadly diseases."
+    },
+    {
+      "number": 22,
+      "stem": "Choose the best answer for blank 22.",
+      "options": {
+        "A": "segmented",
+        "B": "starved",
+        "C": "audited",
+        "D": "culminated"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "An equally significant breakthrough resulting from Pasteur’s work was the idea of __21__ —killing bacteria on surgical instruments and other surfaces rather than introducing them into a patient’s body during surgery. After several years of hard work, Louis Pasteur’s long career __22__ in an enormously significant contribution to humankind—the vaccine. The concept of vaccination had existed at least since the end of the 18th century, when the English physician Edward Jenner noticed that people who had come down with a disease from cattle called cowpox were less likely to __23__ smallpox. Jenner began to introduce material from infected cows into people, with some positive results. Pasteur pursued Jenner’s idea and took one step forward by studying fowl cholera, a disease fatal to chickens. His experiments were interrupted by a summer vacation, and when Pasteur returned to the laboratory, he found that his cholera cultures were no longer lethal. In addition, he found that chickens __24__ this new weakened strain of the disease were not killed when they were later exposed to a lethal cholera culture. Pasteur’s work with weakened forms of diseases soon resulted in a vaccine against rabies. The vaccine famously saved the life of a shepherd boy named Joseph Meister when it __25__ after an attack by a rabid dog. Eventually, the knowledge that microscopic germs were the source of disease and infection led to vaccines to fight typhus, polio, measles, and other deadly diseases."
+    },
+    {
+      "number": 23,
+      "stem": "Choose the best answer for blank 23.",
+      "options": {
+        "A": "tally",
+        "B": "flash",
+        "C": "contract",
+        "D": "complete"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "An equally significant breakthrough resulting from Pasteur’s work was the idea of __21__ —killing bacteria on surgical instruments and other surfaces rather than introducing them into a patient’s body during surgery. After several years of hard work, Louis Pasteur’s long career __22__ in an enormously significant contribution to humankind—the vaccine. The concept of vaccination had existed at least since the end of the 18th century, when the English physician Edward Jenner noticed that people who had come down with a disease from cattle called cowpox were less likely to __23__ smallpox. Jenner began to introduce material from infected cows into people, with some positive results. Pasteur pursued Jenner’s idea and took one step forward by studying fowl cholera, a disease fatal to chickens. His experiments were interrupted by a summer vacation, and when Pasteur returned to the laboratory, he found that his cholera cultures were no longer lethal. In addition, he found that chickens __24__ this new weakened strain of the disease were not killed when they were later exposed to a lethal cholera culture. Pasteur’s work with weakened forms of diseases soon resulted in a vaccine against rabies. The vaccine famously saved the life of a shepherd boy named Joseph Meister when it __25__ after an attack by a rabid dog. Eventually, the knowledge that microscopic germs were the source of disease and infection led to vaccines to fight typhus, polio, measles, and other deadly diseases."
+    },
+    {
+      "number": 24,
+      "stem": "Choose the best answer for blank 24.",
+      "options": {
+        "A": "is exposing",
+        "B": "exposed to",
+        "C": "exposing",
+        "D": "was exposing"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "An equally significant breakthrough resulting from Pasteur’s work was the idea of __21__ —killing bacteria on surgical instruments and other surfaces rather than introducing them into a patient’s body during surgery. After several years of hard work, Louis Pasteur’s long career __22__ in an enormously significant contribution to humankind—the vaccine. The concept of vaccination had existed at least since the end of the 18th century, when the English physician Edward Jenner noticed that people who had come down with a disease from cattle called cowpox were less likely to __23__ smallpox. Jenner began to introduce material from infected cows into people, with some positive results. Pasteur pursued Jenner’s idea and took one step forward by studying fowl cholera, a disease fatal to chickens. His experiments were interrupted by a summer vacation, and when Pasteur returned to the laboratory, he found that his cholera cultures were no longer lethal. In addition, he found that chickens __24__ this new weakened strain of the disease were not killed when they were later exposed to a lethal cholera culture. Pasteur’s work with weakened forms of diseases soon resulted in a vaccine against rabies. The vaccine famously saved the life of a shepherd boy named Joseph Meister when it __25__ after an attack by a rabid dog. Eventually, the knowledge that microscopic germs were the source of disease and infection led to vaccines to fight typhus, polio, measles, and other deadly diseases."
+    },
+    {
+      "number": 25,
+      "stem": "Choose the best answer for blank 25.",
+      "options": {
+        "A": "are administering",
+        "B": "is spared",
+        "C": "was sparing",
+        "D": "was administered"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "An equally significant breakthrough resulting from Pasteur’s work was the idea of __21__ —killing bacteria on surgical instruments and other surfaces rather than introducing them into a patient’s body during surgery. After several years of hard work, Louis Pasteur’s long career __22__ in an enormously significant contribution to humankind—the vaccine. The concept of vaccination had existed at least since the end of the 18th century, when the English physician Edward Jenner noticed that people who had come down with a disease from cattle called cowpox were less likely to __23__ smallpox. Jenner began to introduce material from infected cows into people, with some positive results. Pasteur pursued Jenner’s idea and took one step forward by studying fowl cholera, a disease fatal to chickens. His experiments were interrupted by a summer vacation, and when Pasteur returned to the laboratory, he found that his cholera cultures were no longer lethal. In addition, he found that chickens __24__ this new weakened strain of the disease were not killed when they were later exposed to a lethal cholera culture. Pasteur’s work with weakened forms of diseases soon resulted in a vaccine against rabies. The vaccine famously saved the life of a shepherd boy named Joseph Meister when it __25__ after an attack by a rabid dog. Eventually, the knowledge that microscopic germs were the source of disease and infection led to vaccines to fight typhus, polio, measles, and other deadly diseases."
+    },
+    {
+      "number": 26,
+      "stem": "Choose the best answer for blank 26.",
+      "options": {
+        "A": "degrade",
+        "B": "calm",
+        "C": "attach",
+        "D": "attack"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Today’s robots must be precisely programmed to __26__ a car part or even help perform surgeries. But when it comes to __27__ an object they have not touched before, such as an egg, they often fail. Now, engineers have come up with a solution to overcome that limitation. Artificial Fingertips like TacTip could enable robots to __28__ objects of all shapes and sizes without such programming.\n\nThe researchers are optimistic that TacTip will shrink. Cameras and microphones are getting smaller all the time, and 3D printing techniques are enabling thinner layers. They believe that such smaller devices might approximate human “feel” even more because they would be able to __29__ finer textures and thus be more dexterous. This research has explored how the skin’s nerve endings __30__ what they sense to get the fingers to catch a ball slipping through our fingers or pick up an origami crane without crushing it."
+    },
+    {
+      "number": 27,
+      "stem": "Choose the best answer for blank 27.",
+      "options": {
+        "A": "picking up",
+        "B": "pick up",
+        "C": "picked up",
+        "D": "have picking up"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Today’s robots must be precisely programmed to __26__ a car part or even help perform surgeries. But when it comes to __27__ an object they have not touched before, such as an egg, they often fail. Now, engineers have come up with a solution to overcome that limitation. Artificial Fingertips like TacTip could enable robots to __28__ objects of all shapes and sizes without such programming.\n\nThe researchers are optimistic that TacTip will shrink. Cameras and microphones are getting smaller all the time, and 3D printing techniques are enabling thinner layers. They believe that such smaller devices might approximate human “feel” even more because they would be able to __29__ finer textures and thus be more dexterous. This research has explored how the skin’s nerve endings __30__ what they sense to get the fingers to catch a ball slipping through our fingers or pick up an origami crane without crushing it."
+    },
+    {
+      "number": 28,
+      "stem": "Choose the best answer for blank 28.",
+      "options": {
+        "A": "neutralize",
+        "B": "falsify",
+        "C": "defy",
+        "D": "handle"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Today’s robots must be precisely programmed to __26__ a car part or even help perform surgeries. But when it comes to __27__ an object they have not touched before, such as an egg, they often fail. Now, engineers have come up with a solution to overcome that limitation. Artificial Fingertips like TacTip could enable robots to __28__ objects of all shapes and sizes without such programming.\n\nThe researchers are optimistic that TacTip will shrink. Cameras and microphones are getting smaller all the time, and 3D printing techniques are enabling thinner layers. They believe that such smaller devices might approximate human “feel” even more because they would be able to __29__ finer textures and thus be more dexterous. This research has explored how the skin’s nerve endings __30__ what they sense to get the fingers to catch a ball slipping through our fingers or pick up an origami crane without crushing it."
+    },
+    {
+      "number": 29,
+      "stem": "Choose the best answer for blank 29.",
+      "options": {
+        "A": "detect",
+        "B": "liberate",
+        "C": "stomp",
+        "D": "evacuate"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Today’s robots must be precisely programmed to __26__ a car part or even help perform surgeries. But when it comes to __27__ an object they have not touched before, such as an egg, they often fail. Now, engineers have come up with a solution to overcome that limitation. Artificial Fingertips like TacTip could enable robots to __28__ objects of all shapes and sizes without such programming.\n\nThe researchers are optimistic that TacTip will shrink. Cameras and microphones are getting smaller all the time, and 3D printing techniques are enabling thinner layers. They believe that such smaller devices might approximate human “feel” even more because they would be able to __29__ finer textures and thus be more dexterous. This research has explored how the skin’s nerve endings __30__ what they sense to get the fingers to catch a ball slipping through our fingers or pick up an origami crane without crushing it."
+    },
+    {
+      "number": 30,
+      "stem": "Choose the best answer for blank 30.",
+      "options": {
+        "A": "flirt",
+        "B": "translate",
+        "C": "proclaim",
+        "D": "stagger"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Today’s robots must be precisely programmed to __26__ a car part or even help perform surgeries. But when it comes to __27__ an object they have not touched before, such as an egg, they often fail. Now, engineers have come up with a solution to overcome that limitation. Artificial Fingertips like TacTip could enable robots to __28__ objects of all shapes and sizes without such programming.\n\nThe researchers are optimistic that TacTip will shrink. Cameras and microphones are getting smaller all the time, and 3D printing techniques are enabling thinner layers. They believe that such smaller devices might approximate human “feel” even more because they would be able to __29__ finer textures and thus be more dexterous. This research has explored how the skin’s nerve endings __30__ what they sense to get the fingers to catch a ball slipping through our fingers or pick up an origami crane without crushing it."
+    },
+    {
+      "number": 31,
+      "stem": "Choose the best answer for blank 31.",
+      "options": {
+        "A": "preempted",
+        "B": "proved",
+        "C": "scattered",
+        "D": "warranted"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Before modern Homo sapiens migrated out of Africa perhaps 60,000 years ago, scientists tell us that another group, Neanderthals, had occupied Europe and Asia for maybe 200,000 years. Although there were probably no more than 15,000 of them at their population’s peak, groups of Neanderthals were __31__ over an immense area throughout Europe, into the Middle East, and even as far east as Mongolia. In 1856, the first Neanderthal bones were found buried in Germany’s Neander Valley by workers digging for stones. These thick bones indicated that Neanderthals were shorter than modern humans, but physically stronger. Their tools were rough and simple, and not as __32__ as those of later Homo sapiens. Additionally, their food was not as varied; the __33__ of their diet was the meat of large and medium-sized animals. At some point after modern humans entered Europe and Asia, the Neanderthals __34__ from Earth; the reason for their disappearance remains a mystery. There are, however, a number of theories. As modern Homo sapiens __35__ their lands, they may have killed the Neanderthals off. Other possible causes include diseases introduced by the newcomers, or climate change."
+    },
+    {
+      "number": 32,
+      "stem": "Choose the best answer for blank 32.",
+      "options": {
+        "A": "refined",
+        "B": "hypnotic",
+        "C": "tentative",
+        "D": "envious"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Before modern Homo sapiens migrated out of Africa perhaps 60,000 years ago, scientists tell us that another group, Neanderthals, had occupied Europe and Asia for maybe 200,000 years. Although there were probably no more than 15,000 of them at their population’s peak, groups of Neanderthals were __31__ over an immense area throughout Europe, into the Middle East, and even as far east as Mongolia. In 1856, the first Neanderthal bones were found buried in Germany’s Neander Valley by workers digging for stones. These thick bones indicated that Neanderthals were shorter than modern humans, but physically stronger. Their tools were rough and simple, and not as __32__ as those of later Homo sapiens. Additionally, their food was not as varied; the __33__ of their diet was the meat of large and medium-sized animals. At some point after modern humans entered Europe and Asia, the Neanderthals __34__ from Earth; the reason for their disappearance remains a mystery. There are, however, a number of theories. As modern Homo sapiens __35__ their lands, they may have killed the Neanderthals off. Other possible causes include diseases introduced by the newcomers, or climate change."
+    },
+    {
+      "number": 33,
+      "stem": "Choose the best answer for blank 33.",
+      "options": {
+        "A": "veil",
+        "B": "bulk",
+        "C": "hurdle",
+        "D": "repair"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Before modern Homo sapiens migrated out of Africa perhaps 60,000 years ago, scientists tell us that another group, Neanderthals, had occupied Europe and Asia for maybe 200,000 years. Although there were probably no more than 15,000 of them at their population’s peak, groups of Neanderthals were __31__ over an immense area throughout Europe, into the Middle East, and even as far east as Mongolia. In 1856, the first Neanderthal bones were found buried in Germany’s Neander Valley by workers digging for stones. These thick bones indicated that Neanderthals were shorter than modern humans, but physically stronger. Their tools were rough and simple, and not as __32__ as those of later Homo sapiens. Additionally, their food was not as varied; the __33__ of their diet was the meat of large and medium-sized animals. At some point after modern humans entered Europe and Asia, the Neanderthals __34__ from Earth; the reason for their disappearance remains a mystery. There are, however, a number of theories. As modern Homo sapiens __35__ their lands, they may have killed the Neanderthals off. Other possible causes include diseases introduced by the newcomers, or climate change."
+    },
+    {
+      "number": 34,
+      "stem": "Choose the best answer for blank 34.",
+      "options": {
+        "A": "estimated",
+        "B": "expedited",
+        "C": "vanished",
+        "D": "developed"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Before modern Homo sapiens migrated out of Africa perhaps 60,000 years ago, scientists tell us that another group, Neanderthals, had occupied Europe and Asia for maybe 200,000 years. Although there were probably no more than 15,000 of them at their population’s peak, groups of Neanderthals were __31__ over an immense area throughout Europe, into the Middle East, and even as far east as Mongolia. In 1856, the first Neanderthal bones were found buried in Germany’s Neander Valley by workers digging for stones. These thick bones indicated that Neanderthals were shorter than modern humans, but physically stronger. Their tools were rough and simple, and not as __32__ as those of later Homo sapiens. Additionally, their food was not as varied; the __33__ of their diet was the meat of large and medium-sized animals. At some point after modern humans entered Europe and Asia, the Neanderthals __34__ from Earth; the reason for their disappearance remains a mystery. There are, however, a number of theories. As modern Homo sapiens __35__ their lands, they may have killed the Neanderthals off. Other possible causes include diseases introduced by the newcomers, or climate change."
+    },
+    {
+      "number": 35,
+      "stem": "Choose the best answer for blank 35.",
+      "options": {
+        "A": "soaked",
+        "B": "imitated",
+        "C": "scratched",
+        "D": "conquered"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Before modern Homo sapiens migrated out of Africa perhaps 60,000 years ago, scientists tell us that another group, Neanderthals, had occupied Europe and Asia for maybe 200,000 years. Although there were probably no more than 15,000 of them at their population’s peak, groups of Neanderthals were __31__ over an immense area throughout Europe, into the Middle East, and even as far east as Mongolia. In 1856, the first Neanderthal bones were found buried in Germany’s Neander Valley by workers digging for stones. These thick bones indicated that Neanderthals were shorter than modern humans, but physically stronger. Their tools were rough and simple, and not as __32__ as those of later Homo sapiens. Additionally, their food was not as varied; the __33__ of their diet was the meat of large and medium-sized animals. At some point after modern humans entered Europe and Asia, the Neanderthals __34__ from Earth; the reason for their disappearance remains a mystery. There are, however, a number of theories. As modern Homo sapiens __35__ their lands, they may have killed the Neanderthals off. Other possible causes include diseases introduced by the newcomers, or climate change."
+    },
+    {
+      "number": 36,
+      "stem": "According to the text, who were the first people to record historical events and write literary works?",
+      "options": {
+        "A": "Sumerians",
+        "B": "Asia-Pacific Islanders",
+        "C": "Egyptians",
+        "D": "Iraqis"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Meaning “land between the rivers,” Mesopotamia is widely considered to be the cradle of civilization. It was here, in 5000 B.C., that people settled into an agricultural lifestyle by the mighty Tigris and Euphrates rivers. Because there was little rain, the people depended on these rivers for their survival. In particular, the Mesopotamians created canal channels to distribute the flood waters that flowed for a short duration each year to water their crops; the efficiency of their irrigation systems allowed their society to flourish in spite of little rainfall. This enables them to create the world’s first towns and cities. At the center of each town stood a temple complex with food stores, a treasury, and living spaces, all incorporated into the overall design. Over time, these towns evolved into city-states, eventually becoming an empire.\n\nIn the beginning, there arose a need to keep reliable records of daily commodities traded; and out of this need, cuneiform－a wedge-shaped writing system－was invented. Later, this special writing system proved to be very versatile and quickly spread to uses other than documenting daily business transactions; for instance, the Sumerian scribed to record daily major life events and to write the first major literary work known to Western civilization. Perhaps the best known of Mesopotamia’s civilizations was Babylon. During the second millennia B.C., it rose from a regional capital to become the center of a kingdom that stretched across southern Iraq and beyond. Its king, Hammurabi, left his mark with a remarkable collection of laws. Hammurabi’s code defined the constraints of private property, as well as legal decisions for crimes, and family disputes.\n\nAlthough its architecture was eventually lost to the sands of time, Mesopotamia left a legacy of law, literature, and engineering, for modern civilizations to build on. In fact, much of what we know of that chapter in the region’s history has come from excavations of ruined cities, supplemented by recent discovery and written translations of Mesopotamia clay tablet texts."
+    },
+    {
+      "number": 37,
+      "stem": "How did the ancient Mesopotamians survive in a land with little rainfall?",
+      "options": {
+        "A": "They built towns with a palace at their center.",
+        "B": "They built efficient watering systems.",
+        "C": "They got the rain through the help of their prophets.",
+        "D": "They settled into a war lifestyle."
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Meaning “land between the rivers,” Mesopotamia is widely considered to be the cradle of civilization. It was here, in 5000 B.C., that people settled into an agricultural lifestyle by the mighty Tigris and Euphrates rivers. Because there was little rain, the people depended on these rivers for their survival. In particular, the Mesopotamians created canal channels to distribute the flood waters that flowed for a short duration each year to water their crops; the efficiency of their irrigation systems allowed their society to flourish in spite of little rainfall. This enables them to create the world’s first towns and cities. At the center of each town stood a temple complex with food stores, a treasury, and living spaces, all incorporated into the overall design. Over time, these towns evolved into city-states, eventually becoming an empire.\n\nIn the beginning, there arose a need to keep reliable records of daily commodities traded; and out of this need, cuneiform－a wedge-shaped writing system－was invented. Later, this special writing system proved to be very versatile and quickly spread to uses other than documenting daily business transactions; for instance, the Sumerian scribed to record daily major life events and to write the first major literary work known to Western civilization. Perhaps the best known of Mesopotamia’s civilizations was Babylon. During the second millennia B.C., it rose from a regional capital to become the center of a kingdom that stretched across southern Iraq and beyond. Its king, Hammurabi, left his mark with a remarkable collection of laws. Hammurabi’s code defined the constraints of private property, as well as legal decisions for crimes, and family disputes.\n\nAlthough its architecture was eventually lost to the sands of time, Mesopotamia left a legacy of law, literature, and engineering, for modern civilizations to build on. In fact, much of what we know of that chapter in the region’s history has come from excavations of ruined cities, supplemented by recent discovery and written translations of Mesopotamia clay tablet texts."
+    },
+    {
+      "number": 38,
+      "stem": "Why was cuneiform initially invented?",
+      "options": {
+        "A": "to notate Mesopotamian music",
+        "B": "to record the epic of Gilgamesh",
+        "C": "to keep records of goods and business transactions",
+        "D": "to portray the beauty of natural scenery"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Meaning “land between the rivers,” Mesopotamia is widely considered to be the cradle of civilization. It was here, in 5000 B.C., that people settled into an agricultural lifestyle by the mighty Tigris and Euphrates rivers. Because there was little rain, the people depended on these rivers for their survival. In particular, the Mesopotamians created canal channels to distribute the flood waters that flowed for a short duration each year to water their crops; the efficiency of their irrigation systems allowed their society to flourish in spite of little rainfall. This enables them to create the world’s first towns and cities. At the center of each town stood a temple complex with food stores, a treasury, and living spaces, all incorporated into the overall design. Over time, these towns evolved into city-states, eventually becoming an empire.\n\nIn the beginning, there arose a need to keep reliable records of daily commodities traded; and out of this need, cuneiform－a wedge-shaped writing system－was invented. Later, this special writing system proved to be very versatile and quickly spread to uses other than documenting daily business transactions; for instance, the Sumerian scribed to record daily major life events and to write the first major literary work known to Western civilization. Perhaps the best known of Mesopotamia’s civilizations was Babylon. During the second millennia B.C., it rose from a regional capital to become the center of a kingdom that stretched across southern Iraq and beyond. Its king, Hammurabi, left his mark with a remarkable collection of laws. Hammurabi’s code defined the constraints of private property, as well as legal decisions for crimes, and family disputes.\n\nAlthough its architecture was eventually lost to the sands of time, Mesopotamia left a legacy of law, literature, and engineering, for modern civilizations to build on. In fact, much of what we know of that chapter in the region’s history has come from excavations of ruined cities, supplemented by recent discovery and written translations of Mesopotamia clay tablet texts.",
+      "stemUnderlines": [
+        [
+          8,
+          17
+        ]
+      ]
+    },
+    {
+      "number": 39,
+      "stem": "In what field was Hammurabi most famous for?",
+      "options": {
+        "A": "architecture",
+        "B": "engineering",
+        "C": "medicine",
+        "D": "law"
+      },
+      "answer": "D",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Meaning “land between the rivers,” Mesopotamia is widely considered to be the cradle of civilization. It was here, in 5000 B.C., that people settled into an agricultural lifestyle by the mighty Tigris and Euphrates rivers. Because there was little rain, the people depended on these rivers for their survival. In particular, the Mesopotamians created canal channels to distribute the flood waters that flowed for a short duration each year to water their crops; the efficiency of their irrigation systems allowed their society to flourish in spite of little rainfall. This enables them to create the world’s first towns and cities. At the center of each town stood a temple complex with food stores, a treasury, and living spaces, all incorporated into the overall design. Over time, these towns evolved into city-states, eventually becoming an empire.\n\nIn the beginning, there arose a need to keep reliable records of daily commodities traded; and out of this need, cuneiform－a wedge-shaped writing system－was invented. Later, this special writing system proved to be very versatile and quickly spread to uses other than documenting daily business transactions; for instance, the Sumerian scribed to record daily major life events and to write the first major literary work known to Western civilization. Perhaps the best known of Mesopotamia’s civilizations was Babylon. During the second millennia B.C., it rose from a regional capital to become the center of a kingdom that stretched across southern Iraq and beyond. Its king, Hammurabi, left his mark with a remarkable collection of laws. Hammurabi’s code defined the constraints of private property, as well as legal decisions for crimes, and family disputes.\n\nAlthough its architecture was eventually lost to the sands of time, Mesopotamia left a legacy of law, literature, and engineering, for modern civilizations to build on. In fact, much of what we know of that chapter in the region’s history has come from excavations of ruined cities, supplemented by recent discovery and written translations of Mesopotamia clay tablet texts."
+    },
+    {
+      "number": 40,
+      "stem": "What can we infer from the phrase lost to the sands of time in the context of the last paragraph?",
+      "options": {
+        "A": "Written records of Mesopotamia such as those translation texts on tablets can no longer be found.",
+        "B": "Mesopotamia’s culture is completely destroyed and has no bearing at all on any modern civilizations.",
+        "C": "The great city of Mesopotamia has been eroded by sandstorms.",
+        "D": "Ancient Mesopotamia buildings could only be recovered from the historical records and remains."
+      },
+      "answer": "D",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Meaning “land between the rivers,” Mesopotamia is widely considered to be the cradle of civilization. It was here, in 5000 B.C., that people settled into an agricultural lifestyle by the mighty Tigris and Euphrates rivers. Because there was little rain, the people depended on these rivers for their survival. In particular, the Mesopotamians created canal channels to distribute the flood waters that flowed for a short duration each year to water their crops; the efficiency of their irrigation systems allowed their society to flourish in spite of little rainfall. This enables them to create the world’s first towns and cities. At the center of each town stood a temple complex with food stores, a treasury, and living spaces, all incorporated into the overall design. Over time, these towns evolved into city-states, eventually becoming an empire.\n\nIn the beginning, there arose a need to keep reliable records of daily commodities traded; and out of this need, cuneiform－a wedge-shaped writing system－was invented. Later, this special writing system proved to be very versatile and quickly spread to uses other than documenting daily business transactions; for instance, the Sumerian scribed to record daily major life events and to write the first major literary work known to Western civilization. Perhaps the best known of Mesopotamia’s civilizations was Babylon. During the second millennia B.C., it rose from a regional capital to become the center of a kingdom that stretched across southern Iraq and beyond. Its king, Hammurabi, left his mark with a remarkable collection of laws. Hammurabi’s code defined the constraints of private property, as well as legal decisions for crimes, and family disputes.\n\nAlthough its architecture was eventually lost to the sands of time, Mesopotamia left a legacy of law, literature, and engineering, for modern civilizations to build on. In fact, much of what we know of that chapter in the region’s history has come from excavations of ruined cities, supplemented by recent discovery and written translations of Mesopotamia clay tablet texts.",
+      "stemUnderlines": [
+        [
+          34,
+          59
+        ]
+      ]
+    },
+    {
+      "number": 41,
+      "stem": "What is the main purpose of the article?",
+      "options": {
+        "A": "To illustrate the aesthetic aspect of memes",
+        "B": "To define memes and to discuss their applications and impacts",
+        "C": "To highlight the impact of memes on global warming",
+        "D": "To persuade readers to stop using memes"
+      },
+      "answer": "B",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Most of us think of memes as silly things. Fads that fly around the internet and make us laugh for a moment before we forget them. Some memes last a while; some are all over the internet one day and are gone the next. First, let’s consider what a meme is. It’s an idea or a piece of culture—often a picture with some text—that can be passed from person to person. A meme is something that people repeat and imitate, but also adapt along the way. The meme’s power lies in the fact that it can spread so rapidly. There are several reasons for this. First of all, a meme provokes an instant reaction, usually laughter, sometimes shock or empathy, and that makes people want to share it. Second, a meme conveys information or feelings concisely. Instead of writing a long post about how bored you are, you can post a meme like this: It may make your friends laugh, but it also tells them how you’re feeling. Another reason why memes are powerful is that they allow for creativity and self-expression, because people don’t just share them, they also adapt them.\n\nMemes are a powerful way to spread ideas, so naturally, they’re also used for more serious messages. Images like a polar bear on a small iceberg have been used to comment on important issues, such as global warming. Now, does this particular polar bear’s situation have anything to do with global warming? Maybe. Maybe not. But if not, is it wrong for the image to be used this way if it gets your message across? What do you think? Some people argue that the way memes spread ideas so quickly can be a positive force for good, helping to raise awareness and build support for social movements, while others say that memes, at best, oversimplify complex situations, and at worst are a source of viral false information. At the very least, we need to think before we click that share button. What are we participating in, and why? Is it just for a quick laugh or a tug at the heart? Or is it something more powerful?"
+    },
+    {
+      "number": 42,
+      "stem": "Which is NOT mentioned as a reason why memes spread fast?",
+      "options": {
+        "A": "emotional resonance",
+        "B": "possibilities and creativities",
+        "C": "long and incomprehensible information",
+        "D": "prompt reaction"
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Most of us think of memes as silly things. Fads that fly around the internet and make us laugh for a moment before we forget them. Some memes last a while; some are all over the internet one day and are gone the next. First, let’s consider what a meme is. It’s an idea or a piece of culture—often a picture with some text—that can be passed from person to person. A meme is something that people repeat and imitate, but also adapt along the way. The meme’s power lies in the fact that it can spread so rapidly. There are several reasons for this. First of all, a meme provokes an instant reaction, usually laughter, sometimes shock or empathy, and that makes people want to share it. Second, a meme conveys information or feelings concisely. Instead of writing a long post about how bored you are, you can post a meme like this: It may make your friends laugh, but it also tells them how you’re feeling. Another reason why memes are powerful is that they allow for creativity and self-expression, because people don’t just share them, they also adapt them.\n\nMemes are a powerful way to spread ideas, so naturally, they’re also used for more serious messages. Images like a polar bear on a small iceberg have been used to comment on important issues, such as global warming. Now, does this particular polar bear’s situation have anything to do with global warming? Maybe. Maybe not. But if not, is it wrong for the image to be used this way if it gets your message across? What do you think? Some people argue that the way memes spread ideas so quickly can be a positive force for good, helping to raise awareness and build support for social movements, while others say that memes, at best, oversimplify complex situations, and at worst are a source of viral false information. At the very least, we need to think before we click that share button. What are we participating in, and why? Is it just for a quick laugh or a tug at the heart? Or is it something more powerful?",
+      "stemUnderlines": [
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    {
+      "number": 43,
+      "stem": "The word provoke in paragraph 2 is closest in meaning to _____?",
+      "options": {
+        "A": "arouse",
+        "B": "boast",
+        "C": "address",
+        "D": "eradicate"
+      },
+      "answer": "A",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Most of us think of memes as silly things. Fads that fly around the internet and make us laugh for a moment before we forget them. Some memes last a while; some are all over the internet one day and are gone the next. First, let’s consider what a meme is. It’s an idea or a piece of culture—often a picture with some text—that can be passed from person to person. A meme is something that people repeat and imitate, but also adapt along the way. The meme’s power lies in the fact that it can spread so rapidly. There are several reasons for this. First of all, a meme provokes an instant reaction, usually laughter, sometimes shock or empathy, and that makes people want to share it. Second, a meme conveys information or feelings concisely. Instead of writing a long post about how bored you are, you can post a meme like this: It may make your friends laugh, but it also tells them how you’re feeling. Another reason why memes are powerful is that they allow for creativity and self-expression, because people don’t just share them, they also adapt them.\n\nMemes are a powerful way to spread ideas, so naturally, they’re also used for more serious messages. Images like a polar bear on a small iceberg have been used to comment on important issues, such as global warming. Now, does this particular polar bear’s situation have anything to do with global warming? Maybe. Maybe not. But if not, is it wrong for the image to be used this way if it gets your message across? What do you think? Some people argue that the way memes spread ideas so quickly can be a positive force for good, helping to raise awareness and build support for social movements, while others say that memes, at best, oversimplify complex situations, and at worst are a source of viral false information. At the very least, we need to think before we click that share button. What are we participating in, and why? Is it just for a quick laugh or a tug at the heart? Or is it something more powerful?",
+      "stemUnderlines": [
+        [
+          9,
+          16
+        ]
+      ]
+    },
+    {
+      "number": 44,
+      "stem": "The word viral in paragraph 2 is closest in meaning to _____?",
+      "options": {
+        "A": "chronic",
+        "B": "furious",
+        "C": "rival",
+        "D": "famous"
+      },
+      "answer": "D",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Most of us think of memes as silly things. Fads that fly around the internet and make us laugh for a moment before we forget them. Some memes last a while; some are all over the internet one day and are gone the next. First, let’s consider what a meme is. It’s an idea or a piece of culture—often a picture with some text—that can be passed from person to person. A meme is something that people repeat and imitate, but also adapt along the way. The meme’s power lies in the fact that it can spread so rapidly. There are several reasons for this. First of all, a meme provokes an instant reaction, usually laughter, sometimes shock or empathy, and that makes people want to share it. Second, a meme conveys information or feelings concisely. Instead of writing a long post about how bored you are, you can post a meme like this: It may make your friends laugh, but it also tells them how you’re feeling. Another reason why memes are powerful is that they allow for creativity and self-expression, because people don’t just share them, they also adapt them.\n\nMemes are a powerful way to spread ideas, so naturally, they’re also used for more serious messages. Images like a polar bear on a small iceberg have been used to comment on important issues, such as global warming. Now, does this particular polar bear’s situation have anything to do with global warming? Maybe. Maybe not. But if not, is it wrong for the image to be used this way if it gets your message across? What do you think? Some people argue that the way memes spread ideas so quickly can be a positive force for good, helping to raise awareness and build support for social movements, while others say that memes, at best, oversimplify complex situations, and at worst are a source of viral false information. At the very least, we need to think before we click that share button. What are we participating in, and why? Is it just for a quick laugh or a tug at the heart? Or is it something more powerful?",
+      "stemUnderlines": [
+        [
+          9,
+          14
+        ]
+      ]
+    },
+    {
+      "number": 45,
+      "stem": "What is suggested about the polar bear meme?",
+      "options": {
+        "A": "It empowers the social movement against polar bears.",
+        "B": "It unequivocally helps people reach the consensus on how to commute in a city.",
+        "C": "It gets people’s attention but the authorities blow it off.",
+        "D": "It fails to address the complex relations between polar bears and global warming."
+      },
+      "answer": "D",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Most of us think of memes as silly things. Fads that fly around the internet and make us laugh for a moment before we forget them. Some memes last a while; some are all over the internet one day and are gone the next. First, let’s consider what a meme is. It’s an idea or a piece of culture—often a picture with some text—that can be passed from person to person. A meme is something that people repeat and imitate, but also adapt along the way. The meme’s power lies in the fact that it can spread so rapidly. There are several reasons for this. First of all, a meme provokes an instant reaction, usually laughter, sometimes shock or empathy, and that makes people want to share it. Second, a meme conveys information or feelings concisely. Instead of writing a long post about how bored you are, you can post a meme like this: It may make your friends laugh, but it also tells them how you’re feeling. Another reason why memes are powerful is that they allow for creativity and self-expression, because people don’t just share them, they also adapt them.\n\nMemes are a powerful way to spread ideas, so naturally, they’re also used for more serious messages. Images like a polar bear on a small iceberg have been used to comment on important issues, such as global warming. Now, does this particular polar bear’s situation have anything to do with global warming? Maybe. Maybe not. But if not, is it wrong for the image to be used this way if it gets your message across? What do you think? Some people argue that the way memes spread ideas so quickly can be a positive force for good, helping to raise awareness and build support for social movements, while others say that memes, at best, oversimplify complex situations, and at worst are a source of viral false information. At the very least, we need to think before we click that share button. What are we participating in, and why? Is it just for a quick laugh or a tug at the heart? Or is it something more powerful?"
+    },
+    {
+      "number": 46,
+      "stem": "What might be the best title for this article?",
+      "options": {
+        "A": "Nixon’s success in Cancer Prevention",
+        "B": "We should value prevention treatment",
+        "C": "The patient rights in the United States",
+        "D": "The future of the AIDS intervention"
+      },
+      "answer": "B",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In 1969, the Citizens Committee for the Conquest of Cancer, inspired by the success that year of the Apollo 11 space mission and propelled by the indomitable philanthropist Mary Lasker, conceived of a “moon shot” for cancer. That December, the group ran a full-page ad in The Washington Post and The New York Times: “Mr. Nixon: You can cure cancer.” At the time, a cure was perceived to be imminent.\n\nPresident Richard Nixon’s grandiloquent response in his 1971 State of the Union address: “The time has come in America when the same kind of concentrated effort that split the atom and took man to the moon should be turned toward conquering this dread disease. Let us make a total national commitment to achieve this goal.”\n\nBut the War on Cancer, as the moon shot was called, didn’t reach its goal. Partly, that was because “cure” was an erroneous target. Cancer is not one disease, but more than 200. “We talk about a ‘cure’ for cancer, but no one would ever use the term ‘cure’ for infectious disease —they would talk about a cure for AIDS or TB or malaria,” says the Harvard Chan School’s Giovannucci. “You have to think about these diseases one by one.” More fundamentally, the War on Cancer failed because it spent far too little on cancer prevention and cancer prevention research.\n\nThere are many reasons why prevention research is unenticing to medical researchers. Most societies are reactive, rather than proactive, toward the problems they face. This explains why the final phases of the research on reactive treatment are usually simpler than the research on proactive prevention. Curing a patient with advanced disease is often more dramatic than preventing disease in a healthy person. And perhaps most conspicuously, treatments earn far higher profits than do new diagnostics or prevention measures.\n\n“The way I message this to lawmakers is that our well-being is a gift; we can’t take good health for granted, and prevention is a powerful way to protect that gift. When prevention works, you can enjoy the miracle of a perfectly normal, healthy day,” says Koh. “When I interact with lawmakers, I often ask about whether they have experienced the pain of losing a loved one when it could have been prevented. That usually humanizes the conversation and gives it relevance and immediacy.”"
+    },
+    {
+      "number": 47,
+      "stem": "Which is NOT explicitly listed as a possible reason for cancer prevention to be undervalued?",
+      "options": {
+        "A": "The research on proactive prevention is often more complicated than the research on reactive treatment.",
+        "B": "The prevention research is usually less dramatic than the research on advanced disease.",
+        "C": "The prevention research is not as profitable as reactive medical treatments.",
+        "D": "All lawmakers have already unambiguously recognized the value and need of prevention intervention."
+      },
+      "answer": "D",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In 1969, the Citizens Committee for the Conquest of Cancer, inspired by the success that year of the Apollo 11 space mission and propelled by the indomitable philanthropist Mary Lasker, conceived of a “moon shot” for cancer. That December, the group ran a full-page ad in The Washington Post and The New York Times: “Mr. Nixon: You can cure cancer.” At the time, a cure was perceived to be imminent.\n\nPresident Richard Nixon’s grandiloquent response in his 1971 State of the Union address: “The time has come in America when the same kind of concentrated effort that split the atom and took man to the moon should be turned toward conquering this dread disease. Let us make a total national commitment to achieve this goal.”\n\nBut the War on Cancer, as the moon shot was called, didn’t reach its goal. Partly, that was because “cure” was an erroneous target. Cancer is not one disease, but more than 200. “We talk about a ‘cure’ for cancer, but no one would ever use the term ‘cure’ for infectious disease —they would talk about a cure for AIDS or TB or malaria,” says the Harvard Chan School’s Giovannucci. “You have to think about these diseases one by one.” More fundamentally, the War on Cancer failed because it spent far too little on cancer prevention and cancer prevention research.\n\nThere are many reasons why prevention research is unenticing to medical researchers. Most societies are reactive, rather than proactive, toward the problems they face. This explains why the final phases of the research on reactive treatment are usually simpler than the research on proactive prevention. Curing a patient with advanced disease is often more dramatic than preventing disease in a healthy person. And perhaps most conspicuously, treatments earn far higher profits than do new diagnostics or prevention measures.\n\n“The way I message this to lawmakers is that our well-being is a gift; we can’t take good health for granted, and prevention is a powerful way to protect that gift. When prevention works, you can enjoy the miracle of a perfectly normal, healthy day,” says Koh. “When I interact with lawmakers, I often ask about whether they have experienced the pain of losing a loved one when it could have been prevented. That usually humanizes the conversation and gives it relevance and immediacy.”",
+      "stemUnderlines": [
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    {
+      "number": 48,
+      "stem": "What does unenticing mean?",
+      "options": {
+        "A": "unbelievable",
+        "B": "unhealthy",
+        "C": "unattractive",
+        "D": "unknown"
+      },
+      "answer": "C",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In 1969, the Citizens Committee for the Conquest of Cancer, inspired by the success that year of the Apollo 11 space mission and propelled by the indomitable philanthropist Mary Lasker, conceived of a “moon shot” for cancer. That December, the group ran a full-page ad in The Washington Post and The New York Times: “Mr. Nixon: You can cure cancer.” At the time, a cure was perceived to be imminent.\n\nPresident Richard Nixon’s grandiloquent response in his 1971 State of the Union address: “The time has come in America when the same kind of concentrated effort that split the atom and took man to the moon should be turned toward conquering this dread disease. Let us make a total national commitment to achieve this goal.”\n\nBut the War on Cancer, as the moon shot was called, didn’t reach its goal. Partly, that was because “cure” was an erroneous target. Cancer is not one disease, but more than 200. “We talk about a ‘cure’ for cancer, but no one would ever use the term ‘cure’ for infectious disease —they would talk about a cure for AIDS or TB or malaria,” says the Harvard Chan School’s Giovannucci. “You have to think about these diseases one by one.” More fundamentally, the War on Cancer failed because it spent far too little on cancer prevention and cancer prevention research.\n\nThere are many reasons why prevention research is unenticing to medical researchers. Most societies are reactive, rather than proactive, toward the problems they face. This explains why the final phases of the research on reactive treatment are usually simpler than the research on proactive prevention. Curing a patient with advanced disease is often more dramatic than preventing disease in a healthy person. And perhaps most conspicuously, treatments earn far higher profits than do new diagnostics or prevention measures.\n\n“The way I message this to lawmakers is that our well-being is a gift; we can’t take good health for granted, and prevention is a powerful way to protect that gift. When prevention works, you can enjoy the miracle of a perfectly normal, healthy day,” says Koh. “When I interact with lawmakers, I often ask about whether they have experienced the pain of losing a loved one when it could have been prevented. That usually humanizes the conversation and gives it relevance and immediacy.”",
+      "stemUnderlines": [
+        [
+          10,
+          20
+        ]
+      ]
+    },
+    {
+      "number": 49,
+      "stem": "What is correct about “the moon shot” for cancer in 1969?",
+      "options": {
+        "A": "It promoted the idea that cancer is not treatable.",
+        "B": "Nixon promised to concentrate on finding cures for cancer and he succeeded.",
+        "C": "The author argues that the moon shot hardly reached its goal because of insufficient funding.",
+        "D": "The cancer moon shot project was inspired by the Apollo 11 space mission."
+      },
+      "answer": "D",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In 1969, the Citizens Committee for the Conquest of Cancer, inspired by the success that year of the Apollo 11 space mission and propelled by the indomitable philanthropist Mary Lasker, conceived of a “moon shot” for cancer. That December, the group ran a full-page ad in The Washington Post and The New York Times: “Mr. Nixon: You can cure cancer.” At the time, a cure was perceived to be imminent.\n\nPresident Richard Nixon’s grandiloquent response in his 1971 State of the Union address: “The time has come in America when the same kind of concentrated effort that split the atom and took man to the moon should be turned toward conquering this dread disease. Let us make a total national commitment to achieve this goal.”\n\nBut the War on Cancer, as the moon shot was called, didn’t reach its goal. Partly, that was because “cure” was an erroneous target. Cancer is not one disease, but more than 200. “We talk about a ‘cure’ for cancer, but no one would ever use the term ‘cure’ for infectious disease —they would talk about a cure for AIDS or TB or malaria,” says the Harvard Chan School’s Giovannucci. “You have to think about these diseases one by one.” More fundamentally, the War on Cancer failed because it spent far too little on cancer prevention and cancer prevention research.\n\nThere are many reasons why prevention research is unenticing to medical researchers. Most societies are reactive, rather than proactive, toward the problems they face. This explains why the final phases of the research on reactive treatment are usually simpler than the research on proactive prevention. Curing a patient with advanced disease is often more dramatic than preventing disease in a healthy person. And perhaps most conspicuously, treatments earn far higher profits than do new diagnostics or prevention measures.\n\n“The way I message this to lawmakers is that our well-being is a gift; we can’t take good health for granted, and prevention is a powerful way to protect that gift. When prevention works, you can enjoy the miracle of a perfectly normal, healthy day,” says Koh. “When I interact with lawmakers, I often ask about whether they have experienced the pain of losing a loved one when it could have been prevented. That usually humanizes the conversation and gives it relevance and immediacy.”"
+    },
+    {
+      "number": 50,
+      "stem": "Why did Koh say “When I interact with lawmakers, I often ask about whether they have experienced the pain of losing a loved one when it could have been prevented. That usually humanizes the conversation and gives it relevance and immediacy.”?",
+      "options": {
+        "A": "Koh tried to appeal to the lawmakers’ personal experiences of losing someone they love in order to make them understand how important cancer prevention was.",
+        "B": "Koh did not care so much about if he could engage his audience.",
+        "C": "Koh asked the lawmakers to put aside their personal feelings and to disregard their personal experiences.",
+        "D": "Koh denied that all lawmakers had any experience of losing their loved ones."
+      },
+      "answer": "A",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In 1969, the Citizens Committee for the Conquest of Cancer, inspired by the success that year of the Apollo 11 space mission and propelled by the indomitable philanthropist Mary Lasker, conceived of a “moon shot” for cancer. That December, the group ran a full-page ad in The Washington Post and The New York Times: “Mr. Nixon: You can cure cancer.” At the time, a cure was perceived to be imminent.\n\nPresident Richard Nixon’s grandiloquent response in his 1971 State of the Union address: “The time has come in America when the same kind of concentrated effort that split the atom and took man to the moon should be turned toward conquering this dread disease. Let us make a total national commitment to achieve this goal.”\n\nBut the War on Cancer, as the moon shot was called, didn’t reach its goal. Partly, that was because “cure” was an erroneous target. Cancer is not one disease, but more than 200. “We talk about a ‘cure’ for cancer, but no one would ever use the term ‘cure’ for infectious disease —they would talk about a cure for AIDS or TB or malaria,” says the Harvard Chan School’s Giovannucci. “You have to think about these diseases one by one.” More fundamentally, the War on Cancer failed because it spent far too little on cancer prevention and cancer prevention research.\n\nThere are many reasons why prevention research is unenticing to medical researchers. Most societies are reactive, rather than proactive, toward the problems they face. This explains why the final phases of the research on reactive treatment are usually simpler than the research on proactive prevention. Curing a patient with advanced disease is often more dramatic than preventing disease in a healthy person. And perhaps most conspicuously, treatments earn far higher profits than do new diagnostics or prevention measures.\n\n“The way I message this to lawmakers is that our well-being is a gift; we can’t take good health for granted, and prevention is a powerful way to protect that gift. When prevention works, you can enjoy the miracle of a perfectly normal, healthy day,” says Koh. “When I interact with lawmakers, I often ask about whether they have experienced the pain of losing a loved one when it could have been prevented. That usually humanizes the conversation and gives it relevance and immediacy.”"
+    }
+  ]
+}

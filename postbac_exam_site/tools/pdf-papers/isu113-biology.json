@@ -1,0 +1,760 @@
+{
+  "year": "113",
+  "school": "義守",
+  "subject": "生物",
+  "sourceFile": "113年/義守/生物.pdf",
+  "answerFile": "113年/義守/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 1,
+      "stem": "視錐細胞(Cone cell)密度最高的地方是在下列哪個部位？",
+      "options": {
+        "A": "錐點(conal point)",
+        "B": "視網膜(retina)外圍",
+        "C": "視交叉(optic chiasm)",
+        "D": "中央凹(fovea)"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 1,
+      "stem": "溶體(lysosome)中包括了許多水解酵素(hydrolytic enzymes)，今使用一染劑標定了某種水解酵素X， 在下列何處還有可能發現此染劑的蹤影？",
+      "options": {
+        "A": "細胞核",
+        "B": "核膜",
+        "C": "內質網",
+        "D": "粒線體"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "sourcePage": 1,
+      "stem": "甲群聚中有 100隻個體，其中 90隻屬於物種 A，另外 10隻屬於物種 B；乙群聚中也有 100隻個體，但物種 A、B 各佔一半。請問下列敘述何者正確？",
+      "options": {
+        "A": "甲群聚的多樣性比乙群聚低",
+        "B": "甲群聚的多樣性與乙群聚一樣",
+        "C": "甲群聚的多樣性比乙群聚高",
+        "D": "甲群聚與乙群聚的多樣性無法比較"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 1,
+      "stem": "抗利尿激素(ADH)自血液抵達腎臟後，主要的作用對象是下列何者？",
+      "options": {
+        "A": "腎小球",
+        "B": "近曲小管",
+        "C": "遠曲小管",
+        "D": "集尿管"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "sourcePage": 1,
+      "stem": "某一短日照開花植物的臨界夜長是 8小時，請問下列哪一種週期可以開花？",
+      "options": {
+        "A": "17小時光照／7小時黑暗",
+        "B": "17小時光照／4小時黑暗／短暫光照／3小時黑暗",
+        "C": "15.5小時光照／8.5小時黑暗",
+        "D": "15.5小時光照／4小時黑暗／短暫光照／4.5小時黑暗"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 1,
+      "stem": "花朵大型且常為鮮紅色或黃色，但幾乎沒有氣味的植物，其花的授粉作用，通常要藉由下列何種方式來進行？",
+      "options": {
+        "A": "風力",
+        "B": "蜜蜂",
+        "C": "蛾類",
+        "D": "鳥"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 1,
+      "stem": "已知小鼠SOD基因具有抗氧化功能，今欲將此基因透過基因重組的實驗，以乳糖操縱組(lac operon) 的調控機制，利用大腸桿菌生產純度高的”SOD重組蛋白質(recombinant protein)”，請問在實驗操作過程中，不會用到下列何者？\n(甲)限制酶 (restriction enzyme)\n(乙)解旋酶(helicase)\n(丙)接合酶(ligase)\n(丁)乳糖類似物(IPTG)\n(戊)蛋白質體學(Proteomics)",
+      "options": {
+        "A": "乙戊",
+        "B": "甲丙丁",
+        "C": "乙丁戊",
+        "D": "乙"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 1,
+      "stem": "「蟻蟲草」是一種會寄生在特定螞蟻身上並控制螞蟻行為的真菌，會吸收螞蟻身體的養分，使得螞蟻逐漸死亡，真菌繼續生長，子實體會從頭部長出，破裂並釋放孢子。依據上述，「蟻蟲草」在生態系中扮演下列何種角色？",
+      "options": {
+        "A": "生產者",
+        "B": "消費者兼生產者",
+        "C": "消費者兼分解者",
+        "D": "生產者兼分解者"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "sourcePage": 2,
+      "stem": "有一人的收縮壓是150 mmHg，舒張壓是90 mmHg，請問其平均動脈壓是多少？",
+      "options": {
+        "A": "140 mmHg",
+        "B": "120 mmHg",
+        "C": "110 mmHg",
+        "D": "60 mmHg"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "sourcePage": 2,
+      "stem": "2023年諾貝爾生醫獎頒給兩位開發出 mRNA 疫苗技術的科學家，關於 mRNA 疫苗，下列何者描述最正確？",
+      "options": {
+        "A": "mRNA疫苗是利用 DNA 模板在體外生產的",
+        "B": "mRNA疫苗在體內翻譯成 DNA，改變 DNA 組成",
+        "C": "mRNA疫苗的生產通常比傳統疫苗需要更長的時間",
+        "D": "mRNA疫苗有無傳染性及易保存的優勢"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 2,
+      "stem": "A、B、C、D四個基因位於同一條染色體上，若 A 和 B間之互換率為 7%，A 和 C間之互換率為 29%，A 和 D間之互換率為 25%，B 和 C 間之互換率為 22%，B 和 D間之互換率為 32%，則此四個基因相對順序為何？",
+      "options": {
+        "A": "A B C D",
+        "B": "B A C D",
+        "C": "C A B D",
+        "D": "D A B C"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 2,
+      "stem": "有關真核細胞染色體端粒(telomere)的敘述，下列何者錯誤？",
+      "options": {
+        "A": "人類的端粒是由 TTAGGG 的序列重複出現，排列約數千次",
+        "B": "研究證實端粒縮短與實驗動物的衰老、死亡率和衰老相關疾病有關",
+        "C": "端粒酶可以在端粒的 3′末端添加物種依賴性端粒重複序列",
+        "D": "端粒酶以自身攜帶的 DNA序列當模板，進行 DNA 聚合反應"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 2,
+      "stem": "關於抗體的敘述，下列何者錯誤？",
+      "options": {
+        "A": "血液中含量最多的是 IgG",
+        "B": "主要在腸胃道、呼吸道及泌尿道黏膜層作用的是 IgD",
+        "C": "參與對抗多細胞寄生蟲的是 IgE",
+        "D": "單一分子有最多抗原結合位的是 IgM"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 2,
+      "stem": "關於自體免疫疾病以及病人體內產生的抗體之敘述，下列何者錯誤？",
+      "options": {
+        "A": "針對組蛋白和 DNA 產生抗體可能引起系統性紅斑性狼瘡 (SLE)",
+        "B": "針對β-胰島細胞產生抗體可能引起第二型糖尿病 (Type 2 diabetes)",
+        "C": "針對神經髓鞘產生抗體可能引起多發性硬化症 (Multiple Sclerosis)",
+        "D": "針對類風溼性因子產生抗體可能引起類風溼性關節炎 (Rheumatoid Arthritis)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 2,
+      "stem": "會引起腎素(renin)釋放量增加的原因是下列何者？",
+      "options": {
+        "A": "鈉離子量減少",
+        "B": "腎交感神經活動減少",
+        "C": "腎動脈血壓上升",
+        "D": "醛固酮分泌量增加"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 2,
+      "stem": "死亡後出現肌肉僵硬的現象，主要是因為下列何種因素造成？",
+      "options": {
+        "A": "乳酸堆積",
+        "B": "缺少鈣離子",
+        "C": "肝醣耗盡",
+        "D": "缺少 ATP"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 3,
+      "stem": "Rh血型不合引起的新生兒溶血症， 一般發生的時機是下列何者？",
+      "options": {
+        "A": "Rh陰性母親懷第一胎 Rh陽性胎兒",
+        "B": "Rh陰性母親懷第二胎 Rh陽性胎兒",
+        "C": "Rh陽性母親懷第一胎 Rh陰性胎兒",
+        "D": "Rh陽性母親懷第二胎 Rh陰性胎兒"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 3,
+      "stem": "下列哪一項構造或區域與功能的配對錯誤？",
+      "options": {
+        "A": "邊緣系統／支援多種功能，例如情緒、行為及長期記憶",
+        "B": "延腦／體溫、飢餓及口渴的調控",
+        "C": "小腦／運動和平衡的協調",
+        "D": "胼胝體／左右大腦皮質間的溝通"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 3,
+      "stem": "一般成人腦波圖(EGG)最常會出現α波的時機是下列何者？",
+      "options": {
+        "A": "慢波睡眠期",
+        "B": "快速動眼睡眠期",
+        "C": "閉眼放鬆的清醒狀態",
+        "D": "專注思考的清醒狀態"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 3,
+      "stem": "ATP在細胞中的作用及重要性是下列何者？",
+      "options": {
+        "A": "ATP可以增加磷酸根，從而釋放可用於細胞過程的能量",
+        "B": "ATP將能量儲存在羰基中，當羰基被移除時，能量被釋放",
+        "C": "ATP與水反應，藉由去除磷酸根來釋放細胞所需的能量",
+        "D": "ATP具有長碳氫化合物鏈，對於儲存能量很重要"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 3,
+      "stem": "在一個含有 X-gal(5-bromo-4-chloro-3-indolyl-β-D-galactopyranoside)的培養基上，若細菌表現下列何種酵素，將可水解 X-gal並產生藍色產物？",
+      "options": {
+        "A": "β-glucuronidase",
+        "B": "α-galactosidase",
+        "C": "λ-galactosidase",
+        "D": "β-galactosidase"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 3,
+      "stem": "下列何者最能描述鈉鉀泵(sodium-potassium pump)的功能？",
+      "options": {
+        "A": "藉由主動運輸，將鈉離子從細胞外運輸進入細胞，同時將鉀離子排出細胞",
+        "B": "藉由被動運輸，將鈉離子排出細胞，同時將鉀離子從細胞外運輸進入細胞",
+        "C": "藉由主動運輸，將鈉離子排出細胞，同時將鉀離子從細胞外運輸進入細胞",
+        "D": "藉由被動運輸，將鈉離子從細胞外運輸進入細胞，同時將鉀離子排出細胞"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 3,
+      "stem": "在心電圖(ECG)中，QRS 波群代表下列何種生理事件？",
+      "options": {
+        "A": "心室的收縮",
+        "B": "心房的收縮",
+        "C": "心室的舒張",
+        "D": "心房的舒張"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 3,
+      "stem": "在Real-time qPCR實驗中△Ct₁ = 20，△Ct₂ = 23，則兩個樣本的核酸含量差多少倍？",
+      "options": {
+        "A": "6",
+        "B": "3",
+        "C": "10",
+        "D": "8"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 3,
+      "stem": "若有一人，他的潮氣容積為 500毫升，無效腔為 120毫升，每分鐘的呼吸頻率為 8 次，則他的通氣量(minute ventilation)為多少毫升／分鐘？",
+      "options": {
+        "A": "3040",
+        "B": "4000",
+        "C": "4960",
+        "D": "960"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 3,
+      "stem": "內膜系統為真核生物與原核生物最大的不同，請問下列何者不屬於真核生物的內膜系統？",
+      "options": {
+        "A": "液泡",
+        "B": "內質網",
+        "C": "高基氏體",
+        "D": "粒線體"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 27,
+      "sourcePage": 4,
+      "stem": "在肌肉纖維中，Z 線的主要功能為下列何者？",
+      "options": {
+        "A": "結合肌動蛋白和肌球蛋白",
+        "B": "分隔肌肉纖維的單元",
+        "C": "傳遞神經信號",
+        "D": "吸收鈣離子"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "sourcePage": 4,
+      "stem": "水分子為生命的搖籃，下列何者敘述對水分子而言是錯誤的？",
+      "options": {
+        "A": "水是極性分子，可以與其他極性分子產生氫鍵",
+        "B": "水分子間的氫鍵可以吸收熱能，使溫度上升速度較慢",
+        "C": "水分子離子化形成 H⁺及 OH⁻，H⁺濃度決定溶液的酸鹼度",
+        "D": "水分子蒸發時會放熱，因此身體會流汗"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 4,
+      "stem": "初級淋巴器官為下列何者？",
+      "options": {
+        "A": "脾臟和淋巴結",
+        "B": "胸腺和骨髓",
+        "C": "胸腺和脾臟",
+        "D": "淋巴結和骨髓"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "sourcePage": 4,
+      "stem": "下列何者是光合作用之電子傳遞鏈光系統所產生的產物？",
+      "options": {
+        "A": "H₂O",
+        "B": "NADPH",
+        "C": "ATP",
+        "D": "O₂"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "sourcePage": 4,
+      "stem": "嗅覺神經元主要藉由下列何者將感知到的氣味訊息傳遞到大腦？",
+      "options": {
+        "A": "嗅球",
+        "B": "毛細胞",
+        "C": "桿狀細胞",
+        "D": "顆粒細胞"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "sourcePage": 4,
+      "stem": "下列何者不是由下視丘所分泌的激素？",
+      "options": {
+        "A": "促甲狀腺激素釋放激素(TRH)",
+        "B": "生長激素抑制激素(GHIH)",
+        "C": "促生長激素釋放激素(GHRH)",
+        "D": "促腎上腺皮質激素(ACTH)"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "sourcePage": 4,
+      "stem": "下列何者是基因組的最佳解釋？",
+      "options": {
+        "A": "一個生物體內所有的代謝物",
+        "B": "一個生物體內所有的 DNA序列",
+        "C": "一個生物體內所有的蛋白質",
+        "D": "一個生物體內所有的基因"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "sourcePage": 4,
+      "stem": "關於分類學的命名法，下列敘述何者錯誤？",
+      "options": {
+        "A": "由林奈(Carolus Linnaeus)提出",
+        "B": "第一個詞為生物體種名，第一個字母要用大寫",
+        "C": "第二個詞描述特殊物種，不用使用大寫",
+        "D": "兩個詞組合起來稱為學名，用斜體字書寫"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 35,
+      "sourcePage": 4,
+      "stem": "關於原核細胞與真核細胞之間的主要差異，下列何者描述是正確的？",
+      "options": {
+        "A": "原核細胞具有細胞核，而真核細胞則沒有",
+        "B": "原核細胞的 DNA是線狀的，而真核細胞的 DNA 是環狀的",
+        "C": "原核細胞的細胞質中沒有膜狀胞器，而真核細胞的細胞質中含有多種膜狀胞器",
+        "D": "原核細胞是單細胞生物，而真核細胞是多細胞生物"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "sourcePage": 4,
+      "stem": "阿茲海默症的主要致病機制是下列何者？",
+      "options": {
+        "A": "神經傳遞物質不平衡",
+        "B": "病毒感染",
+        "C": "腦部神經元中的 β-澱粉樣蛋白斑塊的累積",
+        "D": "腦部缺氧"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 37,
+      "sourcePage": 5,
+      "stem": "DNA研究顯示智人起源於下列何處？",
+      "options": {
+        "A": "歐洲",
+        "B": "亞洲",
+        "C": "非洲",
+        "D": "美洲"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 38,
+      "sourcePage": 5,
+      "stem": "種子植物中，下列何部位不存有營養成分以供種子萌發？",
+      "options": {
+        "A": "子葉",
+        "B": "種皮",
+        "C": "外胚乳",
+        "D": "胚乳"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "sourcePage": 5,
+      "stem": "下列何者非影響植物氣孔開關的主要因素？",
+      "options": {
+        "A": "光照",
+        "B": "溫度",
+        "C": "鈉離子濃度",
+        "D": "二氧化碳濃度"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "sourcePage": 5,
+      "stem": "植物的雙重受精過程中，其一精細胞會與胚囊中何種細胞結合形成胚乳？",
+      "options": {
+        "A": "中央細胞(central cell)",
+        "B": "輔細胞(synergids)",
+        "C": "卵細胞(egg)",
+        "D": "反足細胞(antipodals)"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "sourcePage": 5,
+      "stem": "痛風患者是因其體內何種成分升高導致病徵？",
+      "options": {
+        "A": "尿酸",
+        "B": "草酸鈣",
+        "C": "尿素",
+        "D": "磷酸鹽"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "sourcePage": 5,
+      "stem": "近來引起食安問題的邦克列酸(Bongkrekic Acid)，是因其和粒線體膜上何種蛋白結合，造成細胞缺乏能量？",
+      "options": {
+        "A": "ATP合成酶(ATP Synthase)",
+        "B": "細胞色素 C(Cytochrome C)",
+        "C": "腺嘌呤核苷酸轉運蛋白(Adenine nucleotide translocase)",
+        "D": "細胞色素 C還原酶(Cytochrome C reductase)"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "sourcePage": 5,
+      "stem": "褪黑激素被認為可以用來治療睡眠障礙，下列敘述何者最正確？",
+      "options": {
+        "A": "主要在傍晚產生達到最高量",
+        "B": "由大腦的松果體分泌",
+        "C": "會刺激色胺酸的產生",
+        "D": "在台灣為保健食品的一種"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 44,
+      "sourcePage": 5,
+      "stem": "下列何者非細胞訊息傳導中常見的二級傳遞者？",
+      "options": {
+        "A": "鈣離子(Ca²⁺)",
+        "B": "一氧化氮(NO)",
+        "C": "環化腺苷單磷酸(cAMP)",
+        "D": "肌醇三磷酸(IP₃)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 45,
+      "sourcePage": 5,
+      "stem": "在無脊椎動物的平衡囊(statocysts)中，可能會發現下列哪種物質？",
+      "options": {
+        "A": "感測相對於重力方向的機械受體",
+        "B": "用於設定生物節律的光感受器",
+        "C": "用於選擇遷移路線的化學感受器",
+        "D": "用於獵物偵測的溫度感受器"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "sourcePage": 5,
+      "stem": "下列何者是中樞神經系統中最主要的抑制性神經傳遞介質？",
+      "options": {
+        "A": "γ-氨基丁酸(GABA)",
+        "B": "乙醯膽鹼(acetylcholine)",
+        "C": "血清素(serotonin)",
+        "D": "多巴胺(dopamine)"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 47,
+      "sourcePage": 5,
+      "stem": "下列何者是哺乳動物細胞用以辨識某些病原相關分子模式(PAMPs)？",
+      "options": {
+        "A": "細胞素(cytokines)",
+        "B": "干擾素(interferons)",
+        "C": "類鐸受體(Toll-like receptors)",
+        "D": "補體蛋白(complement proteins)"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "sourcePage": 6,
+      "stem": "如果想立刻誘導雌性哺乳類動物排卵， 會注射下列何種荷爾蒙？",
+      "options": {
+        "A": "雌激素(estradiol)",
+        "B": "黃體生成素(luteinizing hormone)",
+        "C": "黃體酮(progesterone)",
+        "D": "卵泡刺激素(follicle-stimulating hormone)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "sourcePage": 6,
+      "stem": "下列何者為眼球的最內層，同時是形成影像的部位？",
+      "options": {
+        "A": "鞏膜(sclera)",
+        "B": "視網膜(retina)",
+        "C": "脈絡膜(choroid)",
+        "D": "水晶體(lens)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "sourcePage": 6,
+      "stem": "植物中生長素(IAA)合成的主要場所為下列何者？",
+      "options": {
+        "A": "芽尖分生組織與幼葉",
+        "B": "種子",
+        "C": "根",
+        "D": "成熟的果實"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

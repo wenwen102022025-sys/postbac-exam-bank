@@ -1,0 +1,1453 @@
+{
+  "year": "111",
+  "school": "高醫",
+  "subject": "生物",
+  "sourceFile": "111年/高醫/生物.pdf",
+  "answerFile": "111年/高醫/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "answer": "C",
+      "stem": "A root is not uniform but has distinct zones. Starting from the tip, which of the following orders of the zones is CORRECT?",
+      "options": {
+        "A": "Apical meristem → root cap → zone of elongation → zone of maturation/root hairs",
+        "B": "Root cap → zone of elongation → apical meristem → zone of maturation/root hairs",
+        "C": "Root cap → apical meristem → zone of elongation → zone of maturation/root hairs",
+        "D": "Root cap → apical meristem → zone of maturation/root hairs → zone of elongation",
+        "E": "Root cap → zone of elongation → zone of maturation/root hairs → apical meristem"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "answer": "B",
+      "stem": "Regarding gravitropism when a plant root is put horizontally, which of the following is TRUE?",
+      "options": {
+        "A": "Statolith is composed of lipid.",
+        "B": "Statolith triggers the redistribution of calcium in root cells.",
+        "C": "High concentration of auxin in the lower side of root cell increases the cell elongation.",
+        "D": "Blue light signal is involved in gravitropism.",
+        "E": "Fertilizer induces the gravitropism."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "answer": "A",
+      "stem": "Red tides are dangerous because of ________.",
+      "options": {
+        "A": "the dinoflagellates that cause them produce a strong neurotoxin",
+        "B": "the euglenoids that cause them produce a toxin that causes severe flulike symptoms",
+        "C": "the green algae that cause them produce a severe allergic reaction in most people",
+        "D": "the diatoms that cause them produce severe gastric distress",
+        "E": "the red algae that cause them can disrupt shipping by clogging propellers"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "answer": "B",
+      "stem": "A torpor for animals to survive long period of high temperature and water scarcity can be called as ________.",
+      "options": {
+        "A": "hibernation",
+        "B": "estivation",
+        "C": "thermoregulation",
+        "D": "acclimatization",
+        "E": "adaptation"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "sourcePage": 2,
+      "answer": "E",
+      "stem": "Which stage of human cell mitotic division begins the separation of sister chromatids?",
+      "options": {
+        "A": "Interphase",
+        "B": "Prophase",
+        "C": "Prometaphase",
+        "D": "Metaphase",
+        "E": "Anaphase"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 2,
+      "answer": "C",
+      "stem": "In a cell, the function of which organelle is corrected with “Breakdown”?",
+      "options": {
+        "A": "Rough endoplasmic reticulum",
+        "B": "Smooth endoplasmic reticulum",
+        "C": "Peroxisomes",
+        "D": "Mitochondria",
+        "E": "Extracellular matrix"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 3,
+      "answer": "A",
+      "stem": "Two species of lizards live in close proximity and feed on insects and arthropods. They prefer distinctly different niches. This phenomenon is ________.",
+      "options": {
+        "A": "resource partitioning",
+        "B": "competitive exclusion",
+        "C": "allopatric competition",
+        "D": "sympatric competition",
+        "E": "sympatric competition and allopatric competition"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 3,
+      "answer": "B",
+      "stem": "________ is also as club fungus.",
+      "options": {
+        "A": "Ascomycetes",
+        "B": "Basidiomycetes",
+        "C": "Mucoromycetes",
+        "D": "Chytrids",
+        "E": "Zoopagomycetes"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "sourcePage": 3,
+      "answer": "D",
+      "stem": "The scientific name of a species consists of ________.",
+      "options": {
+        "A": "a minimum of three descriptive adjectives",
+        "B": "the capitalized family name and genus name",
+        "C": "the capitalized phylum name and a specific epithet",
+        "D": "the capitalized genus name and a specific epithet",
+        "E": "the capitalized species name and subspecies name"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "sourcePage": 3,
+      "answer": "B",
+      "stem": "In the human renal system, ________ ion (or molecule) concentration in the blood is regulated by secretion into the distal tubule.",
+      "options": {
+        "A": "Na⁺",
+        "B": "K⁺",
+        "C": "Cl⁻",
+        "D": "HCO₃⁻",
+        "E": "H₂O"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 3,
+      "answer": "D",
+      "stem": "Based on the Human Genome Project (HGP), which category of regions exists the smallest amount of our total DNA?",
+      "options": {
+        "A": "Repetitive DNA that includes transposable elements and related sequences",
+        "B": "Repetitive DNA unrelated to transposable elements",
+        "C": "Unique noncoding DNA",
+        "D": "Exons that include regions of genes coding for proteins",
+        "E": "Introns and regulatory sequences"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 3,
+      "answer": "C",
+      "stem": "The primary reason that polar regions are cooler than the equator is that ________.",
+      "options": {
+        "A": "the polar atmosphere is thinner and contains less greenhouse gases than the rest of the atmosphere",
+        "B": "the poles are always pointing away from the sun",
+        "C": "solar radiation strikes the poles at a lower angle and travels through more atmosphere",
+        "D": "the poles are farther from the sun than is the equator",
+        "E": "all of the above"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 4,
+      "answer": "E",
+      "stem": "Which one of the following statements is FALSE about temperate phage?",
+      "options": {
+        "A": "Bacteriophages can undergo lytic pathway in their life cycl e.",
+        "B": "Phage DNA is incorporated into the bacterial chromosomes.",
+        "C": "Certain prophage gene expression causes host bacteria pathogenic.",
+        "D": "λ phage is a temperate phage.",
+        "E": "Temperate phage never destroys host cells."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 4,
+      "answer": "B",
+      "stem": "The hypothesis of endosymbiosis proposes that which kind of organelles in human cells were formerly small prokaryotes?",
+      "options": {
+        "A": "Nucleus",
+        "B": "Mitochondria",
+        "C": "Lysosome",
+        "D": "Golgi apparatus",
+        "E": "Rough endoplasmic reticulum"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 4,
+      "answer": "C",
+      "stem": "In the human digestive system, which tissue (or organ) does NOT exist in exocrine glands?",
+      "options": {
+        "A": "Salivary glands",
+        "B": "Stomach",
+        "C": "Gallbladder",
+        "D": "Liver",
+        "E": "Small intestine"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 4,
+      "answer": "E",
+      "stem": "What following pairs have the lowest dissociation constant?",
+      "options": {
+        "A": "Enzyme and substrate",
+        "B": "Typical receptor and ligand interaction",
+        "C": "Antibody and antigen",
+        "D": "Sequence-specific protein and DNA",
+        "E": "Biotin and avidin"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 4,
+      "answer": "A",
+      "stem": "What difference(s) is there between cellulose and chitin?",
+      "options": {
+        "A": "N-acetyl moiety",
+        "B": "α1→4 and β1→4 linkages",
+        "C": "α1→4 and α1→3 linkages",
+        "D": "Galactose and glucose moiety",
+        "E": "α1→4 and α1→6 linkages"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 4,
+      "answer": "E",
+      "stem": "What is the precursor of long-chain fatty acids?",
+      "options": {
+        "A": "Linoleate",
+        "B": "α-Linolenate",
+        "C": "Oleate",
+        "D": "Stearate",
+        "E": "Palmitate"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 4,
+      "answer": "A",
+      "stem": "Which amino acid side chain has the highest pKa?",
+      "options": {
+        "A": "Arginine",
+        "B": "Cysteine",
+        "C": "Histidine",
+        "D": "Lysine",
+        "E": "Tyrosine"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 4,
+      "answer": "D",
+      "stem": "What statement for cell cycle is FALSE?",
+      "options": {
+        "A": "G0: reentry point",
+        "B": "G1 phase: RNA and protein synthesis. No DNA synthesis.",
+        "C": "S phase: DNA synthesized doubles",
+        "D": "G2 phase: DNA and protein synthesis continue",
+        "E": "M phase: mitosis"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 5,
+      "answer": "D",
+      "stem": "In the pairs of precursor/product, which is FALSE?",
+      "options": {
+        "A": "acetyl-CoA/fatty acid",
+        "B": "isopentenyl diphosphate/cholesterol",
+        "C": "glutamine/purines",
+        "D": "arginine/pyrimidine",
+        "E": "dihydroxyacetone phosphate/triacyl glycerol"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 5,
+      "answer": "A",
+      "stem": "Which of the following coenzymes is required for methionine synthase?",
+      "options": {
+        "A": "methylcobalamin",
+        "B": "pyridoxal phosphate",
+        "C": "tetrahydrofolic acid",
+        "D": "S-adenosylmethionine",
+        "E": "NADH"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 5,
+      "answer": "D",
+      "stem": "Which of the following is located in mitochondria intermembrane space?",
+      "options": {
+        "A": "complex II",
+        "B": "coenzyme Q",
+        "C": "complex III",
+        "D": "cytochrome C",
+        "E": "complex IV"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 5,
+      "answer": "A",
+      "stem": "Which of the following polysaccharides contains sulfate groups?",
+      "options": {
+        "A": "heparin",
+        "B": "hyaluronic acid",
+        "C": "peptidoglycan",
+        "D": "chitin",
+        "E": "None of the above"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 5,
+      "answer": "C",
+      "stem": "In humans, uric acid is an end product in the metabolism of________.",
+      "options": {
+        "A": "Amino acids",
+        "B": "Phospholipids",
+        "C": "Purines",
+        "D": "Pyrimidines",
+        "E": "Cholesterol"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 5,
+      "answer": "E",
+      "stem": "Which of the following statements about miRNAs and siRNAs is FALSE?",
+      "options": {
+        "A": "miRNAs can block the translation of mRNA.",
+        "B": "miRNAs is a non-coding RNA.",
+        "C": "miRNAs and siRNAs promote mRNA degradation.",
+        "D": "RNA polymerase II regulates the expression of miRNA gene.",
+        "E": "Drosha is involved in the processing of miRNAs and siRNAs"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 27,
+      "sourcePage": 5,
+      "answer": "D",
+      "stem": "In aerobic state, the reaction of glycolysis (one molecule of glucose) produces________.",
+      "options": {
+        "A": "two molecules of pyruvate, four molecules of ATP, and two molecules NADH miRNAs can block the translation of mRNA",
+        "B": "two molecules of pyruvate, two molecules of ATP, and four molecules NADH",
+        "C": "two molecules of pyruvate, two molecules of ATP, and three molecules NAD⁺",
+        "D": "two molecules of pyruvate, two molecules of ATP, and two molecules NADH",
+        "E": "two molecules of pyruvate, two molecules of ATP, and two molecules NAD⁺"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "sourcePage": 6,
+      "answer": "B",
+      "stem": "Spike (S) is a glycoprotein found on the surface of coronaviruses. S protein has 1273 residues in SARS-CoV-2 and has a molecular weight of 180–200 kDa. Based on the above information, we know that________.",
+      "options": {
+        "A": "the SARS-CoV-2 has a genome of 29,881 bp in length",
+        "B": "the expressed S protein from E. coli would have a molecular weight around 140 kDa",
+        "C": "S protein is a dimmer",
+        "D": "S protein binds to the host cell by recognizing the receptor ACE2",
+        "E": "S protein plays a key role in cell membrane fusion process"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 6,
+      "answer": "B",
+      "stem": "Which of the following pairs about the accumulated molecules and metabolic disorder is NOT correct?",
+      "options": {
+        "A": "Homogentisate -Alkaptonuria",
+        "B": "Tyrosine -Phenylketouria",
+        "C": "Homocysteine -Homocystinuria",
+        "D": "Branched-chain α-keto acids -Maple syrup urine disease",
+        "E": "Uric acid -Gout"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "sourcePage": 6,
+      "answer": "C",
+      "stem": "The following statements about DNA replication is E. coli are correct except:",
+      "options": {
+        "A": "Both leading strand and lagging strand require primer.",
+        "B": "DNA polymerase adds a new nucleotide to the free 3′OH of the existing nucleic acid.",
+        "C": "The principal replication enzyme is DNA polymerase I.",
+        "D": "It also has a 3′→5′ exonuclease activity.",
+        "E": "It is a processive enzyme."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "sourcePage": 6,
+      "answer": "C",
+      "stem": "Based on the biological species concept, reproductive isolation is a key factor of speciation. Which of the following is NOT a “prezygotic reproductive barrier”?",
+      "options": {
+        "A": "Habitat isolation",
+        "B": "Mechanical isolation",
+        "C": "Hybrid breakdown",
+        "D": "Behavioral isolation",
+        "E": "Temporal isolation"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "sourcePage": 6,
+      "answer": "B",
+      "stem": "The virus causes COVID-19 disease. This virus is ________.",
+      "options": {
+        "A": "double-strand DNA virus",
+        "B": "single-strand RNA virus",
+        "C": "single-strand DNA virus",
+        "D": "similar to λ phage",
+        "E": "naked RNA virus"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "sourcePage": 7,
+      "answer": "E",
+      "stem": "Which of the following creatures will be the best outgroup if you are reconstructing a phylogenetic tree of cats using cladistics?",
+      "options": {
+        "A": "domestic cats",
+        "B": "leopards",
+        "C": "lions",
+        "D": "tigers",
+        "E": "wolves"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "sourcePage": 7,
+      "answer": "D",
+      "stem": "Which of the following is the best description about CRISPR?",
+      "options": {
+        "A": "CRISPR is directed to its target gene by a guide DNA molecule.",
+        "B": "CRISPR contains nuclease to destroy target RNA.",
+        "C": "CRISPR is not acquired but is preexisted in bacteria.",
+        "D": "CRISPR can be applied to knockout target gene.",
+        "E": "All of the above are correct."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 35,
+      "sourcePage": 7,
+      "answer": "C",
+      "stem": "Which of the following does NOT match with its function?",
+      "options": {
+        "A": "Chlorophyll a: Component of P700 reaction center",
+        "B": "ATP synthase: Chemiosmotic phosphorylation",
+        "C": "Cyclic electron transport: Electron flow from water to NADPH",
+        "D": "RuBP: Conjugates carbon dioxide",
+        "E": "Carotenoids: Absorption of excess light"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "sourcePage": 7,
+      "answer": "A",
+      "stem": "Which of the following is TRUE?",
+      "options": {
+        "A": "The contents of the phloem are under pressure, and the contents of the xylem are under tension.",
+        "B": "Sieve tube members are dead cells.",
+        "C": "Vessel element protoplasm is unique because the vacuolar membrane disintegrates, allowing vacuolar water to mix with the cytosol.",
+        "D": "Phloem sap movement is driven by the atmospheric water potential.",
+        "E": "Phloem sap moves only short distances, whereas xylem sap moves long distances."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 37,
+      "sourcePage": 7,
+      "answer": "C",
+      "stem": "If a normal body cell of a plant contains 5 picograms (pg) of DNA, then that cell at the end of prophase of mitosis contains ________.",
+      "options": {
+        "A": "2.5 picograms",
+        "B": "5 picograms",
+        "C": "10 picograms",
+        "D": "15 picograms",
+        "E": "20 picograms"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 38,
+      "sourcePage": 7,
+      "answer": "B",
+      "stem": "In a smooth blood vessel, what is the relationship between blood pressure and the velocity of blood flow?",
+      "options": {
+        "A": "When blood pressure is low, velocity is high.",
+        "B": "When blood pressure is low, velocity is low.",
+        "C": "When blood pressure is high, velocity is low.",
+        "D": "Velocity is always constant while blood pressure varies.",
+        "E": "Blood pressure is always constant while velocity varies."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "sourcePage": 8,
+      "answer": "D",
+      "stem": "Which of the following statements is FALSE about the comparisons of Gram-positive and Gram -negative bacteria?",
+      "options": {
+        "A": "Gram-positive bacteria have thicker peptidoglycan in their cell wall.",
+        "B": "Gram-positive bacteria show less resistant to antibiotics.",
+        "C": "Gram-negative bacteria contain endotoxin whereas Gram-positive bacteria not.",
+        "D": "Gram-positive bacteria consist of abundant lipopolysaccharides within cell wall.",
+        "E": "All of the above"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "sourcePage": 8,
+      "answer": "D",
+      "stem": "The inner mitochondrial membranes in liver cells have roughly five times the surface area of the outer mitochondrial membranes, allowing for faster rates of which process below?",
+      "options": {
+        "A": "glycolysis",
+        "B": "citric acid cycle",
+        "C": "substrate-based phosphorylation",
+        "D": "oxidative phosphorylation",
+        "E": "β-oxidation"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "sourcePage": 8,
+      "answer": "E",
+      "stem": "What is/are the functions of 5′ cap in the eukaryotic mRNA?",
+      "options": {
+        "A": "facilitate the export of mRNA from nucleus",
+        "B": "prevent from hydrolytic enzyme digestion",
+        "C": "mediate the ribosome attachment to mRNA",
+        "D": "B+C",
+        "E": "A+B+C"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "sourcePage": 8,
+      "answer": "C",
+      "stem": "Which step of a basidiomycete’s life cycle would be interrupted if an enzyme that blocked hyphae fusion was introduced?",
+      "options": {
+        "A": "germination",
+        "B": "fertilization",
+        "C": "plasmogamy",
+        "D": "karyogamy",
+        "E": "meiosis"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "sourcePage": 8,
+      "answer": "D",
+      "stem": "Which statement describing the blood flow through the circulation of healthy human cardiovascular system is TRUE?",
+      "options": {
+        "A": "Left ventricle → Left atrium → Pulmonary vein → Capillaries of lungs",
+        "B": "Right atrium → Right ventricle → Left ventricle → Left atrium",
+        "C": "Capillaries of abdominal regions and legs → Aorta → Left atrium → Left ventricle",
+        "D": "Capillaries of head and arms → Superior vena cava → Right atrium → Right ventricle",
+        "E": "Inferior vena cava → Right ventricle → Right atrium →Pulmonary artery"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 44,
+      "sourcePage": 8,
+      "answer": "A",
+      "stem": "Which kind of neurotransmitters does NOT belong to biogenic amines?",
+      "options": {
+        "A": "Acetylcholine",
+        "B": "Dopamine",
+        "C": "Epinephrine",
+        "D": "Norepinephrine",
+        "E": "Serotonin"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 45,
+      "sourcePage": 9,
+      "answer": "E",
+      "stem": "Which of following does NOT belong to “Innate immunity ”?",
+      "options": {
+        "A": "Mucus membranes",
+        "B": "Skin",
+        "C": "Nostril hairs",
+        "D": "Natural killer cells",
+        "E": "Lymphocytes"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "sourcePage": 9,
+      "answer": "C",
+      "stem": "Which kind of hormone (or neurotransmitter) is involved in regulation of circadian rhythm in human?",
+      "options": {
+        "A": "Melanin",
+        "B": "Oxytocin",
+        "C": "Melatonin",
+        "D": "Acetylcholine",
+        "E": "Dopamine"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 47,
+      "sourcePage": 9,
+      "answer": "C",
+      "stem": "What is the plant hormone which is produced in roots and promotes the attraction of mycorrhizal fungi to the roots?",
+      "options": {
+        "A": "brassinosteroids",
+        "B": "jasmonates",
+        "C": "strigolactones",
+        "D": "abscisic acid",
+        "E": "gibberellins"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "sourcePage": 9,
+      "answer": "E",
+      "stem": "Which of the following hormones does NOT match the response it elicits?",
+      "options": {
+        "A": "Salicylic acid: Resistance of plants to some pathogens",
+        "B": "Ethylene: Fruit abscission",
+        "C": "Auxin: Apical dominance",
+        "D": "Brassinosteroids: Leaf morphogenesis",
+        "E": "Abscisic acid: Release of seeds from dormancy"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "sourcePage": 9,
+      "answer": "B",
+      "stem": "Which phylum is characterized by animals that have a segmented body?",
+      "options": {
+        "A": "Platyhelminthes",
+        "B": "Arthropoda",
+        "C": "Mollusca",
+        "D": "Cnidaria",
+        "E": "Porifera"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "sourcePage": 9,
+      "answer": "B",
+      "stem": "Some evolutionary changes can occur when the conditio ns for Hardy-Weinberg equilibrium are not met. Which of the following matches is FALSE?",
+      "options": {
+        "A": "Adaptive evolution: No natural selection",
+        "B": "Genetic drift: No gene flow",
+        "C": "Founder effect: Extremely large population size",
+        "D": "Stabilizing selection: No natural selection",
+        "E": "Sexual dimorphism: Random mating"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 51,
+      "sourcePage": 9,
+      "answer": "B",
+      "stem": "Which description about speciation is FALSE?",
+      "options": {
+        "A": "Speciation can occur rapidly.",
+        "B": "Speciation can not be driven by few genes.",
+        "C": "A species may originate from polyploidy.",
+        "D": "Species can take place without geographic separation.",
+        "E": "Divergence of allopatric population can lead to reproductive isolation."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 52,
+      "sourcePage": 10,
+      "answer": "C",
+      "stem": "Flower color in sweet peas is controlled by two genes, C/c and E/e. C is dominant to c and E is dominant to e. A plant produces purple flowers only if it contains at least one dominant allele for each gene; otherwise it produces white flowers. If two plants heterozygous for both genes are crossed, what will be the phenotypic ratio for purple: white flowers?",
+      "options": {
+        "A": "3:1",
+        "B": "4:1",
+        "C": "9:7",
+        "D": "5:3",
+        "E": "15:1"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 53,
+      "sourcePage": 10,
+      "answer": "D",
+      "stem": "A person with an extra copy of what number of chromosome has a condition called “Down syndrome ”",
+      "options": {
+        "A": "Chromosome 9",
+        "B": "Chromosome 13",
+        "C": "Chromosome 18",
+        "D": "Chromosome 21",
+        "E": "Chromosome X"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 54,
+      "sourcePage": 10,
+      "answer": "E",
+      "stem": "Regarding damage to the AV node of heart, what type of wave can cause an Electrocardiography (ECG)?",
+      "options": {
+        "A": "The absence of the T wave",
+        "B": "The absence of the P wave",
+        "C": "Multiple Q waves",
+        "D": "Multiple T waves",
+        "E": "Multiple P waves"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 55,
+      "sourcePage": 10,
+      "answer": "A",
+      "stem": "If the mitochondria were removed from a cell, which of the following would NOT immediately stop?",
+      "options": {
+        "A": "Glycolysis",
+        "B": "The citric acid cycle",
+        "C": "Thermogenic respiration",
+        "D": "Oxidative phosphorylation in the electron transport chain of respiration",
+        "E": "Malate-aspartate shuttle"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 56,
+      "sourcePage": 10,
+      "answer": "E",
+      "stem": "About phytochrome, which statement is FALSE?",
+      "options": {
+        "A": "Red light can lead to the production of Pfr for activating the subsequent flower gene in long-day plant.",
+        "B": "Pfr and Pr are the proteins with the same amino acid sequence.",
+        "C": "The Pr can be abundantly found in leaves.",
+        "D": "In theory, phytochrome contains only one gene that can express one protein.",
+        "E": "The flowering response induced by a short flash of light can be also converted by a short darkness in a black box."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 57,
+      "sourcePage": 10,
+      "answer": "E",
+      "stem": "In the bundle sheath cells of C₄ plants, CO₂ can be fixed by ________ and produce ________ during the dark reaction of photosynthesis.",
+      "options": {
+        "A": "oxaloacetatic acid (OAA), malate",
+        "B": "OAA, phosphoenolpyruvate (PEP)",
+        "C": "pyruvate, malate",
+        "D": "PEP, malate",
+        "E": "RuBP, 3-Phosphoglycerate"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 58,
+      "sourcePage": 11,
+      "answer": "C",
+      "stem": "The best description or link about the concept of plant “hypersensitive response” defense system could be that ________.",
+      "options": {
+        "A": "the infected cell will produce restriction enzymes to digest virus",
+        "B": "the infected cell will produce antibody to restrict virus",
+        "C": "plants can induce a broad area of cell death surrounding the infected cell",
+        "D": "plants can produce volatile attractant to recruit the parasitoid predator",
+        "E": "plants can increase vascular system to remove pathogen more quickly"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 59,
+      "sourcePage": 11,
+      "answer": "A",
+      "stem": "In additional to the potential of many cancer cells to grow uncontrollably, which of the following scenarios is most likely to result in a tumor?",
+      "options": {
+        "A": "Lack of appropriate cell death",
+        "B": "The order of cell cycle stages can be changed",
+        "C": "Inability to form spindles",
+        "D": "Failure of cells to enter the S shape",
+        "E": "Most cancer cells are senescent"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 60,
+      "sourcePage": 11,
+      "answer": "E",
+      "stem": "In human bodies, which functional area is mainly located in the occipital lobe of the brain?",
+      "options": {
+        "A": "Hearing",
+        "B": "Reading",
+        "C": "Smell",
+        "D": "Speech",
+        "E": "Vision"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 61,
+      "sourcePage": 11,
+      "answer": "C",
+      "stem": "What amino acid is often phosphorylated by active insulin receptor?",
+      "options": {
+        "A": "Serine",
+        "B": "Threonine",
+        "C": "Tyrosine",
+        "D": "Histidine",
+        "E": "Arginine"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 62,
+      "sourcePage": 11,
+      "answer": "B",
+      "stem": "What compound offers the one-carbon unit to produce N⁵, N¹⁰-methylene tetrahydrofolate in one carbon metabolism?",
+      "options": {
+        "A": "Methionine",
+        "B": "Serine",
+        "C": "S-Adenosyl methionine",
+        "D": "Choline",
+        "E": "Glycine"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 63,
+      "sourcePage": 11,
+      "answer": "B",
+      "stem": "What enzyme(s) is required for the cleavage of the unmethylated strand during the mismatched repair?",
+      "options": {
+        "A": "MutL",
+        "B": "MutH",
+        "C": "MutS",
+        "D": "DNA helicase II/exonuclease VII",
+        "E": "Exonuclease I/exonuclease X"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 64,
+      "sourcePage": 11,
+      "answer": "B",
+      "stem": "What domain(s) of regulatory proteins for gene regulation is involved in dimerization?",
+      "options": {
+        "A": "Helix-turn-helix",
+        "B": "Helix-loop-helix",
+        "C": "Zinc finger",
+        "D": "Homeodomain",
+        "E": "All of the above"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 65,
+      "sourcePage": 12,
+      "answer": "E",
+      "stem": "Which statement for hemoglobin (the oxygen-binding protein in red blood cells) is FALSE?",
+      "options": {
+        "A": "Hemoglobin exists in T and R states and R state prefers to bind oxygen.",
+        "B": "Oxygen binding converts hemoglobin from T to R state.",
+        "C": "Oxygen binding to hemoglobin is both allosteric and cooperative.",
+        "D": "Hemoglobin also binds H⁺ and CO₂ to lessen the affinity for O₂.",
+        "E": "Oxygen binding is also regulated by 2,3-bisphosphoglycerate, which stabilizes R state."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 66,
+      "sourcePage": 12,
+      "answer": "C",
+      "stem": "For treatment of AIDS, which is NOT a target for the approved drugs?",
+      "options": {
+        "A": "CD4",
+        "B": "reverse transcriptase",
+        "C": "neuraminidase",
+        "D": "protease",
+        "E": "integrase"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 67,
+      "sourcePage": 12,
+      "answer": "A",
+      "stem": "Which of the following receptors and their types does NOT match?",
+      "options": {
+        "A": "Insulin receptor is a G-protein-coupled receptor.",
+        "B": "Epidermal growth factor receptor is a receptor tyrosine kinase.",
+        "C": "Acetylcholine receptor is a gated ion channel.",
+        "D": "Integrin receptor is an adhesion receptor.",
+        "E": "Steroid receptor is a nuclear receptor."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 68,
+      "sourcePage": 12,
+      "answer": "B",
+      "stem": "Which of the following compounds has the highest (the most negative) standard free energy of hydrolysis?",
+      "options": {
+        "A": "ATP (to ADP)",
+        "B": "ADP (to AMP)",
+        "C": "AMP (to adenosine)",
+        "D": "Glucose 6-phosphate (to glucose)",
+        "E": "Acetyl-CoA (to acetate)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 69,
+      "sourcePage": 12,
+      "answer": "B",
+      "stem": "Which of the following enzymatic cofactors and enzymes is NOT matched?",
+      "options": {
+        "A": "Biotin for pyruvate carboxylase",
+        "B": "NAD⁺ for glucose 6-phosphate dehydrogenase",
+        "C": "Pyridoxal phosphate (PLP) for aminotransferases",
+        "D": "Thiamine pyrophosphate (TPP) for pyruvate decarboxylase",
+        "E": "Vitamin B12 for methylmalonyl-CoA mutase"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 70,
+      "sourcePage": 12,
+      "answer": "B",
+      "stem": "How many ATP can be net produced in a 14-carbon fatty acid degradation to CO₂ and H₂O?",
+      "options": {
+        "A": "88",
+        "B": "92",
+        "C": "94",
+        "D": "96",
+        "E": "98"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 71,
+      "sourcePage": 12,
+      "answer": "B",
+      "stem": "Fatty acids are carboxylic acids with hydrocarbon chains ranging from ________ carbons long.",
+      "options": {
+        "A": "12 to 24",
+        "B": "4 to 36",
+        "C": "6 to 24",
+        "D": "6 to 36",
+        "E": "12 to 32"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 72,
+      "sourcePage": 13,
+      "answer": "D",
+      "stem": "The molecular weight of Protein A (pI = 4.0), B (pI = 6.8), and C (pI = 8.5) is 14 kDa, 24 kDa, and 30 kDa, respectively. All of them are monomer proteins. Which of the following statements is CORRECT?",
+      "options": {
+        "A": "Protein A elutes out first, when you use gel filtration column to separate the mixture of those three proteins.",
+        "B": "Protein C is the one that moves fastest, when you separate the mixture of those three proteins by SDS-PAGE.",
+        "C": "As shown in the right figure, you can use this isoelectric focusing apparatus to separate those three proteins.",
+        "D": "When you use a DEAE ion exchange column and 10 mM Tris-Cl, pH 7.0 buffer to separate these three proteins, Protein A will be bound by this column.",
+        "E": "None of the above"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-bio-72.png"
+      ]
+    },
+    {
+      "number": 73,
+      "sourcePage": 13,
+      "answer": "E",
+      "stem": "Which of the following is NOT related to RNA-RNA interaction?",
+      "options": {
+        "A": "guide RNA",
+        "B": "Wobble",
+        "C": "Shine-Dalgarno sequence",
+        "D": "snRNA",
+        "E": "None of the above"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 74,
+      "sourcePage": 13,
+      "answer": "C",
+      "stem": "(1) Arg; (2) Asp; (3) Gly; (4) Cys; (5) His; (6) Ser; (7) Thr. Which of the followings does NOT appear in the preceding seven amino acid residues?",
+      "options": {
+        "A": "The amino acid residue in zinc finger to coordinate zinc atom",
+        "B": "The amino acid residue in O-link glycoprotein to link protein and oligosaccharide",
+        "C": "The amino acid residue in Type I topoisomerase to act as a nucleophile to cut DNA",
+        "D": "The amino acid residue in terminal proteins of adenovirus to link nucleotides and protein",
+        "E": "None of the above"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 75,
+      "sourcePage": 13,
+      "answer": "D",
+      "stem": "Which of the following compounds is the substrate of ribonucleotide reductase?",
+      "options": {
+        "A": "AMP",
+        "B": "TDP",
+        "C": "GTP",
+        "D": "CDP",
+        "E": "dAMP"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 76,
+      "sourcePage": 13,
+      "answer": "C",
+      "stem": "(1) Ribozyme; (2) Okazaki fragment; (3) DNA polymerase needs an RNA primer but RNA polymerase doesn’t; (4) de novo biosynthesis of purine and pyrimidine; (5) retrovirus; (6) thermostable DNA polymerase. How many of the preceding items support the hypothesis that RNA appears before DNA?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 77,
+      "sourcePage": 14,
+      "answer": "C",
+      "stem": "(1) release of acetyl-CoA; (2) release of CO₂; (3) release of NADH. Pyruvate dehydrogenase can convert pyruvate into acetyl-CoA, NADH, and CO₂. What is its reaction order of preceding three steps?",
+      "options": {
+        "A": "(1) → (2) → (3)",
+        "B": "(1) → (3) → (2)",
+        "C": "(2) → (1) → (3)",
+        "D": "(2) → (3) → (1)",
+        "E": "(3) → (1) → (2)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 78,
+      "sourcePage": 14,
+      "answer": "E",
+      "stem": "Xeroderma pigmentosum is caused by a defect in which DNA repair pathway.",
+      "options": {
+        "A": "Repair of oxidative damage",
+        "B": "Daughter-strand gap repair",
+        "C": "Base excision repair",
+        "D": "Mismatch repair",
+        "E": "Nucleotide excision repair"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 79,
+      "sourcePage": 14,
+      "answer": "D",
+      "stem": "The reverse transcriptases possess the function of ① RNA-directed DNA polymerase activity ② Primase ③ DNA-directed DNA polymerase activity ④ RNase H activity ⑤ Helicase",
+      "options": {
+        "A": "①②③",
+        "B": "①②④",
+        "C": "①②⑤",
+        "D": "①③④",
+        "E": "①③⑤"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 80,
+      "sourcePage": 14,
+      "answer": "C",
+      "stem": "Which of the following statements about the catabolism of free pyrimidines in the human body is CORRECT? ① Free cytosine and uracil are not salvaged ② Degradation of free cytosine produces β-alanine, CO₂, and NH₄⁺ ③ Degradation of free uridine produces β-aminoisobutyric acid, CO₂, and NH₄⁺ ④ Free thymine are recycled for synthesizing nucleosides",
+      "options": {
+        "A": "①②③",
+        "B": "①②④",
+        "C": "①②",
+        "D": "①③",
+        "E": "①③④"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 81,
+      "sourcePage": 14,
+      "answer": "D",
+      "stem": "Which of the following statements about allosteric regulation is TRUE?",
+      "options": {
+        "A": "An allosteric inhibitor of an enzyme can be a competitive inhibitor.",
+        "B": "An allosteric activator of an enzyme may reduce the apparent Vmax.",
+        "C": "An allosteric activator cannot be substrate of allosteric enzymes.",
+        "D": "An allosteric activator reduces the apparent Kₘ.",
+        "E": "An allosteric effector is a transition state analogue."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 82,
+      "sourcePage": 14,
+      "answer": "B",
+      "stem": "Which of the following products are produced by the β-oxidation of fatty acid? ① FADH₂ ② NAD⁺ ③ NADH ④ NADPH ⑤Acetyl-CoA",
+      "options": {
+        "A": "①②⑤",
+        "B": "①③⑤",
+        "C": "①④⑤",
+        "D": "②③⑤",
+        "E": "②④⑤"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 83,
+      "sourcePage": 14,
+      "answer": "D",
+      "stem": "Lesch-Nyhan Syndrome is due to a deficient in ________ activity.",
+      "options": {
+        "A": "Adenosine deaminase",
+        "B": "Adenine phosphoribosyltransferase",
+        "C": "Guanine deaminase",
+        "D": "Hypoxathine-guanine phosphoribosyltransferase",
+        "E": "AMP deaminase"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 84,
+      "sourcePage": 15,
+      "answer": "E",
+      "stem": "Eukaryotic mRNAs may be modified after synthesis via the following reactions except:",
+      "options": {
+        "A": "Remove noncoding regions (introns) and joining the coding regions (exon) by spliceosome",
+        "B": "Self-splicing of mitochondrial or chloroplast mRNA",
+        "C": "Cleavage at the 3′ end of the primary transcript",
+        "D": "Addition of a string A residues at the 3′ end",
+        "E": "Addition of a methyl-cytosine residue at the 5′ end"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 85,
+      "sourcePage": 15,
+      "answer": "A",
+      "stem": "An enzyme is found that catalyzes the reaction S → P. Researchers find that the Kₘ for the substrate S is 4 μM, and the k꜀ₐₜ is 20 min⁻¹. In an experiment, [S]=6 mM, and V₀=480 nM min⁻¹. What was the enzyme concentration [Eₜ] used in the experiment?",
+      "options": {
+        "A": "24 nM",
+        "B": "24 μM",
+        "C": "120 nM",
+        "D": "120 μM",
+        "E": "80 nM"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 86,
+      "sourcePage": 15,
+      "answer": "B",
+      "stem": "Which pair of enzymes is involved in glycolysis but NOT in gluconeogenesis?",
+      "options": {
+        "A": "Hexokinase and phosphohexose isomerase",
+        "B": "Phosphofructokinase and pyruvate kinase",
+        "C": "Phosphofructokinase and phosphoglycerate kinase",
+        "D": "Phosphoglycerate kinase and pyruvate kinase",
+        "E": "Phosphoglycerate mutase and enolase"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 87,
+      "sourcePage": 15,
+      "answer": "E",
+      "stem": "Amino acids can be classified into different groups based on the R-group structure. Which class of amino acids contains only nonessential amino acids?",
+      "options": {
+        "A": "Hydrophobic",
+        "B": "Aromatic",
+        "C": "Polar, uncharged",
+        "D": "Positively charged",
+        "E": "Negatively charged"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 88,
+      "sourcePage": 15,
+      "answer": "C",
+      "stem": "The functions of cholesterol include all the following except:",
+      "options": {
+        "A": "A precursor of bile",
+        "B": "A precursor of vitamin D",
+        "C": "As an intracellular energy source",
+        "D": "Sustain cell membrane structure",
+        "E": "Essential for producing steroid hormone"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 89,
+      "sourcePage": 16,
+      "answer": "C",
+      "stem": "The following statements about lipid transport are all correct except:",
+      "options": {
+        "A": "Dietary triacylglycerols and cholesterol from intestine is carried by chylomicrons to muscle and adipose tissues.",
+        "B": "VLDL carries triacylglycerols and cholesterol from liver to muscle and adipose tissues.",
+        "C": "LDL carries mainly triacylglycerol from liver to muscle and adipose tissues.",
+        "D": "HDL synthesized from liver picks up cholesterol in the bloodstream and transported back to liver.",
+        "E": "The loss of triacylglycerols converts VLDL to LDL."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 90,
+      "sourcePage": 16,
+      "answer": "A",
+      "stem": "Which of the following posttranslational modifications is applied to produce active insulin molecules in pancreatic β cells:\n① Phosphorylation of Ser residues\n② Glycosylation of Asn residues\n③ Cleavage of a signal sequence\n④ Proteolytic cleavage of internal sequences\n⑤ Formation of disulfide bonds",
+      "options": {
+        "A": "③④⑤",
+        "B": "②③④",
+        "C": "②⑤",
+        "D": "①②④⑤",
+        "E": "①②③⑤"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

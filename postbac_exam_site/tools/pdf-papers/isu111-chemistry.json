@@ -1,0 +1,826 @@
+{
+  "year": "111",
+  "school": "義守",
+  "subject": "化學",
+  "sourceFile": "111年/義守/化學.pdf",
+  "answerFile": "111年/義守/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "stem": "假設 16% (w/w)糖水的密度為 1.07 g/cm³，則糖水的重量莫爾濃度(molality)和熔點分別為多少？ （糖的 M.W.= 342 g/mol，水的沸點上升常數(Kb)為 0.51 ℃·kg·mol⁻¹，水的凝固點下降常數(Kf)為 1.86 ℃·kg·mol⁻¹）",
+      "options": {
+        "A": "0.44 m; -0.82 ℃",
+        "B": "0.50 m; -0.93 ℃",
+        "C": "0.56 m; -1.04 ℃",
+        "D": "0.60 m; -1.11 ℃"
+      },
+      "answer": "C",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "stem": "下列數據為某溫度下一些鹽類在水中之 Kₛₚ（solubility product）。在此溫度下哪一個鹽類的溶解度（mol/L）最高？\nPbI₂：1.4 × 10⁻⁸\nCaCO₃：8.7 × 10⁻⁹\nMg(OH)₂：8.9 × 10⁻¹²\nAgBr：5.0 × 10⁻¹³",
+      "options": {
+        "A": "PbI₂",
+        "B": "CaCO₃",
+        "C": "Mg(OH)₂",
+        "D": "AgBr"
+      },
+      "answer": "A",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-02.png"
+      ]
+    },
+    {
+      "number": 3,
+      "stem": "常用來治療甲狀腺癌的 Iodine-131，其半生期(half-life)為 8.05 天，則 93％的 I-131 衰變約需要多少時間？（假設 I-131 衰變為一級反應）",
+      "options": {
+        "A": "24天",
+        "B": "27天",
+        "C": "31天",
+        "D": "34天"
+      },
+      "answer": "C",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "stem": "某金屬有下列性質，此金屬可能為 _____，它扮演 _____ 角色。\n1. 與水反應會產生氫氣。\n2. 第四週期元素。\n3. 與水反應後之溶液加入酚酞，溶液由無色變為粉紅色。",
+      "options": {
+        "A": "magnesium (Mg)；氧化劑",
+        "B": "calcium (Ca)；還原劑",
+        "C": "calcium (Ca)；氧化劑",
+        "D": "iron (Fe)；還原劑"
+      },
+      "answer": "B",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "stem": "通常外用酒精(rubbing alcohol)是指",
+      "options": {
+        "A": "methanol",
+        "B": "ethanol",
+        "C": "1-propanol",
+        "D": "2-propanol"
+      },
+      "answer": "D",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "stem": "下列何者代表在 SN2 反應中，「2」的意思？",
+      "options": {
+        "A": "two reactants in the reaction",
+        "B": "two intermediates in the reaction",
+        "C": "two steps in the reaction",
+        "D": "bimolecular kinetics for the reaction"
+      },
+      "answer": "D",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "stem": "選出下列連串反應之最終產物。",
+      "options": {
+        "A": "2-heptanol",
+        "B": "2-methyl-3-hexanol",
+        "C": "3-methyl-3-hexanol",
+        "D": "3-ethyl-2-pentanol"
+      },
+      "answer": "C",
+      "sourcePage": 1,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-07.png"
+      ]
+    },
+    {
+      "number": 8,
+      "stem": "硫醇(thiols, R-SH)與同結構碳數之 R基的醇(R-OH)比較，下列何者正確？",
+      "options": {
+        "A": "酸性比醇類高",
+        "B": "對水的溶解度比醇類差",
+        "C": "沸點比醇類低",
+        "D": "以上皆是"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "stem": "下列何者為加成聚合物？ I. polypropylene II. Teflon III. Nylon",
+      "options": {
+        "A": "only I",
+        "B": "only II",
+        "C": "only III",
+        "D": "both I and II"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "stem": "下列哪個化合物的 ¹H NMR 光譜與下列數據符合？\nδ 2.254（3H, singlet），δ 5.20（1H, singlet）\nδ 6.72（2H, doublet），δ 7.002（2H, doublet）",
+      "options": {
+        "A": "甲氧基苯（anisole）",
+        "B": "鄰甲基苯酚",
+        "C": "間甲基苯酚",
+        "D": "對甲基苯酚"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-10.png"
+      ]
+    },
+    {
+      "number": 11,
+      "stem": "請選出下列化合物的結構中，進行溴化反應最快的位置。",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-11.png"
+      ]
+    },
+    {
+      "number": 12,
+      "stem": "下列哪個化合物之 ¹H NMR 光譜與下列數據符合？\nδ 1.22（3H, triplet），δ 1.98（3H, singlet），δ 4.07（2H, quartet）",
+      "options": {
+        "A": "丙酸甲酯",
+        "B": "乙酸乙酯",
+        "C": "2-甲氧基丙-1-烯",
+        "D": "1-甲氧基丙-2-酮"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-12.png"
+      ]
+    },
+    {
+      "number": 13,
+      "stem": "以下哪些分子的立體中心位置具有 R 組態？",
+      "options": {
+        "A": "I, II, III",
+        "B": "I, III, IV",
+        "C": "II, III, IV",
+        "D": "I, II, III, IV"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-13.png"
+      ]
+    },
+    {
+      "number": 14,
+      "stem": "請選出以下反應之試劑。",
+      "options": {
+        "A": "H₂/Ni",
+        "B": "H₂O/H₂SO₄",
+        "C": "1) BH₃-THF; 2) NaOH, H₂O₂",
+        "D": "以上皆非"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-14.png"
+      ]
+    },
+    {
+      "number": 15,
+      "stem": "下列為酒石酸之四個 Newman 投影式，哪些互為對掌異構物(enantiomers)？",
+      "options": {
+        "A": "(1)(2)",
+        "B": "(2)(3)",
+        "C": "(2)(4)",
+        "D": "(1)(4)"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-15.png"
+      ]
+    },
+    {
+      "number": 16,
+      "stem": "選出下列酸性最強的酚類（phenol）？",
+      "options": {
+        "A": "間硝基苯酚",
+        "B": "對硝基苯酚",
+        "C": "間氯苯酚",
+        "D": "對氯苯酚"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-16.png"
+      ]
+    },
+    {
+      "number": 17,
+      "stem": "下列含苯環分子（benzene ring molecules）的化學反應何者正確？",
+      "options": {
+        "A": "原圖 A",
+        "B": "原圖 B",
+        "C": "原圖 C",
+        "D": "原圖 D"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-17.png"
+      ]
+    },
+    {
+      "number": 18,
+      "stem": "下列化合物進行硝化反應之相對反應速率為何（由快至慢）？",
+      "options": {
+        "A": "I > II > III > IV",
+        "B": "I > II > IV > III",
+        "C": "III > II > IV > I",
+        "D": "I > III > IV > II"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-18.png"
+      ]
+    },
+    {
+      "number": 19,
+      "stem": "核醣(ribose)是核醣核酸(RNA)之重要部分，其結構如下圖。請問核醣有幾個立體中心(chirality centers)？",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-19.png"
+      ]
+    },
+    {
+      "number": 20,
+      "stem": "依據下列資訊，請問 2C + E → B 的 ΔH 為何？\n½ A → B，ΔH = 150 kJ/mol\n3B → 2C + D，ΔH = −125 kJ/mol\nE + A → D，ΔH = 350 kJ/mol",
+      "options": {
+        "A": "525 KJ/mole",
+        "B": "325 KJ/mole",
+        "C": "-325 KJ/mole",
+        "D": "175 KJ/mole"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-20.png"
+      ]
+    },
+    {
+      "number": 21,
+      "stem": "有一含碳、氫、氧的化合物，經實驗分析含有碳 40.0%，氫 6.7%，已知其分子量為 180 amu，試求其分子式。",
+      "options": {
+        "A": "C₂HO",
+        "B": "CHO",
+        "C": "C₆H₁₂O₆",
+        "D": "C₃H₆O"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "stem": "將 2.43 g的鎂與 100.0毫升的 3.0 M 鹽酸作用後，所產生的氫氣重量為多少？(H: 1.0 g/mole; Mg: 24.3 g/mole)",
+      "options": {
+        "A": "0.075 g",
+        "B": "0.100 g",
+        "C": "0.150 g",
+        "D": "0.200 g"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "stem": "有兩個測量結果所得到的數值分別為 4.23 及 23.68。請問這兩個數值相乘與相加時，所得的結果之有效位數（significant figure）依序應為 _____。",
+      "options": {
+        "A": "3; 3",
+        "B": "4; 4",
+        "C": "3; 4",
+        "D": "4; 3"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "stem": "⁵⁶Fe³⁺ 中有幾個電子（electron）、質子（proton）和中子（neutron）？依序列出。（Fe 的原子序為 26）",
+      "options": {
+        "A": "23 26 30",
+        "B": "26 23 30",
+        "C": "26 26 30",
+        "D": "29 26 30"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "stem": "化合物 XeF₄的立體結構為平面四邊形，中心原子 Xe 的混成軌域為何？",
+      "options": {
+        "A": "dsp³",
+        "B": "dsp",
+        "C": "d²sp³",
+        "D": "d²sp²"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "stem": "下列何者有分子偶極矩(molecular dipole moment)？",
+      "options": {
+        "A": "CO₂",
+        "B": "SF₄",
+        "C": "XeF₄",
+        "D": "PF₅"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 27,
+      "stem": "有關順磁性（paramagnetic）化合物的敘述，何者正確？\nI. 必含不成對電子（unpaired electron）\nII. 鍵級（bond order）不是整數\nIII. 可由路易士結構判斷\nIV. 必是離子",
+      "options": {
+        "A": "I, II",
+        "B": "I, II, IV",
+        "C": "II, III",
+        "D": "I"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "stem": "氮氣分子經氧化還原後的鍵級等於 2.5，其價數可能為",
+      "options": {
+        "A": "‒1",
+        "B": "‒2",
+        "C": "+2",
+        "D": "+3"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "stem": "某元素自發生成一穩定的雙原子分子，其生成反應的ΔH°, ΔS°, 和ΔG°符號分別為",
+      "options": {
+        "A": "+, +, +",
+        "B": "+, ‒, ‒",
+        "C": "‒, ‒, ‒",
+        "D": "資料不足無法判斷"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "stem": "配位化合物 K₃[Fe(CN)₆]、[Cr(NH₃)₄Br₂]Br、[Ni(H₂O)₆]Cl₂、Na₂[TaF₇]的中心金屬氧化數依序為",
+      "options": {
+        "A": "‒3, 3, 2, 5",
+        "B": "3, 3, 2, 7",
+        "C": "3, 3, 2, 5",
+        "D": "以上皆非"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "stem": "下列何者質量最大？",
+      "options": {
+        "A": "α粒子",
+        "B": "β粒子",
+        "C": "質子",
+        "D": "中子"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "stem": "矽摻雜銦會造成",
+      "options": {
+        "A": "n型半導體",
+        "B": "傳導帶(conduction band)有電洞",
+        "C": "共價帶(valence band)有電洞",
+        "D": "以上皆非"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "stem": "下列異構物中何者最穩定？",
+      "options": {
+        "A": "原圖 A",
+        "B": "原圖 B",
+        "C": "原圖 C",
+        "D": "原圖 D"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-33.png"
+      ]
+    },
+    {
+      "number": 34,
+      "stem": "依原卷的反應圖，選出產物。",
+      "options": {
+        "A": "芳環上的 Br 被 SH 取代",
+        "B": "側鏈上的 Br 被 SH 取代",
+        "C": "兩個 Br 皆被 SH 取代",
+        "D": "以上三者的混合物"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-34.png"
+      ]
+    },
+    {
+      "number": 35,
+      "stem": "若氫氣過量，此產物的光學特性為",
+      "options": {
+        "A": "只有 S構型(S configuration)",
+        "B": "只有 R構型(R configuration)",
+        "C": "外消旋混合物(racemic mixture)",
+        "D": "非手性(achiral)"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-35.png"
+      ]
+    },
+    {
+      "number": 36,
+      "stem": "依原卷的反應圖，選出加熱後的產物。",
+      "options": {
+        "A": "原圖 A",
+        "B": "原圖 B",
+        "C": "原圖 C",
+        "D": "原圖 D"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-36.png"
+      ]
+    },
+    {
+      "number": 37,
+      "stem": "哪一組反應順序最適合完成原卷反應圖所示轉換？",
+      "options": {
+        "A": "Na／NH₃、MeOH → NBS、加熱、CCl₄ → NaOMe／MeOH",
+        "B": "NBS、加熱、CCl₄ → NaOMe／MeOH → Na／NH₃、MeOH",
+        "C": "NaOMe／MeOH → Na／NH₃、MeOH → NBS、加熱、CCl₄",
+        "D": "以上皆是"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-37.png"
+      ]
+    },
+    {
+      "number": 38,
+      "stem": "依原卷的反應圖，選出產物。",
+      "options": {
+        "A": "原圖 A",
+        "B": "原圖 B",
+        "C": "原圖 C",
+        "D": "原圖 D"
+      },
+      "answer": "D",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-38.png"
+      ]
+    },
+    {
+      "number": 39,
+      "stem": "由苯合成間溴苯胺的最佳合成方法是？",
+      "options": {
+        "A": "1) Br₂, FeBr₃; 2) HNO₃, H₂SO₄; 3) H₂, Ni",
+        "B": "1) HNO₃, H₂SO₄; 2) Fe, HCl; 3) Br₂, FeBr₃",
+        "C": "1) HNO₃, H₂SO₄; 2) Br₂, FeBr₃; 3) Fe, HCl",
+        "D": "1) HNO₃, H₂SO₄; 2) Fe, HCl; 3) HNO₃, H₂SO₄; 4) HNO₂, H₂SO₄; 5) CuBr, HBr"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-39.png"
+      ]
+    },
+    {
+      "number": 40,
+      "stem": "下列化合物之 IUPAC 名稱為 2,3-dihydroxybutanoic acid，請問絕對組態為何？",
+      "options": {
+        "A": "2S, 3S",
+        "B": "2R, 3R",
+        "C": "2S, 3R",
+        "D": "2R, 3S"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-40.png"
+      ]
+    },
+    {
+      "number": 41,
+      "stem": "僅含α– 與 β–D-glucose 的葡萄糖(glucose)水溶液，其平衡的旋光度為+50°，而純的α- 與 β- glucose 之旋光度，分別是 +102° 與 +24°。請問α–D-glucose 佔多少比例？",
+      "options": {
+        "A": "25%",
+        "B": "33%",
+        "C": "50%",
+        "D": "67%"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "stem": "聚乙烯(polyethylene, PE)通常可以透過下列何種過程製得？",
+      "options": {
+        "A": "親核性取代反應(nucleophilic substitution)",
+        "B": "加熱乙烯單體至 1000°C",
+        "C": "碳陽離子聚合反應(carbocationic polymerization)",
+        "D": "自由基鏈結反應(free-radical chain reaction)"
+      },
+      "answer": "D",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "stem": "下圖為前列腺素 E₂（prostaglandin E₂）的化學結構，請問結構中有多少個立體中心？",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu111-chem-43.png"
+      ]
+    },
+    {
+      "number": 44,
+      "stem": "蒸餾(distillation)是利用混合物中不同物質之沸點不同，藉由蒸發後冷凝收集來分離不同物質的方法。下列關於蒸餾實驗的設置和操作，何者有誤？",
+      "options": {
+        "A": "蒸餾瓶中可加入沸石以避免突沸",
+        "B": "蒸餾『釀造酒』收集到的蒸餾液仍為乙醇與水的混合物",
+        "C": "蒸餾『紅糖水』收集的蒸餾液為沸點 100℃的水",
+        "D": "冷水由冷凝管的上方進入，受重力由下方流出"
+      },
+      "answer": "D",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 45,
+      "stem": "下列關於比旋光度[α]，何者描述有誤？",
+      "options": {
+        "A": "旋光計構造包括檢偏鏡(analyzer prism)與起偏鏡(polarizing prism)",
+        "B": "比旋光度會因溫度及物質濃度而受影響",
+        "C": "旋光度可用於鑑別光學活性藥物之真偽純雜",
+        "D": "所用旋光計之精確度至少應達 0.02°"
+      },
+      "answer": "B",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "stem": "下列三分子，沸點由高至低依序為 _____。\nI. CH₃CH₂OCH₃\nII. CH₃CH₂CH₂OH\nIII. CH₃CH(OH)CH₃",
+      "options": {
+        "A": "I > II > III",
+        "B": "I > III > II",
+        "C": "II > I > III",
+        "D": "II > III > I"
+      },
+      "answer": "D",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 47,
+      "stem": "一個含氧化合物分子量為 58，它的 IR光譜中在 2930 cm⁻¹ 和 1725 cm⁻¹顯示有 “strong和 sharp” 吸光訊號，同時以 NMR氫譜鑑定在 δ 2.1 (6H) 有訊號。根據上述，可判斷此含氧化合物為下列何者？",
+      "options": {
+        "A": "CH₃CH₂CH=O",
+        "B": "CH₃OCH=CH₂",
+        "C": "CH₂=CHCH₂OH",
+        "D": "CH₃COCH₃"
+      },
+      "answer": "D",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "stem": "下列何者是由 benzene合成 2-chloro-4-nitrotoluene最佳的試劑反應順序？",
+      "options": {
+        "A": "CH₃Cl/AlCl₃; then Cl₂/FeCl₃; then HNO₃/H₂SO₄",
+        "B": "CH₃Cl/AlCl₃; then HNO₃/H₂SO₄; then Cl₂/FeCl₃",
+        "C": "SO₃/H₂SO₄; then HNO₃/H₂SO₄; then Cl₂/FeCl₃",
+        "D": "HNO₃/H₂SO₄; then Cl₂/ FeCl₃; then CH₃Cl/AlCl₃"
+      },
+      "answer": "B",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "stem": "哪些試劑的加入可使下列反應不可逆朝向箭頭右邊生成產物？\nCH₃CH₂OH → CH₃CH₂O⁻Na⁺\nI. Na\nII. NaH\nIII. NaOH",
+      "options": {
+        "A": "僅I",
+        "B": "僅II",
+        "C": "I 與II",
+        "D": "I 與 III"
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "stem": "下列反應的速率決定步驟為何？\n(CH₃)₃C–OH + HBr → (CH₃)₃C–Br + H₂O",
+      "options": {
+        "A": "醇類−OH基團質子化",
+        "B": "醇類−OH基團的碳位(-C)離子化形成碳陽離子(carbocation)",
+        "C": "水分子自質子化醇類結構離去後碳位(-C)形成碳陽離子(carbocation)",
+        "D": "碳陽離子(carbocation)與溴離子接合"
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

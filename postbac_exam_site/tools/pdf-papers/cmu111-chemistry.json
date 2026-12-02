@@ -1,0 +1,838 @@
+{
+  "year": "111",
+  "school": "中國醫",
+  "subject": "化學",
+  "sourceFile": "111年/中國醫/化學.pdf",
+  "answerFile": "111年/中國醫/答案.pdf",
+  "answerPage": 2,
+  "questions": [
+    {
+      "number": 1,
+      "stem": "下列反應式平衡後(最簡整數)，其係數總和為多少？ Al + HO⁻ + H₂O → Al(OH)₄⁻ + H₂",
+      "options": {
+        "A": "7",
+        "B": "10",
+        "C": "15",
+        "D": "21"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "stem": "0.0035 M的某化合物水溶液其 pH 值為 2.46，則該化合物是？",
+      "options": {
+        "A": "弱酸",
+        "B": "強酸",
+        "C": "弱鹼",
+        "D": "強鹼"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "stem": "關於錯離子 [Co(en)₂Cl₂]⁺的敘述下列何者正確？(en = ethylenediamine, NH₂CH₂CH₂NH₂)",
+      "options": {
+        "A": "中心原子 Co 為 Co(I)",
+        "B": "因en 是強場配位基，所以此錯離子為順磁性",
+        "C": "此錯離子具幾何異構物，但不具光學異構物",
+        "D": "此錯離子具兩個幾何異構物及兩個光學異構物"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "stem": "弱場(weak field)錳錯離子[MnCl₆]³⁻中有多少未成對電子？",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "stem": "化學反應 2A → C 其 ln[A]對時間(time)作圖的結果如下所示，請問圖中直線的斜率為何？",
+      "options": {
+        "A": "–k",
+        "B": "–1/k",
+        "C": "1/k",
+        "D": "k"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-05.png"
+      ]
+    },
+    {
+      "number": 6,
+      "stem": "可以用量子數 n = 3、ℓ = 2來描述的電子有幾個？",
+      "options": {
+        "A": "2",
+        "B": "6",
+        "C": "10",
+        "D": "18"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "stem": "世界各國為了減少二氧化碳的排放量，以減緩溫室效應持續惡化，擬開徵碳排放稅。若在25 °C、1 atm下，每排放1 m³ CO₂ 課稅 1元，則在購買內裝有 13.2 kg液化丙烷的瓦斯鋼瓶時，需附帶繳交多少元碳稅？",
+      "options": {
+        "A": "7",
+        "B": "12",
+        "C": "22",
+        "D": "25"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "stem": "化合物 IF₃與 IF₅中心碘原子的混成軌域分別為",
+      "options": {
+        "A": "sp³d，sp³d",
+        "B": "sp³d，sp³d²",
+        "C": "sp³d²，sp³d",
+        "D": "sp³d²，sp³d²"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "stem": "由圖中三個反應式，計算 ClF + F₂ → ClF₃ 的 ΔH。",
+      "options": {
+        "A": "–217.4 kJ/mol",
+        "B": "–108.7 kJ/mol",
+        "C": "+108.7 kJ/mol",
+        "D": "+217.4 kJ/mol"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-09.png"
+      ]
+    },
+    {
+      "number": 10,
+      "stem": "Au³⁺ + 3e⁻ → Au 的 E° 為 +1.50 V，Ni²⁺ + 2e⁻ → Ni 的 E° 為 −0.23 V。請問 25 °C 時，2Au³⁺ + 3Ni → 3Ni²⁺ + 2Au 的 ΔG° 為何？",
+      "options": {
+        "A": "–1.00 × 10³ kJ",
+        "B": "–1.67 × 10² kJ",
+        "C": "+1.67 × 10² kJ",
+        "D": "+1.00 × 10³ kJ"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "stem": "對於 1莫耳氣體從狀態 A 膨脹到狀態 B 的過程，下列何者為正確？",
+      "options": {
+        "A": "氣體的最終體積與路徑有關",
+        "B": "無論路徑為何，該過程中所作的功是相同的",
+        "C": "當氣體從狀態 A 膨脹到狀態 B 時，周圍環境對系統作功",
+        "D": "過程中釋放的熱量與路徑有關"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "stem": "假設戊烷(C₅H₁₂)和己烷(C₆H₁₄)混合後的溶液為理想溶液，當己烷在混合溶液中的莫耳分率為 0.50時，試計算該溶液在 25 °C下，液面上蒸氣中戊烷的莫耳分率。(戊烷和己烷在 25 °C 下的蒸汽壓分別為 511 torr和150 torr)",
+      "options": {
+        "A": "0.23",
+        "B": "0.50",
+        "C": "0.77",
+        "D": "0.89"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "stem": "將20.0克硝酸銨(NH₄NO₃)溶於水形成 250.0毫升的溶液(此溶液稱為 A)。取 20.0 毫升溶液 A 並加水至總體積為 80.0毫升(此溶液稱為 B)。取 15.0毫升溶液 B 並加入 25.0毫升水 (此溶液稱為 C)。混合 10.0毫升溶液 B 和 10.0毫升溶液 C(稱為溶液 D)。請問溶液 D 硝酸銨的濃度是多少？",
+      "options": {
+        "A": "0.15 M",
+        "B": "0.20 M",
+        "C": "0.25 M",
+        "D": "1.00 M"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "stem": "某1.50克的化合物溶於 100.0克的水中，此溶液的凝固點為 –0.190 °C。請問此化合物的分子量為何？(水的 K𝒻 = 1.86 °C /m)",
+      "options": {
+        "A": "1.50 g/mol",
+        "B": "4.7 g/mol",
+        "C": "147 g/mol",
+        "D": "189 g/mol"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "stem": "將25.0毫升的 0.200 M鹽酸水溶液、75.0 毫升的 0.100 M氫氧化鈉水溶液及 50.0毫升的 0.200 M磷酸二氫鈉水溶液混合後，所得之溶液其 pH 值為何？ (H₃PO₄的 Kₐ₁ = 7.5 × 10⁻³，Kₐ₂ = 6.2 × 10⁻⁸，Kₐ₃ = 4.8 × 10⁻¹³)",
+      "options": {
+        "A": "1.65",
+        "B": "4.32",
+        "C": "5.18",
+        "D": "6.73"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-16.png"
+      ]
+    },
+    {
+      "number": 17,
+      "stem": "某化合物含 x個結晶水，該水合物 1.00克加熱完全除去結晶水後，重量變成0.64 克，則該水合物之式量為下列何者？",
+      "options": {
+        "A": "32x",
+        "B": "34(1–x)",
+        "C": "50x",
+        "D": "64x"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "stem": "某物質由 Al、Ga 和 As 所構成，當這些元素在此物質中的莫耳分率分別為 0.25、0.26和 0.49，則這物質是？",
+      "options": {
+        "A": "n型半導體",
+        "B": "p型半導體",
+        "C": "金屬導體",
+        "D": "絕緣體"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "stem": "完成以上分子的 Lewis結構後，該分子具有__________σ 鍵和__________ π鍵。",
+      "options": {
+        "A": "6個，3 個",
+        "B": "11個，3 個",
+        "C": "13個，2 個",
+        "D": "13個，3 個"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-19.png"
+      ]
+    },
+    {
+      "number": 20,
+      "stem": "下列反應的起始物為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-20.png"
+      ]
+    },
+    {
+      "number": 21,
+      "stem": "Ninhydrin可用來檢測 α 胺基酸，在加熱及 pH 為 5~7 的條件下，α 胺基酸會與兩分子的 ninhydrin反應形成藍紫色化合物 A、二氧化碳及 B，請問化合物 B 為何？",
+      "options": {
+        "A": "RH",
+        "B": "RCHO",
+        "C": "RCH₂OH",
+        "D": "RCH₃"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-21.png"
+      ]
+    },
+    {
+      "number": 22,
+      "stem": "下列化合物何者可以藉由 Mannich反應來製備？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-22.png"
+      ]
+    },
+    {
+      "number": 23,
+      "stem": "飽和鉻酸銀水溶液中銀離子的濃度為 1.6 × 10⁻⁴ M，請問鉻酸銀的 Kₛₚ為何？",
+      "options": {
+        "A": "2.0 × 10⁻¹²",
+        "B": "4.1 × 10⁻¹²",
+        "C": "2.6 × 10⁻⁸",
+        "D": "5.1 × 10⁻⁸"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "stem": "某化合物 5.00克溶於水形成 100.0毫升的溶液，此溶液在 25 °C時其滲透壓為 25 torr，假如化合物溶於水後會解離產生兩個離子，則此化合物的莫耳質量為何？",
+      "options": {
+        "A": "1,560 g/mol",
+        "B": "18,600 g/mol",
+        "C": "37,200 g/mol",
+        "D": "74,300 g/mol"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "stem": "下列分子何者偶級距(dipole moment)為零？",
+      "options": {
+        "A": "XeF₂",
+        "B": "O₃",
+        "C": "SCl₄",
+        "D": "ICl₃"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "stem": "八面體形化合物[MA₂B₂C₂]具有多少個幾何異構物？(A、B 及 C 為配位基)",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 27,
+      "stem": "紅外線光譜中用來判斷雙取代苯化合物是屬於鄰位、間位或是對位的區域是屬於分子的何種振動模式？",
+      "options": {
+        "A": "碳碳鍵伸縮(stretching)振動",
+        "B": "碳氫鍵伸縮(stretching)振動",
+        "C": "碳碳鍵彎曲(bending)振動",
+        "D": "碳氫鍵彎曲(bending)振動"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "stem": "下列反應之產物為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-28.png"
+      ]
+    },
+    {
+      "number": 29,
+      "stem": "下列化合物的燃燒熱(heat of combustion)由高至低排列為何？",
+      "options": {
+        "A": "I > III > II",
+        "B": "I > II > III",
+        "C": "II > I > III",
+        "D": "III > I > II"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-29.png"
+      ]
+    },
+    {
+      "number": 30,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-30.png"
+      ]
+    },
+    {
+      "number": 31,
+      "stem": "依原卷給定的 FCH₂CH₂F 構型，判斷 FCH₂CH₂OH 最穩定的構型。",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-31.png"
+      ]
+    },
+    {
+      "number": 32,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-32.png"
+      ]
+    },
+    {
+      "number": 33,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "D",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-33.png"
+      ]
+    },
+    {
+      "number": 34,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-34.png"
+      ]
+    },
+    {
+      "number": 35,
+      "stem": "正丁基苯在質譜分析中經由 McLafferty重排斷裂所產生的離子其 m/z為何？",
+      "options": {
+        "A": "77",
+        "B": "91",
+        "C": "92",
+        "D": "134"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "D",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-36.png"
+      ]
+    },
+    {
+      "number": 37,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "B",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-37.png"
+      ]
+    },
+    {
+      "number": 38,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "A",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-38.png"
+      ]
+    },
+    {
+      "number": 39,
+      "stem": "將某二質子酸(H₂A) 0.10 莫耳溶解在 250 毫升的水中，請問溶液中 A²⁻ 的濃度為何？(該二質子酸的 Kₐ₁ = 1.0 × 10⁻⁵，Kₐ₂ = 1.0 × 10⁻¹⁰)",
+      "options": {
+        "A": "1.0 × 10⁻¹⁰ M",
+        "B": "4.0 × 10⁻⁶ M",
+        "C": "1.0 × 10⁻⁵ M",
+        "D": "0.40 M"
+      },
+      "answer": "A",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "stem": "一指示劑 HIn 的 Kₐ = 1 × 10⁻⁸，則當在 pH = 6.0時，HIn/In⁻的比是多少？",
+      "options": {
+        "A": "1/100",
+        "B": "1/1",
+        "C": "10/1",
+        "D": "100/1"
+      },
+      "answer": "D",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "stem": "彈卡計(bomb calorimeter)的熱容量為 2.10 kJ/K。某氣體樣品 0.196克在該彈卡計中燃燒， 溫度增加 2.15 K，請問 1 莫耳此氣體的燃燒熱為何？(假設氣體的分子量為 28.0 g/mol)",
+      "options": {
+        "A": "–6.45 × 10² kJ",
+        "B": "–1.26 × 10² kJ",
+        "C": "–2.30 × 10¹ kJ",
+        "D": "–4.52 kJ"
+      },
+      "answer": "A",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "C",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-42.png"
+      ]
+    },
+    {
+      "number": 43,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "B",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-43.png"
+      ]
+    },
+    {
+      "number": 44,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "D",
+      "sourcePage": 8,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-44.png"
+      ]
+    },
+    {
+      "number": 45,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "B",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-45.png"
+      ]
+    },
+    {
+      "number": 46,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "A",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-46.png"
+      ]
+    },
+    {
+      "number": 47,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "B",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-47.png"
+      ]
+    },
+    {
+      "number": 48,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "A",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-48.png"
+      ]
+    },
+    {
+      "number": 49,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "C",
+      "sourcePage": 10,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-49.png"
+      ]
+    },
+    {
+      "number": 50,
+      "stem": "下列反應生成主要產物結構為何？",
+      "options": {
+        "A": "如原卷結構圖所示",
+        "B": "如原卷結構圖所示",
+        "C": "如原卷結構圖所示",
+        "D": "如原卷結構圖所示"
+      },
+      "answer": "D",
+      "sourcePage": 10,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu111-chem-50.png"
+      ]
+    }
+  ]
+}

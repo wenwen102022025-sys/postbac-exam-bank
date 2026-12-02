@@ -1,0 +1,1507 @@
+{
+  "year": "113",
+  "school": "高醫",
+  "subject": "化學",
+  "sourceFile": "113年/高醫/化學.pdf",
+  "answerFile": "113年/高醫/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "stem": "A 10 g object connected to one end of a massless spring undergoes 50 oscillations in 5 seconds. What is the spring constant?",
+      "options": {
+        "A": "5 N/m",
+        "B": "10 N/m",
+        "C": "20 N/m",
+        "D": "30 N/m",
+        "E": "40 N/m"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "stem": "If a simple pendulum oscillates with small amplitude and its length is doubled, what happens to the frequency of its motion?",
+      "options": {
+        "A": "It doubles.",
+        "B": "It becomes √2 times as large.",
+        "C": "It becomes half as large.",
+        "D": "It becomes 1/√2 times as large.",
+        "E": "It remains the same."
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "stem": "A certain spring that obeys Hooke’s law is stretched by an external agent. The work done in stretching the spring by 10 cm is 4 J. How much additional work is required to stretch the spring an additional 10 cm?",
+      "options": {
+        "A": "2 J",
+        "B": "4 J",
+        "C": "8 J",
+        "D": "10 J",
+        "E": "12 J"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "stem": "A child plays a string of length = 20 cm connected with a ball of mass m = 1 kg, and starts to rotate it vertically. Find the minimum speed of the ball at the top that is needed to rotate it vertically in circular fashion? (Gravitational acceleration g = 10 m/s²)",
+      "options": {
+        "A": "0.7 m/s",
+        "B": "1.4 m/s",
+        "C": "2.2 m/s",
+        "D": "3.3 m/s",
+        "E": "4.2 m/s"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-04.png"
+      ]
+    },
+    {
+      "number": 5,
+      "sourcePage": 2,
+      "stem": "A grindstone increases in angular speed from 4 rad/s to 12 rad/s in 4 s. Through what angle does it turn during that time interval if the angular acceleration is constant?",
+      "options": {
+        "A": "8 rad",
+        "B": "12 rad",
+        "C": "16 rad",
+        "D": "32 rad",
+        "E": "64 rad"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 2,
+      "stem": "Determine the force per unit length between two infinitely long parallel conducting wires carrying currents I₁ and I₂ in opposite directions. The wires are separated by a distance d. Will the two wires be attracted to each other or repulsed?",
+      "options": {
+        "A": "F = μ₀I₁I₂/(2πd), attracted",
+        "B": "F = μ₀I₁I₂/(2πd), repulsed",
+        "C": "F = μ₀I₁I₂/(πd), attracted",
+        "D": "F = μ₀I₁I₂/(πd), repulsed",
+        "E": "F = 0"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 2,
+      "stem": "How many 1 μF capacitors must be connected in parallel to store a charge of 1 C with a potential of 110 V across the capacitors?",
+      "options": {
+        "A": "7.1 × 10³",
+        "B": "8.4 × 10³",
+        "C": "9.1 × 10³",
+        "D": "10.2 × 10³",
+        "E": "12.4 × 10³"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 3,
+      "stem": "Find the resonance frequency of the following LC circuit?",
+      "options": {
+        "A": "0.02 Hz",
+        "B": "0.04 Hz",
+        "C": "0.06 Hz",
+        "D": "0.08 Hz",
+        "E": "0.10 Hz"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-08.png"
+      ]
+    },
+    {
+      "number": 9,
+      "sourcePage": 3,
+      "stem": "Find the current of the following circuit.",
+      "options": {
+        "A": "3.3 A",
+        "B": "4.4 A",
+        "C": "5.6 A",
+        "D": "6.7 A",
+        "E": "7.8 A"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-09.png"
+      ]
+    },
+    {
+      "number": 10,
+      "sourcePage": 3,
+      "stem": "In the ⁴He atom, when the 3rd orbital electron jumps to the 1st orbit, what is the photon energy being emitted?",
+      "options": {
+        "A": "44.2 eV",
+        "B": "48.4 eV",
+        "C": "52.3 eV",
+        "D": "54.1 eV",
+        "E": "60.6 eV"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 3,
+      "stem": "An engine does 15 kJ of work while exhausting 37 kJ to a cold reservoir. What is the efficiency of the engine?",
+      "options": {
+        "A": "0.15",
+        "B": "0.29",
+        "C": "0.33",
+        "D": "0.45",
+        "E": "1.20"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 3,
+      "stem": "A gas undergoing a series of pressure and volume changes from a state (a) to state (b) by the following five paths. Which of the following paths requires the highest work for the changing?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV",
+        "E": "V"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-12.png"
+      ]
+    },
+    {
+      "number": 13,
+      "sourcePage": 3,
+      "stem": "The speed of a transverse wave on a string is 170 m/s when the string tension is 120 N. To what value must the tension be changed to raise the wave speed to 180 m/s?",
+      "options": {
+        "A": "120 N",
+        "B": "125 N",
+        "C": "130 N",
+        "D": "135 N",
+        "E": "140 N"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 4,
+      "stem": "Which of the following aberrations is related to the wavelength of light?",
+      "options": {
+        "A": "spherical aberration",
+        "B": "chromatic aberration",
+        "C": "coma",
+        "D": "astigmatism",
+        "E": "distortion"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 4,
+      "stem": "An ideal fluid flows through a horizontal pipe whose diameter varies along its length. Measurements would indicate that the sum of the kinetic energy per unit volume and pressure at different sections of the pipe would _____.",
+      "options": {
+        "A": "decrease as the pipe diameter increases",
+        "B": "increase as the pipe diameter increases",
+        "C": "increase as the pipe diameter decreases",
+        "D": "decrease as the pipe diameter decreases",
+        "E": "remain the same as the pipe diameter changes"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 4,
+      "stem": "A point in the wave function where the amplitude is zero defines _____.",
+      "options": {
+        "A": "the node",
+        "B": "the excited state",
+        "C": "the amplitude of the wave function",
+        "D": "the frequency of radiation",
+        "E": "none of the above"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 4,
+      "stem": "For a heterogeneous catalyzed reaction, the reaction can be divided into four processes:\nI. Escape or desorption of the products.\nII. Reaction of the adsorbed reactants.\nIII. Migration of the adsorbed reactants on the surface of the catalyst.\nIV. Adsorption and activation of the reactants. What is the correct order of the process?",
+      "options": {
+        "A": "I → II → III → IV",
+        "B": "IV → III → II → I",
+        "C": "I → IV → II → III",
+        "D": "IV → II → III → I",
+        "E": "III → II → I → IV"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 4,
+      "stem": "The band gap of the semiconductor aluminum phosphide (AlP) is 2.5 eV. What color of light is emitted by AlP diode? (1 eV = 1.6 × 10⁻¹⁹ J; Planck’s constant: 6.626 × 10⁻³⁴ J · s = 4.136 × 10⁻¹⁵ eV · s)",
+      "options": {
+        "A": "red",
+        "B": "orange",
+        "C": "yellow",
+        "D": "green",
+        "E": "blue"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 4,
+      "stem": "Which radiation is applied in nuclear magnetic resonance (NMR) technique?",
+      "options": {
+        "A": "X-ray",
+        "B": "ultraviolet",
+        "C": "infrared",
+        "D": "visible",
+        "E": "radio wave"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 4,
+      "stem": "Which of the following reactions is a disproportionation reaction?",
+      "options": {
+        "A": "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)",
+        "B": "Cl₂(aq) + 2I⁻(aq) → I₂(aq) + 2Cl⁻(aq)",
+        "C": "CaSiO₃(s) + 8HF(aq) → H₂SiF₆(aq) + CaF₂(aq) + 3H₂O(l)",
+        "D": "AgNO₃(aq) + NaCl(aq) → AgCl(aq) + NaNO₃(aq)",
+        "E": "Cl₂(aq) + 2NaOH(aq) → NaClO(aq) + NaCl(aq) + H₂O(l)"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 5,
+      "stem": "Specify the number of unpaired electrons in CoF₆³⁻ (F⁻ ion is a weak field ligand).",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 5,
+      "stem": "The MnO₄⁻ ion is often used to analyze the Fe²⁺ concentration in an aqueous solution, based on the reaction in acidic condition as follows:\n(MnO₄⁻ + Fe²⁺ → Fe³⁺ + Mn²⁺)\nA 50.00 mL sample of a solution containing Fe²⁺ requires 40.00 mL of a 0.025 M KMnO₄ solution for complete reaction. What is the concentration of the Fe²⁺ in the original solution?",
+      "options": {
+        "A": "1.0 × 10⁻¹ M",
+        "B": "1.8 × 10⁻² M",
+        "C": "4.5 × 10⁻³ M",
+        "D": "1.8 × 10⁻³ M",
+        "E": "9.1 × 10⁻⁴ M"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 5,
+      "stem": "What is the number of lone pairs of electrons in the NO₂⁻ ion?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7",
+        "E": "8"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 5,
+      "stem": "If you add 0.10 M silver nitrate dropwise to a solution consisting of 0.10 M Cl⁻ and 0.10 M CrO₄²⁻, the precipitates are obtained. Given the Kₛₚ for Ag₂CrO₄ is 9.0 × 10⁻¹² and that for AgCl is 1.6 × 10⁻¹⁰. Which of the followings will precipitate first?",
+      "options": {
+        "A": "silver chloride",
+        "B": "silver chromate",
+        "C": "silver nitrate",
+        "D": "It cannot be determined by the information given.",
+        "E": "silver metal"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 5,
+      "stem": "When the Pd-106 nucleus is struck with an alpha particle, a proton is produced along with a new element. What is this new element?",
+      "options": {
+        "A": "Cd-112",
+        "B": "Cd-109",
+        "C": "Ag-108",
+        "D": "Ag-109",
+        "E": "Ag-110"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 5,
+      "stem": "How many unpaired electrons are present in the F₂²⁺ ion? The order of the molecular orbitals is (σ₂s)(σ₂s*)(σ₂p)(π₂p)(π₂p*)(σ₂p*).",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "4"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 27,
+      "sourcePage": 5,
+      "stem": "You are holding four identical balloons each containing 10.0 g of a different gas. The balloon containing which gas is the largest balloon?",
+      "options": {
+        "A": "H₂",
+        "B": "He",
+        "C": "Ne",
+        "D": "O₂",
+        "E": "All balloons have the same volume."
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "sourcePage": 5,
+      "stem": "What is the simplest formula of a solid containing three types of atoms in a cubic lattice in which the A, B, and C atoms respectively occupy the corners, the body-center, and the faces-centers of the unit cell?",
+      "options": {
+        "A": "ABC",
+        "B": "ABC₃",
+        "C": "ABC₆",
+        "D": "A₈BC₆",
+        "E": "A₄BC₃"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 6,
+      "stem": "Among the following covalent bonds, which one has the smallest bond energy?",
+      "options": {
+        "A": "C–C",
+        "B": "C–O",
+        "C": "C–S",
+        "D": "C–Cl",
+        "E": "C–F"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "sourcePage": 6,
+      "stem": "Which of the following changes shifts the equilibrium position toward product side in the endothermic decomposition reaction as follows: C₅H₆O₃(g) ⇌ C₂H₄(g) + 3CO(g)",
+      "options": {
+        "A": "addition of He(g)",
+        "B": "removal of C₅H₆O₃(g)",
+        "C": "addition of C₂H₄(g)",
+        "D": "increase in temperature",
+        "E": "decrease in container volume"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "sourcePage": 6,
+      "stem": "What average power is generated by a 70 kg mountain climber who climbs a summit of height 325 m in 95 min? (Gravitational acceleration g = 10 m/s²)",
+      "options": {
+        "A": "25 W",
+        "B": "40 W",
+        "C": "55 W",
+        "D": "65 W",
+        "E": "80 W"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "sourcePage": 6,
+      "stem": "A baseball flies from the ground to a roof with a height h = 3 m and falls at a 45-degree angle, taking 3 seconds, what is the horizontal displacement of the baseball during this time? (Gravitational acceleration g = 10 m/s²)",
+      "options": {
+        "A": "14 m",
+        "B": "28 m",
+        "C": "42 m",
+        "D": "56 m",
+        "E": "70 m"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "sourcePage": 6,
+      "stem": "A child uses a horizontal rope to pull a toy box weighing 100 N on a table. Given that the coefficient of kinetic friction between the box and the table is 0.05, what is the work done by the child to move the box 50 cm at a constant speed?",
+      "options": {
+        "A": "0.25 J",
+        "B": "0.50 J",
+        "C": "2.5 J",
+        "D": "5.0 J",
+        "E": "10 J"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "sourcePage": 6,
+      "stem": "A vertically hanging 16 kg block is connected to a cord wrapped around the rim of a flywheel with a diameter of 0.5 m. The flywheel's rotational inertia is 1.0 kg · m². Upon releasing the block and allowing the cord to unwind, what is the acceleration of the block? (Gravitational acceleration g = 10 m/s²)",
+      "options": {
+        "A": "2 m/s²",
+        "B": "3m/s²",
+        "C": "4m/s²",
+        "D": "5m/s²",
+        "E": "6m/s²"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 35,
+      "sourcePage": 6,
+      "stem": "A bullet weighing 100 g is diagonally fired into the end of a 0.5 m long stick with a speed of v₀. The stick is suspended at point P. The rotational inertia of the stick relative to point P is 0.05 kg · m². When the bullet first enters the stick, the stick's angular velocity is 5.0 rad/s. What is the initial velocity of the bullet?",
+      "options": {
+        "A": "7 m/s",
+        "B": "10 m/s",
+        "C": "15 m/s",
+        "D": "30 m/s",
+        "E": "40 m/s"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-35.png"
+      ]
+    },
+    {
+      "number": 36,
+      "sourcePage": 7,
+      "stem": "A frictionless curve of radius 500 m is banked with a banking angle θ = 30°. A ball of mass m = 10 kg and radius r = 50 cm is moving on it. What angular velocity is needed for the ball moving on the curve without need of frictional force? (Gravitational acceleration g = 10 m/s²) (tan 30° = 0.577)",
+      "options": {
+        "A": "53.7 rad/s",
+        "B": "107.4 rad/s",
+        "C": "214.8 rad/s",
+        "D": "332.2 rad/s",
+        "E": "429.6 rad/s"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-36.png"
+      ]
+    },
+    {
+      "number": 37,
+      "sourcePage": 7,
+      "stem": "A thin rod of length 100 cm and mass 6 kg with the rotation axis through its center. The rod rotates and accelerates to an angular velocity of 100 rad/s uniformly from rest over a 10 seconds interval. Find the torque to the rod (kg · m²/s²)?",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "20",
+        "E": "25"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-37.png"
+      ]
+    },
+    {
+      "number": 38,
+      "sourcePage": 7,
+      "stem": "A gun fired vertically and hits a wooden block and stops inside. The bullet and block have a mass of 0.1 and 0.5 kg, respectively. The velocity of bullet is 100 m/s. How high will the wooden block be raised? (Gravitational acceleration g = 10 m/s²)",
+      "options": {
+        "A": "8 m",
+        "B": "10 m",
+        "C": "12 m",
+        "D": "14 m",
+        "E": "16 m"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-38.png"
+      ]
+    },
+    {
+      "number": 39,
+      "sourcePage": 7,
+      "stem": "One particle of mass M = 0.5 × 10⁻⁹ kg and velocity V = 4 × 10⁵ m/s directly hits the other particle of mass m = 0.1 × 10⁻⁹ kg and velocity v = 0 m/s. Find the maximum energy transfer from one particle to the other?",
+      "options": {
+        "A": "15 J",
+        "B": "22 J",
+        "C": "29 J",
+        "D": "36 J",
+        "E": "43 J"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "sourcePage": 7,
+      "stem": "If two springs with spring constants k and 3k respectively are connected in series and attached to an object with mass m, what is the oscillation frequency of the springs?",
+      "options": {
+        "A": "√(k/m)",
+        "B": "√(3k/4m)",
+        "C": "√(3k/m)/(2π)",
+        "D": "√(k/m)/(2π)",
+        "E": "√(3k/4m)/(2π)"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "sourcePage": 7,
+      "stem": "An electronics technician wishes to construct a parallel plate capacitor using rutile (κ = 100) as the dielectric. The area of the plates is 1.0 cm². What is the capacitance if the rutile thickness is 1.0 mm? (permeability constant μ₀ = 8.85 × 10⁻¹² C²/N · m²)",
+      "options": {
+        "A": "88.5 pF",
+        "B": "177 pF",
+        "C": "8.85 μF",
+        "D": "35.4 μF",
+        "E": "100 μF"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "sourcePage": 7,
+      "stem": "Two conducting wires A and B of the same length and radius are connected across the same potential difference. Conductor A has twice the resistivity of conductor B. What is the ratio of the power delivered to A to the power delivered to B?",
+      "options": {
+        "A": "2",
+        "B": "√2",
+        "C": "1",
+        "D": "1/√2",
+        "E": "1/2"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "sourcePage": 8,
+      "stem": "A heart surgeon monitors the flow rate of blood through an artery using an electromagnetic flowmeter as shown in the figure. Electrodes A and B make contact with the outer surface of the blood vessel, which has a diameter of 3.0 mm. For a magnetic field magnitude of 0.04 T, an emf of 160 μV appears between the electrodes. Calculate the speed of the blood.",
+      "options": {
+        "A": "1.33 m/s",
+        "B": "2.33 m/s",
+        "C": "3.66 m/s",
+        "D": "4.66 m/s",
+        "E": "6.66 m/s"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-43.png"
+      ]
+    },
+    {
+      "number": 44,
+      "sourcePage": 8,
+      "stem": "A rectangular coil with 1000 turns has a length and width of 10 cm and 20 cm respectively and carries a counterclockwise current of 10 A. When the magnetic dipole moment makes an angle of 60° with a magnetic field of 0.5 T, what is its potential energy?",
+      "options": {
+        "A": "−50 J",
+        "B": "−87 J",
+        "C": "−100 J",
+        "D": "50 J",
+        "E": "100 J"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 45,
+      "sourcePage": 8,
+      "stem": "A rectangular conductor coil has width L = 10 cm, resistance R = 0.3 Ω, and mass m = 100 g. Ignoring the air drag, when the coil falls in a uniform magnetic field B = 10 T, the final terminal velocity value of the coil is: (Gravitational acceleration g = 10 m/s²)",
+      "options": {
+        "A": "0.3 m/s",
+        "B": "0.5 m/s",
+        "C": "0.7 m/s",
+        "D": "3.0 m/s",
+        "E": "5.0 m/s"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-45.png"
+      ]
+    },
+    {
+      "number": 46,
+      "sourcePage": 8,
+      "stem": "A 5 μF capacitor is linked to an electromotive force experiencing uniform increment at a rate of 100 V/s over time. The displacement current between the plates is:",
+      "options": {
+        "A": "0",
+        "B": "5 A",
+        "C": "5 × 10⁻² A",
+        "D": "5 × 10⁻⁴ A",
+        "E": "5 × 10⁻⁶ A"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 47,
+      "sourcePage": 8,
+      "stem": "In a certain cyclotron a proton moves in a circle of radius 0.50 m. The magnitude of the magnetic field is 1.20 T. What is the oscillator frequency? (The mass of proton mₚ = 1.67 × 10⁻²⁷ kg)",
+      "options": {
+        "A": "1.83 × 10⁷ Hz",
+        "B": "2.53 × 10⁷ Hz",
+        "C": "3.62 × 10⁷ Hz",
+        "D": "4.71 × 10⁷ Hz",
+        "E": "5.83 × 10⁷ Hz"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "sourcePage": 8,
+      "stem": "A gas is at 200 K. If we wish to double the root mean square speed (vᵣₘₛ) of the molecules of the gas, to what value must we raise its temperature?",
+      "options": {
+        "A": "283 K",
+        "B": "400 K",
+        "C": "500 K",
+        "D": "600 K",
+        "E": "800 K"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "sourcePage": 8,
+      "stem": "In the figure, a gas enclosed within a sealed chamber follows a closed path as illustrated. What is the total amount of work performed by the gas?",
+      "options": {
+        "A": "+40 J",
+        "B": "+20 J",
+        "C": "0 J",
+        "D": "−20 J",
+        "E": "−40 J"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-49.png"
+      ]
+    },
+    {
+      "number": 50,
+      "sourcePage": 9,
+      "stem": "When a fixed pressure of one atmosphere is maintained, an ideal gas receives 25 J of energy in the form of heat. During this process, the gas's volume expands from 20 cm³ to 40 cm³. What is the molar specific heat of this ideal gas? (The universal gas constant R = 8.31 J/mol · K, 1 atm = 1.01 × 10⁵ Pa)",
+      "options": {
+        "A": "80 J/mol · K",
+        "B": "85 J/mol · K",
+        "C": "90 J/mol · K",
+        "D": "95 J/mol · K",
+        "E": "100 J/mol · K"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 51,
+      "sourcePage": 9,
+      "stem": "Two objects with temperatures T₁ and T₂ (T₂ = 2T1) are isolated from their surroundings. A small amount of heat Q is transferred without changing their temperatures. What is the total entropy change of the two objects?",
+      "options": {
+        "A": "(1/2) · (Q/T₁)",
+        "B": "(3/2) · (Q/T₁)",
+        "C": "(1/3) · (Q/T₂)",
+        "D": "(2/3) · (Q/T₂)",
+        "E": "(1/4) · (Q/T₂)"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 52,
+      "sourcePage": 9,
+      "stem": "The figure shows the configuration of a beam-expander (5x) formed by two positive lenses with focal lengthes f₁ and f₂. The distance between two lens is 12 cm. Wᵢ and W_f denote the input and output laser beam diameters, respectively. What is the laser focal point in the system?",
+      "options": {
+        "A": "2.0 cm away from the input lens",
+        "B": "4.0 cm away from the input lens",
+        "C": "6.0 cm away from the input lens",
+        "D": "8.0 cm away from the input lens",
+        "E": "10.0 cm away from the input lens"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-52.png"
+      ]
+    },
+    {
+      "number": 53,
+      "sourcePage": 9,
+      "stem": "A police car with a 500 Hz siren is moving at 20 m/s. What is the total frequency change when the police car is approaching and then leaving the listener? (sound speed in the air is 344 m/s)",
+      "options": {
+        "A": "32 Hz",
+        "B": "36 Hz",
+        "C": "48 Hz",
+        "D": "52 Hz",
+        "E": "58 Hz"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 54,
+      "sourcePage": 9,
+      "stem": "A doppler flow meter transmit ultrasound of 10 MHz to measure the blood flow. If the reflected sound of 9.9 MHz is recorded by the same probe, find the speed of the blood flow. (sound speed in the tissue is 1500 m/s)",
+      "options": {
+        "A": "5.5 m/s",
+        "B": "6.5 m/s",
+        "C": "7.5 m/s",
+        "D": "8.5 m/s",
+        "E": "9.5 m/s"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 55,
+      "sourcePage": 9,
+      "stem": "Thin film coating is a technique for anti-reflection. How thick a thin film with the refractive index of 1.25 should be coated on a glass surface (n=1.5) to eliminate the reflection for the wavelength of 600 nm? Only consider normal incidence.",
+      "options": {
+        "A": "120 nm",
+        "B": "150 nm",
+        "C": "300 nm",
+        "D": "500 nm",
+        "E": "600 nm"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 56,
+      "sourcePage": 9,
+      "stem": "An acrylic cube with a volume of 8 cm³ registers a weight of 40 g on a spring scale calibrated in grams. If the same object is weighed while submerged in a liquid with a density of 4 g/cm³, what reading will the scale display?",
+      "options": {
+        "A": "8 g",
+        "B": "16 g",
+        "C": "24 g",
+        "D": "32 g",
+        "E": "40 g"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 57,
+      "sourcePage": 10,
+      "stem": "The net nuclear fusion reaction inside the Sun can be written as 4¹H → ⁴He + E. The rest energy of each hydrogen atom is 938.8 MeV, and the rest energy of the helium-4 atom is 3728.4 MeV. Calculate the percentage of the starting mass that is transformed to other forms of energy.",
+      "options": {
+        "A": "0.11%",
+        "B": "0.31%",
+        "C": "0.51%",
+        "D": "0.71%",
+        "E": "0.91%"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 58,
+      "sourcePage": 10,
+      "stem": "In Bohr’s hydrogen theorem, find the ratio of the longest wavelength between Balmer’s and Paschen’s series? (Balmer/Paschen)",
+      "options": {
+        "A": "0.35",
+        "B": "0.40",
+        "C": "0.45",
+        "D": "0.50",
+        "E": "0.55"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 59,
+      "sourcePage": 10,
+      "stem": "How fast is needed for an O₂⁺ ion to move in a circular orbit of radius 5 m in a magnetic field of 0.5 Tesla? (1 u = 1.66 × 10⁻²⁷ kg)",
+      "options": {
+        "A": "3.8 × 10⁵ m/s",
+        "B": "4.1 × 10⁵ m/s",
+        "C": "5.2 × 10⁵ m/s",
+        "D": "7.5 × 10⁶ m/s",
+        "E": "8.9 × 10⁶ m/s"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 60,
+      "sourcePage": 10,
+      "stem": "A spacecraft is flying towards Earth at a speed of 0.7 c. When it is 8 light-years away from Earth, it sends a message to Earth at a speed of 0.5 c (relative to the spacecraft). How long will it take for Earth to receive this message?",
+      "options": {
+        "A": "5 years",
+        "B": "6 years",
+        "C": "7 years",
+        "D": "8 years",
+        "E": "9 years"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 61,
+      "sourcePage": 10,
+      "stem": "Which of the following carbon atoms exhibits an oxidation state of +3?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV",
+        "E": "V"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-61.png"
+      ]
+    },
+    {
+      "number": 62,
+      "sourcePage": 10,
+      "stem": "Given the electron configuration of an element X is [Ar]3d¹⁰4s²4p³. What is the formula for the chloride of X most likely to be?",
+      "options": {
+        "A": "XCl",
+        "B": "XCl₂",
+        "C": "XCl₃",
+        "D": "XCl₄",
+        "E": "XCl₆"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 63,
+      "sourcePage": 10,
+      "stem": "How much energy is needed to convert 100 g of ice at 0°C to water at 50°C?\nspecific heat capacity (ice) = 2.10 J/g · °C;\nspecific heat capacity (water) = 4.18 J/g · °C;\nheat of fusion = 333 J/g;\nheat of vaporization = 2258 J/g",
+      "options": {
+        "A": "10.1 kJ",
+        "B": "20.7 kJ",
+        "C": "31.4 kJ",
+        "D": "54.2 kJ",
+        "E": "65.8 kJ"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 64,
+      "sourcePage": 11,
+      "stem": "What concentration of glucose in water is needed to produce an aqueous solution isotomic with blood? Give the osmotic pressure of blood at 25°C is 7.70 atm. (R = 0.082 atm · L/mol · K)",
+      "options": {
+        "A": "0.158 M",
+        "B": "0.315 M",
+        "C": "0.630 M",
+        "D": "1.580 M",
+        "E": "3.15 M"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 65,
+      "sourcePage": 11,
+      "stem": "Which of the followings is not necessary for protein synthesis at the stage of peptide bonds formation?",
+      "options": {
+        "A": "amino acids",
+        "B": "mRNA",
+        "C": "DNA",
+        "D": "tRNA",
+        "E": "ribosomes"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 66,
+      "sourcePage": 11,
+      "stem": "Give the effusion time of 250 mL of methane through a small hole is 48 s. How long will it require for same volume of helium to pass through the same hole? (CH₄=16 g/mol; He=4 g/mol)",
+      "options": {
+        "A": "12 s",
+        "B": "24 s",
+        "C": "48 s",
+        "D": "96 s",
+        "E": "192 s"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 67,
+      "sourcePage": 11,
+      "stem": "Given the second half-life for a second order reaction is 60 seconds. How much time is required for 87.5% reactant to be consumed in this reaction?",
+      "options": {
+        "A": "30 seconds",
+        "B": "60 seconds",
+        "C": "90 seconds",
+        "D": "120 seconds",
+        "E": "210 seconds"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 68,
+      "sourcePage": 11,
+      "stem": "Which of the following trends is incorrect?",
+      "options": {
+        "A": "atom size: Li < Na < K < Cs",
+        "B": "ion size: Ca²⁺ < K⁺ < Cl⁻ < S²⁻",
+        "C": "electronegativity: I < Br < Cl < F",
+        "D": "boiling point: H₂O < H₂S < H₂Se < H₂Te",
+        "E": "bond angle: SbF₃ < AsF₃ < PF₃ < NF₃"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 69,
+      "sourcePage": 11,
+      "stem": "At 27°C, an ideal gas with a mass of 0.4 g in 100 mL has a pressure of 0.3 atm. What is the molecular weight of this gas molecule? (R = 0.082 atm · L/mol · K)",
+      "options": {
+        "A": "328",
+        "B": "246",
+        "C": "133",
+        "D": "120",
+        "E": "30"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 70,
+      "sourcePage": 11,
+      "stem": "The rate constant for a reaction increases from 10.0 s⁻¹ to 100.0 s⁻¹ when the temperature is increased from 300 K to 400 K. What is the activation energy for this reaction in kJ/mol? (R = 8.31 J/mol · K; ln10 = 2.30)",
+      "options": {
+        "A": "45.6",
+        "B": "23.0",
+        "C": "18.3",
+        "D": "12.7",
+        "E": "5.0"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 71,
+      "sourcePage": 11,
+      "stem": "Below reaction was studied at –10°C and the following results were obtained.\n2NO(g) + Cl₂(g) → 2NOCl(g)\nConsidering the rate law of this reaction, what’s the unit of the rate constant?",
+      "options": {
+        "A": "(mol/L)² · min⁻¹",
+        "B": "(mol/L)¹ · min⁻¹",
+        "C": "(mol/L)⁰ · min⁻¹",
+        "D": "(mol/L)⁻¹ · min⁻¹",
+        "E": "(mol/L)⁻² · min⁻¹"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-71.png"
+      ]
+    },
+    {
+      "number": 72,
+      "sourcePage": 12,
+      "stem": "Which of the following statements is correct?",
+      "options": {
+        "A": "Arrhenius postulated that an acid is a proton (H+) donor, and a base is a proton acceptor.",
+        "B": "A buffer with a large capacity contains large volumes of the buffering components.",
+        "C": "For the titrations of weak acids with strong bases, the greater pH value at the equivalence point is obtained when the stronger acid is used.",
+        "D": "For a particular buffering system, all solutions that have the same ratio of [A–]/[HA] have the same pH value.",
+        "E": "An acid-base indicator can be used to determine the equivalence point of an acid-base titration because of its ability to mark the half-equivalence point of a titration by changing color."
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 73,
+      "sourcePage": 12,
+      "stem": "At a certain temperature, placing one mole of ammonia gas into a sealed container results in 40% ammonia decomposition at equilibrium. What is the equilibrium constant K꜀ for ammonia decomposition at that temperature? (ammonia decomposition: 2NH₃(g) → N₂(g) + 3H₂(g))",
+      "options": {
+        "A": "0.043",
+        "B": "0.12",
+        "C": "0.80",
+        "D": "8.33",
+        "E": "17"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 74,
+      "sourcePage": 12,
+      "stem": "Complete the Lewis structure for the molecular formula (C₅H₇ON) below.\n\nThis molecule has _____ single bonds, _____ multiple bonds and ____ sp² hybridized atoms.",
+      "options": {
+        "A": "4, 2, 2",
+        "B": "4, 2, 4",
+        "C": "11, 2, 2",
+        "D": "11, 2, 4",
+        "E": "11, 5, 4"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-74.png"
+      ]
+    },
+    {
+      "number": 75,
+      "sourcePage": 12,
+      "stem": "A product is electroplated by copper from CuSO₄ solution. A constant current of 9.65 amp is applied by an external power supply. How long will it take to deposit 6.35 × 10² g of Cu onto the surface of product? (Cu = 63.5 g/mol) (1F = 96485 C/mol)",
+      "options": {
+        "A": "14.22 s",
+        "B": "8.9 min",
+        "C": "2.54 h",
+        "D": "55.5 h",
+        "E": "1.37 days"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 76,
+      "sourcePage": 12,
+      "stem": "An unknown compound is cooled at 1 atm, and it freezes at 50.0 K to form Solid I. At a lower temperature, Solid I rearranges to Solid II, which has a different crystal structure. Thermal measurements show that ΔH an ΔS for the I → II phase transition are –700.0 J/mol and –20.0 J/K mol, respectively. What is the temperature of Solids I and II in equilibrium?",
+      "options": {
+        "A": "13.6 K",
+        "B": "19.8 K",
+        "C": "35.0 K",
+        "D": "59.8 K",
+        "E": "98.2 K"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 77,
+      "sourcePage": 13,
+      "stem": "What are the signs (+, –, or 0) of ΔH, ΔS, and ΔG for the spontaneous vaporization of a liquid to a vapor?",
+      "options": {
+        "A": "(ΔH, ΔS, ΔG) = (+, +, +)",
+        "B": "(ΔH, ΔS, ΔG) = (+, –, +)",
+        "C": "(ΔH, ΔS, ΔG) = (0, 0, 0)",
+        "D": "(ΔH, ΔS, ΔG) = (+, +, –)",
+        "E": "(ΔH, ΔS, ΔG) = (–, –, –)"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-77.png"
+      ]
+    },
+    {
+      "number": 78,
+      "sourcePage": 13,
+      "stem": "The reduction potentials for Au³⁺ and Cr³⁺ are as follows:\nAu³⁺ + 3e⁻ → Au, ε° = +1.50 V\nCr³⁺ + e⁻ → Cr²⁺, ε° = –0.50 V\nCalculate ΔG° (at 25°C) for the reaction:\nAu³⁺ + 3Cr²⁺ → 3Cr³⁺ + Au",
+      "options": {
+        "A": "−7.37 × 10² kJ",
+        "B": "−5.79 × 10² kJ",
+        "C": "−1.6 × 10² kJ",
+        "D": "7.37 × 10² kJ",
+        "E": "10 × 10² kJ"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 79,
+      "sourcePage": 13,
+      "stem": "How many different structures do SeCl₄, CBr₄, KrF₄, CH₄, and TeF₄ have?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 80,
+      "sourcePage": 13,
+      "stem": "A weak acid HA is dissolved in enough water to prepare an acidic solution. The pH value and osmotic pressure of resulting solution at 27°C are 6 and 0.246 atm, respectively. What is the Kₐ of HA? (R = 0.082 L · atm/K · mol; assuming Van’t Hoff factor = 1)",
+      "options": {
+        "A": "1.00 × 10⁻¹⁰",
+        "B": "2.30 × 10⁻¹⁰",
+        "C": "1.10 × 10⁻⁹",
+        "D": "6.10 × 10⁻⁹",
+        "E": "5.80 × 10⁻⁸"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 81,
+      "sourcePage": 13,
+      "stem": "The pH of a bottle of vinegar is 2.75 at 25°C. What is the mass percentage concentration (w/w) of acetic acid in this vinegar, assuming no other acid is presented? (Kₐ of acetic acid: 1.8 × 10⁻⁵; pKₐ of acetic acid: 4.74; 10⁻².⁷⁵ = 0.0018; 10².⁷⁵ = 562.3; assuming the density of vinegar = 1 g/cm³; CH₃COOH=60 g/mol)",
+      "options": {
+        "A": "5.0%",
+        "B": "4.0%",
+        "C": "3.0%",
+        "D": "2.0%",
+        "E": "1.0%"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 82,
+      "sourcePage": 13,
+      "stem": "Which of the following complexes can exhibit optical isomerism? (en = H₂N–CH₂–CH₂–NH₂)",
+      "options": {
+        "A": "cis–Co(NH₃)₄Cl₂",
+        "B": "trans–Co(en)₂Br₂",
+        "C": "cis–Co(en)₂Cl₂",
+        "D": "Co(NH₃)₃Cl₃",
+        "E": "none of these"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 83,
+      "sourcePage": 13,
+      "stem": "A compound has a formula of [Pt(PPh₃)₂(NCS)₂]. How many isomers does this compound have?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 84,
+      "sourcePage": 14,
+      "stem": "Aluminum (Al) metal crystallizes in a face-centered cubic structure. The relationship between the radius r of an Al atom and the length of an edge E of the unit cell is _____.",
+      "options": {
+        "A": "r = 0.354E",
+        "B": "r = 0.433E",
+        "C": "r = 0.5E",
+        "D": "r = 2E",
+        "E": "r = 4E"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 85,
+      "sourcePage": 14,
+      "stem": "Which of the following statements correctly describes the signs of q (heat) and w (work) for the following exothermic process at P = 1 atm and T = 370 K? H₂O(g) → H₂O(l)",
+      "options": {
+        "A": "The q and w are both negative.",
+        "B": "The q is positive, but the w is negative.",
+        "C": "The q and w are both positive.",
+        "D": "The q is negative, but the w is positive.",
+        "E": "The q and w are both zero."
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 86,
+      "sourcePage": 14,
+      "stem": "Carminic acid, a naturally occurring red pigment extracted from the cochineal insect, contains 53.66% C, 4.09% H and 42.25% O by mass. A titration required 10.00 mL of 0.5 M NaOH to neutralize 2.46 g carminic acid. Assuming there is only one acidic hydrogen per molecule, what is the empirical formula and molecular formula of carminic acid? (Na = 23.0 g/mole)",
+      "options": {
+        "A": "empirical formula: C₂₂H₂₀O₁₃; molecular formula: C₄₄H₄₀O₂₆",
+        "B": "empirical formula: C₂₂H₂₀O₁₃; molecular formula: C₂₂H₂₀O₁₃",
+        "C": "empirical formula: C₄₄H₄₀O₂₆; molecular formula: C₂₂H₂₀O₁₃",
+        "D": "empirical formula: C₂₆H₂₀O₁₀; molecular formula: C₂₆H₂₀O₁₀",
+        "E": "empirical formula: C₂₆H₂₀O₁₀; molecular formula: C₅₂H₄₀O₂₀"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 87,
+      "sourcePage": 14,
+      "stem": "Biphenyl (C₁₂H₁₀) is an organic molecule formed by connecting two benzene rings via single bond. Which of the following statements about biphenyl molecules is incorrect?",
+      "options": {
+        "A": "Benzene is an aromatic compound.",
+        "B": "The molecular structure has twelve carbon atoms in a coplanar fashion.",
+        "C": "The molecular structure has five hydrogen atoms in a coplanar fashion.",
+        "D": "The molecule has a total of six double bonds.",
+        "E": "The molecular hybridization in this molecule are the same as graphite."
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 88,
+      "sourcePage": 14,
+      "stem": "Which of the following molecules is achiral?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV",
+        "E": "V"
+      },
+      "answer": "E",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-88.png"
+      ]
+    },
+    {
+      "number": 89,
+      "sourcePage": 15,
+      "stem": "Which of the following molecules possesses the strongest acidity?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV",
+        "E": "V"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-89.png"
+      ]
+    },
+    {
+      "number": 90,
+      "sourcePage": 15,
+      "stem": "What monomer(s) is/are needed to synthesize the polymer shown below?\nI. HOCH₂CH₂OH\nII. HOOCCH₂CH₂COOH\nIII. HOCH₂CH₂COOH\nIV. HOCH=CHOH\nV. HOOCCH=CHCOOH",
+      "options": {
+        "A": "II",
+        "B": "III",
+        "C": "I and II",
+        "D": "IV and V",
+        "E": "II and III"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu113-chem-90.png"
+      ]
+    }
+  ]
+}

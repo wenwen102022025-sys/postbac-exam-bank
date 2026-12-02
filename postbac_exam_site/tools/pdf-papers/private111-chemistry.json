@@ -1,0 +1,778 @@
+{
+  "year": "111",
+  "school": "私醫",
+  "subject": "化學",
+  "sourceFile": "111年/私醫/化學.pdf",
+  "answerFile": "111年/私醫/答案.pdf",
+  "answerPage": 2,
+  "questions": [
+    {
+      "number": 1,
+      "stem": "下列哪個分子在 25°C 時具有最高的平均動能？",
+      "options": {
+        "A": "H₂",
+        "B": "O₂",
+        "C": "Cl2",
+        "D": "三者的平均動能皆相等"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "stem": "加熱氧化汞可以產生氧氣，其反應的數據如下:\nΔH° = 90.84 kJ/mol\nS°(Hg) = 76.02 J/K·mol\nS°(O₂) = 205.0 J/K·mol\nS°(HgO) = 70.29 J/K·mol\n請根據此數據推算在標準狀態下發生可自發反應的溫度。",
+      "options": {
+        "A": "430 K",
+        "B": "620 K",
+        "C": "775 K",
+        "D": "840 K"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "stem": "選出 BrF₃正確的中心原子混成軌域、電子對形狀以及分子幾何結構。",
+      "options": {
+        "A": "sp³d；雙三角錐；T-型",
+        "B": "sp³；四面體；三角錐",
+        "C": "sp³d；雙三角錐；三角錐",
+        "D": "sp³；四面體；四面體"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "stem": "H₂O₂ + 2H⁺ + 2I⁻ → I₂ + 2H₂O 反應速率式為 rate = k[H₂O₂][I⁻]，根據以下反應機制，可推知其中間產物為:\nH₂O₂ + I⁻ → HOI + OH⁻ slow\nOH⁻ + H⁺ → H₂O fast\nHOI + H⁺ + I⁻ → I₂ + H₂O fast",
+      "options": {
+        "A": "H⁺ 和 I⁻",
+        "B": "H⁺ 和 HOI",
+        "C": "HOI 和 OH⁻",
+        "D": "H₂O 和 OH⁻"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "stem": "下列何種氣體具有最高的臨界溫度 Tc？",
+      "options": {
+        "A": "CH₄",
+        "B": "NH₃",
+        "C": "O₂",
+        "D": "N₂"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "stem": "下列水溶液何者具有最高的沸點？",
+      "options": {
+        "A": "0.18 m KCl",
+        "B": "0.20 m C₂H₆O₂ (乙二醇)",
+        "C": "0.15 m Na₂SO₄",
+        "D": "0.12 m Ca(NO₃)₂"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "stem": "光化學反應常應用於產生游離鹵素原子，如果 Cl2(g) → 2Cl(g) 反應所需的能量為 242.8 kJ/mol，這樣要游離出 Cl 原子所需要光的波長最長可為多少？ (普朗克常數 = 6.63 × 10⁻³⁴ J · s )",
+      "options": {
+        "A": "349.3 nm",
+        "B": "465.2 nm",
+        "C": "491.5 nm",
+        "D": "698.6 nm"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "stem": "鈽的核分裂反應中，釋放出除了鍶以及中子之外還有何種物種？\n²³⁹₉₄Pu + ¹₀n → _____ + ⁹¹₃₈Sr + 3 ¹₀n",
+      "options": {
+        "A": "¹⁴⁶₅₆Ba",
+        "B": "¹⁴⁸₅₆Ba",
+        "C": "⁰₋₁β",
+        "D": "¹⁴³₅₄Xe"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private111-chem-08.png"
+      ]
+    },
+    {
+      "number": 9,
+      "stem": "以下實驗操作，何者不正確？",
+      "options": {
+        "A": "觀測量筒中溶液的體積時，將量筒置於水平桌面上，視線與液面切齊平視",
+        "B": "容量瓶使用完後，清洗乾淨放置於烘箱高溫烘乾",
+        "C": "酒精燈使用完後，以瓶蓋熄火",
+        "D": "稀釋濃硫酸時，將濃硫酸緩緩加入水中"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "stem": "使用乙酸乙酯萃取水溶液中的維生素 C 之前，為確保萃取效率，必須將水溶液的酸鹼性調整至下列哪一個條件？",
+      "options": {
+        "A": "酸性",
+        "B": "鹼性",
+        "C": "中性",
+        "D": "萃取效率與水溶液的酸鹼性無關"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "stem": "使用濃硝酸溶解銅片並生成二氧化氮與水的化學反應中，下列何者為反應物 Cu 與產物 NO₂的反應係數比？",
+      "options": {
+        "A": "1：1",
+        "B": "1：2",
+        "C": "2：1",
+        "D": "1：3"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "stem": "一個自發性吸熱反應的亂度變化應為？",
+      "options": {
+        "A": "正值",
+        "B": "負值",
+        "C": "零",
+        "D": "無法判斷"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "stem": "當57 J的功作用於一個放熱 24 J的系統時，該系統的內能變化為何？",
+      "options": {
+        "A": "+33 J",
+        "B": "–33 J",
+        "C": "+81 J",
+        "D": "–81 J"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "stem": "下列關於半生期(half-life time)的敘述，何者正確？",
+      "options": {
+        "A": "二級反應的半生期與反應物初始濃度值[A]₀ 成正比",
+        "B": "一級反應的半生期與反應物初始濃度值[A]₀ 成反比",
+        "C": "一級反應的半生期與反應物初始濃度值[A]₀ 成正比",
+        "D": "一級反應的半生期與反應物初始濃度值[A]₀ 無關"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "stem": "拉賽弗的α-粒子散射實驗所使用的α-粒子質量為何？",
+      "options": {
+        "A": "1 amu",
+        "B": "2 amu",
+        "C": "3 amu",
+        "D": "4 amu"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "stem": "科學家透過下列哪一個實驗，發現原子裡面有電子存在？",
+      "options": {
+        "A": "陰極射線實驗",
+        "B": "α-粒子散射實驗",
+        "C": "β-射線衰變實驗",
+        "D": "X光晶格繞射實驗"
+      },
+      "answer": "A",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "stem": "丙烯為需謹慎運輸避免爆炸的氣體，關於丙烯的敘述，何者正確？",
+      "options": {
+        "A": "丙烯為平面分子",
+        "B": "丙烯分子結構中三個碳原子排列呈一直線",
+        "C": "丙烯不具有順反異構物",
+        "D": "丙烯不具有同分異構物"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "stem": "下列何者為氧化亞銅的化學式？",
+      "options": {
+        "A": "CuO",
+        "B": "Cu2O",
+        "C": "CuO₂",
+        "D": "Cu2O₂"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "stem": "關於碳原子的敘述，何者正確？",
+      "options": {
+        "A": "碳有四個價電子，因此無法形成三個鍵",
+        "B": "石墨不導電且具有高硬度",
+        "C": "碳是非金屬元素，其所有型態都無法導電",
+        "D": "所有有機化合物均含有碳"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "stem": "利用水銀壓力計測量某氣體瓶之壓力，情況如下圖，已知大氣壓力為 736 mmHg，h = 9.20 cm，請問氣體之壓力為多少 mmHg？",
+      "options": {
+        "A": "92",
+        "B": "644",
+        "C": "729",
+        "D": "828"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private111-chem-20.png"
+      ]
+    },
+    {
+      "number": 21,
+      "stem": "依據電磁波能量由低到高，下列排列順序何者正確？",
+      "options": {
+        "A": "radio waves < infrared < visible < ultraviolet < microwaves < gamma rays",
+        "B": "radio waves < infrared < microwaves < visible < ultraviolet < gamma rays",
+        "C": "microwaves< radio waves < infrared < visible < ultraviolet < gamma rays",
+        "D": "radio waves < microwaves < infrared < visible < ultraviolet < gamma rays"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "stem": "某一原子的前六個游離能之大小如下圖，請問此元素是下列何種元素？ (I₁ = first ionization energy, I₂ = second ionization energy, etc.)",
+      "options": {
+        "A": "Ca",
+        "B": "Si",
+        "C": "Al",
+        "D": "Se"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private111-chem-22.png"
+      ]
+    },
+    {
+      "number": 23,
+      "stem": "下列哪一組原子所形成的化學鍵之極性(polar)最強？",
+      "options": {
+        "A": "B—C",
+        "B": "C—N",
+        "C": "C—O",
+        "D": "Si—O"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "stem": "俗稱笑氣之化合物 N₂O (Nitrous oxide)，其 Lewis結構中，位於中間位置的 N 原子之形式電荷(formal charge)為何？",
+      "options": {
+        "A": "+1",
+        "B": "0",
+        "C": "–1",
+        "D": "–2"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "stem": "室內空氣中，下列哪一物種會因為輻射，對人體健康造成危害？",
+      "options": {
+        "A": "甲醛",
+        "B": "一氧化碳",
+        "C": "一氧化氮",
+        "D": "氡氣"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "stem": "請預測在杯中之水(water)在室溫下蒸發(evaporation)過程之ΔS 與ΔH 之變化？",
+      "options": {
+        "A": "ΔH = 0 和ΔS = 0",
+        "B": "ΔH > 0和ΔS > 0",
+        "C": "ΔH > 0 和ΔS < 0",
+        "D": "ΔH < 0和ΔS > 0"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 27,
+      "stem": "下列何種錯合物具有光學異構物(optical isomer)？ (en = ethylenediamine)",
+      "options": {
+        "A": "[Zn(en)(NH₃)₂]²⁺",
+        "B": "[Co(en)₃]³⁺",
+        "C": "[Co(H₂O)(en)]³⁺",
+        "D": "[Zn(en)₂]²⁺"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "stem": "正子放射斷層攝影(PET, positron emission tomography)是現今最先進的醫療診斷技術之一， 下列何反應是屬於正子放射(positron emission)？",
+      "options": {
+        "A": "²³⁸₉₂U → ⁴₂He + ²³⁴₉₀Th",
+        "B": "⁴⁰₁₉K → ⁰₊₁e + ⁴⁰₁₈Ar",
+        "C": "²³⁴₉₀Th → ⁰₋₁e + ²³⁴₉₁Pa",
+        "D": "⁸²₃₇Rb + ⁰₋₁e → ⁸²₃₆Kr"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private111-chem-28.png"
+      ]
+    },
+    {
+      "number": 29,
+      "stem": "制酸劑(antiacid)是以口服的形式來舒緩由腸胃炎或胃酸過多產生的胃灼熱現象，下列何種鹽類化合物不適合用來當作制酸劑？",
+      "options": {
+        "A": "CaCO₃",
+        "B": "Al(OH)₃",
+        "C": "KCl",
+        "D": "Mg(OH)₂"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "stem": "對於一理想氣體(ideal gas)，以 ln P對 1/T (in Kelvin)作圖，若得到一直線，則該直線可能之斜率(slope)應為？",
+      "options": {
+        "A": "–ΔHᵥₐₚ",
+        "B": "ΔHᵥₐₚ",
+        "C": "–ΔHᵥₐₚ/R",
+        "D": "R/–ΔHᵥₐₚ"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "stem": "下列何種物質具最高之熔點(melting point)？",
+      "options": {
+        "A": "I₂",
+        "B": "KCl",
+        "C": "SCl2",
+        "D": "CF₄"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "stem": "依據價殼層電子對互斥理論(VSEPR, valence-shell electron-pair repulsion)，下列何者為 SF₆ 可能之幾何結構？",
+      "options": {
+        "A": "trigonal bipyramidal",
+        "B": "square pyramidal",
+        "C": "square planar",
+        "D": "octahedral"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "stem": "請問八面體錯合物離子[Co(NH₃)₄F₂]⁺有多少個異構物(isomer)？",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "6"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "stem": "下列哪兩個原子具相同數量之中子 (neutrons)？\n²²₁₁Na、¹⁵₈O、¹⁶₈O、²⁰₉F、²⁰₁₀Ne",
+      "options": {
+        "A": "¹⁵₈O 和 ¹⁶₈O",
+        "B": "²⁰₉F 和 ²⁰₁₀Ne",
+        "C": "²⁰₉F 和 ²²₁₁Na",
+        "D": "¹⁶₈O 和 ²²₁₁Na"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private111-chem-34.png"
+      ]
+    },
+    {
+      "number": 35,
+      "stem": "25°C時，HCN、HF 及 HClO₂ 在 H₂O 中的 Kₐ 分別為 6.2 × 10⁻¹⁰、7.2 × 10⁻⁴及1.2 × 10⁻²。 試問 F⁻、CN⁻及 ClO₂⁻作為鹼的相對強度順序為何？",
+      "options": {
+        "A": "F⁻ > ClO₂⁻ > CN⁻",
+        "B": "CN⁻ > ClO₂⁻ > F⁻",
+        "C": "CN⁻ > F⁻ > ClO₂⁻",
+        "D": "F⁻ > CN⁻ > ClO₂⁻"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "stem": "某個反應的化學動力學屬於二級反應(second-order reaction)，當反應物的初始濃度為 0.71 M 時，而其半生期(half-life)為 18 s，試問此反應的速率常數為何(M⁻¹ s⁻¹)？",
+      "options": {
+        "A": "2.0 × 10⁻²",
+        "B": "3.8 × 10⁻²",
+        "C": "7.8 × 10⁻²",
+        "D": "1.3"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 37,
+      "stem": "某一物質其固相時的密度為 0.9 g/cm³，液相時的密度為 1.0 g/cm³，試問當壓力大幅增加時將造成何種現象？",
+      "options": {
+        "A": "凝固點下降",
+        "B": "凝固點上升",
+        "C": "沸點上升",
+        "D": "三相點上升"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 38,
+      "stem": "下列關於固態銅(solid Cu，面心立方單位晶格)的敘述，何者不正確？",
+      "options": {
+        "A": "具導電性",
+        "B": "每單位晶格有 2 個原子",
+        "C": "每個銅原子周圍有 12 個原子",
+        "D": "面對角線的長度是銅原子半徑的 4倍"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "stem": "根據分子軌域模型(molecular orbital model)，下述何者為順磁性(paramagnetic)分子？",
+      "options": {
+        "A": "B₂",
+        "B": "C₂",
+        "C": "N₂",
+        "D": "F₂"
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "stem": "HBr與 2-丁烯(2-butene)反應會得到下述何種產物？",
+      "options": {
+        "A": "1-溴丁烷 (1-bromobutane)",
+        "B": "2-溴丁烷 (2-bromobutane)",
+        "C": "1,2-雙溴丁烷 (1,2-dibromobutane)",
+        "D": "2,3-雙溴丁烷 (2,3-dibromobutane)"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "stem": "在波耳氫原子(Bohr hydrogen atom)模型中，要將電子從 n = 2 能階激發到 n = 4能階，需要多少頻率的電磁輻射？ (Rₕ = 1.096776 × 10⁷ m⁻¹)",
+      "options": {
+        "A": "4.1 × 10⁻¹⁹ Hz",
+        "B": "6.2 × 10¹⁴ Hz",
+        "C": "5.4 × 10⁻¹⁹ Hz",
+        "D": "8.2 × 10¹⁴ Hz"
+      },
+      "answer": "B",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "stem": "一化合物 CxHyOz 的分子量為 180，其 C 和 H 的質量百分比，分別為 40.90%和 4.58%，請問此化合物的分子式 (molecular formula)為何？",
+      "options": {
+        "A": "C₂H₃O₂",
+        "B": "C₃H₄O₃",
+        "C": "C₄H₆O₄",
+        "D": "C₆H₈O₆"
+      },
+      "answer": "D",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "stem": "氣體 CO₂在 1.0 atm及45.2°C時的密度為 __________ g/L。",
+      "options": {
+        "A": "0.69",
+        "B": "1.22",
+        "C": "1.69",
+        "D": "3.38"
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 44,
+      "stem": "一放射性元素 ⁵³₂₃V 釋放了β粒子和γ射線後，所形成之新元素核種的原子序為何？",
+      "options": {
+        "A": "21",
+        "B": "22",
+        "C": "23",
+        "D": "24"
+      },
+      "answer": "D",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 45,
+      "stem": "下列分子中，何者的中心原子具有sp³ 混成軌域？",
+      "options": {
+        "A": "IF₃",
+        "B": "SO₃",
+        "C": "SF₃",
+        "D": "NF₃"
+      },
+      "answer": "D",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "stem": "依照下表之半反應式及標準還原電位，判斷下列反應何者為自發反應？\n半反應 E°(V)\nMg²⁺ + 2e⁻ → Mg –2.37\nV²⁺ + 2e⁻ → V –1.19\nCu²⁺ + e⁻ → Cu⁺ 0.16",
+      "options": {
+        "A": "Mg²⁺ + V → V²⁺ + Mg",
+        "B": "Mg²⁺ + 2Cu⁺ → 2Cu²⁺ + Mg",
+        "C": "V + 2 Cu²⁺ → V²⁺ + 2Cu⁺",
+        "D": "V²⁺ + 2Cu⁺ → V + 2 Cu²⁺"
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private111-chem-46.png"
+      ]
+    },
+    {
+      "number": 47,
+      "stem": "A + B → C + D，此反應的ΔH° = +40 kJ/mol，ΔS° = +50 J/K·mol，下列敘述何者正確？",
+      "options": {
+        "A": "反應在所有溫度下均不會自發",
+        "B": "溫度低於 10 K時，反應會自發",
+        "C": "溫度高於 800 K時，反應會自發",
+        "D": "溫度介於 10 K和 800 K之間時，反應會自發"
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "stem": "一緩衝溶液包含 0.10 M NH₃和 0.18 M NH₄Cl，其中 NH₃ 的 Kᵦ 為 1.8×10⁻⁵，請問此溶液的 pH 值為多少？",
+      "options": {
+        "A": "7.00",
+        "B": "8.00",
+        "C": "9.00",
+        "D": "10.00"
+      },
+      "answer": "C",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "stem": "下列水溶液濃度皆為 0.01 M，請問何者的導電性最佳？",
+      "options": {
+        "A": "氯化鉀",
+        "B": "醋酸",
+        "C": "蔗糖",
+        "D": "甲醇"
+      },
+      "answer": "A",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "stem": "ㄧ可逆反應如下：2A(g) + B(g) ⇌ 2C(g)，該反應之 ΔH<0。根據勒沙勒列原理，溫度增加再次達到平衡時，下列敘述何者正確？",
+      "options": {
+        "A": "C 分壓變小",
+        "B": "A 分壓變小",
+        "C": "平衡常數變大",
+        "D": "各成分分壓無變化"
+      },
+      "answer": "A",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

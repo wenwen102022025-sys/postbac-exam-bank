@@ -1,0 +1,853 @@
+{
+  "year": "112",
+  "school": "中國醫",
+  "subject": "化學",
+  "sourceFile": "112年/中國醫/化學.pdf",
+  "answerFile": "112年/中國醫/答案.pdf",
+  "answerPage": 2,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "answer": "D",
+      "stem": "下列鹵烷分子的 IUPAC 系統命名為何？",
+      "options": {
+        "A": "2-chloro-3-sec-butylhexane",
+        "B": "2-chloro-4-methyl-3-propylhexane",
+        "C": "3-sec-butyl-2-chlorohexane",
+        "D": "4-(1-chloroethyl)-3-methylheptane"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-01.png"
+      ]
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "answer": "A",
+      "stem": "下列反應的主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-02.png"
+      ]
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "answer": "A",
+      "stem": "下列反應何者產物為炔？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-03.png"
+      ]
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "answer": "C",
+      "stem": "下列反應何者產物不會得到羧酸？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-04.png"
+      ],
+      "stemUnderlines": [
+        [
+          8,
+          10
+        ]
+      ]
+    },
+    {
+      "number": 5,
+      "sourcePage": 2,
+      "answer": "D",
+      "stem": "下列人名重排反應何者不會產生異氰酸酯(isocyanate)中間體？",
+      "options": {
+        "A": "Curtius",
+        "B": "Hofmann",
+        "C": "Lossen",
+        "D": "Wolff"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          10,
+          12
+        ]
+      ]
+    },
+    {
+      "number": 6,
+      "sourcePage": 2,
+      "answer": "A",
+      "stem": "下列何種光譜分析方法最適合用來區分順式與反式-2-丁烯？",
+      "options": {
+        "A": "紅外線光譜",
+        "B": "氫核磁共振光譜",
+        "C": "碳核磁共振光譜",
+        "D": "質譜"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 3,
+      "answer": "C",
+      "stem": "下列四種雙烯(I–IV)與馬來酐(maleic anhydride)進行 Diels-Alder反應，其反應性由高到低依序為：",
+      "options": {
+        "A": "II > III > I > IV",
+        "B": "III > I > II > IV",
+        "C": "III > I > IV > II",
+        "D": "III > II > I > IV"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-07.png"
+      ]
+    },
+    {
+      "number": 8,
+      "sourcePage": 3,
+      "answer": "B",
+      "stem": "1,3-二氯苯進行單一溴化反應的主要產物為何？",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "I + II (1:1)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-08.png"
+      ]
+    },
+    {
+      "number": 9,
+      "sourcePage": 3,
+      "answer": "D",
+      "stem": "下列反應何者可以得到預期產物？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-09.png"
+      ]
+    },
+    {
+      "number": 10,
+      "sourcePage": 3,
+      "answer": "B",
+      "stem": "下列反應的產物為何？",
+      "options": {
+        "A": "3-甲基己醛",
+        "B": "4-甲基-1-己醇",
+        "C": "4-甲基己醛",
+        "D": "4-甲基己酸"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-10.png"
+      ]
+    },
+    {
+      "number": 11,
+      "sourcePage": 3,
+      "answer": "A",
+      "stem": "下列四種羰基化合物(I–IV)對親核劑的反應性由高到低依序為：",
+      "options": {
+        "A": "I > III > II > IV",
+        "B": "III > II > I > IV",
+        "C": "III > II > I = IV",
+        "D": "III > II > IV > I"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-11.png"
+      ]
+    },
+    {
+      "number": 12,
+      "sourcePage": 4,
+      "answer": "C",
+      "stem": "下列人名反應的名稱為何？",
+      "options": {
+        "A": "Heck",
+        "B": "Sonogashira",
+        "C": "Stille",
+        "D": "Suzuki-Miyaura"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-12.png"
+      ]
+    },
+    {
+      "number": 13,
+      "sourcePage": 4,
+      "answer": "B",
+      "stem": "醣類水解的生成物，何者錯誤？",
+      "options": {
+        "A": "乳糖 + 水 → 葡萄糖 + 半乳糖",
+        "B": "麥芽糖 + 水 → 果糖",
+        "C": "蔗糖 + 水 → 葡萄糖 + 果糖",
+        "D": "澱粉 + 水 → 葡萄糖"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          11,
+          13
+        ]
+      ]
+    },
+    {
+      "number": 14,
+      "sourcePage": 4,
+      "answer": "B",
+      "stem": "定溫下，A、B 兩種液體的飽和蒸氣壓分別為 200 mmHg與100 mmHg，若 A、B 兩液體混合形成理想溶液，其蒸氣相中 B的莫耳分率為 0.25，則溶液的蒸氣壓為多少 mmHg？",
+      "options": {
+        "A": "150",
+        "B": "160",
+        "C": "175",
+        "D": "300"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 4,
+      "answer": "B",
+      "stem": "某有機物只由碳、氫原子組成，取此有機物蒸氣 15 毫升與 100 毫升氧氣在常溫下混合， 經點火完全燃燒後回復至原溫度，產生氣體體積為 70 毫升，將此氣體通過 KOH(aq)後體積變為 25 毫升，則此有機化合物為下列何者？",
+      "options": {
+        "A": "C₃H₆",
+        "B": "C₃H₈",
+        "C": "C₄H₈",
+        "D": "C₄H₁₀"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 4,
+      "answer": "D",
+      "stem": "下列金屬錯離子何者的金屬離子具有 d⁵電子組態？",
+      "options": {
+        "A": "[FeCl₆]⁴⁻",
+        "B": "[Mo(NH₃)₆]³⁺",
+        "C": "[Ti(H₂O)₆]²⁺",
+        "D": "[Fe(CN)₆]³⁻"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 4,
+      "answer": "C",
+      "stem": "100 °C時，1 升之真空容器充入 3.2 克氧與 1.8 克水，測得總壓為 X。擴大容器體積為 5 升，溫度仍為 100 °C，則容器內壓力將變為何？",
+      "options": {
+        "A": "0.20X",
+        "B": "0.25X",
+        "C": "0.30X",
+        "D": "0.40X"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 4,
+      "answer": "A",
+      "stem": "將各為 1.0 莫耳的 Al(OH)₃、Ba(OH)₂、NaOH及 Na₃PO₄固體，分別置入 1.0 升的水中， 試問哪一個溶液之蒸氣壓最高？",
+      "options": {
+        "A": "Al(OH)₃",
+        "B": "Ba(OH)₂",
+        "C": "NaOH",
+        "D": "Na₃PO₄"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 4,
+      "answer": "D",
+      "stem": "有關電池的敘述，下列何者正確？",
+      "options": {
+        "A": "鉛蓄電池是可重複使用，放電時的陽極為 PbO₂",
+        "B": "若陰極為銅棒的電池，放電後銅棒的重量會變輕",
+        "C": "氫–氧燃料電池的陽極為氧氣",
+        "D": "電子會自陽極經外電路流到陰極"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 4,
+      "answer": "C",
+      "stem": "綠色化學是一種環保新觀念，利用此化學方法製備物質時，強調原子經濟。下列四個反應對於製造氫氣而言的原子經濟大小比較，何者正確？\n甲：H₂O → H₂ + O₂\n乙：C + H₂O → CO₂ + H₂\n丙：CH₄ + H₂O → CO₂ + H₂\n丁：CH₃OH + H₂O → CO₂ + H₂",
+      "options": {
+        "A": "甲>乙>丙>丁",
+        "B": "丙>乙>丁>甲",
+        "C": "丙>丁>甲>乙",
+        "D": "丙>丁>乙>甲"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 5,
+      "answer": "A",
+      "stem": "取含有 Fe₂O₃雜質的金塊樣品 3.2 克，以適量鹽酸使雜質恰完全作用，釋出的 Fe³⁺再以鐵還原成 Fe²⁺，該溶液中無 Fe³⁺殘留，其反應如式 1及式 2。用去離子水將該溶液稀釋至 100 毫升，取該稀釋液 10 毫升，在標準狀況下通入氯氣 13.44 毫升(視為理想氣體)，可將 Fe²⁺ 完全氧化，如式 3所示，該溶液中無 Fe²⁺殘留。試問金塊樣品中所含 Fe₂O₃的重量百分比為多少？(Fe₂O₃ 莫耳質量為 160 g/mol)\nFe₂O₃(s) + 6H⁺(aq) → 2Fe³⁺(aq) + 3H₂O(l) (式1)\nFe(s) + 2Fe³⁺(aq) → 3Fe²⁺(aq) (式 2)\n2Fe²⁺(aq) + Cl₂(g) → 2Fe³⁺(aq) + 2Cl⁻(aq) (式3)",
+      "options": {
+        "A": "20%",
+        "B": "30%",
+        "C": "40%",
+        "D": "50%"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 5,
+      "answer": "D",
+      "stem": "右列錯合物中鐵的價電子數目為何？",
+      "options": {
+        "A": "8",
+        "B": "14",
+        "C": "16",
+        "D": "18"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-22.png"
+      ]
+    },
+    {
+      "number": 23,
+      "sourcePage": 5,
+      "answer": "D",
+      "stem": "取聚苯乙烯 5 克溶於苯中配成 100 毫升的苯溶液，若 37 °C時此溶液的滲透壓為 0.061 atm， 則此聚合物約含有若干個單體？",
+      "options": {
+        "A": "52",
+        "B": "100",
+        "C": "104",
+        "D": "200"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 5,
+      "answer": "C",
+      "stem": "一容器內裝理想氣體，以一能自由滑動之活塞隔成左、右兩室(如右圖)，在 27 °C平衡時左右兩室之體積均為 V，今將左室緩加熱至 77 °C，右室保持原來溫度，則左室氣體之體積增加了多少？",
+      "options": {
+        "A": "V/6",
+        "B": "V/7",
+        "C": "V/13",
+        "D": "V/14"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-24.png"
+      ]
+    },
+    {
+      "number": 25,
+      "sourcePage": 5,
+      "answer": "B",
+      "stem": "在27 °C時，2.0 升的密閉容器中含有 2.0 莫耳的丙烷與足量的氧氣。點火後，丙烷完全燃燒費時 10 秒，則二氧化碳的生成速率為多少 M/s？",
+      "options": {
+        "A": "0.10",
+        "B": "0.30",
+        "C": "1.0",
+        "D": "3.0"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 5,
+      "answer": "C",
+      "stem": "下列化合物有四個芳香環(aromatic rings)。這些芳香環進行親電性取代反應(electrophilic substitution reaction)時，反應性由高至低排列為何？",
+      "options": {
+        "A": "A > B > C > D",
+        "B": "A > C > D > B",
+        "C": "C > B > D > A",
+        "D": "D > C > B > A"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-26.png"
+      ]
+    },
+    {
+      "number": 27,
+      "sourcePage": 5,
+      "answer": "A",
+      "stem": "下列化合物中哪個碳原子在碳核磁共振光譜(¹³C-NMR)中的訊號會出現在最低場區域 (downfield region)？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-27.png"
+      ]
+    },
+    {
+      "number": 28,
+      "sourcePage": 6,
+      "answer": "D",
+      "stem": "下列化合物中有多少個是芳香性化合物(aromatic compounds)？",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-28.png"
+      ]
+    },
+    {
+      "number": 29,
+      "sourcePage": 6,
+      "answer": "D",
+      "stem": "下列哪些結構代表相同的化合物？",
+      "options": {
+        "A": "I, II",
+        "B": "I, III",
+        "C": "II, III",
+        "D": "I, II, III"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-29.png"
+      ]
+    },
+    {
+      "number": 30,
+      "sourcePage": 6,
+      "answer": "A",
+      "stem": "下列化合物何者含有(S)-組態(S-configuration)之掌性中心(chiral center)？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-30.png"
+      ]
+    },
+    {
+      "number": 31,
+      "sourcePage": 6,
+      "answer": "A",
+      "stem": "下列化合物何者無法利用氫化鈉(NaH)進行去質子化反應(deprotonation reaction)？",
+      "options": {
+        "A": "ammonia",
+        "B": "2-butanone",
+        "C": "dimethyl malonate",
+        "D": "phenol"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "sourcePage": 6,
+      "answer": "A",
+      "stem": "下列反應的主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-32.png"
+      ]
+    },
+    {
+      "number": 33,
+      "sourcePage": 6,
+      "answer": "B",
+      "stem": "下列分子或離子中氮原子的混成軌域分別為何？\nNO₃⁻　N₂　NO₂⁻",
+      "options": {
+        "A": "sp³, sp, sp",
+        "B": "sp², sp, sp²",
+        "C": "sp², sp, sp³",
+        "D": "sp³, sp², sp³"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "sourcePage": 7,
+      "answer": "C",
+      "stem": "下列化合物中氫原子 A–D 的 pKa值由高至低排列為何？",
+      "options": {
+        "A": "A > B > C > D",
+        "B": "B > A > C > D",
+        "C": "C > D > B > A",
+        "D": "D > C > B > A"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-34.png"
+      ]
+    },
+    {
+      "number": 35,
+      "sourcePage": 7,
+      "answer": "D",
+      "stem": "下列反應會產生鏡像異構物(enantiomeric isomers)的有幾個？",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-35.png"
+      ]
+    },
+    {
+      "number": 36,
+      "sourcePage": 7,
+      "answer": "A",
+      "stem": "下列化合物中何者為化合物 Z之非鏡像異構物？",
+      "options": {
+        "A": "I, II",
+        "B": "I, II, III",
+        "C": "II, III, IV",
+        "D": "III, IV"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-36.png"
+      ]
+    },
+    {
+      "number": 37,
+      "sourcePage": 7,
+      "answer": "D",
+      "stem": "下列反應的主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-37.png"
+      ]
+    },
+    {
+      "number": 38,
+      "sourcePage": 7,
+      "answer": "B",
+      "stem": "某一元素電子組態為 [Kr] 4d¹⁰5s²5p²，則此元素為：",
+      "options": {
+        "A": "非金屬元素",
+        "B": "金屬元素",
+        "C": "過渡金屬元素",
+        "D": "鑭系元素"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "sourcePage": 8,
+      "answer": "B",
+      "stem": "某一化合物分子式為 C₈H₁₀O；其氫核磁共振光譜訊號為(δ 2.80, triplet)；(δ 3.65, triplet)； (δ 7.20, multiplet)。此化合物結構可能為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-39.png"
+      ]
+    },
+    {
+      "number": 40,
+      "sourcePage": 8,
+      "answer": "C",
+      "stem": "下列化合物何者具有雙環[3.3.0]骨架？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-40.png"
+      ]
+    },
+    {
+      "number": 41,
+      "sourcePage": 8,
+      "answer": "B",
+      "stem": "下列哪個金屬配位錯合物與硝酸銀(AgNO₃)水溶液反應會形成白色沉澱？",
+      "options": {
+        "A": "[Cr(NH₃)₃Cl₃]",
+        "B": "[Cr(NH₃)₆]Cl₃",
+        "C": "Na₃[Cr(CN)₆]",
+        "D": "Na₃[CrCl₆]"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "sourcePage": 8,
+      "answer": "D",
+      "stem": "下列化合物何者為順磁性(paramagnetic)？",
+      "options": {
+        "A": "[Zn(H₂O)₆]²⁺",
+        "B": "[Co(NH₃)₆]³⁺ (strong field)",
+        "C": "[Cu(en)₃]⁺",
+        "D": "[Mn(en)₃]²⁺ (strong field)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "sourcePage": 8,
+      "answer": "C",
+      "stem": "下列關於 O₂ 與 NO 的敘述何者正確？\nI. 兩者皆是順磁性\nII. O₂分子鍵強度(bond strength) 較 NO 分子的大\nIII. NO 為一同核(homonuclear)、雙原子(diatomic)分子\nIV. NO 的游離能(ionization energy)較 NO⁺之游離能小",
+      "options": {
+        "A": "I, II",
+        "B": "I, II, III, IV",
+        "C": "I, IV",
+        "D": "II, III"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 44,
+      "sourcePage": 8,
+      "answer": "D",
+      "stem": "下列反應於 0 °C 時的反應速率與反應物濃度變化如下表所示：\nH₂SeO₃(aq) + 6 I⁻(aq) + 4 H⁺(aq) → 2 I₃⁻(aq) + 3 H₂O(l) + Se(s)\n其速率表示式為何？",
+      "options": {
+        "A": "Rate = k[H₂SeO₃][H⁺][I⁻]",
+        "B": "Rate = k[H₂SeO₃][H⁺]²[I⁻]",
+        "C": "Rate = k[H₂SeO₃]²[H⁺][I⁻]",
+        "D": "Rate = k[H₂SeO₃][H⁺]²[I⁻]³"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/cmu112-chem-44.png"
+      ]
+    },
+    {
+      "number": 45,
+      "sourcePage": 9,
+      "answer": "C",
+      "stem": "含 5A 族元素之分子的沸點如下所示。前三個分子的沸點趨勢隨著分子量降低而降低； 然而氨(NH₃)的沸點卻是−33 °C，其原因為何？ SbH₃ −17 °C, AsH₃ −55 °C, PH₃ −87 °C, NH₃ −33 °C",
+      "options": {
+        "A": "偶極-偶極吸引力 (dipole-dipole attraction)",
+        "B": "金屬鍵 (metallic bonding)",
+        "C": "氫鍵 (hydrogen bonding)",
+        "D": "離子鍵 (ionic bonding)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "sourcePage": 9,
+      "answer": "B",
+      "stem": "甲狀腺素為一從甲狀腺單離出之賀爾蒙，可以控制體內代謝速率。將 0.455 克之甲狀腺素溶解於 10.0 克的苯中，此溶液的凝固點 (freezing point)為5.144 °C；苯的凝固點為 5.444 °C 且其莫耳凝固點下降常數(molar freezing-point-depression constant) K_f為 5.12 °C/m。甲狀腺素的分子量為？",
+      "options": {
+        "A": "285 g/mol",
+        "B": "777 g/mol",
+        "C": "2330 g/mol",
+        "D": "7770 g/mol"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 47,
+      "sourcePage": 9,
+      "answer": "C",
+      "stem": "氫氟酸(HF)為一弱酸的主要原因為何？",
+      "options": {
+        "A": "氟離子(F⁻)水合(hydration)的焓(enthalpy)為負值",
+        "B": "HF 鍵能(bond energy)較大",
+        "C": "氟離子(F⁻)水合(hydration)的熵(entropy)為一大負值",
+        "D": "氟離子(F⁻)較其它鹵素離子有最大的游離能(ionization energy)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "sourcePage": 9,
+      "answer": "A",
+      "stem": "I₃⁻ 正確的分子結構為？",
+      "options": {
+        "A": "直線型",
+        "B": "彎曲型",
+        "C": "雙三角錐型",
+        "D": "正四面體型"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "sourcePage": 9,
+      "answer": "B",
+      "stem": "下列分子何者極性最大？",
+      "options": {
+        "A": "CO₂",
+        "B": "CH₃CHO",
+        "C": "C₂H₆",
+        "D": "CH₃Cl"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "sourcePage": 9,
+      "answer": "C",
+      "stem": "下列過渡金屬何者為維他命 B₁₂組成部分？",
+      "options": {
+        "A": "錳(manganese)",
+        "B": "鉻(chromium)",
+        "C": "鈷(cobalt)",
+        "D": "銅(copper)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

@@ -1,0 +1,785 @@
+{
+  "year": "112",
+  "school": "義守",
+  "subject": "英文",
+  "sourceFile": "112年/義守/英文.pdf",
+  "answerFile": "112年/義守/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 1,
+      "stem": "The Council of Agriculture Minister said that the egg shortage will be ________ by the end of April.",
+      "options": {
+        "A": "replenished",
+        "B": "revoked",
+        "C": "reproached",
+        "D": "expelled"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 1,
+      "stem": "World leaders meeting at the United Nations in New York ________ Russia’s invasion of Ukraine.",
+      "options": {
+        "A": "alleviated",
+        "B": "deported",
+        "C": "confiscated",
+        "D": "denounced"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "sourcePage": 1,
+      "stem": "The true global death toll of Covid-19 remains difficult to nail down three years after the first case was detected. The ________ could be far higher than officially reported.",
+      "options": {
+        "A": "mortality",
+        "B": "morality",
+        "C": "morbidity",
+        "D": "mobility"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 1,
+      "stem": "Over and over again, the civic education teacher has ________ the importance of democracy in his class.",
+      "options": {
+        "A": "exonerated",
+        "B": "reiterated",
+        "C": "circumvented",
+        "D": "abolished"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "sourcePage": 1,
+      "stem": "Chinese Angelica roots (Dang Gui) have few side effects. However, when used in large doses, they can have ________ effects on blood pressure and respiration.",
+      "options": {
+        "A": "adverbial",
+        "B": "adversary",
+        "C": "advocate",
+        "D": "adverse"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 1,
+      "stem": "This region is so damp that moisture seems to ________ everything. Towels wouldn’t dry and windows are always foggy.",
+      "options": {
+        "A": "perpetrate",
+        "B": "permeate",
+        "C": "proliferate",
+        "D": "perspire"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 1,
+      "stem": "When your bowel movements become less frequent and stools become difficult to pass, you may have ________.",
+      "options": {
+        "A": "infarction",
+        "B": "constipation",
+        "C": "diarrhea",
+        "D": "paralysis"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 1,
+      "stem": "Astragalus (Huang Qi) contains beneficial plant compounds that may ________ your immune system.",
+      "options": {
+        "A": "reinforce",
+        "B": "enforce",
+        "C": "mitigate",
+        "D": "petrify"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "sourcePage": 1,
+      "stem": "This month Taiwanese nationals and eligible foreign residents can receive NT$6,000 tax ________ from the surplus tax revenue of last year.",
+      "options": {
+        "A": "attrition",
+        "B": "attribute",
+        "C": "rebate",
+        "D": "evasion"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "sourcePage": 1,
+      "stem": "________ is a condition in which the joints become swollen and painful, making it difficult to move them.",
+      "options": {
+        "A": "Osteoporosis",
+        "B": "Hepatitis",
+        "C": "Bronchitis",
+        "D": "Arthritis"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 1,
+      "stem": "In the TV show \"Grey’s Anatomy,\" the main character, Dr. Meredith Grey, works as a/an ________, specializing in the treatment of diseases and conditions affecting the female reproductive system.",
+      "options": {
+        "A": "oncologist",
+        "B": "cardiologist",
+        "C": "gynecologist",
+        "D": "dermatologist"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 1,
+      "stem": "I ________ to be up-to-date about current medical news, and I get all my information from various sources.",
+      "options": {
+        "A": "stray",
+        "B": "strive",
+        "C": "gratify",
+        "D": "content"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 2,
+      "stem": "The nurse’s ________ attention to the patient’s needs was appreciated.",
+      "options": {
+        "A": "ruthless",
+        "B": "negligent",
+        "C": "meticulous",
+        "D": "indifferent"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 2,
+      "stem": "The best advice for learning a language is to ________ yourself in it.",
+      "options": {
+        "A": "decompose",
+        "B": "resemble",
+        "C": "immerse",
+        "D": "synthesize"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 2,
+      "stem": "The doctor used a ________ to listen to the patient’s heart.",
+      "options": {
+        "A": "telescope",
+        "B": "microscope",
+        "C": "kaleidoscope",
+        "D": "stethoscope"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 2,
+      "stem": "They will leave tomorrow morning, weather ________.",
+      "options": {
+        "A": "permitting",
+        "B": "permits",
+        "C": "permitted",
+        "D": "to permit"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 2,
+      "stem": "According to a survey, the size of a man’s eyes is generally a bit smaller than ________.",
+      "options": {
+        "A": "a woman’s",
+        "B": "those of a woman",
+        "C": "that of a woman",
+        "D": "that of a woman’s"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 2,
+      "stem": "If you ________, I would have brought my friends over to your house this evening to watch TV, but I didn’t want to bother you.",
+      "options": {
+        "A": "have not studied",
+        "B": "were not studying",
+        "C": "hadn’t been studying",
+        "D": "didn’t study"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 2,
+      "stem": "Dr. Sale is a person ________.",
+      "options": {
+        "A": "in whom I don’t have much confidence.",
+        "B": "I don’t have much confidence.",
+        "C": "whom I don’t have much confidence in him.",
+        "D": "whom I don’t have much confidence."
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 2,
+      "stem": "I’m sorry I never graduated. I’ve always regretted not ________ college.",
+      "options": {
+        "A": "to finish",
+        "B": "finished",
+        "C": "to have finished",
+        "D": "having finished"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 2,
+      "stem": "The most serious health problem ________ infectious diseases. Today, the number one health problem in the United States is obesity.",
+      "options": {
+        "A": "was used to be",
+        "B": "used to have been",
+        "C": "used to be",
+        "D": "was used to being"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 2,
+      "stem": "Women ________ from migraine headaches than men.",
+      "options": {
+        "A": "are more likely to suffer",
+        "B": "are more likely to suffering",
+        "C": "are to more likely suffer",
+        "D": "are to more likely suffering"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 2,
+      "stem": "Steven: I didn’t expect Ann’s husband to be here at the opera with her.\nJo: I’m surprised, too. Ann must have insisted ________ with her.",
+      "options": {
+        "A": "that he will come",
+        "B": "that he came",
+        "C": "on his coming",
+        "D": "on him coming"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 2,
+      "stem": "We have 206 bones and we are ________ seventy-three percent water.",
+      "options": {
+        "A": "made into",
+        "B": "comprised of",
+        "C": "made up",
+        "D": "consisted of"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 2,
+      "stem": "The doctor recommended that the patient ________ to quit smoking.",
+      "options": {
+        "A": "try",
+        "B": "tried",
+        "C": "tries",
+        "D": "trying"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 3,
+      "stem": "Choose the best answer for blank 26.",
+      "options": {
+        "A": "back up",
+        "B": "free of",
+        "C": "long for",
+        "D": "in lieu of"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Gravity has been at the top of the science agenda since the start of Mars missions. In the earlier days of space travel, scientists tried to overcome the force of gravity so that a rocket could shoot __26__ Earth’s pull in order to land humans on the moon. Today, they are more interested in how reduced gravity affects the astronauts’ __27__ condition. Our bodies have evolved to exist within Earth’s gravity, not in the weightlessness of space or the microgravity of Mars. When on Earth, we have more fluids in our lower body because they are pulled down by Earth’s gravity. However, with the absence of gravity in the outer space, our body fluids redistribute, shifting toward the upper body and the head. __28__, the astronauts have swollen, puffy faces, very much resembling that of the round-headed Charlie Brown in the famous comic strip. This “Charlie Brown effect” will be more __29__ when the astronauts go on their Mars missions, which will take about three years to complete, much longer than missions to the moon. Moreover, the effect is often __30__ space motion sickness, headaches, and nausea. Such a syndrome is considered the top health risk for the astronauts, and scientists are still trying to figure out how it may be prevented."
+    },
+    {
+      "number": 27,
+      "sourcePage": 3,
+      "stem": "Choose the best answer for blank 27.",
+      "options": {
+        "A": "abstract",
+        "B": "sensational",
+        "C": "catastrophic",
+        "D": "physical"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Gravity has been at the top of the science agenda since the start of Mars missions. In the earlier days of space travel, scientists tried to overcome the force of gravity so that a rocket could shoot __26__ Earth’s pull in order to land humans on the moon. Today, they are more interested in how reduced gravity affects the astronauts’ __27__ condition. Our bodies have evolved to exist within Earth’s gravity, not in the weightlessness of space or the microgravity of Mars. When on Earth, we have more fluids in our lower body because they are pulled down by Earth’s gravity. However, with the absence of gravity in the outer space, our body fluids redistribute, shifting toward the upper body and the head. __28__, the astronauts have swollen, puffy faces, very much resembling that of the round-headed Charlie Brown in the famous comic strip. This “Charlie Brown effect” will be more __29__ when the astronauts go on their Mars missions, which will take about three years to complete, much longer than missions to the moon. Moreover, the effect is often __30__ space motion sickness, headaches, and nausea. Such a syndrome is considered the top health risk for the astronauts, and scientists are still trying to figure out how it may be prevented."
+    },
+    {
+      "number": 28,
+      "sourcePage": 3,
+      "stem": "Choose the best answer for blank 28.",
+      "options": {
+        "A": "As a result",
+        "B": "In spite",
+        "C": "Even though",
+        "D": "As if"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Gravity has been at the top of the science agenda since the start of Mars missions. In the earlier days of space travel, scientists tried to overcome the force of gravity so that a rocket could shoot __26__ Earth’s pull in order to land humans on the moon. Today, they are more interested in how reduced gravity affects the astronauts’ __27__ condition. Our bodies have evolved to exist within Earth’s gravity, not in the weightlessness of space or the microgravity of Mars. When on Earth, we have more fluids in our lower body because they are pulled down by Earth’s gravity. However, with the absence of gravity in the outer space, our body fluids redistribute, shifting toward the upper body and the head. __28__, the astronauts have swollen, puffy faces, very much resembling that of the round-headed Charlie Brown in the famous comic strip. This “Charlie Brown effect” will be more __29__ when the astronauts go on their Mars missions, which will take about three years to complete, much longer than missions to the moon. Moreover, the effect is often __30__ space motion sickness, headaches, and nausea. Such a syndrome is considered the top health risk for the astronauts, and scientists are still trying to figure out how it may be prevented."
+    },
+    {
+      "number": 29,
+      "sourcePage": 3,
+      "stem": "Choose the best answer for blank 29.",
+      "options": {
+        "A": "contagious",
+        "B": "lucrative",
+        "C": "severe",
+        "D": "aggressive"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Gravity has been at the top of the science agenda since the start of Mars missions. In the earlier days of space travel, scientists tried to overcome the force of gravity so that a rocket could shoot __26__ Earth’s pull in order to land humans on the moon. Today, they are more interested in how reduced gravity affects the astronauts’ __27__ condition. Our bodies have evolved to exist within Earth’s gravity, not in the weightlessness of space or the microgravity of Mars. When on Earth, we have more fluids in our lower body because they are pulled down by Earth’s gravity. However, with the absence of gravity in the outer space, our body fluids redistribute, shifting toward the upper body and the head. __28__, the astronauts have swollen, puffy faces, very much resembling that of the round-headed Charlie Brown in the famous comic strip. This “Charlie Brown effect” will be more __29__ when the astronauts go on their Mars missions, which will take about three years to complete, much longer than missions to the moon. Moreover, the effect is often __30__ space motion sickness, headaches, and nausea. Such a syndrome is considered the top health risk for the astronauts, and scientists are still trying to figure out how it may be prevented."
+    },
+    {
+      "number": 30,
+      "sourcePage": 3,
+      "stem": "Choose the best answer for blank 30.",
+      "options": {
+        "A": "set off",
+        "B": "brought about",
+        "C": "deprived of",
+        "D": "accompanied by"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Gravity has been at the top of the science agenda since the start of Mars missions. In the earlier days of space travel, scientists tried to overcome the force of gravity so that a rocket could shoot __26__ Earth’s pull in order to land humans on the moon. Today, they are more interested in how reduced gravity affects the astronauts’ __27__ condition. Our bodies have evolved to exist within Earth’s gravity, not in the weightlessness of space or the microgravity of Mars. When on Earth, we have more fluids in our lower body because they are pulled down by Earth’s gravity. However, with the absence of gravity in the outer space, our body fluids redistribute, shifting toward the upper body and the head. __28__, the astronauts have swollen, puffy faces, very much resembling that of the round-headed Charlie Brown in the famous comic strip. This “Charlie Brown effect” will be more __29__ when the astronauts go on their Mars missions, which will take about three years to complete, much longer than missions to the moon. Moreover, the effect is often __30__ space motion sickness, headaches, and nausea. Such a syndrome is considered the top health risk for the astronauts, and scientists are still trying to figure out how it may be prevented."
+    },
+    {
+      "number": 31,
+      "sourcePage": 3,
+      "stem": "Choose the best answer for blank 31.",
+      "options": {
+        "A": "highly",
+        "B": "high",
+        "C": "height",
+        "D": "heightening"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Ferris wheels are popular and beloved by everyone from small to big attraction. Children sitting in baskets are lifted __31__ into the sky by an enormous wheel. The first Ferris wheel, named after its American inventor, Gale Ferris, __32__ 130 years old in 2023. The Ferris wheel was seen and ridden by people visiting the world’s Columbian Exposition in Chicago. It was 250 feet __33__ diameter, which was six times taller than any wheel at that time. It took 20 minutes __34__ that wheel to turn around once. Thrill seekers paid 50 cents to take a ride. Today, Ferris wheels are still the centerpiece of any amusement park. Children and adults alike love the view from the top and the scary sensation of dropping back to earth. To celebrate the Ferris wheel’s 130th birthday, the Illinois State Fair plans to erect another wheel, making __35__ of 13 wheels being set up in one location."
+    },
+    {
+      "number": 32,
+      "sourcePage": 3,
+      "stem": "Choose the best answer for blank 32.",
+      "options": {
+        "A": "turned",
+        "B": "made",
+        "C": "took",
+        "D": "kept"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Ferris wheels are popular and beloved by everyone from small to big attraction. Children sitting in baskets are lifted __31__ into the sky by an enormous wheel. The first Ferris wheel, named after its American inventor, Gale Ferris, __32__ 130 years old in 2023. The Ferris wheel was seen and ridden by people visiting the world’s Columbian Exposition in Chicago. It was 250 feet __33__ diameter, which was six times taller than any wheel at that time. It took 20 minutes __34__ that wheel to turn around once. Thrill seekers paid 50 cents to take a ride. Today, Ferris wheels are still the centerpiece of any amusement park. Children and adults alike love the view from the top and the scary sensation of dropping back to earth. To celebrate the Ferris wheel’s 130th birthday, the Illinois State Fair plans to erect another wheel, making __35__ of 13 wheels being set up in one location."
+    },
+    {
+      "number": 33,
+      "sourcePage": 3,
+      "stem": "Choose the best answer for blank 33.",
+      "options": {
+        "A": "with",
+        "B": "in",
+        "C": "of",
+        "D": "over"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Ferris wheels are popular and beloved by everyone from small to big attraction. Children sitting in baskets are lifted __31__ into the sky by an enormous wheel. The first Ferris wheel, named after its American inventor, Gale Ferris, __32__ 130 years old in 2023. The Ferris wheel was seen and ridden by people visiting the world’s Columbian Exposition in Chicago. It was 250 feet __33__ diameter, which was six times taller than any wheel at that time. It took 20 minutes __34__ that wheel to turn around once. Thrill seekers paid 50 cents to take a ride. Today, Ferris wheels are still the centerpiece of any amusement park. Children and adults alike love the view from the top and the scary sensation of dropping back to earth. To celebrate the Ferris wheel’s 130th birthday, the Illinois State Fair plans to erect another wheel, making __35__ of 13 wheels being set up in one location."
+    },
+    {
+      "number": 34,
+      "sourcePage": 3,
+      "stem": "Choose the best answer for blank 34.",
+      "options": {
+        "A": "for",
+        "B": "of",
+        "C": "at",
+        "D": "to"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Ferris wheels are popular and beloved by everyone from small to big attraction. Children sitting in baskets are lifted __31__ into the sky by an enormous wheel. The first Ferris wheel, named after its American inventor, Gale Ferris, __32__ 130 years old in 2023. The Ferris wheel was seen and ridden by people visiting the world’s Columbian Exposition in Chicago. It was 250 feet __33__ diameter, which was six times taller than any wheel at that time. It took 20 minutes __34__ that wheel to turn around once. Thrill seekers paid 50 cents to take a ride. Today, Ferris wheels are still the centerpiece of any amusement park. Children and adults alike love the view from the top and the scary sensation of dropping back to earth. To celebrate the Ferris wheel’s 130th birthday, the Illinois State Fair plans to erect another wheel, making __35__ of 13 wheels being set up in one location."
+    },
+    {
+      "number": 35,
+      "sourcePage": 3,
+      "stem": "Choose the best answer for blank 35.",
+      "options": {
+        "A": "an amount",
+        "B": "a number",
+        "C": "a total",
+        "D": "a quantity"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Ferris wheels are popular and beloved by everyone from small to big attraction. Children sitting in baskets are lifted __31__ into the sky by an enormous wheel. The first Ferris wheel, named after its American inventor, Gale Ferris, __32__ 130 years old in 2023. The Ferris wheel was seen and ridden by people visiting the world’s Columbian Exposition in Chicago. It was 250 feet __33__ diameter, which was six times taller than any wheel at that time. It took 20 minutes __34__ that wheel to turn around once. Thrill seekers paid 50 cents to take a ride. Today, Ferris wheels are still the centerpiece of any amusement park. Children and adults alike love the view from the top and the scary sensation of dropping back to earth. To celebrate the Ferris wheel’s 130th birthday, the Illinois State Fair plans to erect another wheel, making __35__ of 13 wheels being set up in one location."
+    },
+    {
+      "number": 36,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 36.",
+      "options": {
+        "A": "comes in",
+        "B": "come up with",
+        "C": "comes down on",
+        "D": "comes across with"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "A bagel is a ring-shaped bread product made from yeasted wheat dough. It is first boiled for a short time in water and then baked. The result is a chewy and doughy interior with a brown and crispy exterior. It __36__ a wide variety of flavors. People can add cheese, ham or jam to a bagel and eat it for breakfast or dessert. It is a popular product in North America and Europe, especially in major cities with large Jewish populations. Jewish people have been __37__ producing the first bagels since the 19th century, which have long been connected with Jewish traditions. During the Sabbath, cooking was prohibited as a rule. Therefore, many Jewish families would make bagels ready beforehand so that __38__ the Sabbath was over, they could be baked quickly and consumed. The basic roll-with-a-hole design is hundreds of years old and has practical advantages like providing a __39__ baking of the dough. The hole can be used to thread strings, __40__ for easier handling and more convenient for vendor displays."
+    },
+    {
+      "number": 37,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 37.",
+      "options": {
+        "A": "prone to",
+        "B": "inclined to",
+        "C": "derived from",
+        "D": "credited with"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "A bagel is a ring-shaped bread product made from yeasted wheat dough. It is first boiled for a short time in water and then baked. The result is a chewy and doughy interior with a brown and crispy exterior. It __36__ a wide variety of flavors. People can add cheese, ham or jam to a bagel and eat it for breakfast or dessert. It is a popular product in North America and Europe, especially in major cities with large Jewish populations. Jewish people have been __37__ producing the first bagels since the 19th century, which have long been connected with Jewish traditions. During the Sabbath, cooking was prohibited as a rule. Therefore, many Jewish families would make bagels ready beforehand so that __38__ the Sabbath was over, they could be baked quickly and consumed. The basic roll-with-a-hole design is hundreds of years old and has practical advantages like providing a __39__ baking of the dough. The hole can be used to thread strings, __40__ for easier handling and more convenient for vendor displays."
+    },
+    {
+      "number": 38,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 38.",
+      "options": {
+        "A": "once",
+        "B": "despite",
+        "C": "regardless of",
+        "D": "if only"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "A bagel is a ring-shaped bread product made from yeasted wheat dough. It is first boiled for a short time in water and then baked. The result is a chewy and doughy interior with a brown and crispy exterior. It __36__ a wide variety of flavors. People can add cheese, ham or jam to a bagel and eat it for breakfast or dessert. It is a popular product in North America and Europe, especially in major cities with large Jewish populations. Jewish people have been __37__ producing the first bagels since the 19th century, which have long been connected with Jewish traditions. During the Sabbath, cooking was prohibited as a rule. Therefore, many Jewish families would make bagels ready beforehand so that __38__ the Sabbath was over, they could be baked quickly and consumed. The basic roll-with-a-hole design is hundreds of years old and has practical advantages like providing a __39__ baking of the dough. The hole can be used to thread strings, __40__ for easier handling and more convenient for vendor displays."
+    },
+    {
+      "number": 39,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 39.",
+      "options": {
+        "A": "more evenly",
+        "B": "more even",
+        "C": "more ordered",
+        "D": "more identical"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "A bagel is a ring-shaped bread product made from yeasted wheat dough. It is first boiled for a short time in water and then baked. The result is a chewy and doughy interior with a brown and crispy exterior. It __36__ a wide variety of flavors. People can add cheese, ham or jam to a bagel and eat it for breakfast or dessert. It is a popular product in North America and Europe, especially in major cities with large Jewish populations. Jewish people have been __37__ producing the first bagels since the 19th century, which have long been connected with Jewish traditions. During the Sabbath, cooking was prohibited as a rule. Therefore, many Jewish families would make bagels ready beforehand so that __38__ the Sabbath was over, they could be baked quickly and consumed. The basic roll-with-a-hole design is hundreds of years old and has practical advantages like providing a __39__ baking of the dough. The hole can be used to thread strings, __40__ for easier handling and more convenient for vendor displays."
+    },
+    {
+      "number": 40,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 40.",
+      "options": {
+        "A": "which allows",
+        "B": "allowed",
+        "C": "being allowed",
+        "D": "that allows"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "A bagel is a ring-shaped bread product made from yeasted wheat dough. It is first boiled for a short time in water and then baked. The result is a chewy and doughy interior with a brown and crispy exterior. It __36__ a wide variety of flavors. People can add cheese, ham or jam to a bagel and eat it for breakfast or dessert. It is a popular product in North America and Europe, especially in major cities with large Jewish populations. Jewish people have been __37__ producing the first bagels since the 19th century, which have long been connected with Jewish traditions. During the Sabbath, cooking was prohibited as a rule. Therefore, many Jewish families would make bagels ready beforehand so that __38__ the Sabbath was over, they could be baked quickly and consumed. The basic roll-with-a-hole design is hundreds of years old and has practical advantages like providing a __39__ baking of the dough. The hole can be used to thread strings, __40__ for easier handling and more convenient for vendor displays."
+    },
+    {
+      "number": 41,
+      "sourcePage": 5,
+      "stem": "Where is the above article most likely to appear?",
+      "options": {
+        "A": "In a news article about the health dangers of climate change.",
+        "B": "In a script of a TV commercial for a company selling placebo for MS patients.",
+        "C": "In a physics textbook.",
+        "D": "In an information pamphlet about MS."
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Multiple Sclerosis (MS) can be a devastating disease. In MS, for reasons still unknown, the body’s immune system attacks the myelin insulation of nerve fibers. This can cause some of nerve fibers to die, while others become ineffective during a prolonged period of regeneration. The effects of this nerve damage can include reduced or spasmodic control of the body, and lowered capacity or disruptions of the senses. For many people, a vision problem is the first symptom of MS.\n\nOptic neuritis, an inflammation of the optic nerve, is the most common visual disorder associated with MS. Double vision (diplopia) and involuntary movement of the eyes (nystagmus) are the two other problems. Nystagmus and diplopia are both linked to inflammation of brainstem areas that control movement of the eye. The three disorders are not linked to each other and usually occur separately.\n\nSymptoms of optic neuritis include blurred vision, dimming of colors, eye pain that’s worsened by eye movement, blind spots and loss of contrast sensitivity. These symptoms may worsen over the first few days or two weeks. Then the condition usually starts improving. Some people recover within a month, while others need up to a year to recover. Most people regain normal or close-to-normal sight.\n\nTemporary flare-ups of optic neuritis symptoms may also occur. Hot showers or baths, exercise or a fever may all trigger dimmed color, blurred vision and other visual problems. These heat-related symptoms resolve when the patient cools off, be it from ice packs, over-the-counter fever reducers, cool drinks, air conditioning or a soak in a cool tub of water."
+    },
+    {
+      "number": 42,
+      "sourcePage": 5,
+      "stem": "Visual problems in MS are fundamentally caused by which of the following factors?",
+      "options": {
+        "A": "Frigid temperatures.",
+        "B": "Wound infection.",
+        "C": "Damaged nerves.",
+        "D": "None of the above."
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Multiple Sclerosis (MS) can be a devastating disease. In MS, for reasons still unknown, the body’s immune system attacks the myelin insulation of nerve fibers. This can cause some of nerve fibers to die, while others become ineffective during a prolonged period of regeneration. The effects of this nerve damage can include reduced or spasmodic control of the body, and lowered capacity or disruptions of the senses. For many people, a vision problem is the first symptom of MS.\n\nOptic neuritis, an inflammation of the optic nerve, is the most common visual disorder associated with MS. Double vision (diplopia) and involuntary movement of the eyes (nystagmus) are the two other problems. Nystagmus and diplopia are both linked to inflammation of brainstem areas that control movement of the eye. The three disorders are not linked to each other and usually occur separately.\n\nSymptoms of optic neuritis include blurred vision, dimming of colors, eye pain that’s worsened by eye movement, blind spots and loss of contrast sensitivity. These symptoms may worsen over the first few days or two weeks. Then the condition usually starts improving. Some people recover within a month, while others need up to a year to recover. Most people regain normal or close-to-normal sight.\n\nTemporary flare-ups of optic neuritis symptoms may also occur. Hot showers or baths, exercise or a fever may all trigger dimmed color, blurred vision and other visual problems. These heat-related symptoms resolve when the patient cools off, be it from ice packs, over-the-counter fever reducers, cool drinks, air conditioning or a soak in a cool tub of water."
+    },
+    {
+      "number": 43,
+      "sourcePage": 5,
+      "stem": "Which of the following statements is implied in the above article?",
+      "options": {
+        "A": "Optic neuritis, nystagmus, and diplopia may occur concomitantly.",
+        "B": "The possible symptoms of MS are not limited to vision.",
+        "C": "Things that cool the body down can aggravate optic neuritis.",
+        "D": "All of the above are correct."
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Multiple Sclerosis (MS) can be a devastating disease. In MS, for reasons still unknown, the body’s immune system attacks the myelin insulation of nerve fibers. This can cause some of nerve fibers to die, while others become ineffective during a prolonged period of regeneration. The effects of this nerve damage can include reduced or spasmodic control of the body, and lowered capacity or disruptions of the senses. For many people, a vision problem is the first symptom of MS.\n\nOptic neuritis, an inflammation of the optic nerve, is the most common visual disorder associated with MS. Double vision (diplopia) and involuntary movement of the eyes (nystagmus) are the two other problems. Nystagmus and diplopia are both linked to inflammation of brainstem areas that control movement of the eye. The three disorders are not linked to each other and usually occur separately.\n\nSymptoms of optic neuritis include blurred vision, dimming of colors, eye pain that’s worsened by eye movement, blind spots and loss of contrast sensitivity. These symptoms may worsen over the first few days or two weeks. Then the condition usually starts improving. Some people recover within a month, while others need up to a year to recover. Most people regain normal or close-to-normal sight.\n\nTemporary flare-ups of optic neuritis symptoms may also occur. Hot showers or baths, exercise or a fever may all trigger dimmed color, blurred vision and other visual problems. These heat-related symptoms resolve when the patient cools off, be it from ice packs, over-the-counter fever reducers, cool drinks, air conditioning or a soak in a cool tub of water."
+    },
+    {
+      "number": 44,
+      "sourcePage": 5,
+      "stem": "Based on this article, methods for treating the visual symptoms of MS are most likely to be found by research in which of the following areas of medical science?",
+      "options": {
+        "A": "The study of gastrointestinal system.",
+        "B": "The study of the nervous system.",
+        "C": "The study of cognitive disorder.",
+        "D": "The study of the lymphatic gland."
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Multiple Sclerosis (MS) can be a devastating disease. In MS, for reasons still unknown, the body’s immune system attacks the myelin insulation of nerve fibers. This can cause some of nerve fibers to die, while others become ineffective during a prolonged period of regeneration. The effects of this nerve damage can include reduced or spasmodic control of the body, and lowered capacity or disruptions of the senses. For many people, a vision problem is the first symptom of MS.\n\nOptic neuritis, an inflammation of the optic nerve, is the most common visual disorder associated with MS. Double vision (diplopia) and involuntary movement of the eyes (nystagmus) are the two other problems. Nystagmus and diplopia are both linked to inflammation of brainstem areas that control movement of the eye. The three disorders are not linked to each other and usually occur separately.\n\nSymptoms of optic neuritis include blurred vision, dimming of colors, eye pain that’s worsened by eye movement, blind spots and loss of contrast sensitivity. These symptoms may worsen over the first few days or two weeks. Then the condition usually starts improving. Some people recover within a month, while others need up to a year to recover. Most people regain normal or close-to-normal sight.\n\nTemporary flare-ups of optic neuritis symptoms may also occur. Hot showers or baths, exercise or a fever may all trigger dimmed color, blurred vision and other visual problems. These heat-related symptoms resolve when the patient cools off, be it from ice packs, over-the-counter fever reducers, cool drinks, air conditioning or a soak in a cool tub of water."
+    },
+    {
+      "number": 45,
+      "sourcePage": 5,
+      "stem": "Which of the following would be the best title for this article?",
+      "options": {
+        "A": "MS sufferers Show a Variety of Symptoms",
+        "B": "Causes, Effects and Treatments of MS Symptoms",
+        "C": "The Use of Temperature in Treating MS",
+        "D": "Visual Problems Associated with MS"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Multiple Sclerosis (MS) can be a devastating disease. In MS, for reasons still unknown, the body’s immune system attacks the myelin insulation of nerve fibers. This can cause some of nerve fibers to die, while others become ineffective during a prolonged period of regeneration. The effects of this nerve damage can include reduced or spasmodic control of the body, and lowered capacity or disruptions of the senses. For many people, a vision problem is the first symptom of MS.\n\nOptic neuritis, an inflammation of the optic nerve, is the most common visual disorder associated with MS. Double vision (diplopia) and involuntary movement of the eyes (nystagmus) are the two other problems. Nystagmus and diplopia are both linked to inflammation of brainstem areas that control movement of the eye. The three disorders are not linked to each other and usually occur separately.\n\nSymptoms of optic neuritis include blurred vision, dimming of colors, eye pain that’s worsened by eye movement, blind spots and loss of contrast sensitivity. These symptoms may worsen over the first few days or two weeks. Then the condition usually starts improving. Some people recover within a month, while others need up to a year to recover. Most people regain normal or close-to-normal sight.\n\nTemporary flare-ups of optic neuritis symptoms may also occur. Hot showers or baths, exercise or a fever may all trigger dimmed color, blurred vision and other visual problems. These heat-related symptoms resolve when the patient cools off, be it from ice packs, over-the-counter fever reducers, cool drinks, air conditioning or a soak in a cool tub of water."
+    },
+    {
+      "number": 46,
+      "sourcePage": 6,
+      "stem": "Which is the best title for the article?",
+      "options": {
+        "A": "Dance as a Therapy",
+        "B": "Choreography Chronicle",
+        "C": "Dances on Different Occasions",
+        "D": "Dancing Animals and Insects"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Before babies learn to talk and have no idea of dance, they express happiness through simple rhythmic movements or what we later recognize as simple dances. However, humans are not the only species that can dance. There are birds that actually have group dances: circling, bowing, advancing, and retreating in unison. Some species could learn rhythm from birds. For example, bees flirt with dance as part of their mating rituals.\n\nNevertheless, it is only human beings that have adapted dance to therapeutic purposes. Dance as therapy has a long history. Primitive peoples first danced instinctively and, after a while, found that repeated rhythmic movements produced a good feeling. Associations were formed between dance and this positive effect on the mind and emotions. This was the birth of dance therapy.\n\nDance has always seemed to have a magic healing power. It was used for a wide variety of purposes and on different occasions: religious ceremonies, war dances, hunting dances, rain dances, planting and harvesting dances, marriage and funeral dances. Sadly, today many “advanced” industrial societies have lost many original functions of dance. Purposeful dances have been replaced, for example, with rave dancing which involves shaking your body at a nightclub. Even so, in these cases, however, the ritualistic and therapeutic effect of dance can still be seen: the low lights, loud insistent rhythms, and group activity, often building up into a kind of mass hysteria or ecstasy.\n\nBut, the “primitive” use of dance as therapy has recently seen a huge revival. Never before has there been such interest in courses offering dance therapy. There are nearly two million websites for dance therapy on the Internet, and dance therapy groups around the world combine pleasure with health and well-being. Dance therapy nowadays, in fact, is taken very seriously by both alternative and conventional medical practitioners. It would seem that the “dance of life” continues to move us all."
+    },
+    {
+      "number": 47,
+      "sourcePage": 6,
+      "stem": "What might be the reason for the birth of dance therapy?",
+      "options": {
+        "A": "It was found that there were birds that actually had group dances.",
+        "B": "Primitive peoples found that repeated rhythmic movements created a positive feeling.",
+        "C": "Conventional medical practitioners were asked to offer courses on therapeutic purposes.",
+        "D": "Some industrial societies have lost many of the functions connected to these older dances."
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Before babies learn to talk and have no idea of dance, they express happiness through simple rhythmic movements or what we later recognize as simple dances. However, humans are not the only species that can dance. There are birds that actually have group dances: circling, bowing, advancing, and retreating in unison. Some species could learn rhythm from birds. For example, bees flirt with dance as part of their mating rituals.\n\nNevertheless, it is only human beings that have adapted dance to therapeutic purposes. Dance as therapy has a long history. Primitive peoples first danced instinctively and, after a while, found that repeated rhythmic movements produced a good feeling. Associations were formed between dance and this positive effect on the mind and emotions. This was the birth of dance therapy.\n\nDance has always seemed to have a magic healing power. It was used for a wide variety of purposes and on different occasions: religious ceremonies, war dances, hunting dances, rain dances, planting and harvesting dances, marriage and funeral dances. Sadly, today many “advanced” industrial societies have lost many original functions of dance. Purposeful dances have been replaced, for example, with rave dancing which involves shaking your body at a nightclub. Even so, in these cases, however, the ritualistic and therapeutic effect of dance can still be seen: the low lights, loud insistent rhythms, and group activity, often building up into a kind of mass hysteria or ecstasy.\n\nBut, the “primitive” use of dance as therapy has recently seen a huge revival. Never before has there been such interest in courses offering dance therapy. There are nearly two million websites for dance therapy on the Internet, and dance therapy groups around the world combine pleasure with health and well-being. Dance therapy nowadays, in fact, is taken very seriously by both alternative and conventional medical practitioners. It would seem that the “dance of life” continues to move us all."
+    },
+    {
+      "number": 48,
+      "sourcePage": 6,
+      "stem": "According to the article, which statement about dancing at the nightclub is NOT true?",
+      "options": {
+        "A": "It involves group activity.",
+        "B": "It has the ritualistic effect.",
+        "C": "It lacks the therapeutic effect.",
+        "D": "It fosters a state of pleasurable emotion."
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Before babies learn to talk and have no idea of dance, they express happiness through simple rhythmic movements or what we later recognize as simple dances. However, humans are not the only species that can dance. There are birds that actually have group dances: circling, bowing, advancing, and retreating in unison. Some species could learn rhythm from birds. For example, bees flirt with dance as part of their mating rituals.\n\nNevertheless, it is only human beings that have adapted dance to therapeutic purposes. Dance as therapy has a long history. Primitive peoples first danced instinctively and, after a while, found that repeated rhythmic movements produced a good feeling. Associations were formed between dance and this positive effect on the mind and emotions. This was the birth of dance therapy.\n\nDance has always seemed to have a magic healing power. It was used for a wide variety of purposes and on different occasions: religious ceremonies, war dances, hunting dances, rain dances, planting and harvesting dances, marriage and funeral dances. Sadly, today many “advanced” industrial societies have lost many original functions of dance. Purposeful dances have been replaced, for example, with rave dancing which involves shaking your body at a nightclub. Even so, in these cases, however, the ritualistic and therapeutic effect of dance can still be seen: the low lights, loud insistent rhythms, and group activity, often building up into a kind of mass hysteria or ecstasy.\n\nBut, the “primitive” use of dance as therapy has recently seen a huge revival. Never before has there been such interest in courses offering dance therapy. There are nearly two million websites for dance therapy on the Internet, and dance therapy groups around the world combine pleasure with health and well-being. Dance therapy nowadays, in fact, is taken very seriously by both alternative and conventional medical practitioners. It would seem that the “dance of life” continues to move us all."
+    },
+    {
+      "number": 49,
+      "sourcePage": 6,
+      "stem": "Which of the following statements about dance therapy is true?",
+      "options": {
+        "A": "Dance therapy is one form of flirting.",
+        "B": "Dance therapy is something only human beings do.",
+        "C": "Medical practitioners do not take dance therapy seriously.",
+        "D": "Dance therapy was first performed by animals and insects."
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Before babies learn to talk and have no idea of dance, they express happiness through simple rhythmic movements or what we later recognize as simple dances. However, humans are not the only species that can dance. There are birds that actually have group dances: circling, bowing, advancing, and retreating in unison. Some species could learn rhythm from birds. For example, bees flirt with dance as part of their mating rituals.\n\nNevertheless, it is only human beings that have adapted dance to therapeutic purposes. Dance as therapy has a long history. Primitive peoples first danced instinctively and, after a while, found that repeated rhythmic movements produced a good feeling. Associations were formed between dance and this positive effect on the mind and emotions. This was the birth of dance therapy.\n\nDance has always seemed to have a magic healing power. It was used for a wide variety of purposes and on different occasions: religious ceremonies, war dances, hunting dances, rain dances, planting and harvesting dances, marriage and funeral dances. Sadly, today many “advanced” industrial societies have lost many original functions of dance. Purposeful dances have been replaced, for example, with rave dancing which involves shaking your body at a nightclub. Even so, in these cases, however, the ritualistic and therapeutic effect of dance can still be seen: the low lights, loud insistent rhythms, and group activity, often building up into a kind of mass hysteria or ecstasy.\n\nBut, the “primitive” use of dance as therapy has recently seen a huge revival. Never before has there been such interest in courses offering dance therapy. There are nearly two million websites for dance therapy on the Internet, and dance therapy groups around the world combine pleasure with health and well-being. Dance therapy nowadays, in fact, is taken very seriously by both alternative and conventional medical practitioners. It would seem that the “dance of life” continues to move us all."
+    },
+    {
+      "number": 50,
+      "sourcePage": 6,
+      "stem": "Why did the author mention different occasions for dancing, such as religious ceremonies, marriages and funerals?",
+      "options": {
+        "A": "To avoid expressing emotions through rhythmic movements",
+        "B": "To illustrate dancing as part of mating rituals",
+        "C": "To imply alternative doctors’ preferences for dancing",
+        "D": "To describe a healing power of dancing"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Before babies learn to talk and have no idea of dance, they express happiness through simple rhythmic movements or what we later recognize as simple dances. However, humans are not the only species that can dance. There are birds that actually have group dances: circling, bowing, advancing, and retreating in unison. Some species could learn rhythm from birds. For example, bees flirt with dance as part of their mating rituals.\n\nNevertheless, it is only human beings that have adapted dance to therapeutic purposes. Dance as therapy has a long history. Primitive peoples first danced instinctively and, after a while, found that repeated rhythmic movements produced a good feeling. Associations were formed between dance and this positive effect on the mind and emotions. This was the birth of dance therapy.\n\nDance has always seemed to have a magic healing power. It was used for a wide variety of purposes and on different occasions: religious ceremonies, war dances, hunting dances, rain dances, planting and harvesting dances, marriage and funeral dances. Sadly, today many “advanced” industrial societies have lost many original functions of dance. Purposeful dances have been replaced, for example, with rave dancing which involves shaking your body at a nightclub. Even so, in these cases, however, the ritualistic and therapeutic effect of dance can still be seen: the low lights, loud insistent rhythms, and group activity, often building up into a kind of mass hysteria or ecstasy.\n\nBut, the “primitive” use of dance as therapy has recently seen a huge revival. Never before has there been such interest in courses offering dance therapy. There are nearly two million websites for dance therapy on the Internet, and dance therapy groups around the world combine pleasure with health and well-being. Dance therapy nowadays, in fact, is taken very seriously by both alternative and conventional medical practitioners. It would seem that the “dance of life” continues to move us all."
+    }
+  ]
+}

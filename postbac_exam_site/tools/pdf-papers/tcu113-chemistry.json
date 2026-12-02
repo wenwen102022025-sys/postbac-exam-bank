@@ -1,0 +1,835 @@
+{
+  "year": "113",
+  "school": "慈濟",
+  "subject": "化學",
+  "sourceFile": "113年/慈濟/化學.pdf",
+  "answerFile": "113年/慈濟/答案.pdf",
+  "answerPage": 2,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "stem": "請問下列關於反應商數 (Q)的敘述何者錯誤？",
+      "options": {
+        "A": "可以用 Q 的值來預測平衡濃度",
+        "B": "它的表達式與平衡常數 (Kc)相同",
+        "C": "如果 Q > Kc，則反應必須通過生成更多的反應物來移動到平衡",
+        "D": "如果 Q < Kc，則反應必須通過生成更多的產物來移動到平衡"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "stem": "已知某 Sₙ1 反應如下所示，請問其速率方程式之表示，下列何者正確？",
+      "options": {
+        "A": "Rate = k[1-chloro-1-methylcyclohexane] [H₂O]",
+        "B": "Rate = k[chloride ion]",
+        "C": "Rate = k[1-chloro-1-methylcyclohexane]",
+        "D": "Rate = k[chloride ion][1-chloro-1-methylcyclohexane]"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-02.png"
+      ]
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "stem": "請問下列核酸鹼基中，何種鹼基配對具有較強的氫鍵作用力？",
+      "options": {
+        "A": "I, II",
+        "B": "I, IV",
+        "C": "II, III",
+        "D": "II, IV"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-03.png"
+      ]
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "stem": "催產素 (Oxytocin) 是一種哺乳動物激素，同時也是大腦中的神經傳遞物質，可促進分娩和哺乳。催產素是由九個胺基酸所組成的胜肽。其主要序列為半胱胺酸 –酪胺酸 –異亮胺酸 –谷氨醯胺–天冬胺酸–半胱胺酸–脯胺酸–亮胺酸–甘胺酸。(Cys–Tyr–Ile–Gln–Asn–Cys–Pro–Leu– Gly)，在其活性形式下，催產素會形成一個環狀結構。請問哪種化學鍵類型最適合形成這個環狀結構？",
+      "options": {
+        "A": "半胱胺酸和甘胺酸之間的硫酯鍵",
+        "B": "半胱胺酸和半胱胺酸之間的二硫鍵",
+        "C": "半胱胺酸和甘胺酸之間的醯胺鍵",
+        "D": "酪胺酸的酚基和甘胺酸之間的酯鍵"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-04.png"
+      ]
+    },
+    {
+      "number": 5,
+      "sourcePage": 3,
+      "stem": "已知純的右旋酒石酸 (Dextrorotatory tartaric acid) 其旋光度為 +12.7 度。當一個右旋和左旋酒石酸混合物的旋光度為 +6.35 度時。請問此酒石酸混合物中，右旋酒石酸所佔的比例為何？",
+      "options": {
+        "A": "25%",
+        "B": "33%",
+        "C": "50%",
+        "D": "75%"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 3,
+      "stem": "請問下列敘述何者錯誤？",
+      "options": {
+        "A": "溫度增加導致氣壓增加，因為分子與容器壁碰撞的頻率增加",
+        "B": "所有氣體在足夠低壓和高溫下都像理想氣體一樣行為",
+        "C": "由於分子之間的引力作用，真實氣體的 PV/nRT 比大於 1",
+        "D": "真實氣體與理想氣體不同，是因為氣體分子的大小以及分子間的引力或斥力交互作用"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 3,
+      "stem": "根據所示的氫原子能階圖，請問下列何者在能階上的轉變，其所需吸收的能量具有最長波長的光子？",
+      "options": {
+        "A": "a",
+        "B": "b",
+        "C": "c",
+        "D": "d"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-07.png"
+      ]
+    },
+    {
+      "number": 8,
+      "sourcePage": 3,
+      "stem": "已知四種化合物之結構如圖所示，若依其酸度大小，以酸性降序的方式進行排列，請問下列敘述何者正確？",
+      "options": {
+        "A": "III > II > IV > I",
+        "B": "II > IV > III > I",
+        "C": "IV > II > III > I",
+        "D": "III > IV > II > I"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-08.png"
+      ]
+    },
+    {
+      "number": 9,
+      "sourcePage": 3,
+      "stem": "依據目前「中藥濃縮製劑含異常物質之限量」規定，其重金屬砷之含量須為 3 ppm 以下。 請問與以下何種表示方法最為接近？",
+      "options": {
+        "A": "3 mM",
+        "B": "3 mg/L",
+        "C": "3 μg/L",
+        "D": "3 mg/mL"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "sourcePage": 3,
+      "stem": "下列為數個化學反應的 ΔH 與 ΔS，請問下列何者最不可能為自發性反應？",
+      "options": {
+        "A": "ΔH 為正值， ΔS 為負值",
+        "B": "ΔH 為正值， ΔS 為正值",
+        "C": "ΔH 為負值， ΔS 為負值",
+        "D": "ΔH 為負值， ΔS 為正值"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 3,
+      "stem": "某化合物之化學式為 [Mn(H₂O)₆]²⁺ (with a high-spin electron configuration)，請問此種化合物有多少未配對之電子？",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "5"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 3,
+      "stem": "若下列反應（1）的平衡常數是 K，請問反應（2）的平衡常數為何？\n（1）½ CO₂(g) + H₂(g) ⇌ ½ CH₃OH(g)\n（2）CO₂(g) + 2H₂(g) ⇌ CH₃OH(g)",
+      "options": {
+        "A": "K²",
+        "B": "2K",
+        "C": "1/2K",
+        "D": "1/K²"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 4,
+      "stem": "依據下表所提供之平衡常數的數值，請問下列何者是最弱的共軛鹼？",
+      "options": {
+        "A": "CH₃COO⁻",
+        "B": "ClO₂⁻",
+        "C": "NO₂⁻",
+        "D": "CN⁻"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-13.png"
+      ]
+    },
+    {
+      "number": 14,
+      "sourcePage": 4,
+      "stem": "在 25.0 °C 下，已知體積莫耳濃度為 0.05 M 之弱鹼水溶液其 pH 值為 8.0。請問此弱鹼的 Kᵦ 值為何？",
+      "options": {
+        "A": "2.0 × 10⁻¹⁵",
+        "B": "1.8 × 10⁻¹⁵",
+        "C": "2.0 × 10⁻¹¹",
+        "D": "1.3 × 10⁻¹¹"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 4,
+      "stem": "請問下列何種反應可能發生在電化學電池的陰極？",
+      "options": {
+        "A": "MnO₂ → MnO₄⁻",
+        "B": "Br₂ → BrO₃⁻",
+        "C": "NO → HNO₂",
+        "D": "HSO₄⁻ → H₂SO₃"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 4,
+      "stem": "已知某混合溶液中含有 2.0 M 氫氰酸 (HCN)以及 1.0 M 氰化鈉 (NaCN)，氫氰酸的解離常數為 Kₐ = 6.2 × 10⁻¹⁰。下列有關此混合溶液之敘述，請問何者正確？",
+      "options": {
+        "A": "由於 [HCN] 與 [CN⁻] 不相同，所以此溶液不是緩衝溶液",
+        "B": "[OH⁻] > [H⁺]",
+        "C": "此溶液的 pH 小於 7",
+        "D": "加入強酸於此溶液所造成的 pH 變化，小於加入強鹼於此溶液所造成的 pH 變化"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 4,
+      "stem": "已知某一配位化合物之化學式為 [Co(H₂O)₆]Br₃，請問下列命名何者正確？",
+      "options": {
+        "A": "hexaaquacobalt(III) bromide",
+        "B": "hexahydrocobalt(III) bromide",
+        "C": "hexahydrocobalt(III) tribromide",
+        "D": "hexaaquacobalt(III) tribromide"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 4,
+      "stem": "某實驗將 2.0 克的單糖 X 溶於 100 克的水中配置而成溶液，其凝固點下降為 −0.120 °C。 試問單糖 X 的分子量為何？水的 Kf = 1.86 °C/m。",
+      "options": {
+        "A": "59.0 g/mol",
+        "B": "310 g/mol",
+        "C": "398 g/mol",
+        "D": "31.0 g/mol"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 4,
+      "stem": "下列配位化合物中，請問有幾個會與硝酸銀 (AgNO3)水溶液反應產生沉澱？\nNa₃[CrCl₆]、[Cr(NH₃)₃Cl₃]、Na₃[Cr(CN)₆]、[Cr(NH₃)₆]Cl₃",
+      "options": {
+        "A": "1 個",
+        "B": "2 個",
+        "C": "3 個",
+        "D": "4 個"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 4,
+      "stem": "請問下列何種配位化合物為反磁性 (Diamagnetic)？",
+      "options": {
+        "A": "[Fe(CN)₆]⁴⁻",
+        "B": "[Mn(CN)₆]⁴⁻",
+        "C": "[V(CN)₆]³⁻",
+        "D": "[Cr(CN)₆]³⁻"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 4,
+      "stem": "當氧分子 (O₂)的電荷為 X 時，其鍵級 (bond order) 為 2.5。請問 X 之數值為何？",
+      "options": {
+        "A": "+2",
+        "B": "−2",
+        "C": "−1",
+        "D": "+1"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 4,
+      "stem": "以分子軌域理論 (Molecular orbital theory) 預測氧氣 (O₂)具有順磁性 (Paramagnetism)。請問下列敘述何者正確？",
+      "options": {
+        "A": "O₂ 的鍵級等於 2",
+        "B": "在成鍵軌域 (bonding orbital) 中的電子比在反鍵軌域 (anti-bonding orbital) 中的電子多",
+        "C": "其 π₂ₚ 分子軌域的能量高於 σ₂ₚ 分子軌域",
+        "D": "O₂ 的分子軌域中有兩個未成對的電子"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 5,
+      "stem": "已知膽固醇 (cholesterol) 為細胞膜中的脂質分子，其結構如下所示。請問膽固醇有幾個對掌中心 (chiral centers)？",
+      "options": {
+        "A": "6 個",
+        "B": "7 個",
+        "C": "8 個",
+        "D": "9 個"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-23.png"
+      ]
+    },
+    {
+      "number": 24,
+      "sourcePage": 5,
+      "stem": "若以銅 (Cu) 電極組成之濃差電池 (concentration cell)，其兩個半電池中的二價銅離子 (Cu²⁺)濃度分別為 3.0 M 以及 2.4 × 10⁻³ M。試問在 25 °C 時，此電池的電動勢 (potential) 為何？ [Cu²⁺ 標準還原電位 (standard reduction potential) = +0.34 V；log2 = 0.301]",
+      "options": {
+        "A": "+0.77 V",
+        "B": "+0.092 V",
+        "C": "–0.092 V",
+        "D": "+0.43V"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 5,
+      "stem": "請問下列何者為鎢 (W, tungsten) 的基態電子組態？",
+      "options": {
+        "A": "[Ar]4s²3d³",
+        "B": "[Xe]6s²4f¹⁴5d⁴",
+        "C": "[Ne]3s¹",
+        "D": "[Xe]6s²4f⁷"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 5,
+      "stem": "請問下列所示分子之正確 IUPAC 系統命名為何？",
+      "options": {
+        "A": "4-Chloro-3-methylbenzaldehyde",
+        "B": "2-Chloro-5-aldehydotoluene",
+        "C": "6-Chloro-3-aldehydotoluene",
+        "D": "2-Methyl-4-aldehydochlorobenzene"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-26.png"
+      ]
+    },
+    {
+      "number": 27,
+      "sourcePage": 5,
+      "stem": "在零下 10 °C 將液態水結凍的過程中，其焓 (enthalpy, ΔH)的變化量、熵 (entropy, ΔS)的變化量以及自由能 (free energy, ΔG)的變化量依序為何？",
+      "options": {
+        "A": "ΔH < 0, ΔS < 0, ΔG < 0",
+        "B": "ΔH > 0, ΔS < 0, ΔG < 0",
+        "C": "ΔH < 0, ΔS > 0, ΔG < 0",
+        "D": "ΔH < 0, ΔS > 0, ΔG = 0"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "sourcePage": 5,
+      "stem": "請問以下何種分子變化對質譜分析是必需的？",
+      "options": {
+        "A": "電子從基態激發到較高能態",
+        "B": "電子在磁場中的排列改變",
+        "C": "失去一個電子",
+        "D": "分子振動"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 5,
+      "stem": "在紅外光譜中，請問何種鍵結會在接近 1700 cm⁻¹ 處產生強烈的吸收？",
+      "options": {
+        "A": "C=O",
+        "B": "C–O",
+        "C": "C=C",
+        "D": "C–N"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "sourcePage": 5,
+      "stem": "以紅外線光譜儀測量下列化合物，請問何者的羰 (carbonyl) 官能基在光譜上具有最小的吸收頻率？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-30.png"
+      ]
+    },
+    {
+      "number": 31,
+      "sourcePage": 5,
+      "stem": "請問以下何種化合物之 ¹H NMR 光譜將顯示出一個單峰、一個三重峰和一個四重峰？",
+      "options": {
+        "A": "2-chloro-4-methylpentane",
+        "B": "3-chloro-2-methylpentane",
+        "C": "3-chloropentane",
+        "D": "3-chloro-3-methylpentane"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "sourcePage": 5,
+      "stem": "下列哪個二烯烴化合物可以進行 Diels-Alder 反應？",
+      "options": {
+        "A": "1,3-戊二烯",
+        "B": "1,4-戊二烯",
+        "C": "1,2-丁二烯",
+        "D": "1,4-環己二烯"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "sourcePage": 6,
+      "stem": "某未知化合物為分子式 C₁₀H₁₂O，其紅外線光譜 (IR)在 1715 cm⁻¹ 有一強吸收峰，氫核磁共振光譜 (¹H NMR)在化學位移 1.05 ppm ( 三分裂峰，積分 3)、2.45 ppm ( 四分裂峰，積分 2)、 3.65 ppm ( 單吸收峰，積分 2) 與 7.15-7.35 ppm ( 多重峰，積分 5) 皆有訊號。請問下列何者最有可能是分子式 C₁₀H₁₂O 的結構？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-33.png"
+      ]
+    },
+    {
+      "number": 34,
+      "sourcePage": 6,
+      "stem": "某分子式為 C₉H₁₂O 的化合物具有如下所示的 ¹H NMR 光譜。請問以下何者結構與該光譜一致？",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-34.png"
+      ]
+    },
+    {
+      "number": 35,
+      "sourcePage": 6,
+      "stem": "當 2,8-壬二酮 (2,8-nonanedione) 經鹼性水溶液處理，然後與硼氫化鈉 (NaBH₄)反應。請問此化學反應之最終主要產物為何？",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-35.png"
+      ]
+    },
+    {
+      "number": 36,
+      "sourcePage": 7,
+      "stem": "下圖所示為蘇丹紅二號 (Sudan II) 之化學結構，其實驗式為 C₁₈H₁₆N₂O。有關 Sudan II 結構的光譜分析，請問下列敘述何者正確？",
+      "options": {
+        "A": "使用氫核磁共振光譜（DMSO-d₆）分析，於 4.5 ppm 有 −CH₃ 吸收峰",
+        "B": "使用紅外光譜分析，於 1750 cm⁻¹ 有 C−O 單鍵吸收峰",
+        "C": "使用質譜分析，於 m/z = 78 有苯環訊號",
+        "D": "使用可見–紫外光譜分析，於 493 nm 有強烈吸收峰"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-36.png"
+      ]
+    },
+    {
+      "number": 37,
+      "sourcePage": 7,
+      "stem": "請問在下列反應條件下，何者為主要產物？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-37.png"
+      ]
+    },
+    {
+      "number": 38,
+      "sourcePage": 7,
+      "stem": "請問下列醣類化合物中，有幾種 L-sugars？",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-38.png"
+      ]
+    },
+    {
+      "number": 39,
+      "sourcePage": 7,
+      "stem": "費雪投影式 (Fischer projection) 是一種常用的化合物結構表示方法。下列選項中，請問何者是(2R,3S,4S)-2-bromo-4-methyl-3-hexanol 的正確結構？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-39.png"
+      ]
+    },
+    {
+      "number": 40,
+      "sourcePage": 7,
+      "stem": "若將電磁波譜的區域按照頻率從最高到最低進行順序排列，請問下列何者正確？",
+      "options": {
+        "A": "無線電波 > X 射線 > γ 射線 > 可見光 > 微波",
+        "B": "γ 射線 > X 射線 > 可見光 > 微波 > 無線電波",
+        "C": "微波 > γ 射線 > X 射線 > 可見光 > 無線電波",
+        "D": "X 射線 > γ 射線 > 微波 > 可見光 > 無線電波"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "sourcePage": 8,
+      "stem": "已知 L-色胺酸 (L-tryptophan) 是人體不能自行合成的必需胺基酸，請問下列何者是正確結構？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-41.png"
+      ]
+    },
+    {
+      "number": 42,
+      "sourcePage": 8,
+      "stem": "來自青黴菌的青黴素 (Penicillins) 是最早發現具有 β-內醯 (β-Lactam)結構的抗生素，它可抑制細菌細胞壁的肽聚醣層生物合成途徑。請問青黴素結構中的哪個細部結構是「內醯單元」？",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-42.png"
+      ]
+    },
+    {
+      "number": 43,
+      "sourcePage": 8,
+      "stem": "已知從鈴蘭花中所分離出的芳樟醇 (farnesol) 具有如下所示的結構。請問芳樟醇有多少個異戊二烯 (Isoprene) 單元？",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-43.png"
+      ]
+    },
+    {
+      "number": 44,
+      "sourcePage": 8,
+      "stem": "請問下列各化合物進行硝化反應之相對速率為何？ (由快至慢 )",
+      "options": {
+        "A": "I > II > III > IV",
+        "B": "IV > II > III > I",
+        "C": "III > II > I > IV",
+        "D": "II > III > IV > I"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-44.png"
+      ]
+    },
+    {
+      "number": 45,
+      "sourcePage": 9,
+      "stem": "請問下列所示之化合物依序進行硝化反應與溴化反應後之主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-45.png"
+      ]
+    },
+    {
+      "number": 46,
+      "sourcePage": 9,
+      "stem": "下列有關纖維素 (cellulose) 之描述何者正確？\nⅠ. 與澱粉具有相同之單體\nⅡ. 由葡萄糖所鍵結而成\nⅢ. 具有醣苷 (α-glycoside) 鍵結\nⅣ. 在酸的條件下容易水解成小單元",
+      "options": {
+        "A": "II",
+        "B": "I, II and III",
+        "C": "I, II and IV",
+        "D": "I, II, III and IV"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 47,
+      "sourcePage": 9,
+      "stem": "已知維生素 D₃(Vitamin D₃) 是一種經由照光所進行的光化學合成反應產物。關於此光化學反應過程如下所示，請問下列反應過程中，第一步的化學反應是何種反應？",
+      "options": {
+        "A": "σ-轉位重排（sigmatropic rearrangement）",
+        "B": "環加成反應 (cycloaddition reaction)",
+        "C": "環化反應 (annulation reaction)",
+        "D": "電環化反應 (electrocyclic reaction)"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-47.png"
+      ]
+    },
+    {
+      "number": 48,
+      "sourcePage": 9,
+      "stem": "請問下列反應的主要產物為何？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-48.png"
+      ]
+    },
+    {
+      "number": 49,
+      "sourcePage": 10,
+      "stem": "下列用來描述圖中之三肽分子結構的序列 (peptide sequence) ( 從 N 端到 C 端)，請問何者正確？",
+      "options": {
+        "A": "Val–Phe–Met",
+        "B": "Gly–Phe–Cys",
+        "C": "Gly–Phe–Met",
+        "D": "Lys–Tyr–Met"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-49.png"
+      ]
+    },
+    {
+      "number": 50,
+      "sourcePage": 10,
+      "stem": "下列何者為 (R)-2-氯丁烷 ((R)-2-Chlorobutane) 的結構？",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu113-chemistry-50.png"
+      ]
+    }
+  ]
+}

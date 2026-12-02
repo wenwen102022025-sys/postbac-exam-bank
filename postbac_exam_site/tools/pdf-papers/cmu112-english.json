@@ -1,0 +1,838 @@
+{
+  "year": "112",
+  "school": "中國醫",
+  "subject": "英文",
+  "sourceFile": "112年/中國醫/英文.pdf",
+  "answerFile": "112年/中國醫/答案.pdf",
+  "answerPage": 3,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "stem": "Police ____ on high-crime neighborhoods in response to a recent rise in violent crime.",
+      "options": {
+        "A": "touched down",
+        "B": "turned down",
+        "C": "cracked down",
+        "D": "ran down"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "stem": "On the verge of vomiting, Emily struggles to walk to the bathroom, attempting to maintain her dignity, but it’s a ____ task.",
+      "options": {
+        "A": "harmonious",
+        "B": "hieratic",
+        "C": "heterogeneous",
+        "D": "herculean"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "stem": "In Berks County, Pennsylvania, power shutoffs for ____ utility customers rise 111% over the previous year.",
+      "options": {
+        "A": "declarative",
+        "B": "delinquent",
+        "C": "decorous",
+        "D": "derivative"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "stem": "We hear on the ____ that the companies are discussing a merger.",
+      "options": {
+        "A": "grapevine",
+        "B": "skyline",
+        "C": "trophy",
+        "D": "kernel"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "sourcePage": 2,
+      "stem": "According to Norse mythology, the mischievous god Loki, a shape-shifting deity known for his ____, would often transform into animals in order to interfere with the other gods’ plans and alliances.",
+      "options": {
+        "A": "avarice",
+        "B": "chicanery",
+        "C": "apathy",
+        "D": "diffidence"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 2,
+      "stem": "If the president really means to lead, and to bring about a world more or less ____ to us, we should stop pretending that we can do the job on the cheap and by remote control.",
+      "options": {
+        "A": "regnant",
+        "B": "eligible",
+        "C": "congenial",
+        "D": "nongermane"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 2,
+      "stem": "Constant exposure to our public figures’ foibles and flaws is at once humanizing and ____; as we become sympathetic to their plights, we also become increasingly wary of their motives.",
+      "options": {
+        "A": "disillusioning",
+        "B": "humbling",
+        "C": "emboldening",
+        "D": "disdaining"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 2,
+      "stem": "The manager tries to energize the remaining people around increasing top-line growth, that is, getting close to their customers, expanding the business they are good at and looking for opportunities to use technology to ____ the work.",
+      "options": {
+        "A": "regulate",
+        "B": "gulp",
+        "C": "leverage",
+        "D": "retrocede"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "sourcePage": 2,
+      "stem": "Earlier this year, Oracle (the second largest provider of business application software) merged with PeopleSoft (the third largest provider), which had already ____ J. D. Edwards (another major provider) back in 2003.",
+      "options": {
+        "A": "engrailed",
+        "B": "denigrated",
+        "C": "inhaled",
+        "D": "swallowed"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "sourcePage": 2,
+      "stem": "A good business letter is simple and straightforward without being simplistic or ____.",
+      "options": {
+        "A": "patronizing",
+        "B": "palpable",
+        "C": "panoptic",
+        "D": "panoramic"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 2,
+      "stem": "According to some historians, if Napoleon had not invaded Russia, he ____ the rest of Europe.",
+      "options": {
+        "A": "had conquered",
+        "B": "would conquer",
+        "C": "conquered",
+        "D": "would have conquered"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 3,
+      "stem": "Amniocentesis can be used not only to diagnose fetal disorders ____ the sex of the unborn child with 95 percent accuracy.",
+      "options": {
+        "A": "but determining",
+        "B": "but also determining",
+        "C": "but determine",
+        "D": "but also to determine"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 3,
+      "stem": "If water is heated to 212 degrees F ____ as steam.",
+      "options": {
+        "A": "it will boil and escape",
+        "B": "it is boiling and escaping",
+        "C": "it boils and escape",
+        "D": "it boil and escapes"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 3,
+      "stem": "Recently, there have been several outbreaks of disease like legionnaire’s syndrome, and doctors don’t know ____.",
+      "options": {
+        "A": "what is the cause",
+        "B": "what the cause is",
+        "C": "that is the cause",
+        "D": "that the cause is"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 3,
+      "stem": "In a suspension bridge ____ that carry one or more flexible cables firmly attached at each end.",
+      "options": {
+        "A": "there were two towers on it",
+        "B": "two towers there are",
+        "C": "there are two towers",
+        "D": "towers there are two"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 3,
+      "stem": "Inquiries are held which seem to go on forever and you only wish that the procedure could be speeded ____.",
+      "options": {
+        "A": "through",
+        "B": "along",
+        "C": "up",
+        "D": "in"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 3,
+      "stem": "The director made use of the latest technology to film his new movie and eventually took critics and audience by ____.",
+      "options": {
+        "A": "comparison",
+        "B": "charisma",
+        "C": "anatomy",
+        "D": "storm"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 3,
+      "stem": "In the traditional realm of business, people open a retail store first and then launch a website, but since the dotcom revolution, many surviving dotcoms that skipped the first step are realizing the benefits of opening a ____ location.",
+      "options": {
+        "A": "brick-and-mortar",
+        "B": "plaster-of-Paris",
+        "C": "set-in-stone",
+        "D": "rock-solid"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 3,
+      "stem": "I didn’t want to ____ the chance of seeing the beautiful scenery in Barcelona, so I agreed to go on the trip.",
+      "options": {
+        "A": "draw up",
+        "B": "take up",
+        "C": "pass up",
+        "D": "set up"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 3,
+      "stem": "My application was holding ____ by the postal strike.",
+      "options": {
+        "A": "on",
+        "B": "up",
+        "C": "off",
+        "D": "in"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 21.",
+      "options": {
+        "A": "horrendous",
+        "B": "ubiquitous",
+        "C": "filterable",
+        "D": "retrospective"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Gen Z employees are thriving in the new world of work. They’ve entered the workforce at a time when flexibility is commonplace, digital communication is __21__ and employees have the leverage to ask companies for what they want.\n\nAt the same time, __22__, some experts are concerned that remote and hybrid work arrangements are already leaving some early-career workers behind. Many of these worries revolve around the absence of workplace __23__: a lack of the casual conversations and informal observations that traditionally teach young employees how to act. Amid virtual settings, some experts believe entry-level workers are missing out __24__ picking up vital cues that guide behavior, collaboration and networking.\n\n“It’s particularly centred around communication,” explains Helen Hughes, associate professor at Leeds University. “It’s things like understanding norms, values and etiquette: Who should you call? How should they be contacted? Are some people out of bounds?” These sorts of questions were once promptly answered in __25__ settings—a desk drop-by, or quick tag in the office kitchen. “Social comparison is harder in a remote or hybrid environment —you can’t see everyone around you and get a sense of how you’re doing,” says Hughes."
+    },
+    {
+      "number": 22,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 22.",
+      "options": {
+        "A": "however",
+        "B": "although",
+        "C": "since",
+        "D": "inconsequently"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Gen Z employees are thriving in the new world of work. They’ve entered the workforce at a time when flexibility is commonplace, digital communication is __21__ and employees have the leverage to ask companies for what they want.\n\nAt the same time, __22__, some experts are concerned that remote and hybrid work arrangements are already leaving some early-career workers behind. Many of these worries revolve around the absence of workplace __23__: a lack of the casual conversations and informal observations that traditionally teach young employees how to act. Amid virtual settings, some experts believe entry-level workers are missing out __24__ picking up vital cues that guide behavior, collaboration and networking.\n\n“It’s particularly centred around communication,” explains Helen Hughes, associate professor at Leeds University. “It’s things like understanding norms, values and etiquette: Who should you call? How should they be contacted? Are some people out of bounds?” These sorts of questions were once promptly answered in __25__ settings—a desk drop-by, or quick tag in the office kitchen. “Social comparison is harder in a remote or hybrid environment —you can’t see everyone around you and get a sense of how you’re doing,” says Hughes."
+    },
+    {
+      "number": 23,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 23.",
+      "options": {
+        "A": "insufferables",
+        "B": "insusceptibles",
+        "C": "insatiables",
+        "D": "intangibles"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Gen Z employees are thriving in the new world of work. They’ve entered the workforce at a time when flexibility is commonplace, digital communication is __21__ and employees have the leverage to ask companies for what they want.\n\nAt the same time, __22__, some experts are concerned that remote and hybrid work arrangements are already leaving some early-career workers behind. Many of these worries revolve around the absence of workplace __23__: a lack of the casual conversations and informal observations that traditionally teach young employees how to act. Amid virtual settings, some experts believe entry-level workers are missing out __24__ picking up vital cues that guide behavior, collaboration and networking.\n\n“It’s particularly centred around communication,” explains Helen Hughes, associate professor at Leeds University. “It’s things like understanding norms, values and etiquette: Who should you call? How should they be contacted? Are some people out of bounds?” These sorts of questions were once promptly answered in __25__ settings—a desk drop-by, or quick tag in the office kitchen. “Social comparison is harder in a remote or hybrid environment —you can’t see everyone around you and get a sense of how you’re doing,” says Hughes."
+    },
+    {
+      "number": 24,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 24.",
+      "options": {
+        "A": "off",
+        "B": "of",
+        "C": "on",
+        "D": "to"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Gen Z employees are thriving in the new world of work. They’ve entered the workforce at a time when flexibility is commonplace, digital communication is __21__ and employees have the leverage to ask companies for what they want.\n\nAt the same time, __22__, some experts are concerned that remote and hybrid work arrangements are already leaving some early-career workers behind. Many of these worries revolve around the absence of workplace __23__: a lack of the casual conversations and informal observations that traditionally teach young employees how to act. Amid virtual settings, some experts believe entry-level workers are missing out __24__ picking up vital cues that guide behavior, collaboration and networking.\n\n“It’s particularly centred around communication,” explains Helen Hughes, associate professor at Leeds University. “It’s things like understanding norms, values and etiquette: Who should you call? How should they be contacted? Are some people out of bounds?” These sorts of questions were once promptly answered in __25__ settings—a desk drop-by, or quick tag in the office kitchen. “Social comparison is harder in a remote or hybrid environment —you can’t see everyone around you and get a sense of how you’re doing,” says Hughes."
+    },
+    {
+      "number": 25,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 25.",
+      "options": {
+        "A": "door-to-door",
+        "B": "hand-to-hand",
+        "C": "face-to-face",
+        "D": "back-to-back"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Gen Z employees are thriving in the new world of work. They’ve entered the workforce at a time when flexibility is commonplace, digital communication is __21__ and employees have the leverage to ask companies for what they want.\n\nAt the same time, __22__, some experts are concerned that remote and hybrid work arrangements are already leaving some early-career workers behind. Many of these worries revolve around the absence of workplace __23__: a lack of the casual conversations and informal observations that traditionally teach young employees how to act. Amid virtual settings, some experts believe entry-level workers are missing out __24__ picking up vital cues that guide behavior, collaboration and networking.\n\n“It’s particularly centred around communication,” explains Helen Hughes, associate professor at Leeds University. “It’s things like understanding norms, values and etiquette: Who should you call? How should they be contacted? Are some people out of bounds?” These sorts of questions were once promptly answered in __25__ settings—a desk drop-by, or quick tag in the office kitchen. “Social comparison is harder in a remote or hybrid environment —you can’t see everyone around you and get a sense of how you’re doing,” says Hughes."
+    },
+    {
+      "number": 26,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 26.",
+      "options": {
+        "A": "from",
+        "B": "of",
+        "C": "to",
+        "D": "out"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Hyperreality, in semiotics and postmodernism, is an inability of consciousness to distinguish reality __26__ a simulation of reality, especially in technologically advanced postmodern societies. Hyperreality is seen as a condition __27__ what is real and what is fiction are seamlessly blended together so that there is no clear distinction between where one ends and where the other begins. It allows the co-mingling of physical reality with __28__ reality and human intelligence with artificial intelligence. The concept of “hyperreality” was contentiously coined by French sociologist Jean Baudrillard who defined it as “the generation by models of a real without origin or reality.” Hyperreality is a representation, a sign, without an original referent. He believes hyperreality goes __29__ confusing or blending the “real” with the symbol which represents it; it involves creating a symbol or set of __30__ which represent something that does not actually exist; Santa Claus is a case in point."
+    },
+    {
+      "number": 27,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 27.",
+      "options": {
+        "A": "in which",
+        "B": "of which",
+        "C": "to which",
+        "D": "from which"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Hyperreality, in semiotics and postmodernism, is an inability of consciousness to distinguish reality __26__ a simulation of reality, especially in technologically advanced postmodern societies. Hyperreality is seen as a condition __27__ what is real and what is fiction are seamlessly blended together so that there is no clear distinction between where one ends and where the other begins. It allows the co-mingling of physical reality with __28__ reality and human intelligence with artificial intelligence. The concept of “hyperreality” was contentiously coined by French sociologist Jean Baudrillard who defined it as “the generation by models of a real without origin or reality.” Hyperreality is a representation, a sign, without an original referent. He believes hyperreality goes __29__ confusing or blending the “real” with the symbol which represents it; it involves creating a symbol or set of __30__ which represent something that does not actually exist; Santa Claus is a case in point."
+    },
+    {
+      "number": 28,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 28.",
+      "options": {
+        "A": "normal",
+        "B": "factual",
+        "C": "virtual",
+        "D": "intellectual"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Hyperreality, in semiotics and postmodernism, is an inability of consciousness to distinguish reality __26__ a simulation of reality, especially in technologically advanced postmodern societies. Hyperreality is seen as a condition __27__ what is real and what is fiction are seamlessly blended together so that there is no clear distinction between where one ends and where the other begins. It allows the co-mingling of physical reality with __28__ reality and human intelligence with artificial intelligence. The concept of “hyperreality” was contentiously coined by French sociologist Jean Baudrillard who defined it as “the generation by models of a real without origin or reality.” Hyperreality is a representation, a sign, without an original referent. He believes hyperreality goes __29__ confusing or blending the “real” with the symbol which represents it; it involves creating a symbol or set of __30__ which represent something that does not actually exist; Santa Claus is a case in point."
+    },
+    {
+      "number": 29,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 29.",
+      "options": {
+        "A": "against",
+        "B": "further than",
+        "C": "under cover",
+        "D": "on top of"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Hyperreality, in semiotics and postmodernism, is an inability of consciousness to distinguish reality __26__ a simulation of reality, especially in technologically advanced postmodern societies. Hyperreality is seen as a condition __27__ what is real and what is fiction are seamlessly blended together so that there is no clear distinction between where one ends and where the other begins. It allows the co-mingling of physical reality with __28__ reality and human intelligence with artificial intelligence. The concept of “hyperreality” was contentiously coined by French sociologist Jean Baudrillard who defined it as “the generation by models of a real without origin or reality.” Hyperreality is a representation, a sign, without an original referent. He believes hyperreality goes __29__ confusing or blending the “real” with the symbol which represents it; it involves creating a symbol or set of __30__ which represent something that does not actually exist; Santa Claus is a case in point."
+    },
+    {
+      "number": 30,
+      "sourcePage": 4,
+      "stem": "Choose the best answer for blank 30.",
+      "options": {
+        "A": "sojourns",
+        "B": "setbacks",
+        "C": "signatures",
+        "D": "signifiers"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Hyperreality, in semiotics and postmodernism, is an inability of consciousness to distinguish reality __26__ a simulation of reality, especially in technologically advanced postmodern societies. Hyperreality is seen as a condition __27__ what is real and what is fiction are seamlessly blended together so that there is no clear distinction between where one ends and where the other begins. It allows the co-mingling of physical reality with __28__ reality and human intelligence with artificial intelligence. The concept of “hyperreality” was contentiously coined by French sociologist Jean Baudrillard who defined it as “the generation by models of a real without origin or reality.” Hyperreality is a representation, a sign, without an original referent. He believes hyperreality goes __29__ confusing or blending the “real” with the symbol which represents it; it involves creating a symbol or set of __30__ which represent something that does not actually exist; Santa Claus is a case in point."
+    },
+    {
+      "number": 31,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 31.",
+      "options": {
+        "A": "shorthand",
+        "B": "shortstop",
+        "C": "shortlist",
+        "D": "shortage"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Many things have changed in astronomy over the past half-century. Until about 30 years ago, there was a great __31__ of charts and catalogues. Telescopic equipment was limited and there were few books on practical astronomy. Today, the range of off-the-shelf telescopes and equipment covers almost everything one could need. Electronic calculators and computers have revolutionized almanacs and chart production, and __32__ the analysis of observations and the publication of results.\n\nAll these advances must surely make this the golden __33__ of amateur astronomy. Well, perhaps, but a great deal has been lost as well. Now one may have to travel 80 km to find a sky comparable to that found in urban areas 60 years ago. The daytime skies are now __34__ by aircraft condensation trails which can __35__ for hours and often spread out to form amorphous clouds, making solar observations impossible and hampering night-time observation too."
+    },
+    {
+      "number": 32,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 32.",
+      "options": {
+        "A": "facilitated",
+        "B": "minimized",
+        "C": "embellished",
+        "D": "upheld"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Many things have changed in astronomy over the past half-century. Until about 30 years ago, there was a great __31__ of charts and catalogues. Telescopic equipment was limited and there were few books on practical astronomy. Today, the range of off-the-shelf telescopes and equipment covers almost everything one could need. Electronic calculators and computers have revolutionized almanacs and chart production, and __32__ the analysis of observations and the publication of results.\n\nAll these advances must surely make this the golden __33__ of amateur astronomy. Well, perhaps, but a great deal has been lost as well. Now one may have to travel 80 km to find a sky comparable to that found in urban areas 60 years ago. The daytime skies are now __34__ by aircraft condensation trails which can __35__ for hours and often spread out to form amorphous clouds, making solar observations impossible and hampering night-time observation too."
+    },
+    {
+      "number": 33,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 33.",
+      "options": {
+        "A": "rule",
+        "B": "age",
+        "C": "goal",
+        "D": "parachute"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Many things have changed in astronomy over the past half-century. Until about 30 years ago, there was a great __31__ of charts and catalogues. Telescopic equipment was limited and there were few books on practical astronomy. Today, the range of off-the-shelf telescopes and equipment covers almost everything one could need. Electronic calculators and computers have revolutionized almanacs and chart production, and __32__ the analysis of observations and the publication of results.\n\nAll these advances must surely make this the golden __33__ of amateur astronomy. Well, perhaps, but a great deal has been lost as well. Now one may have to travel 80 km to find a sky comparable to that found in urban areas 60 years ago. The daytime skies are now __34__ by aircraft condensation trails which can __35__ for hours and often spread out to form amorphous clouds, making solar observations impossible and hampering night-time observation too."
+    },
+    {
+      "number": 34,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 34.",
+      "options": {
+        "A": "flattered",
+        "B": "plagued",
+        "C": "confiscated",
+        "D": "extrapolated"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Many things have changed in astronomy over the past half-century. Until about 30 years ago, there was a great __31__ of charts and catalogues. Telescopic equipment was limited and there were few books on practical astronomy. Today, the range of off-the-shelf telescopes and equipment covers almost everything one could need. Electronic calculators and computers have revolutionized almanacs and chart production, and __32__ the analysis of observations and the publication of results.\n\nAll these advances must surely make this the golden __33__ of amateur astronomy. Well, perhaps, but a great deal has been lost as well. Now one may have to travel 80 km to find a sky comparable to that found in urban areas 60 years ago. The daytime skies are now __34__ by aircraft condensation trails which can __35__ for hours and often spread out to form amorphous clouds, making solar observations impossible and hampering night-time observation too."
+    },
+    {
+      "number": 35,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 35.",
+      "options": {
+        "A": "proceed",
+        "B": "pursue",
+        "C": "peculate",
+        "D": "persist"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Many things have changed in astronomy over the past half-century. Until about 30 years ago, there was a great __31__ of charts and catalogues. Telescopic equipment was limited and there were few books on practical astronomy. Today, the range of off-the-shelf telescopes and equipment covers almost everything one could need. Electronic calculators and computers have revolutionized almanacs and chart production, and __32__ the analysis of observations and the publication of results.\n\nAll these advances must surely make this the golden __33__ of amateur astronomy. Well, perhaps, but a great deal has been lost as well. Now one may have to travel 80 km to find a sky comparable to that found in urban areas 60 years ago. The daytime skies are now __34__ by aircraft condensation trails which can __35__ for hours and often spread out to form amorphous clouds, making solar observations impossible and hampering night-time observation too."
+    },
+    {
+      "number": 36,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 36.",
+      "options": {
+        "A": "division",
+        "B": "distinction",
+        "C": "divergence",
+        "D": "detachment"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Given that bureaucracy is held in such ill repute today, it is hard to remember that it was once considered a great organizational innovation. By organizing the __36__ of labor, by making management and decision-making a profession, and by providing an order and a set of rules that allowed many different kinds of specialists to work in coordination toward a common __37__, bureaucracy greatly extended the breadth and depth of intelligence that organization could achieve. Begun as a system of organizing government activities, it has __38__ to big business and large organization of all kinds.\n\nMax Weber, who __39__ the systematic study of bureaucracy as its role in western society began to explode in the late nineteenth century, saw bureaucracy as both the most efficient possible system, and a threat to the basic liberties he __40__ dear, thus foreshadowing the sentiments which bureaucracy frequently evoked today."
+    },
+    {
+      "number": 37,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 37.",
+      "options": {
+        "A": "end",
+        "B": "finish",
+        "C": "culmination",
+        "D": "termination"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Given that bureaucracy is held in such ill repute today, it is hard to remember that it was once considered a great organizational innovation. By organizing the __36__ of labor, by making management and decision-making a profession, and by providing an order and a set of rules that allowed many different kinds of specialists to work in coordination toward a common __37__, bureaucracy greatly extended the breadth and depth of intelligence that organization could achieve. Begun as a system of organizing government activities, it has __38__ to big business and large organization of all kinds.\n\nMax Weber, who __39__ the systematic study of bureaucracy as its role in western society began to explode in the late nineteenth century, saw bureaucracy as both the most efficient possible system, and a threat to the basic liberties he __40__ dear, thus foreshadowing the sentiments which bureaucracy frequently evoked today."
+    },
+    {
+      "number": 38,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 38.",
+      "options": {
+        "A": "carried",
+        "B": "spread",
+        "C": "caught",
+        "D": "pulverized"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Given that bureaucracy is held in such ill repute today, it is hard to remember that it was once considered a great organizational innovation. By organizing the __36__ of labor, by making management and decision-making a profession, and by providing an order and a set of rules that allowed many different kinds of specialists to work in coordination toward a common __37__, bureaucracy greatly extended the breadth and depth of intelligence that organization could achieve. Begun as a system of organizing government activities, it has __38__ to big business and large organization of all kinds.\n\nMax Weber, who __39__ the systematic study of bureaucracy as its role in western society began to explode in the late nineteenth century, saw bureaucracy as both the most efficient possible system, and a threat to the basic liberties he __40__ dear, thus foreshadowing the sentiments which bureaucracy frequently evoked today."
+    },
+    {
+      "number": 39,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 39.",
+      "options": {
+        "A": "opened",
+        "B": "sprang",
+        "C": "fired",
+        "D": "launched"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Given that bureaucracy is held in such ill repute today, it is hard to remember that it was once considered a great organizational innovation. By organizing the __36__ of labor, by making management and decision-making a profession, and by providing an order and a set of rules that allowed many different kinds of specialists to work in coordination toward a common __37__, bureaucracy greatly extended the breadth and depth of intelligence that organization could achieve. Begun as a system of organizing government activities, it has __38__ to big business and large organization of all kinds.\n\nMax Weber, who __39__ the systematic study of bureaucracy as its role in western society began to explode in the late nineteenth century, saw bureaucracy as both the most efficient possible system, and a threat to the basic liberties he __40__ dear, thus foreshadowing the sentiments which bureaucracy frequently evoked today."
+    },
+    {
+      "number": 40,
+      "sourcePage": 5,
+      "stem": "Choose the best answer for blank 40.",
+      "options": {
+        "A": "lured",
+        "B": "held",
+        "C": "knew",
+        "D": "fell"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Given that bureaucracy is held in such ill repute today, it is hard to remember that it was once considered a great organizational innovation. By organizing the __36__ of labor, by making management and decision-making a profession, and by providing an order and a set of rules that allowed many different kinds of specialists to work in coordination toward a common __37__, bureaucracy greatly extended the breadth and depth of intelligence that organization could achieve. Begun as a system of organizing government activities, it has __38__ to big business and large organization of all kinds.\n\nMax Weber, who __39__ the systematic study of bureaucracy as its role in western society began to explode in the late nineteenth century, saw bureaucracy as both the most efficient possible system, and a threat to the basic liberties he __40__ dear, thus foreshadowing the sentiments which bureaucracy frequently evoked today."
+    },
+    {
+      "number": 41,
+      "sourcePage": 7,
+      "stem": "Which of the following is closest in meaning to the word “zeitgeist” in the first paragraph?",
+      "options": {
+        "A": "premise",
+        "B": "temperance",
+        "C": "sequel",
+        "D": "spirit"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "2022 was the year of “goblin mode.” In 2022, the guardrails came off. People went raw, unfiltered and real, ditching highly curated aesthetics like “cottage-core” for something more messy and primal. The slang term describes “a type of behavior which is unapologetically self-indulgent, lazy, slovenly, or greedy, typically in a way that rejects social norms or expectations,” according to Oxford Languages. Linguist Ben Zimmer said, “It may seem a bit frivolous, but I really think ‘goblin mode’ speaks to the times and the zeitgeist — and it’s certainly a 2022 expression.”\n\nThe word of the year is drawn from data analysis of Oxford’s vast language corpus — large bodies of tagged, electronic text — that are regularly updated with new English words drawn from all around the world. Oxford’s lexicologists study the compilation to analyze trends and pull a list of data-driven candidates for the word.\n\nThis year, “goblin mode” was up against two other words with heavy associations with online life, runners-up “metaverse” and the hashtag “#IStandWith.” In the end, “goblin mode” ran away with 93 percent of the more than 340,000 votes. It proved unstoppable after receiving a helpful nudge from various online communities; PC Gamer even implored readers to “put aside our petty differences and vote for ‘goblin mode’ over ‘metaverse’ as the Oxford Word of the Year.”\n\n“Goblin mode” resonated with those feeling “a little overwhelmed at this point,” Oxford Languages president Casper Grathwohl said in a statement announcing the word of the year. “People are embracing their inner goblin, and voters choosing ‘goblin mode’ as the Word of the Year tells us the concept is likely here to stay,” Grathwohl said.\n\nThe inclusion of a word that captures the trend of rejecting norms and performative style was especially pertinent in a year that had no shortage of change when it came to the global climate, international politics or bodily rights, Oxford’s experts said. The whole point of the word of the year, they said, is to reflect “the ethos, mood, or preoccupations” of the past 12 months.\n\nOther changes emerged in the way many people resumed pre-pandemic routines — such as returning to the office — but not in quite the same way as they had before. Katherine Martin, product director at Oxford Languages who works on the New Words team, said during last month’s launch that Oxford’s team was inspired to rethink its word of the year selection and put it up to a public vote for the first time. “After a year like this, with so much change, it felt wrong to keep the same old approach to our word of the year,” Martin said.\n\n“Goblin mode,” meanwhile, didn’t come out of nowhere; it appeared on Twitter at least as early as 2009, according to Zimmer. “Goblin mode” has a precursor in “beast mode,” a reference to the’90s-era “Beast Wars: Transformers” cartoon where the robots could shift into “beast mode.”\n\nInterest in “goblin mode” spiked in February when a viral tweet featured the word in a fake headline (purportedly written to show how easy it is to spread fake news online) about the short-lived romance between actor Julia Fox and the rapper Ye, formerly known as Kanye West. “Julia Fox opened up about her ‘difficult’ relationship with Kanye West ‘He didn’t like when I went goblin mode,’” the doctored headline read. (Fox clarified on her Instagram at the time, “Just for the record. I have never used the term ‘goblin mode.’”) Zimmer said after the viral tweet, people, at least on social media, latched onto the word. “Of course that is not always a reflection of the way that language is used elsewhere, but these days it’s often a very good barometer,” he said.\n\nWords of the year selected by other dictionaries showed what else people were searching for when not in goblin mode. Merriam-Webster crowned “gaslighting”— “The act or practice of grossly misleading someone especially for one’s own advantage” — as its word of the year, while Collins Dictionary chose “permacrisis,” defined as “an extended period of instability and insecurity,” a word that “sums up quite succinctly just how truly awful 2022 has been for so many people.”",
+      "passageUnderlines": [
+        [
+          525,
+          534
+        ]
+      ]
+    },
+    {
+      "number": 42,
+      "sourcePage": 7,
+      "stem": "According to the passage, which statement is NOT true?",
+      "options": {
+        "A": "The Oxford word of the year 2022 is “goblin mode.”",
+        "B": "“Gaslighting” was the 2022 Oxford word of the year.",
+        "C": "“Goblin mode” won with 93% of the votes.",
+        "D": "Online communities helped “Goblin mode” in winning the most votes."
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "2022 was the year of “goblin mode.” In 2022, the guardrails came off. People went raw, unfiltered and real, ditching highly curated aesthetics like “cottage-core” for something more messy and primal. The slang term describes “a type of behavior which is unapologetically self-indulgent, lazy, slovenly, or greedy, typically in a way that rejects social norms or expectations,” according to Oxford Languages. Linguist Ben Zimmer said, “It may seem a bit frivolous, but I really think ‘goblin mode’ speaks to the times and the zeitgeist — and it’s certainly a 2022 expression.”\n\nThe word of the year is drawn from data analysis of Oxford’s vast language corpus — large bodies of tagged, electronic text — that are regularly updated with new English words drawn from all around the world. Oxford’s lexicologists study the compilation to analyze trends and pull a list of data-driven candidates for the word.\n\nThis year, “goblin mode” was up against two other words with heavy associations with online life, runners-up “metaverse” and the hashtag “#IStandWith.” In the end, “goblin mode” ran away with 93 percent of the more than 340,000 votes. It proved unstoppable after receiving a helpful nudge from various online communities; PC Gamer even implored readers to “put aside our petty differences and vote for ‘goblin mode’ over ‘metaverse’ as the Oxford Word of the Year.”\n\n“Goblin mode” resonated with those feeling “a little overwhelmed at this point,” Oxford Languages president Casper Grathwohl said in a statement announcing the word of the year. “People are embracing their inner goblin, and voters choosing ‘goblin mode’ as the Word of the Year tells us the concept is likely here to stay,” Grathwohl said.\n\nThe inclusion of a word that captures the trend of rejecting norms and performative style was especially pertinent in a year that had no shortage of change when it came to the global climate, international politics or bodily rights, Oxford’s experts said. The whole point of the word of the year, they said, is to reflect “the ethos, mood, or preoccupations” of the past 12 months.\n\nOther changes emerged in the way many people resumed pre-pandemic routines — such as returning to the office — but not in quite the same way as they had before. Katherine Martin, product director at Oxford Languages who works on the New Words team, said during last month’s launch that Oxford’s team was inspired to rethink its word of the year selection and put it up to a public vote for the first time. “After a year like this, with so much change, it felt wrong to keep the same old approach to our word of the year,” Martin said.\n\n“Goblin mode,” meanwhile, didn’t come out of nowhere; it appeared on Twitter at least as early as 2009, according to Zimmer. “Goblin mode” has a precursor in “beast mode,” a reference to the’90s-era “Beast Wars: Transformers” cartoon where the robots could shift into “beast mode.”\n\nInterest in “goblin mode” spiked in February when a viral tweet featured the word in a fake headline (purportedly written to show how easy it is to spread fake news online) about the short-lived romance between actor Julia Fox and the rapper Ye, formerly known as Kanye West. “Julia Fox opened up about her ‘difficult’ relationship with Kanye West ‘He didn’t like when I went goblin mode,’” the doctored headline read. (Fox clarified on her Instagram at the time, “Just for the record. I have never used the term ‘goblin mode.’”) Zimmer said after the viral tweet, people, at least on social media, latched onto the word. “Of course that is not always a reflection of the way that language is used elsewhere, but these days it’s often a very good barometer,” he said.\n\nWords of the year selected by other dictionaries showed what else people were searching for when not in goblin mode. Merriam-Webster crowned “gaslighting”— “The act or practice of grossly misleading someone especially for one’s own advantage” — as its word of the year, while Collins Dictionary chose “permacrisis,” defined as “an extended period of instability and insecurity,” a word that “sums up quite succinctly just how truly awful 2022 has been for so many people.”",
+      "stemUnderlines": [
+        [
+          45,
+          48
+        ]
+      ],
+      "passageUnderlines": [
+        [
+          525,
+          534
+        ]
+      ]
+    },
+    {
+      "number": 43,
+      "sourcePage": 7,
+      "stem": "According to the passage, which statement is NOT true about “goblin mode”?",
+      "options": {
+        "A": "The term depicts self-indulgent, lazy, or greedy behavior.",
+        "B": "The term reflects the trend of accepting social norms and expectations.",
+        "C": "The term captures the overwhelmed feeling people had in facing changes.",
+        "D": "The term appeared on Twitter as early as 2009."
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "2022 was the year of “goblin mode.” In 2022, the guardrails came off. People went raw, unfiltered and real, ditching highly curated aesthetics like “cottage-core” for something more messy and primal. The slang term describes “a type of behavior which is unapologetically self-indulgent, lazy, slovenly, or greedy, typically in a way that rejects social norms or expectations,” according to Oxford Languages. Linguist Ben Zimmer said, “It may seem a bit frivolous, but I really think ‘goblin mode’ speaks to the times and the zeitgeist — and it’s certainly a 2022 expression.”\n\nThe word of the year is drawn from data analysis of Oxford’s vast language corpus — large bodies of tagged, electronic text — that are regularly updated with new English words drawn from all around the world. Oxford’s lexicologists study the compilation to analyze trends and pull a list of data-driven candidates for the word.\n\nThis year, “goblin mode” was up against two other words with heavy associations with online life, runners-up “metaverse” and the hashtag “#IStandWith.” In the end, “goblin mode” ran away with 93 percent of the more than 340,000 votes. It proved unstoppable after receiving a helpful nudge from various online communities; PC Gamer even implored readers to “put aside our petty differences and vote for ‘goblin mode’ over ‘metaverse’ as the Oxford Word of the Year.”\n\n“Goblin mode” resonated with those feeling “a little overwhelmed at this point,” Oxford Languages president Casper Grathwohl said in a statement announcing the word of the year. “People are embracing their inner goblin, and voters choosing ‘goblin mode’ as the Word of the Year tells us the concept is likely here to stay,” Grathwohl said.\n\nThe inclusion of a word that captures the trend of rejecting norms and performative style was especially pertinent in a year that had no shortage of change when it came to the global climate, international politics or bodily rights, Oxford’s experts said. The whole point of the word of the year, they said, is to reflect “the ethos, mood, or preoccupations” of the past 12 months.\n\nOther changes emerged in the way many people resumed pre-pandemic routines — such as returning to the office — but not in quite the same way as they had before. Katherine Martin, product director at Oxford Languages who works on the New Words team, said during last month’s launch that Oxford’s team was inspired to rethink its word of the year selection and put it up to a public vote for the first time. “After a year like this, with so much change, it felt wrong to keep the same old approach to our word of the year,” Martin said.\n\n“Goblin mode,” meanwhile, didn’t come out of nowhere; it appeared on Twitter at least as early as 2009, according to Zimmer. “Goblin mode” has a precursor in “beast mode,” a reference to the’90s-era “Beast Wars: Transformers” cartoon where the robots could shift into “beast mode.”\n\nInterest in “goblin mode” spiked in February when a viral tweet featured the word in a fake headline (purportedly written to show how easy it is to spread fake news online) about the short-lived romance between actor Julia Fox and the rapper Ye, formerly known as Kanye West. “Julia Fox opened up about her ‘difficult’ relationship with Kanye West ‘He didn’t like when I went goblin mode,’” the doctored headline read. (Fox clarified on her Instagram at the time, “Just for the record. I have never used the term ‘goblin mode.’”) Zimmer said after the viral tweet, people, at least on social media, latched onto the word. “Of course that is not always a reflection of the way that language is used elsewhere, but these days it’s often a very good barometer,” he said.\n\nWords of the year selected by other dictionaries showed what else people were searching for when not in goblin mode. Merriam-Webster crowned “gaslighting”— “The act or practice of grossly misleading someone especially for one’s own advantage” — as its word of the year, while Collins Dictionary chose “permacrisis,” defined as “an extended period of instability and insecurity,” a word that “sums up quite succinctly just how truly awful 2022 has been for so many people.”",
+      "stemUnderlines": [
+        [
+          45,
+          48
+        ]
+      ],
+      "passageUnderlines": [
+        [
+          525,
+          534
+        ]
+      ]
+    },
+    {
+      "number": 44,
+      "sourcePage": 7,
+      "stem": "Which statement is true about the viral tweet that spiked the interest in “goblin mode”?",
+      "options": {
+        "A": "The story about the short-lived romance between Julia Fox and Kanye West was a fake news.",
+        "B": "The rapper Ye (formerly known as Kanye West) invented the term “goblin mode.”",
+        "C": "Julia Fox told the reporter her difficult relationship with her fiancé in an interview.",
+        "D": "Julia Fox clarified on her Instagram she disliked the term “goblin mode.”"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "2022 was the year of “goblin mode.” In 2022, the guardrails came off. People went raw, unfiltered and real, ditching highly curated aesthetics like “cottage-core” for something more messy and primal. The slang term describes “a type of behavior which is unapologetically self-indulgent, lazy, slovenly, or greedy, typically in a way that rejects social norms or expectations,” according to Oxford Languages. Linguist Ben Zimmer said, “It may seem a bit frivolous, but I really think ‘goblin mode’ speaks to the times and the zeitgeist — and it’s certainly a 2022 expression.”\n\nThe word of the year is drawn from data analysis of Oxford’s vast language corpus — large bodies of tagged, electronic text — that are regularly updated with new English words drawn from all around the world. Oxford’s lexicologists study the compilation to analyze trends and pull a list of data-driven candidates for the word.\n\nThis year, “goblin mode” was up against two other words with heavy associations with online life, runners-up “metaverse” and the hashtag “#IStandWith.” In the end, “goblin mode” ran away with 93 percent of the more than 340,000 votes. It proved unstoppable after receiving a helpful nudge from various online communities; PC Gamer even implored readers to “put aside our petty differences and vote for ‘goblin mode’ over ‘metaverse’ as the Oxford Word of the Year.”\n\n“Goblin mode” resonated with those feeling “a little overwhelmed at this point,” Oxford Languages president Casper Grathwohl said in a statement announcing the word of the year. “People are embracing their inner goblin, and voters choosing ‘goblin mode’ as the Word of the Year tells us the concept is likely here to stay,” Grathwohl said.\n\nThe inclusion of a word that captures the trend of rejecting norms and performative style was especially pertinent in a year that had no shortage of change when it came to the global climate, international politics or bodily rights, Oxford’s experts said. The whole point of the word of the year, they said, is to reflect “the ethos, mood, or preoccupations” of the past 12 months.\n\nOther changes emerged in the way many people resumed pre-pandemic routines — such as returning to the office — but not in quite the same way as they had before. Katherine Martin, product director at Oxford Languages who works on the New Words team, said during last month’s launch that Oxford’s team was inspired to rethink its word of the year selection and put it up to a public vote for the first time. “After a year like this, with so much change, it felt wrong to keep the same old approach to our word of the year,” Martin said.\n\n“Goblin mode,” meanwhile, didn’t come out of nowhere; it appeared on Twitter at least as early as 2009, according to Zimmer. “Goblin mode” has a precursor in “beast mode,” a reference to the’90s-era “Beast Wars: Transformers” cartoon where the robots could shift into “beast mode.”\n\nInterest in “goblin mode” spiked in February when a viral tweet featured the word in a fake headline (purportedly written to show how easy it is to spread fake news online) about the short-lived romance between actor Julia Fox and the rapper Ye, formerly known as Kanye West. “Julia Fox opened up about her ‘difficult’ relationship with Kanye West ‘He didn’t like when I went goblin mode,’” the doctored headline read. (Fox clarified on her Instagram at the time, “Just for the record. I have never used the term ‘goblin mode.’”) Zimmer said after the viral tweet, people, at least on social media, latched onto the word. “Of course that is not always a reflection of the way that language is used elsewhere, but these days it’s often a very good barometer,” he said.\n\nWords of the year selected by other dictionaries showed what else people were searching for when not in goblin mode. Merriam-Webster crowned “gaslighting”— “The act or practice of grossly misleading someone especially for one’s own advantage” — as its word of the year, while Collins Dictionary chose “permacrisis,” defined as “an extended period of instability and insecurity,” a word that “sums up quite succinctly just how truly awful 2022 has been for so many people.”",
+      "passageUnderlines": [
+        [
+          525,
+          534
+        ]
+      ]
+    },
+    {
+      "number": 45,
+      "sourcePage": 7,
+      "stem": "Which word is also a Word of the Year selected by dictionaries?",
+      "options": {
+        "A": "cottage-core",
+        "B": "metaverse",
+        "C": "permacrisis",
+        "D": "#IStandWith"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "2022 was the year of “goblin mode.” In 2022, the guardrails came off. People went raw, unfiltered and real, ditching highly curated aesthetics like “cottage-core” for something more messy and primal. The slang term describes “a type of behavior which is unapologetically self-indulgent, lazy, slovenly, or greedy, typically in a way that rejects social norms or expectations,” according to Oxford Languages. Linguist Ben Zimmer said, “It may seem a bit frivolous, but I really think ‘goblin mode’ speaks to the times and the zeitgeist — and it’s certainly a 2022 expression.”\n\nThe word of the year is drawn from data analysis of Oxford’s vast language corpus — large bodies of tagged, electronic text — that are regularly updated with new English words drawn from all around the world. Oxford’s lexicologists study the compilation to analyze trends and pull a list of data-driven candidates for the word.\n\nThis year, “goblin mode” was up against two other words with heavy associations with online life, runners-up “metaverse” and the hashtag “#IStandWith.” In the end, “goblin mode” ran away with 93 percent of the more than 340,000 votes. It proved unstoppable after receiving a helpful nudge from various online communities; PC Gamer even implored readers to “put aside our petty differences and vote for ‘goblin mode’ over ‘metaverse’ as the Oxford Word of the Year.”\n\n“Goblin mode” resonated with those feeling “a little overwhelmed at this point,” Oxford Languages president Casper Grathwohl said in a statement announcing the word of the year. “People are embracing their inner goblin, and voters choosing ‘goblin mode’ as the Word of the Year tells us the concept is likely here to stay,” Grathwohl said.\n\nThe inclusion of a word that captures the trend of rejecting norms and performative style was especially pertinent in a year that had no shortage of change when it came to the global climate, international politics or bodily rights, Oxford’s experts said. The whole point of the word of the year, they said, is to reflect “the ethos, mood, or preoccupations” of the past 12 months.\n\nOther changes emerged in the way many people resumed pre-pandemic routines — such as returning to the office — but not in quite the same way as they had before. Katherine Martin, product director at Oxford Languages who works on the New Words team, said during last month’s launch that Oxford’s team was inspired to rethink its word of the year selection and put it up to a public vote for the first time. “After a year like this, with so much change, it felt wrong to keep the same old approach to our word of the year,” Martin said.\n\n“Goblin mode,” meanwhile, didn’t come out of nowhere; it appeared on Twitter at least as early as 2009, according to Zimmer. “Goblin mode” has a precursor in “beast mode,” a reference to the’90s-era “Beast Wars: Transformers” cartoon where the robots could shift into “beast mode.”\n\nInterest in “goblin mode” spiked in February when a viral tweet featured the word in a fake headline (purportedly written to show how easy it is to spread fake news online) about the short-lived romance between actor Julia Fox and the rapper Ye, formerly known as Kanye West. “Julia Fox opened up about her ‘difficult’ relationship with Kanye West ‘He didn’t like when I went goblin mode,’” the doctored headline read. (Fox clarified on her Instagram at the time, “Just for the record. I have never used the term ‘goblin mode.’”) Zimmer said after the viral tweet, people, at least on social media, latched onto the word. “Of course that is not always a reflection of the way that language is used elsewhere, but these days it’s often a very good barometer,” he said.\n\nWords of the year selected by other dictionaries showed what else people were searching for when not in goblin mode. Merriam-Webster crowned “gaslighting”— “The act or practice of grossly misleading someone especially for one’s own advantage” — as its word of the year, while Collins Dictionary chose “permacrisis,” defined as “an extended period of instability and insecurity,” a word that “sums up quite succinctly just how truly awful 2022 has been for so many people.”",
+      "passageUnderlines": [
+        [
+          525,
+          534
+        ]
+      ]
+    },
+    {
+      "number": 46,
+      "sourcePage": 8,
+      "stem": "Which of the following is NOT a methodological limitation of the study?",
+      "options": {
+        "A": "Heterogeneous patient sample",
+        "B": "Variability of treatment regimens",
+        "C": "Bias due to the treatment for each group was blinded",
+        "D": "Long-term health economic effects"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The news that one of the Hollywood superstars was diagnosed the aphasia drew everyone’s attention on the causes and effects of such disease. According to the medical statistics in the USA, approximately one-third of stroke survivors suffer from impaired communication abilities, and 30%–42% of these patients have longstanding symptoms of aphasia, and the most common, Broca’s aphasia, is caused by lesions on anterior brain regions, which often require long-term care, leading to substantial economic and mental health burdens on the family and society.\n\nCommunity medical resources have confirmed that promoting full engagement with rehabilitation treatment for post-stroke patients has reduced the disability rate below 40% and increased activities of daily living by 35%. In addition, intensive speech and language therapy (SLT) improves the functional reorganization of the central nervous system; however, high-intensity and high-dose interventions may not be acceptable to all patients. Therefore, other treatments adjunct to SLT might be useful. More specifically, while intensive SLT is effective, recent evidence suggests that scalp acupuncture therapy (SAT) may have beneficial effects on comprehension, oral expression, repetition, denomination, reading and writing in postapoplectic aphasia (Tang, Tang, & Yang, 2019). One research group from Taiwan (Liu, Huang, Xu, Wu, Tao, & Chen, 2021) tried to appraise the cost-effectiveness of combining SAT with SLT community patients with Broca’s aphasia after stroke, compared to SLT alone. They found that combination therapy was cost-effective and reduced the use of non-standard treatments and medications, leading to lower direct non-medical costs and self-paid expenses.\n\nIn Liu et al.’s (2021) research, a within-trial cost-effectiveness analysis was applied among 203 participants with Broca’s aphasia after stroke who had been randomly assigned to receive scalp acupuncture with SLT (intervention) or SLT alone (control). Both groups underwent SLT, which roughly last 30 minutes each day, 5 days a week for 4 weeks; while the intervention group simultaneously received scalp acupuncture. Moreover, outcomes were measured using informal assessments and self-report questionnaires and the incremental cost-effectiveness ratios (ICERs) were calculated as a measure of the additional costs necessary to achieve greater treatment outcomes. The results of this economic analysis revealed that patients receiving combination therapy reduced their use of non-standard treatment interventions and medications, reflected in reduced direct non-medical costs and self-paid expenses. Combination therapy was less costly than SLT alone calculated according to the modified intention-to-treat principle. In other words, SAT is a cost-effective treatment option for patients with Broca’s aphasia after stroke, compared to SLT alone.\n\nIn short, the study, which included the first economic evaluation of acupuncture treatment in patients with Broca’s aphasia after stroke, had valuable findings and methodological limitations. There are only a few studies on acupuncture treatment in patients with Broca’s aphasia after stroke, Liu et al. (2021) concluded that acupuncture seems to be effective in improving post-stroke aphasia, functional communication and language function, and the best curative effect was achieved with the combination of acupuncture with speech and language training. Potential limitations included lack of blinding, variability of treatment regimens, and a heterogeneous patient sample. While SAT appears to be an effective treatment for post-stroke aphasia, the real-world implementation of SAT in low-income and middle-income countries and regions may be restricted by poor acupuncture services, inefficient systems, and a deficiency of therapists. Standardized education and training for the public, community physicians, and government agencies are needed to improve awareness of the benefits and cost-effectiveness of SAT. Still, although the effects of acupuncture appear to be persistent as the differences between the groups were slightly larger after 12 weeks follow-up investigation than those who received immediately post-treatment, long-lasting health economic effects require further study.",
+      "stemUnderlines": [
+        [
+          26,
+          29
+        ]
+      ]
+    },
+    {
+      "number": 47,
+      "sourcePage": 8,
+      "stem": "What was one of the impacts of the combination therapy with SAT and SLT?",
+      "options": {
+        "A": "Reduced direct and indirect non-medical costs",
+        "B": "Reduced self-paid expenses and treatment time",
+        "C": "Reduced use of standard treatment interventions",
+        "D": "Reduced use of non-standard treatment interventions and medications"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The news that one of the Hollywood superstars was diagnosed the aphasia drew everyone’s attention on the causes and effects of such disease. According to the medical statistics in the USA, approximately one-third of stroke survivors suffer from impaired communication abilities, and 30%–42% of these patients have longstanding symptoms of aphasia, and the most common, Broca’s aphasia, is caused by lesions on anterior brain regions, which often require long-term care, leading to substantial economic and mental health burdens on the family and society.\n\nCommunity medical resources have confirmed that promoting full engagement with rehabilitation treatment for post-stroke patients has reduced the disability rate below 40% and increased activities of daily living by 35%. In addition, intensive speech and language therapy (SLT) improves the functional reorganization of the central nervous system; however, high-intensity and high-dose interventions may not be acceptable to all patients. Therefore, other treatments adjunct to SLT might be useful. More specifically, while intensive SLT is effective, recent evidence suggests that scalp acupuncture therapy (SAT) may have beneficial effects on comprehension, oral expression, repetition, denomination, reading and writing in postapoplectic aphasia (Tang, Tang, & Yang, 2019). One research group from Taiwan (Liu, Huang, Xu, Wu, Tao, & Chen, 2021) tried to appraise the cost-effectiveness of combining SAT with SLT community patients with Broca’s aphasia after stroke, compared to SLT alone. They found that combination therapy was cost-effective and reduced the use of non-standard treatments and medications, leading to lower direct non-medical costs and self-paid expenses.\n\nIn Liu et al.’s (2021) research, a within-trial cost-effectiveness analysis was applied among 203 participants with Broca’s aphasia after stroke who had been randomly assigned to receive scalp acupuncture with SLT (intervention) or SLT alone (control). Both groups underwent SLT, which roughly last 30 minutes each day, 5 days a week for 4 weeks; while the intervention group simultaneously received scalp acupuncture. Moreover, outcomes were measured using informal assessments and self-report questionnaires and the incremental cost-effectiveness ratios (ICERs) were calculated as a measure of the additional costs necessary to achieve greater treatment outcomes. The results of this economic analysis revealed that patients receiving combination therapy reduced their use of non-standard treatment interventions and medications, reflected in reduced direct non-medical costs and self-paid expenses. Combination therapy was less costly than SLT alone calculated according to the modified intention-to-treat principle. In other words, SAT is a cost-effective treatment option for patients with Broca’s aphasia after stroke, compared to SLT alone.\n\nIn short, the study, which included the first economic evaluation of acupuncture treatment in patients with Broca’s aphasia after stroke, had valuable findings and methodological limitations. There are only a few studies on acupuncture treatment in patients with Broca’s aphasia after stroke, Liu et al. (2021) concluded that acupuncture seems to be effective in improving post-stroke aphasia, functional communication and language function, and the best curative effect was achieved with the combination of acupuncture with speech and language training. Potential limitations included lack of blinding, variability of treatment regimens, and a heterogeneous patient sample. While SAT appears to be an effective treatment for post-stroke aphasia, the real-world implementation of SAT in low-income and middle-income countries and regions may be restricted by poor acupuncture services, inefficient systems, and a deficiency of therapists. Standardized education and training for the public, community physicians, and government agencies are needed to improve awareness of the benefits and cost-effectiveness of SAT. Still, although the effects of acupuncture appear to be persistent as the differences between the groups were slightly larger after 12 weeks follow-up investigation than those who received immediately post-treatment, long-lasting health economic effects require further study."
+    },
+    {
+      "number": 48,
+      "sourcePage": 9,
+      "stem": "What information was true in Liu et al.’s design of research?",
+      "options": {
+        "A": "Different instruments were used to collect data such as questionnaires.",
+        "B": "A total of 203 participants with Broca’s aphasia were equally allotted.",
+        "C": "Both groups applied the SAT to determine the medical effects.",
+        "D": "The data collection lasted for one month approximately."
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The news that one of the Hollywood superstars was diagnosed the aphasia drew everyone’s attention on the causes and effects of such disease. According to the medical statistics in the USA, approximately one-third of stroke survivors suffer from impaired communication abilities, and 30%–42% of these patients have longstanding symptoms of aphasia, and the most common, Broca’s aphasia, is caused by lesions on anterior brain regions, which often require long-term care, leading to substantial economic and mental health burdens on the family and society.\n\nCommunity medical resources have confirmed that promoting full engagement with rehabilitation treatment for post-stroke patients has reduced the disability rate below 40% and increased activities of daily living by 35%. In addition, intensive speech and language therapy (SLT) improves the functional reorganization of the central nervous system; however, high-intensity and high-dose interventions may not be acceptable to all patients. Therefore, other treatments adjunct to SLT might be useful. More specifically, while intensive SLT is effective, recent evidence suggests that scalp acupuncture therapy (SAT) may have beneficial effects on comprehension, oral expression, repetition, denomination, reading and writing in postapoplectic aphasia (Tang, Tang, & Yang, 2019). One research group from Taiwan (Liu, Huang, Xu, Wu, Tao, & Chen, 2021) tried to appraise the cost-effectiveness of combining SAT with SLT community patients with Broca’s aphasia after stroke, compared to SLT alone. They found that combination therapy was cost-effective and reduced the use of non-standard treatments and medications, leading to lower direct non-medical costs and self-paid expenses.\n\nIn Liu et al.’s (2021) research, a within-trial cost-effectiveness analysis was applied among 203 participants with Broca’s aphasia after stroke who had been randomly assigned to receive scalp acupuncture with SLT (intervention) or SLT alone (control). Both groups underwent SLT, which roughly last 30 minutes each day, 5 days a week for 4 weeks; while the intervention group simultaneously received scalp acupuncture. Moreover, outcomes were measured using informal assessments and self-report questionnaires and the incremental cost-effectiveness ratios (ICERs) were calculated as a measure of the additional costs necessary to achieve greater treatment outcomes. The results of this economic analysis revealed that patients receiving combination therapy reduced their use of non-standard treatment interventions and medications, reflected in reduced direct non-medical costs and self-paid expenses. Combination therapy was less costly than SLT alone calculated according to the modified intention-to-treat principle. In other words, SAT is a cost-effective treatment option for patients with Broca’s aphasia after stroke, compared to SLT alone.\n\nIn short, the study, which included the first economic evaluation of acupuncture treatment in patients with Broca’s aphasia after stroke, had valuable findings and methodological limitations. There are only a few studies on acupuncture treatment in patients with Broca’s aphasia after stroke, Liu et al. (2021) concluded that acupuncture seems to be effective in improving post-stroke aphasia, functional communication and language function, and the best curative effect was achieved with the combination of acupuncture with speech and language training. Potential limitations included lack of blinding, variability of treatment regimens, and a heterogeneous patient sample. While SAT appears to be an effective treatment for post-stroke aphasia, the real-world implementation of SAT in low-income and middle-income countries and regions may be restricted by poor acupuncture services, inefficient systems, and a deficiency of therapists. Standardized education and training for the public, community physicians, and government agencies are needed to improve awareness of the benefits and cost-effectiveness of SAT. Still, although the effects of acupuncture appear to be persistent as the differences between the groups were slightly larger after 12 weeks follow-up investigation than those who received immediately post-treatment, long-lasting health economic effects require further study."
+    },
+    {
+      "number": 49,
+      "sourcePage": 9,
+      "stem": "What is needed to improve awareness of the benefits and cost-effectiveness of SAT?",
+      "options": {
+        "A": "Increased investment in research and development",
+        "B": "Increased availability of acupuncture services",
+        "C": "Standardized education and training",
+        "D": "More robust economic analyses"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The news that one of the Hollywood superstars was diagnosed the aphasia drew everyone’s attention on the causes and effects of such disease. According to the medical statistics in the USA, approximately one-third of stroke survivors suffer from impaired communication abilities, and 30%–42% of these patients have longstanding symptoms of aphasia, and the most common, Broca’s aphasia, is caused by lesions on anterior brain regions, which often require long-term care, leading to substantial economic and mental health burdens on the family and society.\n\nCommunity medical resources have confirmed that promoting full engagement with rehabilitation treatment for post-stroke patients has reduced the disability rate below 40% and increased activities of daily living by 35%. In addition, intensive speech and language therapy (SLT) improves the functional reorganization of the central nervous system; however, high-intensity and high-dose interventions may not be acceptable to all patients. Therefore, other treatments adjunct to SLT might be useful. More specifically, while intensive SLT is effective, recent evidence suggests that scalp acupuncture therapy (SAT) may have beneficial effects on comprehension, oral expression, repetition, denomination, reading and writing in postapoplectic aphasia (Tang, Tang, & Yang, 2019). One research group from Taiwan (Liu, Huang, Xu, Wu, Tao, & Chen, 2021) tried to appraise the cost-effectiveness of combining SAT with SLT community patients with Broca’s aphasia after stroke, compared to SLT alone. They found that combination therapy was cost-effective and reduced the use of non-standard treatments and medications, leading to lower direct non-medical costs and self-paid expenses.\n\nIn Liu et al.’s (2021) research, a within-trial cost-effectiveness analysis was applied among 203 participants with Broca’s aphasia after stroke who had been randomly assigned to receive scalp acupuncture with SLT (intervention) or SLT alone (control). Both groups underwent SLT, which roughly last 30 minutes each day, 5 days a week for 4 weeks; while the intervention group simultaneously received scalp acupuncture. Moreover, outcomes were measured using informal assessments and self-report questionnaires and the incremental cost-effectiveness ratios (ICERs) were calculated as a measure of the additional costs necessary to achieve greater treatment outcomes. The results of this economic analysis revealed that patients receiving combination therapy reduced their use of non-standard treatment interventions and medications, reflected in reduced direct non-medical costs and self-paid expenses. Combination therapy was less costly than SLT alone calculated according to the modified intention-to-treat principle. In other words, SAT is a cost-effective treatment option for patients with Broca’s aphasia after stroke, compared to SLT alone.\n\nIn short, the study, which included the first economic evaluation of acupuncture treatment in patients with Broca’s aphasia after stroke, had valuable findings and methodological limitations. There are only a few studies on acupuncture treatment in patients with Broca’s aphasia after stroke, Liu et al. (2021) concluded that acupuncture seems to be effective in improving post-stroke aphasia, functional communication and language function, and the best curative effect was achieved with the combination of acupuncture with speech and language training. Potential limitations included lack of blinding, variability of treatment regimens, and a heterogeneous patient sample. While SAT appears to be an effective treatment for post-stroke aphasia, the real-world implementation of SAT in low-income and middle-income countries and regions may be restricted by poor acupuncture services, inefficient systems, and a deficiency of therapists. Standardized education and training for the public, community physicians, and government agencies are needed to improve awareness of the benefits and cost-effectiveness of SAT. Still, although the effects of acupuncture appear to be persistent as the differences between the groups were slightly larger after 12 weeks follow-up investigation than those who received immediately post-treatment, long-lasting health economic effects require further study."
+    },
+    {
+      "number": 50,
+      "sourcePage": 9,
+      "stem": "What did the economic analysis demonstrate about scalp acupuncture therapy (SAT) in comparison to speech and language therapy (SLT) alone?",
+      "options": {
+        "A": "SAT and SLT are equally effective.",
+        "B": "SAT is less effective and less accessible.",
+        "C": "SAT is more expensive and less effective.",
+        "D": "SAT is cost-effective and more accessible."
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "The news that one of the Hollywood superstars was diagnosed the aphasia drew everyone’s attention on the causes and effects of such disease. According to the medical statistics in the USA, approximately one-third of stroke survivors suffer from impaired communication abilities, and 30%–42% of these patients have longstanding symptoms of aphasia, and the most common, Broca’s aphasia, is caused by lesions on anterior brain regions, which often require long-term care, leading to substantial economic and mental health burdens on the family and society.\n\nCommunity medical resources have confirmed that promoting full engagement with rehabilitation treatment for post-stroke patients has reduced the disability rate below 40% and increased activities of daily living by 35%. In addition, intensive speech and language therapy (SLT) improves the functional reorganization of the central nervous system; however, high-intensity and high-dose interventions may not be acceptable to all patients. Therefore, other treatments adjunct to SLT might be useful. More specifically, while intensive SLT is effective, recent evidence suggests that scalp acupuncture therapy (SAT) may have beneficial effects on comprehension, oral expression, repetition, denomination, reading and writing in postapoplectic aphasia (Tang, Tang, & Yang, 2019). One research group from Taiwan (Liu, Huang, Xu, Wu, Tao, & Chen, 2021) tried to appraise the cost-effectiveness of combining SAT with SLT community patients with Broca’s aphasia after stroke, compared to SLT alone. They found that combination therapy was cost-effective and reduced the use of non-standard treatments and medications, leading to lower direct non-medical costs and self-paid expenses.\n\nIn Liu et al.’s (2021) research, a within-trial cost-effectiveness analysis was applied among 203 participants with Broca’s aphasia after stroke who had been randomly assigned to receive scalp acupuncture with SLT (intervention) or SLT alone (control). Both groups underwent SLT, which roughly last 30 minutes each day, 5 days a week for 4 weeks; while the intervention group simultaneously received scalp acupuncture. Moreover, outcomes were measured using informal assessments and self-report questionnaires and the incremental cost-effectiveness ratios (ICERs) were calculated as a measure of the additional costs necessary to achieve greater treatment outcomes. The results of this economic analysis revealed that patients receiving combination therapy reduced their use of non-standard treatment interventions and medications, reflected in reduced direct non-medical costs and self-paid expenses. Combination therapy was less costly than SLT alone calculated according to the modified intention-to-treat principle. In other words, SAT is a cost-effective treatment option for patients with Broca’s aphasia after stroke, compared to SLT alone.\n\nIn short, the study, which included the first economic evaluation of acupuncture treatment in patients with Broca’s aphasia after stroke, had valuable findings and methodological limitations. There are only a few studies on acupuncture treatment in patients with Broca’s aphasia after stroke, Liu et al. (2021) concluded that acupuncture seems to be effective in improving post-stroke aphasia, functional communication and language function, and the best curative effect was achieved with the combination of acupuncture with speech and language training. Potential limitations included lack of blinding, variability of treatment regimens, and a heterogeneous patient sample. While SAT appears to be an effective treatment for post-stroke aphasia, the real-world implementation of SAT in low-income and middle-income countries and regions may be restricted by poor acupuncture services, inefficient systems, and a deficiency of therapists. Standardized education and training for the public, community physicians, and government agencies are needed to improve awareness of the benefits and cost-effectiveness of SAT. Still, although the effects of acupuncture appear to be persistent as the differences between the groups were slightly larger after 12 weeks follow-up investigation than those who received immediately post-treatment, long-lasting health economic effects require further study."
+    }
+  ]
+}

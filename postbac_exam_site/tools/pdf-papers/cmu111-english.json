@@ -1,0 +1,802 @@
+{
+  "year": "111",
+  "school": "中國醫",
+  "subject": "英文",
+  "sourceFile": "111年/中國醫/英文.pdf",
+  "answerFile": "111年/中國醫/答案.pdf",
+  "answerPage": 3,
+  "questions": [
+    {
+      "number": 1,
+      "stem": "The pandemic has ____ a global health emergency and brought disaster to humans.",
+      "options": {
+        "A": "triggered",
+        "B": "pacified",
+        "C": "administered",
+        "D": "persuaded"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "stem": "A hospital near Taipei has initiated a study to ____ the effectiveness of a third dose of a Covid-19 vaccine.",
+      "options": {
+        "A": "reside",
+        "B": "explore",
+        "C": "pamper",
+        "D": "grieve"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "stem": "This movie is touching on ____ that would have been taboo in this country before.",
+      "options": {
+        "A": "symptoms",
+        "B": "splashes",
+        "C": "patches",
+        "D": "themes"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "stem": "Heavy snow ____ western Germany and broke records in some areas this weekend, Kenyan News reported.",
+      "options": {
+        "A": "pummeled",
+        "B": "duplicated",
+        "C": "contracted",
+        "D": "deployed"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "stem": "The first major military ____ of the virus occurred on a cruise early last year.",
+      "options": {
+        "A": "factor",
+        "B": "pulse",
+        "C": "outbreak",
+        "D": "gourmet"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "stem": "In medieval times, when chivalry was prized, the virtue of ____ was often found to be beautifully portrayed in the form of a knight with a sword.",
+      "options": {
+        "A": "fortitude",
+        "B": "multitude",
+        "C": "platitude",
+        "D": "turpitude"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "stem": "Unfortunately, students are ____ about the racial prejudice on campus.",
+      "options": {
+        "A": "compressed",
+        "B": "complacent",
+        "C": "complimentary",
+        "D": "complementary"
+      },
+      "answer": "B",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "stem": "Although the ____ situation is usually several hours old, it is very valuable for indicating the general weather patterns the pilot must reckon with.",
+      "options": {
+        "A": "semantic",
+        "B": "dogmatic",
+        "C": "synoptic",
+        "D": "syntactic"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "stem": "I stayed beside the attacker, keeping a ____ eye on him in case he decided to try anything.",
+      "options": {
+        "A": "dairy",
+        "B": "bulky",
+        "C": "wary",
+        "D": "progressive"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "stem": "I read the New York Times regularly and find the incorrect reports and information rather annoying and ____.",
+      "options": {
+        "A": "retiring",
+        "B": "potential",
+        "C": "divine",
+        "D": "irksome"
+      },
+      "answer": "D",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "stem": "If the science of a body of work is solid, it deserves publication ____ who produced it.",
+      "options": {
+        "A": "regardless of",
+        "B": "in lieu of",
+        "C": "in place of",
+        "D": "in progress of"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "stem": "There may be a new roof on this deserted land, but time is certainly not healing all wounds ____ of Hurricane Cabana.",
+      "options": {
+        "A": "in the wake",
+        "B": "in parallel",
+        "C": "on a par",
+        "D": "on behalf"
+      },
+      "answer": "A",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "stem": "When it comes to medical intervention for spinal cord repair, stem cells have taken ____.",
+      "options": {
+        "A": "level crossing",
+        "B": "tenor clef",
+        "C": "center stage",
+        "D": "en route"
+      },
+      "answer": "C",
+      "sourcePage": 2,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "stem": "This medical discovery in antibody levels and variant cross-neutralization has made the ____ page of the local newspaper.",
+      "options": {
+        "A": "cautious",
+        "B": "predictable",
+        "C": "front",
+        "D": "transparent"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "stem": "“Eat less” means consume less food, which ____ eating smaller portions and avoiding frequent between-meal snacks.",
+      "options": {
+        "A": "scrubs off",
+        "B": "stands against",
+        "C": "puts off",
+        "D": "translates into"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "stem": "Janice wrote her first song ____.",
+      "options": {
+        "A": "while she worked a porter in a bookstore in New York.",
+        "B": "while working as a porter in a bookstore in New York.",
+        "C": "while worked as a porter in a bookstore in New York.",
+        "D": "while she was worked as a porter in a bookstore in New York."
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "stem": "You have broken the law; ____, you must be punished.",
+      "options": {
+        "A": "amidst",
+        "B": "since",
+        "C": "because",
+        "D": "therefore"
+      },
+      "answer": "D",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "stem": "Can you tell me the reason ____ you did not turn in your assignment on time?",
+      "options": {
+        "A": "how",
+        "B": "why",
+        "C": "what",
+        "D": "who"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "stem": "The owner does not allow people ____ in the house.",
+      "options": {
+        "A": "smoke",
+        "B": "smoked",
+        "C": "to smoke",
+        "D": "to smoking"
+      },
+      "answer": "C",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "stem": "I think I am an interesting person and am usually eager to learn, but I just have little idea of what the speaker is talking about. I am totally ____. Can we leave now?",
+      "options": {
+        "A": "bore",
+        "B": "bored",
+        "C": "boring",
+        "D": "to bore"
+      },
+      "answer": "B",
+      "sourcePage": 3,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "stem": "Choose the best answer for blank 21.",
+      "options": {
+        "A": "compartmentalized",
+        "B": "revoked",
+        "C": "stabilized",
+        "D": "scheduled"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 22,
+      "stem": "Choose the best answer for blank 22.",
+      "options": {
+        "A": "holistically",
+        "B": "conspicuously",
+        "C": "persistently",
+        "D": "curiously"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 23,
+      "stem": "Choose the best answer for blank 23.",
+      "options": {
+        "A": "delineate",
+        "B": "occur",
+        "C": "collapse",
+        "D": "allude"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 24,
+      "stem": "Choose the best answer for blank 24.",
+      "options": {
+        "A": "packs",
+        "B": "gestures",
+        "C": "penalties",
+        "D": "disciplines"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 25,
+      "stem": "Choose the best answer for blank 25.",
+      "options": {
+        "A": "At",
+        "B": "Through",
+        "C": "Off",
+        "D": "Around"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 26,
+      "stem": "Choose the best answer for blank 26.",
+      "options": {
+        "A": "In this vein",
+        "B": "Coincidentally",
+        "C": "Rather",
+        "D": "Notwithstanding"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 27,
+      "stem": "Choose the best answer for blank 27.",
+      "options": {
+        "A": "puts off",
+        "B": "fires away",
+        "C": "deals with",
+        "D": "veers off"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 28,
+      "stem": "Choose the best answer for blank 28.",
+      "options": {
+        "A": "eccentricity",
+        "B": "investment",
+        "C": "bliss",
+        "D": "experience"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 29,
+      "stem": "Choose the best answer for blank 29.",
+      "options": {
+        "A": "imparting",
+        "B": "shining",
+        "C": "trimming",
+        "D": "moving"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 30,
+      "stem": "Choose the best answer for blank 30.",
+      "options": {
+        "A": "informed",
+        "B": "ridiculed",
+        "C": "marked",
+        "D": "distinguished"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 31,
+      "stem": "Choose the best answer for blank 31.",
+      "options": {
+        "A": "penetrate",
+        "B": "roast",
+        "C": "construct",
+        "D": "sweep"
+      },
+      "answer": "C",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 32,
+      "stem": "Choose the best answer for blank 32.",
+      "options": {
+        "A": "tighten",
+        "B": "prepare",
+        "C": "detour",
+        "D": "denote"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 33,
+      "stem": "Choose the best answer for blank 33.",
+      "options": {
+        "A": "bide",
+        "B": "acquire",
+        "C": "compel",
+        "D": "misplace"
+      },
+      "answer": "B",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 34,
+      "stem": "Choose the best answer for blank 34.",
+      "options": {
+        "A": "Practically",
+        "B": "Regretfully",
+        "C": "Ironically",
+        "D": "Surprisingly"
+      },
+      "answer": "A",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 35,
+      "stem": "Choose the best answer for blank 35.",
+      "options": {
+        "A": "endured",
+        "B": "furnished",
+        "C": "suggested",
+        "D": "incorporated"
+      },
+      "answer": "D",
+      "sourcePage": 4,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "In real-life learning situations, knowledge is seldom __21__ into different subjects. For example, what we know about a particular river, we know it __22__ and we don’t partition this knowledge in our minds by subjects. In this regard, an integrated school curriculum makes our learning more meaningful. This is not to say that organizing our teaching or learning by subjects should not __23__ at all. To enrich the learning of each subject, instructors should create ample opportunities for students to draw on the knowledge from different __24__. __25__ interdisciplinary projects, learners will have a better chance to integrate and apply the knowledge from different domains to address various issues in their life.\n\n__26__, our instructors will design and implement an interdisciplinary science program for our students. In terms of content, this particular 6-week program will focus on falling objects and projectile motion. This topic is essential to the study of Newtonian Mechanics as it __27__ the motion of all thrown or falling objects on or around our planet. It is a topic that is relevant to students’ everyday __28__. An understanding of gravitational forces is required as well as the basic concept that a force acting in one direction will not affect an object __29__ perpendicular to it. Other concepts and themes to be explored include motion in a plane, forces, inertia, momentum, orbits, Newton’s Laws of Motion and trajectory of a projectile. Students will be __30__ that by the end of the program, each group of 4-5 students will be expected to design and __31__ a machine that will throw a basketball from the free throw line through the hoop. Some class time will be devoted to __32__ students for this final project, but much work will need to be performed outside of class as well. Students will have to research all possible problems in order to design and improve their machines. At the end of this program, students will be able to __33__ the scientific knowledge and skills related to falling objects and projectile motion. __34__, students will be able to do an interdisciplinary project, which consists of designing and constructing a machine with their team members. It is also hoped that students are able to give a detailed explanation of how their machine works and how they have __35__ their knowledge and skills related to falling objects and projectile motion."
+    },
+    {
+      "number": 36,
+      "stem": "Choose the best answer for blank 36.",
+      "options": {
+        "A": "Since",
+        "B": "Because",
+        "C": "Yet",
+        "D": "When"
+      },
+      "answer": "A",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "__36__ his diagnosis, Mike’s wife Veronica had made a full-time job of seeking treatment options for her husband. And as of last summer, when Mike’s doctors said they had nothing else to offer him, Veronica knew they’d have to widen their search. She ventured __37__ the world of experimental therapies, treatments that haven’t been proven but are promising enough to be tested in people enrolled in clinical trials.\n\nShe canvassed experts, called up cancer centers, and spent hours doing research online, __38__ she learned about immunotherapy, a new approach to cancer that oncologists are calling the most promising in decades—and probably ever. Veronica read of an ongoing Duke University trial of a drug called pembrolizumab that is approved and used to treat melanoma and was showing early promise against cancers in other parts of the body too. It’s the same drug that just a few months later would send former President Jimmy Carter’s melanoma, which had spread to his brain, into remission seemingly overnight. In August 2015, Mike learned he’d been accepted into a trial for that same drug.\n\nIn principle, immunotherapy is simple. It’s a way to trigger the immune system’s ability to seek out and destroy invaders. That’s how the body fights off bacteria and viruses. But it doesn’t do that with cancer, which occurs when healthy cells __39__ to outsmart those built-in defenses. That’s where immunotherapy comes in. “Instead of using __40__ forces, like a scalpel or radiation beams, it takes advantage of the body’s own natural immune reaction against cancer,” says Dr. Steven Rosenberg, an immunotherapy pioneer and chief of surgery and head of tumor immunology at the National Cancer Institute (NCI). These strategies don’t target cancer itself but work on the body’s ability to fight it. These therapies, administered in pill or IV form, trigger the immune system to fight cancer cells while keeping healthy cells intact. For someone as frail as Mike, that was an especially appealing prospect."
+    },
+    {
+      "number": 37,
+      "stem": "Choose the best answer for blank 37.",
+      "options": {
+        "A": "although",
+        "B": "into",
+        "C": "backwards",
+        "D": "during"
+      },
+      "answer": "B",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "__36__ his diagnosis, Mike’s wife Veronica had made a full-time job of seeking treatment options for her husband. And as of last summer, when Mike’s doctors said they had nothing else to offer him, Veronica knew they’d have to widen their search. She ventured __37__ the world of experimental therapies, treatments that haven’t been proven but are promising enough to be tested in people enrolled in clinical trials.\n\nShe canvassed experts, called up cancer centers, and spent hours doing research online, __38__ she learned about immunotherapy, a new approach to cancer that oncologists are calling the most promising in decades—and probably ever. Veronica read of an ongoing Duke University trial of a drug called pembrolizumab that is approved and used to treat melanoma and was showing early promise against cancers in other parts of the body too. It’s the same drug that just a few months later would send former President Jimmy Carter’s melanoma, which had spread to his brain, into remission seemingly overnight. In August 2015, Mike learned he’d been accepted into a trial for that same drug.\n\nIn principle, immunotherapy is simple. It’s a way to trigger the immune system’s ability to seek out and destroy invaders. That’s how the body fights off bacteria and viruses. But it doesn’t do that with cancer, which occurs when healthy cells __39__ to outsmart those built-in defenses. That’s where immunotherapy comes in. “Instead of using __40__ forces, like a scalpel or radiation beams, it takes advantage of the body’s own natural immune reaction against cancer,” says Dr. Steven Rosenberg, an immunotherapy pioneer and chief of surgery and head of tumor immunology at the National Cancer Institute (NCI). These strategies don’t target cancer itself but work on the body’s ability to fight it. These therapies, administered in pill or IV form, trigger the immune system to fight cancer cells while keeping healthy cells intact. For someone as frail as Mike, that was an especially appealing prospect."
+    },
+    {
+      "number": 38,
+      "stem": "Choose the best answer for blank 38.",
+      "options": {
+        "A": "how",
+        "B": "why",
+        "C": "whose",
+        "D": "where"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "__36__ his diagnosis, Mike’s wife Veronica had made a full-time job of seeking treatment options for her husband. And as of last summer, when Mike’s doctors said they had nothing else to offer him, Veronica knew they’d have to widen their search. She ventured __37__ the world of experimental therapies, treatments that haven’t been proven but are promising enough to be tested in people enrolled in clinical trials.\n\nShe canvassed experts, called up cancer centers, and spent hours doing research online, __38__ she learned about immunotherapy, a new approach to cancer that oncologists are calling the most promising in decades—and probably ever. Veronica read of an ongoing Duke University trial of a drug called pembrolizumab that is approved and used to treat melanoma and was showing early promise against cancers in other parts of the body too. It’s the same drug that just a few months later would send former President Jimmy Carter’s melanoma, which had spread to his brain, into remission seemingly overnight. In August 2015, Mike learned he’d been accepted into a trial for that same drug.\n\nIn principle, immunotherapy is simple. It’s a way to trigger the immune system’s ability to seek out and destroy invaders. That’s how the body fights off bacteria and viruses. But it doesn’t do that with cancer, which occurs when healthy cells __39__ to outsmart those built-in defenses. That’s where immunotherapy comes in. “Instead of using __40__ forces, like a scalpel or radiation beams, it takes advantage of the body’s own natural immune reaction against cancer,” says Dr. Steven Rosenberg, an immunotherapy pioneer and chief of surgery and head of tumor immunology at the National Cancer Institute (NCI). These strategies don’t target cancer itself but work on the body’s ability to fight it. These therapies, administered in pill or IV form, trigger the immune system to fight cancer cells while keeping healthy cells intact. For someone as frail as Mike, that was an especially appealing prospect."
+    },
+    {
+      "number": 39,
+      "stem": "Choose the best answer for blank 39.",
+      "options": {
+        "A": "loose",
+        "B": "dignify",
+        "C": "indent",
+        "D": "mutate"
+      },
+      "answer": "D",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "__36__ his diagnosis, Mike’s wife Veronica had made a full-time job of seeking treatment options for her husband. And as of last summer, when Mike’s doctors said they had nothing else to offer him, Veronica knew they’d have to widen their search. She ventured __37__ the world of experimental therapies, treatments that haven’t been proven but are promising enough to be tested in people enrolled in clinical trials.\n\nShe canvassed experts, called up cancer centers, and spent hours doing research online, __38__ she learned about immunotherapy, a new approach to cancer that oncologists are calling the most promising in decades—and probably ever. Veronica read of an ongoing Duke University trial of a drug called pembrolizumab that is approved and used to treat melanoma and was showing early promise against cancers in other parts of the body too. It’s the same drug that just a few months later would send former President Jimmy Carter’s melanoma, which had spread to his brain, into remission seemingly overnight. In August 2015, Mike learned he’d been accepted into a trial for that same drug.\n\nIn principle, immunotherapy is simple. It’s a way to trigger the immune system’s ability to seek out and destroy invaders. That’s how the body fights off bacteria and viruses. But it doesn’t do that with cancer, which occurs when healthy cells __39__ to outsmart those built-in defenses. That’s where immunotherapy comes in. “Instead of using __40__ forces, like a scalpel or radiation beams, it takes advantage of the body’s own natural immune reaction against cancer,” says Dr. Steven Rosenberg, an immunotherapy pioneer and chief of surgery and head of tumor immunology at the National Cancer Institute (NCI). These strategies don’t target cancer itself but work on the body’s ability to fight it. These therapies, administered in pill or IV form, trigger the immune system to fight cancer cells while keeping healthy cells intact. For someone as frail as Mike, that was an especially appealing prospect."
+    },
+    {
+      "number": 40,
+      "stem": "Choose the best answer for blank 40.",
+      "options": {
+        "A": "spooky",
+        "B": "acoustic",
+        "C": "external",
+        "D": "prophetic"
+      },
+      "answer": "C",
+      "sourcePage": 5,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "__36__ his diagnosis, Mike’s wife Veronica had made a full-time job of seeking treatment options for her husband. And as of last summer, when Mike’s doctors said they had nothing else to offer him, Veronica knew they’d have to widen their search. She ventured __37__ the world of experimental therapies, treatments that haven’t been proven but are promising enough to be tested in people enrolled in clinical trials.\n\nShe canvassed experts, called up cancer centers, and spent hours doing research online, __38__ she learned about immunotherapy, a new approach to cancer that oncologists are calling the most promising in decades—and probably ever. Veronica read of an ongoing Duke University trial of a drug called pembrolizumab that is approved and used to treat melanoma and was showing early promise against cancers in other parts of the body too. It’s the same drug that just a few months later would send former President Jimmy Carter’s melanoma, which had spread to his brain, into remission seemingly overnight. In August 2015, Mike learned he’d been accepted into a trial for that same drug.\n\nIn principle, immunotherapy is simple. It’s a way to trigger the immune system’s ability to seek out and destroy invaders. That’s how the body fights off bacteria and viruses. But it doesn’t do that with cancer, which occurs when healthy cells __39__ to outsmart those built-in defenses. That’s where immunotherapy comes in. “Instead of using __40__ forces, like a scalpel or radiation beams, it takes advantage of the body’s own natural immune reaction against cancer,” says Dr. Steven Rosenberg, an immunotherapy pioneer and chief of surgery and head of tumor immunology at the National Cancer Institute (NCI). These strategies don’t target cancer itself but work on the body’s ability to fight it. These therapies, administered in pill or IV form, trigger the immune system to fight cancer cells while keeping healthy cells intact. For someone as frail as Mike, that was an especially appealing prospect."
+    },
+    {
+      "number": 41,
+      "stem": "What is the best title for this passage?",
+      "options": {
+        "A": "An Introduction to the Dual-modality Input Theory",
+        "B": "A Developmental Account of L2 Phonological Development",
+        "C": "A Review of Two Reading Pedagogical Practices",
+        "D": "A Linguistic Approach to L2 Motivation Enhancement"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Repeated reading is a pedagogy originally developed to improve first-language (L1) learners’ reading deficiency problems, in particular issues related to reading fluency and comprehension. In a typical repeated reading session, students are led to attend to both the phonological and visual information of a text by listening to the oral reading of the teacher while the students are comprehending the text. In repeated reading of the same text, unfamiliar vocabulary or grammatical structure is revisited in context. This listening-while-reading technique, according to the dual-modality input theories, can significantly enhance the depth of language learning and foster elaborate memory traces of unfamiliar language forms (such as sound and spelling). In addition, repeated reading of the same text, according to Bill VanPatten’s input processing principle, could endow second language (L2) learners with an optimal processing environment for language forms. Specifically, Bill VanPatten stipulated that there exists a universal tendency for bilinguals to process (language) input mainly for meaning. However, if L2 learners only process language input for meaning without attending to language forms, they will never acquire any new words or novel grammatical structures. VanPatten also noted that L2 learners may attend to unfamiliar or novel language forms, and acquire them if and only after they understand the message(s) that the forms encode. This sequential view of input processing account suggests that in initial reading of a text, it is extremely difficult for L2 learners to perform any form-based processing of new vocabulary or grammar. This suggests that any one-shot pedagogical reading teaching practice cannot effectively serve as the fulcrum for promoting L2 acquisition; only later (in the following exposure to the same text) are readers’ attentional resources freed up for analyzing unfamiliar or novel language forms in comprehensible contexts. The above account offers a possible theoretical foundation for repeated reading.\n\nIt is important to note that repeated reading pedagogy involves rereading the same text several times and that such a repetitive exposure may dampen learners’ motivation to attend to the language forms. Stephan Krashen (2004), a famous linguist, proposed that optimal form-based processing of novel vocabulary or grammar only occurs when learners are led to read several comprehensible texts revolving around the same topic, and, ideally, texts constructed by the same author. In reading texts of the above nature, readers are led to familiarize themselves with the writing style and expression of a given author while accumulating the background knowledge (meaning) of the topic at focus. Thus, in each subsequent reading, the readers’ background knowledge is enhanced; importantly, readers are given a contextually- and conceptually-constrained context to revisit the form and usage of unfamiliar vocabulary or grammar. Krashen coined the above approach “narrow reading”, which involves deep reading in a given topic. Narrow reading thus diverges from repeated reading in terms of ‘the context’ in which the target vocabulary or structure is (re)visited: same passage vs. different but related passages.\n\nApparently, the major and clearest advantage of narrow reading is that it is, in comparison with repeated reading of the same text, potentially more motivating from the perspective of learners’ reading experience. Krashen even goes so far as to claim that narrow reading—the combination of contextualized deep reading and guided phonological reading—really has a chance of leading learners to go beyond “reading for meaning” and to further achieve “reading for learning.” Granted, whether narrow input is unambiguously effective in all cases warrants further empirical validation. I optimistically believe that the positive effects of the narrow reading approach can be expected."
+    },
+    {
+      "number": 42,
+      "stem": "Which of the following is not true about the repeated reading approach?",
+      "options": {
+        "A": "Learners’ rereading of the same text will not have any impact on their reading interest.",
+        "B": "Reading a passage several times helps learners get a better understanding of the topic at focus.",
+        "C": "Repeated reading provides a possible platform for L2 vocabulary learning.",
+        "D": "VanPatten’s input processing principle is one of the theoretical tenets for repeated reading."
+      },
+      "answer": "A",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Repeated reading is a pedagogy originally developed to improve first-language (L1) learners’ reading deficiency problems, in particular issues related to reading fluency and comprehension. In a typical repeated reading session, students are led to attend to both the phonological and visual information of a text by listening to the oral reading of the teacher while the students are comprehending the text. In repeated reading of the same text, unfamiliar vocabulary or grammatical structure is revisited in context. This listening-while-reading technique, according to the dual-modality input theories, can significantly enhance the depth of language learning and foster elaborate memory traces of unfamiliar language forms (such as sound and spelling). In addition, repeated reading of the same text, according to Bill VanPatten’s input processing principle, could endow second language (L2) learners with an optimal processing environment for language forms. Specifically, Bill VanPatten stipulated that there exists a universal tendency for bilinguals to process (language) input mainly for meaning. However, if L2 learners only process language input for meaning without attending to language forms, they will never acquire any new words or novel grammatical structures. VanPatten also noted that L2 learners may attend to unfamiliar or novel language forms, and acquire them if and only after they understand the message(s) that the forms encode. This sequential view of input processing account suggests that in initial reading of a text, it is extremely difficult for L2 learners to perform any form-based processing of new vocabulary or grammar. This suggests that any one-shot pedagogical reading teaching practice cannot effectively serve as the fulcrum for promoting L2 acquisition; only later (in the following exposure to the same text) are readers’ attentional resources freed up for analyzing unfamiliar or novel language forms in comprehensible contexts. The above account offers a possible theoretical foundation for repeated reading.\n\nIt is important to note that repeated reading pedagogy involves rereading the same text several times and that such a repetitive exposure may dampen learners’ motivation to attend to the language forms. Stephan Krashen (2004), a famous linguist, proposed that optimal form-based processing of novel vocabulary or grammar only occurs when learners are led to read several comprehensible texts revolving around the same topic, and, ideally, texts constructed by the same author. In reading texts of the above nature, readers are led to familiarize themselves with the writing style and expression of a given author while accumulating the background knowledge (meaning) of the topic at focus. Thus, in each subsequent reading, the readers’ background knowledge is enhanced; importantly, readers are given a contextually- and conceptually-constrained context to revisit the form and usage of unfamiliar vocabulary or grammar. Krashen coined the above approach “narrow reading”, which involves deep reading in a given topic. Narrow reading thus diverges from repeated reading in terms of ‘the context’ in which the target vocabulary or structure is (re)visited: same passage vs. different but related passages.\n\nApparently, the major and clearest advantage of narrow reading is that it is, in comparison with repeated reading of the same text, potentially more motivating from the perspective of learners’ reading experience. Krashen even goes so far as to claim that narrow reading—the combination of contextualized deep reading and guided phonological reading—really has a chance of leading learners to go beyond “reading for meaning” and to further achieve “reading for learning.” Granted, whether narrow input is unambiguously effective in all cases warrants further empirical validation. I optimistically believe that the positive effects of the narrow reading approach can be expected.",
+      "stemUnderlines": [
+        [
+          26,
+          29
+        ]
+      ]
+    },
+    {
+      "number": 43,
+      "stem": "The word “stipulate” in Paragraph 1 is closest in meaning to:",
+      "options": {
+        "A": "perpetuate",
+        "B": "staple",
+        "C": "specify",
+        "D": "manipulate"
+      },
+      "answer": "C",
+      "sourcePage": 6,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Repeated reading is a pedagogy originally developed to improve first-language (L1) learners’ reading deficiency problems, in particular issues related to reading fluency and comprehension. In a typical repeated reading session, students are led to attend to both the phonological and visual information of a text by listening to the oral reading of the teacher while the students are comprehending the text. In repeated reading of the same text, unfamiliar vocabulary or grammatical structure is revisited in context. This listening-while-reading technique, according to the dual-modality input theories, can significantly enhance the depth of language learning and foster elaborate memory traces of unfamiliar language forms (such as sound and spelling). In addition, repeated reading of the same text, according to Bill VanPatten’s input processing principle, could endow second language (L2) learners with an optimal processing environment for language forms. Specifically, Bill VanPatten stipulated that there exists a universal tendency for bilinguals to process (language) input mainly for meaning. However, if L2 learners only process language input for meaning without attending to language forms, they will never acquire any new words or novel grammatical structures. VanPatten also noted that L2 learners may attend to unfamiliar or novel language forms, and acquire them if and only after they understand the message(s) that the forms encode. This sequential view of input processing account suggests that in initial reading of a text, it is extremely difficult for L2 learners to perform any form-based processing of new vocabulary or grammar. This suggests that any one-shot pedagogical reading teaching practice cannot effectively serve as the fulcrum for promoting L2 acquisition; only later (in the following exposure to the same text) are readers’ attentional resources freed up for analyzing unfamiliar or novel language forms in comprehensible contexts. The above account offers a possible theoretical foundation for repeated reading.\n\nIt is important to note that repeated reading pedagogy involves rereading the same text several times and that such a repetitive exposure may dampen learners’ motivation to attend to the language forms. Stephan Krashen (2004), a famous linguist, proposed that optimal form-based processing of novel vocabulary or grammar only occurs when learners are led to read several comprehensible texts revolving around the same topic, and, ideally, texts constructed by the same author. In reading texts of the above nature, readers are led to familiarize themselves with the writing style and expression of a given author while accumulating the background knowledge (meaning) of the topic at focus. Thus, in each subsequent reading, the readers’ background knowledge is enhanced; importantly, readers are given a contextually- and conceptually-constrained context to revisit the form and usage of unfamiliar vocabulary or grammar. Krashen coined the above approach “narrow reading”, which involves deep reading in a given topic. Narrow reading thus diverges from repeated reading in terms of ‘the context’ in which the target vocabulary or structure is (re)visited: same passage vs. different but related passages.\n\nApparently, the major and clearest advantage of narrow reading is that it is, in comparison with repeated reading of the same text, potentially more motivating from the perspective of learners’ reading experience. Krashen even goes so far as to claim that narrow reading—the combination of contextualized deep reading and guided phonological reading—really has a chance of leading learners to go beyond “reading for meaning” and to further achieve “reading for learning.” Granted, whether narrow input is unambiguously effective in all cases warrants further empirical validation. I optimistically believe that the positive effects of the narrow reading approach can be expected."
+    },
+    {
+      "number": 44,
+      "stem": "Which of the following is not true about the narrow reading approach?",
+      "options": {
+        "A": "It’s also known as the deep reading approach.",
+        "B": "It is a response to the insufficiency of the repeated reading approach.",
+        "C": "Readers may find their reading experience more motivating while performing narrow reading.",
+        "D": "Narrow reading has been unambiguously proven for its pedagogical potency in all cases."
+      },
+      "answer": "D",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Repeated reading is a pedagogy originally developed to improve first-language (L1) learners’ reading deficiency problems, in particular issues related to reading fluency and comprehension. In a typical repeated reading session, students are led to attend to both the phonological and visual information of a text by listening to the oral reading of the teacher while the students are comprehending the text. In repeated reading of the same text, unfamiliar vocabulary or grammatical structure is revisited in context. This listening-while-reading technique, according to the dual-modality input theories, can significantly enhance the depth of language learning and foster elaborate memory traces of unfamiliar language forms (such as sound and spelling). In addition, repeated reading of the same text, according to Bill VanPatten’s input processing principle, could endow second language (L2) learners with an optimal processing environment for language forms. Specifically, Bill VanPatten stipulated that there exists a universal tendency for bilinguals to process (language) input mainly for meaning. However, if L2 learners only process language input for meaning without attending to language forms, they will never acquire any new words or novel grammatical structures. VanPatten also noted that L2 learners may attend to unfamiliar or novel language forms, and acquire them if and only after they understand the message(s) that the forms encode. This sequential view of input processing account suggests that in initial reading of a text, it is extremely difficult for L2 learners to perform any form-based processing of new vocabulary or grammar. This suggests that any one-shot pedagogical reading teaching practice cannot effectively serve as the fulcrum for promoting L2 acquisition; only later (in the following exposure to the same text) are readers’ attentional resources freed up for analyzing unfamiliar or novel language forms in comprehensible contexts. The above account offers a possible theoretical foundation for repeated reading.\n\nIt is important to note that repeated reading pedagogy involves rereading the same text several times and that such a repetitive exposure may dampen learners’ motivation to attend to the language forms. Stephan Krashen (2004), a famous linguist, proposed that optimal form-based processing of novel vocabulary or grammar only occurs when learners are led to read several comprehensible texts revolving around the same topic, and, ideally, texts constructed by the same author. In reading texts of the above nature, readers are led to familiarize themselves with the writing style and expression of a given author while accumulating the background knowledge (meaning) of the topic at focus. Thus, in each subsequent reading, the readers’ background knowledge is enhanced; importantly, readers are given a contextually- and conceptually-constrained context to revisit the form and usage of unfamiliar vocabulary or grammar. Krashen coined the above approach “narrow reading”, which involves deep reading in a given topic. Narrow reading thus diverges from repeated reading in terms of ‘the context’ in which the target vocabulary or structure is (re)visited: same passage vs. different but related passages.\n\nApparently, the major and clearest advantage of narrow reading is that it is, in comparison with repeated reading of the same text, potentially more motivating from the perspective of learners’ reading experience. Krashen even goes so far as to claim that narrow reading—the combination of contextualized deep reading and guided phonological reading—really has a chance of leading learners to go beyond “reading for meaning” and to further achieve “reading for learning.” Granted, whether narrow input is unambiguously effective in all cases warrants further empirical validation. I optimistically believe that the positive effects of the narrow reading approach can be expected.",
+      "stemUnderlines": [
+        [
+          26,
+          29
+        ]
+      ]
+    },
+    {
+      "number": 45,
+      "stem": "Which of the following word best describes the author’s attitude toward the narrow reading approach?",
+      "options": {
+        "A": "cynical",
+        "B": "obsessive",
+        "C": "sarcastic",
+        "D": "hopeful"
+      },
+      "answer": "D",
+      "sourcePage": 7,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "Repeated reading is a pedagogy originally developed to improve first-language (L1) learners’ reading deficiency problems, in particular issues related to reading fluency and comprehension. In a typical repeated reading session, students are led to attend to both the phonological and visual information of a text by listening to the oral reading of the teacher while the students are comprehending the text. In repeated reading of the same text, unfamiliar vocabulary or grammatical structure is revisited in context. This listening-while-reading technique, according to the dual-modality input theories, can significantly enhance the depth of language learning and foster elaborate memory traces of unfamiliar language forms (such as sound and spelling). In addition, repeated reading of the same text, according to Bill VanPatten’s input processing principle, could endow second language (L2) learners with an optimal processing environment for language forms. Specifically, Bill VanPatten stipulated that there exists a universal tendency for bilinguals to process (language) input mainly for meaning. However, if L2 learners only process language input for meaning without attending to language forms, they will never acquire any new words or novel grammatical structures. VanPatten also noted that L2 learners may attend to unfamiliar or novel language forms, and acquire them if and only after they understand the message(s) that the forms encode. This sequential view of input processing account suggests that in initial reading of a text, it is extremely difficult for L2 learners to perform any form-based processing of new vocabulary or grammar. This suggests that any one-shot pedagogical reading teaching practice cannot effectively serve as the fulcrum for promoting L2 acquisition; only later (in the following exposure to the same text) are readers’ attentional resources freed up for analyzing unfamiliar or novel language forms in comprehensible contexts. The above account offers a possible theoretical foundation for repeated reading.\n\nIt is important to note that repeated reading pedagogy involves rereading the same text several times and that such a repetitive exposure may dampen learners’ motivation to attend to the language forms. Stephan Krashen (2004), a famous linguist, proposed that optimal form-based processing of novel vocabulary or grammar only occurs when learners are led to read several comprehensible texts revolving around the same topic, and, ideally, texts constructed by the same author. In reading texts of the above nature, readers are led to familiarize themselves with the writing style and expression of a given author while accumulating the background knowledge (meaning) of the topic at focus. Thus, in each subsequent reading, the readers’ background knowledge is enhanced; importantly, readers are given a contextually- and conceptually-constrained context to revisit the form and usage of unfamiliar vocabulary or grammar. Krashen coined the above approach “narrow reading”, which involves deep reading in a given topic. Narrow reading thus diverges from repeated reading in terms of ‘the context’ in which the target vocabulary or structure is (re)visited: same passage vs. different but related passages.\n\nApparently, the major and clearest advantage of narrow reading is that it is, in comparison with repeated reading of the same text, potentially more motivating from the perspective of learners’ reading experience. Krashen even goes so far as to claim that narrow reading—the combination of contextualized deep reading and guided phonological reading—really has a chance of leading learners to go beyond “reading for meaning” and to further achieve “reading for learning.” Granted, whether narrow input is unambiguously effective in all cases warrants further empirical validation. I optimistically believe that the positive effects of the narrow reading approach can be expected."
+    },
+    {
+      "number": 46,
+      "stem": "Which of the following statement is true?",
+      "options": {
+        "A": "The view that our noses may play a more important role than our ears and eyes has never been empirically established by any research.",
+        "B": "All young people would undoubtedly prefer losing access to cellphones over losing their sense of smell.",
+        "C": "Humans can detect different scents because we have a variety of odor receptors, through which signals of the sensory neurons are transmitted to the base of the forebrain and then to other parts of the brain.",
+        "D": "We can compare odor molecules to a lock, and (odor) receptors can be referred to as keys that are used to open the lock."
+      },
+      "answer": "C",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "With every whiff you take as you walk by a bakery, a cloud of chemicals comes swirling up your nose. Identifying the smell as freshly baked bread is a complicated process. But, compared to the other senses, the sense of smell was often underappreciated. Recently, scientists studying olfaction have shed new light on how our sense of smell works and provided compelling evidence that it’s more sophisticated than previously thought.\n\nIn a recent survey of 7,000 young people around the world, about half of those between the age of 16 and 30 said that they would rather lose their sense of smell than give up access to technology like laptops or cell phones. So, what do we know about the sense of smell?\n\nThe Nose Knows\n\nSmell begins at the back of nose, where millions of sensory neurons lie in a strip of tissue called the olfactory epithelium. The tips of these cells contain proteins called receptors that bind odor molecules. The receptors are like locks and the keys to open these locks are the odor molecules that float past, explains Leslie Vosshall, a scientist who studies olfaction at Rockefeller University.\n\nPeople have about 450 different types of olfactory receptors. Each receptor can be activated by many different odor molecules, and each odor molecule can activate several different types of receptors. However, the forces that bind receptors and odor molecules can vary greatly in strength, so that some interactions are better “fits” than others.\n\n“Think of a lock that can be opened by 10 different keys. Two of the keys are a perfect fit and open the door easily. The other eight don’t fit as well, and it takes more jiggling to get the door open,” explains Vosshall.\n\nThe complexity of receptors and their interactions with odor molecules are what allow us to detect a wide variety of smells. And what we think of as a single smell is actually a combination of many odor molecules acting on a variety of receptors, creating an intricate neural code that we can identify as the scent of a rose or freshly-cut grass.\n\nOdors in the Brain\n\nThis neural code begins with the nose’s sensory neurons. Once an odor molecule binds to a receptor, it initiates an electrical signal that travels from the sensory neurons to the olfactory bulb, a structure at the base of the forebrain that relays the signal to other brain areas for additional processing.\n\nOne of these areas is the piriform cortex, a collection of neurons located just behind the olfactory bulb that works to identify the smell. Smell information also goes to the thalamus, a structure that serves as a relay station for all of the sensory information coming into the brain. The thalamus transmits some of this smell information to the orbitofrontal cortex, where it can then be integrated with taste information. What we often attribute to the sense of taste is actually the result of this sensory integration.\n\n“The olfactory system is critical when we’re appreciating the foods and beverages we consume,” says Monell Chemical Senses Center scientist Charles Wysocki. This coupling of smell and taste explains why foods seem lackluster with a head cold.\n\nYou’ve probably experienced that a scent can also conjure up emotions and even specific memories, like when a whiff of cologne at a department store reminds you of your favorite uncle who wears the same scent. This happens because the thalamus sends smell information to the hippocampus and amygdala, key brain regions involved in learning and memory.\n\nA Better Smeller\n\nAlthough scientists used to think that the human nose could identify about 10,000 different smells, Vosshall and her colleagues have recently shown that people can identify far more scents. Starting with 128 different odor molecules, they made random mixtures of 10, 20, and 30 odor molecules, so many that the smell produced was unrecognizable to participants. The researchers then presented people with three vials, two of which contained identical mixtures while the third contained a different concoction, and asked them to pick out the smell that didn’t belong.\n\nPredictably, the more overlap there was between two types of mixtures, the harder they were to tell apart. After calculating how many of the mixtures the majority of people could tell apart, the researchers were able to predict how people would fare if presented with every possible mixture that could be created from the 128 different odor molecules. They used this data to estimate that the average person can detect at least one trillion different smells, a far cry from the previous estimate of 10,000.\n\nThe one trillion is probably an underestimation of the true number of smells we can detect, said Vosshall, because there are far more than 128 different types of odor molecules in the world.\n\nNo longer should humans be considered poor smellers. In fact, many recent studies have shown that our noses can outperform our eyes and ears, which can discriminate between several million colors and about half a million tones."
+    },
+    {
+      "number": 47,
+      "stem": "The word “intricate” in Paragraph 6 could be best replaced by which of the following?",
+      "options": {
+        "A": "modest",
+        "B": "complex",
+        "C": "uniform",
+        "D": "straightforward"
+      },
+      "answer": "B",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "With every whiff you take as you walk by a bakery, a cloud of chemicals comes swirling up your nose. Identifying the smell as freshly baked bread is a complicated process. But, compared to the other senses, the sense of smell was often underappreciated. Recently, scientists studying olfaction have shed new light on how our sense of smell works and provided compelling evidence that it’s more sophisticated than previously thought.\n\nIn a recent survey of 7,000 young people around the world, about half of those between the age of 16 and 30 said that they would rather lose their sense of smell than give up access to technology like laptops or cell phones. So, what do we know about the sense of smell?\n\nThe Nose Knows\n\nSmell begins at the back of nose, where millions of sensory neurons lie in a strip of tissue called the olfactory epithelium. The tips of these cells contain proteins called receptors that bind odor molecules. The receptors are like locks and the keys to open these locks are the odor molecules that float past, explains Leslie Vosshall, a scientist who studies olfaction at Rockefeller University.\n\nPeople have about 450 different types of olfactory receptors. Each receptor can be activated by many different odor molecules, and each odor molecule can activate several different types of receptors. However, the forces that bind receptors and odor molecules can vary greatly in strength, so that some interactions are better “fits” than others.\n\n“Think of a lock that can be opened by 10 different keys. Two of the keys are a perfect fit and open the door easily. The other eight don’t fit as well, and it takes more jiggling to get the door open,” explains Vosshall.\n\nThe complexity of receptors and their interactions with odor molecules are what allow us to detect a wide variety of smells. And what we think of as a single smell is actually a combination of many odor molecules acting on a variety of receptors, creating an intricate neural code that we can identify as the scent of a rose or freshly-cut grass.\n\nOdors in the Brain\n\nThis neural code begins with the nose’s sensory neurons. Once an odor molecule binds to a receptor, it initiates an electrical signal that travels from the sensory neurons to the olfactory bulb, a structure at the base of the forebrain that relays the signal to other brain areas for additional processing.\n\nOne of these areas is the piriform cortex, a collection of neurons located just behind the olfactory bulb that works to identify the smell. Smell information also goes to the thalamus, a structure that serves as a relay station for all of the sensory information coming into the brain. The thalamus transmits some of this smell information to the orbitofrontal cortex, where it can then be integrated with taste information. What we often attribute to the sense of taste is actually the result of this sensory integration.\n\n“The olfactory system is critical when we’re appreciating the foods and beverages we consume,” says Monell Chemical Senses Center scientist Charles Wysocki. This coupling of smell and taste explains why foods seem lackluster with a head cold.\n\nYou’ve probably experienced that a scent can also conjure up emotions and even specific memories, like when a whiff of cologne at a department store reminds you of your favorite uncle who wears the same scent. This happens because the thalamus sends smell information to the hippocampus and amygdala, key brain regions involved in learning and memory.\n\nA Better Smeller\n\nAlthough scientists used to think that the human nose could identify about 10,000 different smells, Vosshall and her colleagues have recently shown that people can identify far more scents. Starting with 128 different odor molecules, they made random mixtures of 10, 20, and 30 odor molecules, so many that the smell produced was unrecognizable to participants. The researchers then presented people with three vials, two of which contained identical mixtures while the third contained a different concoction, and asked them to pick out the smell that didn’t belong.\n\nPredictably, the more overlap there was between two types of mixtures, the harder they were to tell apart. After calculating how many of the mixtures the majority of people could tell apart, the researchers were able to predict how people would fare if presented with every possible mixture that could be created from the 128 different odor molecules. They used this data to estimate that the average person can detect at least one trillion different smells, a far cry from the previous estimate of 10,000.\n\nThe one trillion is probably an underestimation of the true number of smells we can detect, said Vosshall, because there are far more than 128 different types of odor molecules in the world.\n\nNo longer should humans be considered poor smellers. In fact, many recent studies have shown that our noses can outperform our eyes and ears, which can discriminate between several million colors and about half a million tones."
+    },
+    {
+      "number": 48,
+      "stem": "According to the passage, the experiment suggests that an average person can identify more than ____ smells.",
+      "options": {
+        "A": "half a million",
+        "B": "one million",
+        "C": "several million",
+        "D": "one trillion"
+      },
+      "answer": "D",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "With every whiff you take as you walk by a bakery, a cloud of chemicals comes swirling up your nose. Identifying the smell as freshly baked bread is a complicated process. But, compared to the other senses, the sense of smell was often underappreciated. Recently, scientists studying olfaction have shed new light on how our sense of smell works and provided compelling evidence that it’s more sophisticated than previously thought.\n\nIn a recent survey of 7,000 young people around the world, about half of those between the age of 16 and 30 said that they would rather lose their sense of smell than give up access to technology like laptops or cell phones. So, what do we know about the sense of smell?\n\nThe Nose Knows\n\nSmell begins at the back of nose, where millions of sensory neurons lie in a strip of tissue called the olfactory epithelium. The tips of these cells contain proteins called receptors that bind odor molecules. The receptors are like locks and the keys to open these locks are the odor molecules that float past, explains Leslie Vosshall, a scientist who studies olfaction at Rockefeller University.\n\nPeople have about 450 different types of olfactory receptors. Each receptor can be activated by many different odor molecules, and each odor molecule can activate several different types of receptors. However, the forces that bind receptors and odor molecules can vary greatly in strength, so that some interactions are better “fits” than others.\n\n“Think of a lock that can be opened by 10 different keys. Two of the keys are a perfect fit and open the door easily. The other eight don’t fit as well, and it takes more jiggling to get the door open,” explains Vosshall.\n\nThe complexity of receptors and their interactions with odor molecules are what allow us to detect a wide variety of smells. And what we think of as a single smell is actually a combination of many odor molecules acting on a variety of receptors, creating an intricate neural code that we can identify as the scent of a rose or freshly-cut grass.\n\nOdors in the Brain\n\nThis neural code begins with the nose’s sensory neurons. Once an odor molecule binds to a receptor, it initiates an electrical signal that travels from the sensory neurons to the olfactory bulb, a structure at the base of the forebrain that relays the signal to other brain areas for additional processing.\n\nOne of these areas is the piriform cortex, a collection of neurons located just behind the olfactory bulb that works to identify the smell. Smell information also goes to the thalamus, a structure that serves as a relay station for all of the sensory information coming into the brain. The thalamus transmits some of this smell information to the orbitofrontal cortex, where it can then be integrated with taste information. What we often attribute to the sense of taste is actually the result of this sensory integration.\n\n“The olfactory system is critical when we’re appreciating the foods and beverages we consume,” says Monell Chemical Senses Center scientist Charles Wysocki. This coupling of smell and taste explains why foods seem lackluster with a head cold.\n\nYou’ve probably experienced that a scent can also conjure up emotions and even specific memories, like when a whiff of cologne at a department store reminds you of your favorite uncle who wears the same scent. This happens because the thalamus sends smell information to the hippocampus and amygdala, key brain regions involved in learning and memory.\n\nA Better Smeller\n\nAlthough scientists used to think that the human nose could identify about 10,000 different smells, Vosshall and her colleagues have recently shown that people can identify far more scents. Starting with 128 different odor molecules, they made random mixtures of 10, 20, and 30 odor molecules, so many that the smell produced was unrecognizable to participants. The researchers then presented people with three vials, two of which contained identical mixtures while the third contained a different concoction, and asked them to pick out the smell that didn’t belong.\n\nPredictably, the more overlap there was between two types of mixtures, the harder they were to tell apart. After calculating how many of the mixtures the majority of people could tell apart, the researchers were able to predict how people would fare if presented with every possible mixture that could be created from the 128 different odor molecules. They used this data to estimate that the average person can detect at least one trillion different smells, a far cry from the previous estimate of 10,000.\n\nThe one trillion is probably an underestimation of the true number of smells we can detect, said Vosshall, because there are far more than 128 different types of odor molecules in the world.\n\nNo longer should humans be considered poor smellers. In fact, many recent studies have shown that our noses can outperform our eyes and ears, which can discriminate between several million colors and about half a million tones."
+    },
+    {
+      "number": 49,
+      "stem": "What is the best title for this passage?",
+      "options": {
+        "A": "Making Sense of Scents: Smell and the Brain",
+        "B": "The Controversy over the Role of the Odor Molecule",
+        "C": "We Are What We Eat",
+        "D": "A Comparison among Different Senses"
+      },
+      "answer": "A",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "With every whiff you take as you walk by a bakery, a cloud of chemicals comes swirling up your nose. Identifying the smell as freshly baked bread is a complicated process. But, compared to the other senses, the sense of smell was often underappreciated. Recently, scientists studying olfaction have shed new light on how our sense of smell works and provided compelling evidence that it’s more sophisticated than previously thought.\n\nIn a recent survey of 7,000 young people around the world, about half of those between the age of 16 and 30 said that they would rather lose their sense of smell than give up access to technology like laptops or cell phones. So, what do we know about the sense of smell?\n\nThe Nose Knows\n\nSmell begins at the back of nose, where millions of sensory neurons lie in a strip of tissue called the olfactory epithelium. The tips of these cells contain proteins called receptors that bind odor molecules. The receptors are like locks and the keys to open these locks are the odor molecules that float past, explains Leslie Vosshall, a scientist who studies olfaction at Rockefeller University.\n\nPeople have about 450 different types of olfactory receptors. Each receptor can be activated by many different odor molecules, and each odor molecule can activate several different types of receptors. However, the forces that bind receptors and odor molecules can vary greatly in strength, so that some interactions are better “fits” than others.\n\n“Think of a lock that can be opened by 10 different keys. Two of the keys are a perfect fit and open the door easily. The other eight don’t fit as well, and it takes more jiggling to get the door open,” explains Vosshall.\n\nThe complexity of receptors and their interactions with odor molecules are what allow us to detect a wide variety of smells. And what we think of as a single smell is actually a combination of many odor molecules acting on a variety of receptors, creating an intricate neural code that we can identify as the scent of a rose or freshly-cut grass.\n\nOdors in the Brain\n\nThis neural code begins with the nose’s sensory neurons. Once an odor molecule binds to a receptor, it initiates an electrical signal that travels from the sensory neurons to the olfactory bulb, a structure at the base of the forebrain that relays the signal to other brain areas for additional processing.\n\nOne of these areas is the piriform cortex, a collection of neurons located just behind the olfactory bulb that works to identify the smell. Smell information also goes to the thalamus, a structure that serves as a relay station for all of the sensory information coming into the brain. The thalamus transmits some of this smell information to the orbitofrontal cortex, where it can then be integrated with taste information. What we often attribute to the sense of taste is actually the result of this sensory integration.\n\n“The olfactory system is critical when we’re appreciating the foods and beverages we consume,” says Monell Chemical Senses Center scientist Charles Wysocki. This coupling of smell and taste explains why foods seem lackluster with a head cold.\n\nYou’ve probably experienced that a scent can also conjure up emotions and even specific memories, like when a whiff of cologne at a department store reminds you of your favorite uncle who wears the same scent. This happens because the thalamus sends smell information to the hippocampus and amygdala, key brain regions involved in learning and memory.\n\nA Better Smeller\n\nAlthough scientists used to think that the human nose could identify about 10,000 different smells, Vosshall and her colleagues have recently shown that people can identify far more scents. Starting with 128 different odor molecules, they made random mixtures of 10, 20, and 30 odor molecules, so many that the smell produced was unrecognizable to participants. The researchers then presented people with three vials, two of which contained identical mixtures while the third contained a different concoction, and asked them to pick out the smell that didn’t belong.\n\nPredictably, the more overlap there was between two types of mixtures, the harder they were to tell apart. After calculating how many of the mixtures the majority of people could tell apart, the researchers were able to predict how people would fare if presented with every possible mixture that could be created from the 128 different odor molecules. They used this data to estimate that the average person can detect at least one trillion different smells, a far cry from the previous estimate of 10,000.\n\nThe one trillion is probably an underestimation of the true number of smells we can detect, said Vosshall, because there are far more than 128 different types of odor molecules in the world.\n\nNo longer should humans be considered poor smellers. In fact, many recent studies have shown that our noses can outperform our eyes and ears, which can discriminate between several million colors and about half a million tones."
+    },
+    {
+      "number": 50,
+      "stem": "Which of the following can be added to the end of this passage and serve as a concluding remark?",
+      "options": {
+        "A": "Dogs have about two times as many olfactory receptors, compared to humans.",
+        "B": "Traditional medicine provides a way to develop our sense of smell.",
+        "C": "Our senses are operated by our subliminal awareness.",
+        "D": "It’s time to give our sense of smell the recognition it deserves."
+      },
+      "answer": "D",
+      "sourcePage": 9,
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "passage": "With every whiff you take as you walk by a bakery, a cloud of chemicals comes swirling up your nose. Identifying the smell as freshly baked bread is a complicated process. But, compared to the other senses, the sense of smell was often underappreciated. Recently, scientists studying olfaction have shed new light on how our sense of smell works and provided compelling evidence that it’s more sophisticated than previously thought.\n\nIn a recent survey of 7,000 young people around the world, about half of those between the age of 16 and 30 said that they would rather lose their sense of smell than give up access to technology like laptops or cell phones. So, what do we know about the sense of smell?\n\nThe Nose Knows\n\nSmell begins at the back of nose, where millions of sensory neurons lie in a strip of tissue called the olfactory epithelium. The tips of these cells contain proteins called receptors that bind odor molecules. The receptors are like locks and the keys to open these locks are the odor molecules that float past, explains Leslie Vosshall, a scientist who studies olfaction at Rockefeller University.\n\nPeople have about 450 different types of olfactory receptors. Each receptor can be activated by many different odor molecules, and each odor molecule can activate several different types of receptors. However, the forces that bind receptors and odor molecules can vary greatly in strength, so that some interactions are better “fits” than others.\n\n“Think of a lock that can be opened by 10 different keys. Two of the keys are a perfect fit and open the door easily. The other eight don’t fit as well, and it takes more jiggling to get the door open,” explains Vosshall.\n\nThe complexity of receptors and their interactions with odor molecules are what allow us to detect a wide variety of smells. And what we think of as a single smell is actually a combination of many odor molecules acting on a variety of receptors, creating an intricate neural code that we can identify as the scent of a rose or freshly-cut grass.\n\nOdors in the Brain\n\nThis neural code begins with the nose’s sensory neurons. Once an odor molecule binds to a receptor, it initiates an electrical signal that travels from the sensory neurons to the olfactory bulb, a structure at the base of the forebrain that relays the signal to other brain areas for additional processing.\n\nOne of these areas is the piriform cortex, a collection of neurons located just behind the olfactory bulb that works to identify the smell. Smell information also goes to the thalamus, a structure that serves as a relay station for all of the sensory information coming into the brain. The thalamus transmits some of this smell information to the orbitofrontal cortex, where it can then be integrated with taste information. What we often attribute to the sense of taste is actually the result of this sensory integration.\n\n“The olfactory system is critical when we’re appreciating the foods and beverages we consume,” says Monell Chemical Senses Center scientist Charles Wysocki. This coupling of smell and taste explains why foods seem lackluster with a head cold.\n\nYou’ve probably experienced that a scent can also conjure up emotions and even specific memories, like when a whiff of cologne at a department store reminds you of your favorite uncle who wears the same scent. This happens because the thalamus sends smell information to the hippocampus and amygdala, key brain regions involved in learning and memory.\n\nA Better Smeller\n\nAlthough scientists used to think that the human nose could identify about 10,000 different smells, Vosshall and her colleagues have recently shown that people can identify far more scents. Starting with 128 different odor molecules, they made random mixtures of 10, 20, and 30 odor molecules, so many that the smell produced was unrecognizable to participants. The researchers then presented people with three vials, two of which contained identical mixtures while the third contained a different concoction, and asked them to pick out the smell that didn’t belong.\n\nPredictably, the more overlap there was between two types of mixtures, the harder they were to tell apart. After calculating how many of the mixtures the majority of people could tell apart, the researchers were able to predict how people would fare if presented with every possible mixture that could be created from the 128 different odor molecules. They used this data to estimate that the average person can detect at least one trillion different smells, a far cry from the previous estimate of 10,000.\n\nThe one trillion is probably an underestimation of the true number of smells we can detect, said Vosshall, because there are far more than 128 different types of odor molecules in the world.\n\nNo longer should humans be considered poor smellers. In fact, many recent studies have shown that our noses can outperform our eyes and ears, which can discriminate between several million colors and about half a million tones."
+    }
+  ]
+}

@@ -1,0 +1,1477 @@
+{
+  "year": "112",
+  "school": "高醫",
+  "subject": "生物",
+  "sourceFile": "112年/高醫/生物.pdf",
+  "answerFile": "112年/高醫/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "answer": "D",
+      "stem": "Which of the following organs is found in bryophytes?",
+      "options": {
+        "A": "Roots",
+        "B": "Leaves",
+        "C": "Seeds",
+        "D": "Flagellated sperm",
+        "E": "Lignified cell walls"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "answer": "B",
+      "stem": "Which evolutionary process has led to the development of analogous wings in both mammals and birds?",
+      "options": {
+        "A": "Mutation",
+        "B": "Convergent evolution",
+        "C": "Divergent evolution",
+        "D": "Homology",
+        "E": "Shared ancestry"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "answer": "E",
+      "stem": "What phenomenon occurs when the electron transport chain in photosynthesis passes through protein complexes associated with photosystem I?",
+      "options": {
+        "A": "Release of O₂",
+        "B": "Synthesis of ADP",
+        "C": "Release of H₂O",
+        "D": "Release of CO₂",
+        "E": "Reduction of NADP⁺ to NADPH"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "answer": "A",
+      "stem": "What is the role of DNA methylation in eukaryotes?",
+      "options": {
+        "A": "To aid in silencing transcription.",
+        "B": "To protect the DNA from restriction endonucleases.",
+        "C": "To prevent nucleosome formation on that region of DNA.",
+        "D": "DNA methylation does not occur in eukaryotes, only histones are methylated.",
+        "E": "To distinguish the active X chromosome from the inactive X chromosome in counting."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "sourcePage": 2,
+      "answer": "A",
+      "stem": "In next-generations sequencing (NGS), all of the following are true EXCEPT:",
+      "options": {
+        "A": "NGS technologies use Sanger sequencing.",
+        "B": "It is cheaper to sequence a genome with NGS than using original sequencing technologies.",
+        "C": "Genomes are sequenced in very small snippets (“reads”).",
+        "D": "An E. coli genome can be sequenced overnight with NGS.",
+        "E": "Assemble sequences piece together (“assembly”) as final read."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 2,
+      "answer": "C",
+      "stem": "A low value of which of the following factors is an important predictive indicator for the development of coronary atherosclerosis and coronary heart disease?",
+      "options": {
+        "A": "Total cholesterol",
+        "B": "Triglycerides",
+        "C": "High-density lipoprotein",
+        "D": "Low-density lipoprotein",
+        "E": "Mean corpuscular hemoglobin"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 3,
+      "answer": "C",
+      "stem": "The body's automatic tendency to maintain a constant internal environment is termed ______.",
+      "options": {
+        "A": "torpor",
+        "B": "physiological chance",
+        "C": "homeostasis",
+        "D": "static equilibrium",
+        "E": "estivation"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 3,
+      "answer": "E",
+      "stem": "What does a frequency of recombination of 50% indicate?",
+      "options": {
+        "A": "Independent assortment is hindered.",
+        "B": "All of the offspring have combinations of traits that match one of the two parents.",
+        "C": "The genes are located on sex chromosomes.",
+        "D": "Abnormal meiosis has occurred.",
+        "E": "The two genes are likely to be located on different chromosomes."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "sourcePage": 3,
+      "answer": "D",
+      "stem": "Which of the following brain structures serves as the biological clock?",
+      "options": {
+        "A": "Pons",
+        "B": "Hippocampus",
+        "C": "Medulla oblongata",
+        "D": "Hypothalamus",
+        "E": "Pituitary gland"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "sourcePage": 3,
+      "answer": "D",
+      "stem": "Which of the following statements describes pepsin?",
+      "options": {
+        "A": "It is manufactured by the pancreas.",
+        "B": "It helps stabilize fat-water emulsions.",
+        "C": "It splits maltose into monosaccharides.",
+        "D": "It begins the hydrolysis of proteins in the stomach.",
+        "E": "It is denatured and rendered inactive in solutions with low pH."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 3,
+      "answer": "B",
+      "stem": "Which of the following cycles involves the weathering of rocks?",
+      "options": {
+        "A": "Nitrogen cycle",
+        "B": "Phosphorus cycle",
+        "C": "Carbon cycle",
+        "D": "Oxygen cycle",
+        "E": "Sulfur cycle"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 3,
+      "answer": "A",
+      "stem": "When your cat hears the sound of you opening a can, it runs toward you. Which mechanism could be causing this behavior?",
+      "options": {
+        "A": "Classical conditioning",
+        "B": "Imprinting",
+        "C": "Operant conditioning",
+        "D": "Social learning",
+        "E": "Spatial learning"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 3,
+      "answer": "D",
+      "stem": "______ will develop into seeds, and ______ will develop into fruits.",
+      "options": {
+        "A": "Ovaries, carpels",
+        "B": "Carpels, ovules",
+        "C": "Ovaries, ovules",
+        "D": "Ovules, ovaries",
+        "E": "Ovules, carpels"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 3,
+      "answer": "C",
+      "stem": "Which of the following antibodies can cross from mother to fetus?",
+      "options": {
+        "A": "IgM",
+        "B": "IgD",
+        "C": "IgG",
+        "D": "IgA",
+        "E": "IgE"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 4,
+      "answer": "C",
+      "stem": "There are 20 different amino acids. What makes one amino acid different from another?",
+      "options": {
+        "A": "Different carboxyl groups attached to an alpha (α) carbon",
+        "B": "Different amino groups attached to an alpha (α) carbon",
+        "C": "Different side chains (R groups) attached to an alpha (α) carbon",
+        "D": "Different alpha (α) carbons",
+        "E": "Different asymmetric carbons"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 4,
+      "answer": "E",
+      "stem": "When oxidative damage occurred in cell inside, which molecule in mitochondrion effluxes to cytosol and participates the apoptosis?",
+      "options": {
+        "A": "cytochrome a",
+        "B": "cytochrome a₃",
+        "C": "cytochrome b",
+        "D": "cytochrome b₁",
+        "E": "cytochrome c"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 4,
+      "answer": "B",
+      "stem": "Regarding to prion hypothesis, what kind of abnormal protein structures in misfolded prion protein molecules commonly lead to large protein aggregation?",
+      "options": {
+        "A": "α-helix",
+        "B": "β-sheet",
+        "C": "type II β turn",
+        "D": "loops",
+        "E": "triple helix"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 4,
+      "answer": "E",
+      "stem": "As a coenzyme, thiamin pyrophosphate can ______.",
+      "options": {
+        "A": "convert glucose to glucuronic acid",
+        "B": "convert pyruvate to oxaloacetate",
+        "C": "participate the transamination",
+        "D": "convert homocysteine to methionine",
+        "E": "participate the decarboxylation of α-keto acids"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 4,
+      "answer": "B",
+      "stem": "Which of the following biological molecules is NOT derived from tyrosine?",
+      "options": {
+        "A": "melanin",
+        "B": "serotonin",
+        "C": "dopamine",
+        "D": "epinephrine",
+        "E": "norepinephrine"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 4,
+      "answer": "B",
+      "stem": "Which amino acid residue must be tagged on by covalent linkage of ubiquitin when proteins are targeted for proteasomal degradation?",
+      "options": {
+        "A": "arginine",
+        "B": "lysine",
+        "C": "histidine",
+        "D": "methionine",
+        "E": "cysteine"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 4,
+      "answer": "C",
+      "stem": "The binding change mechanism of ATP synthesis predicts that each 360-degree rotation of the γ subunit can generate how many ATP molecules?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 4,
+      "answer": "D",
+      "stem": "What is the net charge of the following peptide at pH 7.0?\nTyr-Glu-Ser-Arg-Met-Thr-Asp-Asn-Tyr-His",
+      "options": {
+        "A": "+2",
+        "B": "+1",
+        "C": "0",
+        "D": "-1",
+        "E": "-2"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 5,
+      "answer": "A",
+      "stem": "Which of the following molecules can generate the highest yield of ATP in the process from glycolysis to lactate?",
+      "options": {
+        "A": "sucrose",
+        "B": "fructose",
+        "C": "glucose 6-phosphate",
+        "D": "dihydroxyacetone phosphate",
+        "E": "glyceraldehyde 3-phosphate"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 5,
+      "answer": "C",
+      "stem": "Which method is used to predict the amino acid sequence of tryptic fragments by bioinformatic approaches?",
+      "options": {
+        "A": "sodium dodecyl sulfate polyacrylamide gel electrophoresis",
+        "B": "Edman degradation",
+        "C": "tandem mass spectrometry",
+        "D": "two-dimensional polyacrylamide gel electrophoresis",
+        "E": "gel-filtration chromatography"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 5,
+      "answer": "A",
+      "stem": "Which step of the mitochondrial electron transport chain does rotenone inhibit?",
+      "options": {
+        "A": "NADH → coenzyme Q",
+        "B": "Cyt b → Cyt c₁",
+        "C": "Cyt c₁ → Cyt c",
+        "D": "Cyt c → Cyt (a+a₃)",
+        "E": "Cyt c → O₂"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 5,
+      "answer": "E",
+      "stem": "Regarding the chemiosmotic theory of the respiratory chain, which statement is TRUE?",
+      "options": {
+        "A": "Oxidative phosphorylation occurs in the outer mitochondrial membrane.",
+        "B": "The proton (H⁺) concentration is the same on both sides of the inner mitochondrial membrane.",
+        "C": "ATP synthase plays no role in the chemiosmotic theory.",
+        "D": "Mitochondrial inner memebrane is permeable for proton.",
+        "E": "ATP synthesis is related to proton-motive force."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 27,
+      "sourcePage": 5,
+      "answer": "C",
+      "stem": "Which of the following sets of amino acids are directly involved in the biosynthesis of creatine?",
+      "options": {
+        "A": "tyrosine, glycine, and glutamine",
+        "B": "glutamate, cysteine, and glycine",
+        "C": "glycine, arginine, and methionine",
+        "D": "aspartate, glycine, and cysteine",
+        "E": "proline, alanine, and leucine"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "sourcePage": 5,
+      "answer": "D",
+      "stem": "Hydropathy plot is commonly used for ______.",
+      "options": {
+        "A": "predicting the quaternary structure of membrane proteins",
+        "B": "measuring the water content of native proteins",
+        "C": "estimating the actual molecular weight of membrane proteins",
+        "D": "predicting whether a known protein amino acid sequence contains a membrane-spanning segment",
+        "E": "analyzing protein secondary structure"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 6,
+      "answer": "D",
+      "stem": "What substance (s) can affect the concentration of calcium ions inside the cell, an important secondary messenger?",
+      "options": {
+        "A": "Phosphatidylcholine and phospholipase A",
+        "B": "Phosphatidylcholine and phospholipase C",
+        "C": "Phosphatidylinositol and phospholipase A",
+        "D": "Phosphatidylinositol and phospholipase C",
+        "E": "Calmodulin"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "sourcePage": 6,
+      "answer": "E",
+      "stem": "Which statement is TRUE?",
+      "options": {
+        "A": "A higher Kₘ value indicates a higher substrate specificity.",
+        "B": "A higher Kₘ value indicates a higher substrate affinity.",
+        "C": "The unit for Kₘ is M⁻¹ s⁻¹.",
+        "D": "k꜀ₐₜ is the specificity constant.",
+        "E": "k꜀ₐₜ/Kₘ is a measure of enzyme efficiency."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "sourcePage": 6,
+      "answer": "D",
+      "stem": "Which description about interaction between species is NOT true?",
+      "options": {
+        "A": "Predation: An individual of one species, the predator, kills and eats an individual of the other, the prey.",
+        "B": "Parasitism: The parasite obtains its nourishment from a second organism, its host.",
+        "C": "Competition: Indivisuals of different species each use a limited resourse, reducing the survival or reproductin of both individuals.",
+        "D": "Commensalism: Members of both species benefit from the interaction.",
+        "E": "Herbivory: An herbivore eats part of a plant or alga."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "sourcePage": 6,
+      "answer": "D",
+      "stem": "Fungal cells can reproduce asexually by undergoing mitosis, followed by cytokinesis. Many fungi can also reproduce sexually by undergoing ______.",
+      "options": {
+        "A": "cytokinesis followed by karyokinesis",
+        "B": "binary fission followed by cytokinesis",
+        "C": "plasmolysis followed by karyotyping",
+        "D": "plasmogamy followed by karyogamy",
+        "E": "sporogenesis followed by gametogenesis"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "sourcePage": 6,
+      "answer": "C",
+      "stem": "Which is a TRUE statement concerning genetic variation?",
+      "options": {
+        "A": "It is created by the direct action of natural selection.",
+        "B": "It arises in response to changes in the environment.",
+        "C": "It must be present in a population before natural selection can act upon the population.",
+        "D": "It tends to be reduced by the processes involved when diploid organisms produce gametes.",
+        "E": "A population that has a higher average heterozygosity has less genetic variation than one with a larger average heterozygosity."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "sourcePage": 7,
+      "answer": "D",
+      "stem": "Why do RNA viruses appear to have higher rates of mutation?",
+      "options": {
+        "A": "RNA viruses are more sensitive to mutagens.",
+        "B": "RNA viruses can incorporate a variety of nonstandard bases.",
+        "C": "RNA viruses replicate faster.",
+        "D": "Replication of their genomes does not involve the proofreading steps of DNA replication.",
+        "E": "RNA nucleotides are more unstable than DNA nucleotides."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 35,
+      "sourcePage": 7,
+      "answer": "C",
+      "stem": "To prevent irreversible tragedies, the CDC urges the public not to use blood donation as a means of Human immunodeficiency virus (HIV) testing, as there is a _____ period for HIV infection.",
+      "options": {
+        "A": "prophase",
+        "B": "infectious",
+        "C": "latency",
+        "D": "anaphase",
+        "E": "telophase"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "sourcePage": 7,
+      "answer": "E",
+      "stem": "Which of the following characters is NOT a terrestrial adaptation of plants?",
+      "options": {
+        "A": "Waxy stomata to reduce water loss",
+        "B": "Vascular tissue in most plants to transport water/sugar within the plant",
+        "C": "Specialization within the plant with root/shoot",
+        "D": "Spore/seed for dispersal",
+        "E": "Flagellated sperm"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 37,
+      "sourcePage": 7,
+      "answer": "B",
+      "stem": "Which of the following genetic changes of K-Ras is detected in over 90% of human pancreatic cancers?",
+      "options": {
+        "A": "Translocation",
+        "B": "Mutation",
+        "C": "Promoter methylation",
+        "D": "Amplification",
+        "E": "Transposition"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 38,
+      "sourcePage": 7,
+      "answer": "D",
+      "stem": "In the process of human gametogenesis, which cell is haploid?",
+      "options": {
+        "A": "Spermatogonium",
+        "B": "Primary spermatocyte",
+        "C": "Primary oocyte",
+        "D": "Early spermatid",
+        "E": "Oogonium"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "sourcePage": 7,
+      "answer": "E",
+      "stem": "In humans, the phenylalanine hydroxylase gene is 90,000 bases (90 kb) long, yet the mRNA is only 2,400 bases (2.4 kb). What explains this difference?",
+      "options": {
+        "A": "RNA editing",
+        "B": "Code for poly A tail that is removed in mRNA",
+        "C": "Loss of stability without a 5′ cap",
+        "D": "Removal of exons in the final mRNA",
+        "E": "Presence of introns in DNA"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "sourcePage": 7,
+      "answer": "B",
+      "stem": "Which of the following organelles CANNOT be found in animal cells?",
+      "options": {
+        "A": "Lysosome",
+        "B": "Central vacuole",
+        "C": "Mitochondrion",
+        "D": "Peroxisome",
+        "E": "Centriole"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "sourcePage": 8,
+      "answer": "A",
+      "stem": "Which is NOT a source of genetic variation that makes evolution possible?",
+      "options": {
+        "A": "Oxidative phosphorylation",
+        "B": "Formation of new alleles",
+        "C": "Sexual reproduction",
+        "D": "Altering gene number or position",
+        "E": "Rapid reproduction"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "sourcePage": 8,
+      "answer": "B",
+      "stem": "Which of the following systems allow arthropods to propel the hemolymph into hemocoel?",
+      "options": {
+        "A": "Closed circulatory system",
+        "B": "Open circulatory system",
+        "C": "Respiratory system",
+        "D": "Reproductive system",
+        "E": "Digestive system"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "sourcePage": 8,
+      "answer": "E",
+      "stem": "What is the evolutionary sequence that is believed to have given rise to the chloroplasts of land plants?",
+      "options": {
+        "A": "Cyanobacteria → brown algae → land plants",
+        "B": "Photosynthetic bacteria → brown algae → green algae → land plants",
+        "C": "Diatoms → green algae → land plants",
+        "D": "Cyanobacteria → diatoms → green algae → land plants",
+        "E": "Cyanobacteria → green algae → land plants"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 44,
+      "sourcePage": 8,
+      "answer": "B",
+      "stem": "Which of the following statements about genetic drift is TRUE?",
+      "options": {
+        "A": "Genetic drift is significant in big populations.",
+        "B": "Genetic drift can cause allele frequencies to change at random.",
+        "C": "Genetic drift results in increased genetic variation within a population.",
+        "D": "In very big populations, genetic drift can also cause slightly harmful allele to become fixed.",
+        "E": "Genetic drift can preserve alleles in a population."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 45,
+      "sourcePage": 8,
+      "answer": "A",
+      "stem": "Regarding plant organ and its components, which of the following sets is NOT true?",
+      "options": {
+        "A": "Spores vs. sperms",
+        "B": "Archegonia vs. eggs",
+        "C": "Antheridia vs. sperms",
+        "D": "Ovules vs. eggs",
+        "E": "Seeds vs. embryos"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "sourcePage": 8,
+      "answer": "A",
+      "stem": "Which of the following statements about reproductive system and embryonic development is TRUE?",
+      "options": {
+        "A": "The mesoderm of embryonic layer forms skeletal and muscular systems.",
+        "B": "The primary oocyte is arrested at metaphase of meiosis II.",
+        "C": "Follicle stimulating hormone (FSH) stimulates the remaining follicular tissue to form the corpus luteum.",
+        "D": "Luteining hormone (LH) causes sertoli cells to produce testosterone and other androgens.",
+        "E": "Prostaglandins make the uterus more sensitive to oxytocin to initiate labor."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 47,
+      "sourcePage": 9,
+      "answer": "C",
+      "stem": "The heterokaryotic phase of a fungal life cycle is______.",
+      "options": {
+        "A": "a stage in which the hyphae contain only one type of haploid nucleus",
+        "B": "a stage in which the hyphae contain two, genetically different, diploid nuclei",
+        "C": "a stage in which the hyphae contain two, genetically different, haploid nuclei",
+        "D": "a stage that is diploid but functions as a gametophyte (like the body of an animal)",
+        "E": "a triploid stage formed by the fusion of a diploid nucleus with the haploid nucleus of a compatible hypha"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "sourcePage": 9,
+      "answer": "C",
+      "stem": "Regarding the biogeographic factors affecting community diversity and related theories, which is NOT true?",
+      "options": {
+        "A": "Plant and animal life are generally more abundant and diverse in the tropics than in other parts of the globe.",
+        "B": "All other factors being equal, the larger the geographic area of a community, the more species it has.",
+        "C": "Small islands generally have higher immigration rate.",
+        "D": "The species richness of plants and animals correlates with measures of evapotranspiration.",
+        "E": "An island that is closer to the mainland generally has a higher immigration rate and a lower extinction rate than one farther away."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "sourcePage": 9,
+      "answer": "E",
+      "stem": "Which gene might be associated with the rapid appearance of a vast array of bilaterally symmetrical and structurally diverse animals during the Cambrian explosion?",
+      "options": {
+        "A": "BRCA genes",
+        "B": "Ubx genes",
+        "C": "Opsin genes",
+        "D": "STX16 genes",
+        "E": "Hox genes"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "sourcePage": 9,
+      "answer": "C",
+      "stem": "Assuming that 40 leopard cats, weighing 5 kg each and feeding solely on herbivorous prey, live continuously with their prey in a given area, approximately how much total biomass of plant material would be required?",
+      "options": {
+        "A": "2,222 kg",
+        "B": "4,000 kg",
+        "C": "20,000 kg",
+        "D": "125,000 kg",
+        "E": "500,000 kg"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 51,
+      "sourcePage": 9,
+      "answer": "E",
+      "stem": "Which of the following statements about all cells is NOT true?",
+      "options": {
+        "A": "They have membrane transport proteins.",
+        "B": "They synthesize proteins on the ribosome.",
+        "C": "They replicate their genome by DNA polymerization.",
+        "D": "They transcribe their genetic information by RNA polymerization.",
+        "E": "They use RNA as a template for genomic DNA polymerization."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 52,
+      "sourcePage": 9,
+      "answer": "D",
+      "stem": "Which is NOT included in the key features of the angiosperm life cycle of plants?",
+      "options": {
+        "A": "Development of embryo sacs",
+        "B": "Development of male gametophytes",
+        "C": "Fruits",
+        "D": "Zygosporangium",
+        "E": "Double fertilization"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 53,
+      "sourcePage": 10,
+      "answer": "B",
+      "stem": "Which of the following statements about photosynthesis is TRUE?",
+      "options": {
+        "A": "The light reaction in the thylakoids makes NADP⁺ to the Calvin cycle.",
+        "B": "Phosphoenolpyruvate (PEP) carboxylase has a higher affinity for CO₂ than rubisco does.",
+        "C": "The oxygen is produced by the electron transfer system of photosystem I (PS I).",
+        "D": "Photosystem II (PS II) is called P700 because of its reaction-center chlorophyll that absorbs light with a wavelength of 700 nm.",
+        "E": "C₄ plants only use rubisco for carbon fixation."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 54,
+      "sourcePage": 10,
+      "answer": "A",
+      "stem": "Which of the following statements about viruses is TRUE?",
+      "options": {
+        "A": "Prions replicate using host's translation machinery.",
+        "B": "Reverse transcriptase in retroviruses converts host cell RNA into viral DNA.",
+        "C": "A phage that reproduces only by the lytic cycle is called a temperate phage.",
+        "D": "Human immunodeficiency virus (HIV) are double-stranded DNA virus.",
+        "E": "Herpesvirus has single stranded RNA that acts as a template for DNA synthesis."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 55,
+      "sourcePage": 10,
+      "answer": "E",
+      "stem": "About the ABC hypothesis of flowering, which set(s) of organ and gene expression is NOT true?",
+      "options": {
+        "A": "Sepals – A gene activity",
+        "B": "Petals – A + B gene activity",
+        "C": "Loss of A gene results in mutation of sepals and petals",
+        "D": "Carpels – C gene activity",
+        "E": "Stamens – A + C gene activity"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 56,
+      "sourcePage": 10,
+      "answer": "C",
+      "stem": "What would account for increased urine production as a result of drinking alcoholic beverages?",
+      "options": {
+        "A": "Increased aldosterone production",
+        "B": "Increased blood pressure",
+        "C": "Inhibition of antidiuretic hormone secretion (ADH)",
+        "D": "Increased reabsorption of water in the proximal tubule",
+        "E": "The osmoregulator cells of the brain increasing their activity"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 57,
+      "sourcePage": 10,
+      "answer": "E",
+      "stem": "Which of the following statements about transport in vascular plants is TRUE?",
+      "options": {
+        "A": "The apoplast consists of everything internal to the plasma membranes of living cells.",
+        "B": "The symplastic route for water and solutes is from outside cells through cell walls and extracellular spaces.",
+        "C": "When K⁺ leaves the guard cells, stomata becomes open.",
+        "D": "Na⁺ is typically cotransported rather than H⁺ for transport of sucrose in plant cells.",
+        "E": "The movement of fluid in phloem is multidirectional in plants."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 58,
+      "sourcePage": 11,
+      "answer": "B",
+      "stem": "When an individual is subject to short-term starvation, most available food is used to provide energy (metabolism) rather than building blocks (growth and repair). Which hormone would be particularly active during food shortage?",
+      "options": {
+        "A": "Epinephrine",
+        "B": "Glucagon",
+        "C": "Oxytocin",
+        "D": "Antidiuretic hormone",
+        "E": "Insulin"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 59,
+      "sourcePage": 11,
+      "answer": "C",
+      "stem": "The observation that the acetylcholine released into the junction between a motor neuron and a skeletal muscle binds to a sodium channel and opens it is an example of ______.",
+      "options": {
+        "A": "a voltage-gated sodium channel",
+        "B": "a voltage-gated potassium channel",
+        "C": "a ligand-gated sodium channel",
+        "D": "a second-messenger-gated sodium channel",
+        "E": "a chemical that inhibits action potential"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 60,
+      "sourcePage": 11,
+      "answer": "D",
+      "stem": "Which statement below about mating behavior is NOT true?",
+      "options": {
+        "A": "Some aspects of courtship behavior may have evolved from agonistic interactions.",
+        "B": "Courtship interactions ensure that the participating individuals are non-threatening and of the proper species, sex, and physiological condition for mating.",
+        "C": "The degree to which evolution affects mating relationships depends on the degree of prenatal and postnatal input the parents are required to make.",
+        "D": "The mating relationship in most mammals is monogamous, to ensure the reproductive success of the pair.",
+        "E": "Polygamous relationships most often involve a single male and many females, but in some species, this is reversed."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 61,
+      "sourcePage": 11,
+      "answer": "D",
+      "stem": "Enzymes are classified into 7 different major classes. Which enzyme class does the following reaction belong to?\nPyruvate + H⁺ → acetaldehyde + CO₂",
+      "options": {
+        "A": "Oxidoreductases",
+        "B": "Transferases",
+        "C": "Hydrolases",
+        "D": "Lyases",
+        "E": "Ligases"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 62,
+      "sourcePage": 11,
+      "answer": "C",
+      "stem": "Which of the following statements about the enzyme regulation by covalent-modification is NOT true?",
+      "options": {
+        "A": "Phosphorylation means the transfer of phosphate group from ATP to proteins.",
+        "B": "Adenylylation means the transfer of an adenylate moiety from ATP to proteins.",
+        "C": "ADP-ribosylation means the transfer of an ADP-ribosyl moiety from ATP to proteins.",
+        "D": "Acetylation means the transfer of an acetyl group from acetyl-CoA to proteins.",
+        "E": "Phosphatases can remove phosphate group from proteins."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 63,
+      "sourcePage": 12,
+      "answer": "D",
+      "stem": "Which of following statements regarding glycogen metabolism is TRUE?",
+      "options": {
+        "A": "Glycogen degradation starts from reducing end to non-reducing end.",
+        "B": "Amylo -(1,4 → 1,6) -transglycosylase is used in glycogen synthesis.",
+        "C": "Glucose-1-phosphate is the substrate of glycogen synthase.",
+        "D": "The regulation mechanism of glycogen phosphorylase b includes both allosteric control and covalent-modification.",
+        "E": "Protein kinase C triggers the glycogen breakdown cascade."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 64,
+      "sourcePage": 12,
+      "answer": "C",
+      "stem": "Which of the followings is NOT required for the transportation of NADH from cytosol into mitochondria?",
+      "options": {
+        "A": "malate",
+        "B": "α-ketoglutarate",
+        "C": "citrate",
+        "D": "oxaloacetate",
+        "E": "aspartate"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 65,
+      "sourcePage": 12,
+      "answer": "D",
+      "stem": "X uses a Y to link cofactor, Z. Which one of the followings is NOT true?",
+      "options": {
+        "A": "X: Pyruvate dehydrogenase; Y: lysine residue; Z: lipoamide",
+        "B": "X: Aconitase; Y: cysteine residue; Z: iron-sulfur center",
+        "C": "X: Pyruvate carboxylase; Y: lysine residue; Z: biotin",
+        "D": "X: Acyl carrier protein; Y: cysteine residue; Z: pantothenate",
+        "E": "X: Aminotransferase; Y: lysine residue; Z: pyridoxal phosphate"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          0,
+          1
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          29,
+          30
+        ]
+      ]
+    },
+    {
+      "number": 66,
+      "sourcePage": 12,
+      "answer": "C",
+      "stem": "Which of following statements is NOT true regarding the lysozyme’s Phillips mechanism?",
+      "options": {
+        "A": "Glu 35 acts as both “general acid” and “general base” catalysis.",
+        "B": "The active site of lysozyme can take six residues of monosaccharides.",
+        "C": "The D ring of monosaccharide is distorted into boat form conformation.",
+        "D": "The oxonium ion transition state is stabilized by Asp 52.",
+        "E": "The optimal pH of this reaction is between 4 and 6."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 67,
+      "sourcePage": 12,
+      "answer": "A",
+      "stem": "Enzyme X follows Michaelis-Menten kinetics. As shown in the figure, its value of Vₘₐₓ and Kₘ can also be obtained by using Eadie-Hofstee plot. The initial reaction rate is v₀ with the substrate concentration [S]. What is the intercept on v₀/[S] axis?",
+      "options": {
+        "A": "Vₘₐₓ/Kₘ",
+        "B": "1/Kₘ",
+        "C": "Kₘ",
+        "D": "Vₘₐₓ",
+        "E": "1/Vₘₐₓ"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu112-bio-67.png"
+      ]
+    },
+    {
+      "number": 68,
+      "sourcePage": 12,
+      "answer": "D",
+      "stem": "Among 9 different molecules below, X of them can cleave disulfide bond, and Y of them can react with the amino group of L-amino acids. Therefore, X + Y = _____.\ncyanogen bromide; iodoacetate; phenylisothiocyanate; β-mercaptoethanol; performic acid; 9-fluorenylmethoxycarbonyl chloride; dithiothreitol;; guanidinium hydrochloride; urea.",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "stemUnderlines": [
+        [
+          35,
+          36
+        ],
+        [
+          76,
+          77
+        ]
+      ]
+    },
+    {
+      "number": 69,
+      "sourcePage": 13,
+      "answer": "B",
+      "stem": "How many of the followings are ketogenic amino acid in human?\nAsp; Phe; Arg; Val; His; Thr; Lys.",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 70,
+      "sourcePage": 13,
+      "answer": "C",
+      "stem": "How many items of the followings have the activity of proof-reading to reduce the error rate in biosynthesis?\nDNA polymerase; RNA polymerase II; amino-acyl tRNA synthetase; Initiation Factor-1; polyketide synthase; Elongation Factor-Tu; Klenow fragment.",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 71,
+      "sourcePage": 13,
+      "answer": "B",
+      "stem": "Which one of followings is NOT used for thymine dimer repair?",
+      "options": {
+        "A": "Daughter strand gap repair",
+        "B": "Base excision repair",
+        "C": "Nucleotide excision repair",
+        "D": "Photolyase",
+        "E": "DNA polymerase Eta (Pol η)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 72,
+      "sourcePage": 13,
+      "answer": "E",
+      "stem": "The pentose phosphate pathway of glucose oxidation produces ______.",
+      "options": {
+        "A": "coenzyme Q₁₀",
+        "B": "FADH₂",
+        "C": "glucose-1-phosphate",
+        "D": "NADH",
+        "E": "ribose-5-phosphate"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 73,
+      "sourcePage": 13,
+      "answer": "D",
+      "stem": "The thickness of endoplasmic reticulum membrane is about 37.5 Å. Which one of the followings is closest to this length?",
+      "options": {
+        "A": "alpha-helix with 10 amino acid residues long",
+        "B": "alpha-helix with 40 amino acid residues long",
+        "C": "alpha-helix with 80 amino acid residues long",
+        "D": "B-DNA with 10 base pairs long",
+        "E": "B-DNA with 40 base pairs long"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 74,
+      "sourcePage": 13,
+      "answer": "E",
+      "stem": "There are cholesterols and cholesterol esters in LDL. How and where are cholesterol esters generated in a human body?",
+      "options": {
+        "A": "Cholesterol esters are generated by lecithin: cholesterol acyltransferase in endothelial cells.",
+        "B": "Cholesterol esters are produced by lecithin: cholesterol acyltransferase in macrophages.",
+        "C": "Cholesterol esters come from the reaction between free short-chain fatty acids and cholesterols.",
+        "D": "Cholesterol esters are generated from the reaction between free long-chain fatty acids and cholesterols.",
+        "E": "Cholesterol esters are produced by lecithin: cholesterol acyltransferase in the bloodstream."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 75,
+      "sourcePage": 14,
+      "answer": "A",
+      "stem": "Okazaki fragments are ______.",
+      "options": {
+        "A": "short DNA pieces that explain how DNA is synthesized on the lagging strand",
+        "B": "short DNA pieces that explain how DNA is synthesized on the leading strand",
+        "C": "the remnants of the original strands that are dispersed in the new double stranded DNA molecules",
+        "D": "RNA primers used for DNA replication",
+        "E": "Fragments of mRNA that are processed into mature mRNA molecules"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 76,
+      "sourcePage": 14,
+      "answer": "A",
+      "stem": "Which of the followings describes the initial bond formation in the covalent intermediate in the reaction catalyzed by chymotrypsin?",
+      "options": {
+        "A": "Serine 195 and the carbonyl carbon in the peptide backbone",
+        "B": "Serine 195 and the nitrogen in the peptide backbone",
+        "C": "Histidine 57 and the carbonyl carbon in the peptide backbone",
+        "D": "Histidine 57 and the nitrogen in the peptide backbone",
+        "E": "Aspartate 102 and the carbonyl carbon in the peptide backbone"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 77,
+      "sourcePage": 14,
+      "answer": "E",
+      "stem": "Which of the following statements about farnesyl-linked proteins and glycosylphosphatidylinositol (GPI) -linked proteins is TRUE?",
+      "options": {
+        "A": "Farnesyl-linked proteins and GPI -linked proteins are randomly distributed in the plasma membrane.",
+        "B": "Farnesyl-linked proteins and GPI -linked proteins are frequently associated with the outer leaflet of the plasma membrane.",
+        "C": "Farnesyl-linked proteins and GPI -linked proteins are frequently associated with the inner leaflet of the plasma membrane.",
+        "D": "Farnesyl-linked proteins are associated with the outer leaflet of the plasma membrane, and GPI -linked proteins are frequently associated with the inner leaflet of the plasma membrane.",
+        "E": "Farnesyl-linked proteins are associated with the inner leaflet of the plasma membrane, and GPI -linked proteins are frequently associated with the outer leaflet of the plasma membrane."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 78,
+      "sourcePage": 14,
+      "answer": "B",
+      "stem": "What is an important component(s) to transport ammonia from skeletal muscles and the other tissues to the liver?",
+      "options": {
+        "A": "Albumins",
+        "B": "Alanine from skeletal muscles and glutamine from most tissues",
+        "C": "Glutamates",
+        "D": "Alanine from skeletal muscles and glutamate from most tissues",
+        "E": "Glycine from skeletal muscles and glutamate from most tissues"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 79,
+      "sourcePage": 15,
+      "answer": "A",
+      "stem": "Which statement about energy metabolism in patients with type I diabetes mellitus and poor blood glucose control is NOT true?",
+      "options": {
+        "A": "Ketone bodies are mainly derived from the metabolism of glucose-produced acetyl-CoA.",
+        "B": "Ketone bodies can replace glucose as a cellular energy source.",
+        "C": "Intermediate products of the Krebs cycle, such as oxaloacetate, are used in gluconeogenesis, leading to an increase in blood glucose.",
+        "D": "Due to the lack of oxaloacetate, acetyl-CoA cannot enter the Krebs cycle, resulting in its conversion into ketone bodies.",
+        "E": "Fatty acids are converted into ketone bodies as an alternative energy source in the absence of glucose."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 80,
+      "sourcePage": 15,
+      "answer": "C",
+      "stem": "A young boy is unusually tall and presents with joint laxity and retinal detachment. Examination reveals a mutation in the tripeptide repeat of type II collagen, affecting its quaternary structure. Which amino acid is most likely affected by this mutation?",
+      "options": {
+        "A": "hydroxylysine",
+        "B": "hydroxyproline",
+        "C": "glycine",
+        "D": "tryptophan",
+        "E": "proline"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 81,
+      "sourcePage": 15,
+      "answer": "A",
+      "stem": "How is DNA recombination achieved during meiosis?",
+      "options": {
+        "A": "Double-strand break recombination",
+        "B": "Single-strand break recombination",
+        "C": "Telomere recombination",
+        "D": "Centromere recombination",
+        "E": "Homologous recombination"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 82,
+      "sourcePage": 15,
+      "answer": "C",
+      "stem": "What is the main pharmacological action of benzoate and phenylbutyrate, which are used to treat urea cycle disorders?",
+      "options": {
+        "A": "It provides intermediates required for the urea cycle to enhance the efficiency of the entire urea cycle.",
+        "B": "It acts as allosteric activators of carbamoyl phosphate synthase I to enhance the efficiency of the urea cycle.",
+        "C": "Their metabolites combine with glycine and glutamine, respectively, to form derivatives that are excreted, reducing the burden on the urea cycle.",
+        "D": "It promotes the synthesis of arginine to prevent arginine deficiency.",
+        "E": "It increases the activity of ornithine transcarbamylase to facilitate urea synthesis."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 83,
+      "sourcePage": 15,
+      "answer": "E",
+      "stem": "Which statement about the chain elongation of vertebrate fatty acids is NOT true?",
+      "options": {
+        "A": "It occurs on the endoplasmic reticulum.",
+        "B": "It utilizes malonyl-CoA as a substrate.",
+        "C": "It elongates palmitoyl-CoA to stearoyl-CoA.",
+        "D": "It gives a saturated fatty acyl-CoA two carbons longer than the original substrate.",
+        "E": "It occurs in the cytoplasm."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 84,
+      "sourcePage": 16,
+      "answer": "E",
+      "stem": "P53 ______.",
+      "options": {
+        "A": "belongs to oncogene",
+        "B": "regulates the activity of E2F transcription factor",
+        "C": "cannot interact with DNA",
+        "D": "repairs DNA damage directly",
+        "E": "acts as a transcription factor to regulate cell cycle"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 85,
+      "sourcePage": 16,
+      "answer": "C",
+      "stem": "Retinoid acid ______.",
+      "options": {
+        "A": "can be converted to retinal in the body",
+        "B": "participates in the synthesis of β-carotene",
+        "C": "combines with nuclear receptor that binds to specific DNA sequence",
+        "D": "can replace vitamin A in the diet",
+        "E": "acts as a chaperone at post-translational modification"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 86,
+      "sourcePage": 16,
+      "answer": "D",
+      "stem": "What type of DNA will be formed if a DNA segment has one all-pyrimidine strand and one all -purine strand?",
+      "options": {
+        "A": "A-DNA formation",
+        "B": "B-DNA formation",
+        "C": "G-Quadruplexes",
+        "D": "H-DNA formation",
+        "E": "Z-DNA formation"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 87,
+      "sourcePage": 16,
+      "answer": "D",
+      "stem": "How many of the following molecules act as second messengers?\nGTP; calcium ion; cGMP; cAMP; inositol-1,4,5-triphosphate; diacylglycerol; ATP; insulin",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "6",
+        "D": "5",
+        "E": "4"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 88,
+      "sourcePage": 16,
+      "answer": "A",
+      "stem": "Which of the following endogenous DNA-damaging reactions occurs most frequently in cells?",
+      "options": {
+        "A": "depurination",
+        "B": "ROS oxidation",
+        "C": "methylation",
+        "D": "deamination",
+        "E": "depyrimidination"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 89,
+      "sourcePage": 16,
+      "answer": "B",
+      "stem": "How many pairs in the following are TRUE?\n• Iron-sulfur protein – electron flow from FMNH₂ to coenzyme Q\n• Coenzyme Q – lipid soluble electron carrier\n• Cytochrome c – accepts electrons from complex IV\n• Flavin mononucleotide – accepts electron from NADH in complex I\n• Q cycle – funnels electrons from a 2-electron carrier to a 1-electron carrier\n• Catalase – converts reactive oxygen species into hydrogen peroxide\n• Proton-motive force – hydrolysis of ATP",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 90,
+      "sourcePage": 17,
+      "answer": "B",
+      "stem": "The coupling oxidative phosphorylation means the joint of two reactions including\n① glucose + ATP → pyruvate + ADP + Pᵢ\n② NADH + 1/2 O₂ + H⁺ → H₂O + NAD⁺\n③ ADP + Pᵢ + H⁺ → ATP + H₂O\n④ oxaloacetate + NADH → NAD⁺ + malate + H⁺",
+      "options": {
+        "A": "①③",
+        "B": "②③",
+        "C": "①④",
+        "D": "②④",
+        "E": "③④"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

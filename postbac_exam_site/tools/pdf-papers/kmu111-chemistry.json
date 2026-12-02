@@ -1,0 +1,1513 @@
+{
+  "year": "111",
+  "school": "高醫",
+  "subject": "化學",
+  "sourceFile": "111年/高醫/化學.pdf",
+  "answerFile": "111年/高醫/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "answer": "C",
+      "stem": "1.25 × 0.25 + 1.222 = ______.",
+      "options": {
+        "A": "1.5345",
+        "B": "1.535",
+        "C": "1.53",
+        "D": "1.5",
+        "E": "2"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "answer": "E",
+      "stem": "Over a short interval near time t = 0 the coordinate of a bicycle in meters is given by x(t) = 12 t – 4t³, where t is in seconds. At the end of 1 s, what is the acceleration of the bicycle?",
+      "options": {
+        "A": "23 m/s²",
+        "B": "15 m/s²",
+        "C": "-4 m/s²",
+        "D": "-12 m/s²",
+        "E": "-24 m/s²"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "answer": "D",
+      "stem": "A 8000-N trunk is pushed along a level road by two men who apply a total forward force of 1000 N. Neglecting friction, what is the acceleration of the trunk? (Gravitational acceleration g = 10 m/s²)",
+      "options": {
+        "A": "0.0125 m/s²",
+        "B": "0.125 m/s²",
+        "C": "0.8 m/s²",
+        "D": "1.25 m/s²",
+        "E": "8 m/s²"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "answer": "E",
+      "stem": "An incompressible fluid of density ρ is in a bucket on the elevator floor accelerating upward with acceleration a. What is the pressure difference between two points in the fluid separated by a vertical distance Δh? (Gravitational acceleration is g)",
+      "options": {
+        "A": "ρaΔh",
+        "B": "ρgΔh",
+        "C": "ρgaΔh",
+        "D": "ρ(g – a)Δh",
+        "E": "ρ(g + a)Δh"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "sourcePage": 2,
+      "answer": "C",
+      "stem": "The figure shows a standing wave pattern in a string. What is the wavelength of one of the component traveling waves?",
+      "options": {
+        "A": "10 cm",
+        "B": "20 cm",
+        "C": "40 cm",
+        "D": "60 cm",
+        "E": "120 cm"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-05.png"
+      ]
+    },
+    {
+      "number": 6,
+      "sourcePage": 2,
+      "answer": "A",
+      "stem": "The figure shows four situations in which a source of sound S and a detector D are either moving or stationary. The arrows indicate the directions of motion. The speeds (when not zero) are all the same. (Note that the detector in situation ③ is stationary). Rank the situations according to the apparent frequency of the source, lowest to highest.",
+      "options": {
+        "A": "①,②,③,④",
+        "B": "④,③,②,①",
+        "C": "①,③,②,④",
+        "D": "②,①,④,③",
+        "E": "②,①,③,④"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-06.png"
+      ]
+    },
+    {
+      "number": 7,
+      "sourcePage": 2,
+      "answer": "B",
+      "stem": "What is the deterministic factor of a sound wave for the sound pitch?",
+      "options": {
+        "A": "amplitude",
+        "B": "frequency",
+        "C": "phase",
+        "D": "speed",
+        "E": "intensity"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 3,
+      "answer": "B",
+      "stem": "A sample of an ideal gas is taken through the cyclic process abca shown in the figure. The scale of the vertical axis is set by pb = 15 kPa and pac = 5 kPa. At point a, T = 200 K. What is the temperature of the gas at point c?",
+      "options": {
+        "A": "400 K",
+        "B": "600 K",
+        "C": "1419 K",
+        "D": "1800 K",
+        "E": "4258 K"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-08.png"
+      ]
+    },
+    {
+      "number": 9,
+      "sourcePage": 3,
+      "answer": "A",
+      "stem": "An engine does 15 kJ of work while exhausting 37 kJ to a cold reservoir. What is the efficiency of the engine?",
+      "options": {
+        "A": "28.8 %",
+        "B": "38.8 %",
+        "C": "68.8 %",
+        "D": "88.8 %",
+        "E": "98.8 %"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "sourcePage": 3,
+      "answer": "A",
+      "stem": "The point P lies along the perpendicular bisector of the line connecting two long straight wires S and T that are perpendicular to the page. A set of directions A through H is shown next to the figure. When the two equal currents in the wires are directed up out of the page, the direction of the magnetic field at P is closest to the direction of ______.",
+      "options": {
+        "A": "A",
+        "B": "E",
+        "C": "F",
+        "D": "G",
+        "E": "H"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-10.png"
+      ]
+    },
+    {
+      "number": 11,
+      "sourcePage": 3,
+      "answer": "B",
+      "stem": "Consider radio waves (r), visible light (v), infrared (i), X-rays (x), and ultraviolet (u). In order of increasing frequency, they are ______.",
+      "options": {
+        "A": "r, v, i, x, u",
+        "B": "r, i, v, u, x",
+        "C": "i, r, v, u, x",
+        "D": "x, u, v, i, r",
+        "E": "r, i, v, x, u"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 3,
+      "answer": "D",
+      "stem": "An erect object is in front of a convex mirror a distance greater than the focal length. The image is ______.",
+      "options": {
+        "A": "real, inverted, and smaller than the object",
+        "B": "virtual, inverted, and larger than the object",
+        "C": "real, inverted, and larger than the object",
+        "D": "virtual, erect, and smaller than the object",
+        "E": "real, erect, and larger than the object"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 4,
+      "answer": "E",
+      "stem": "The major physics principle that supports endoscope is ______.",
+      "options": {
+        "A": "refraction of light",
+        "B": "diffraction of light",
+        "C": "interference of light",
+        "D": "scattering of light",
+        "E": "total internal reflection of light"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 4,
+      "answer": "C",
+      "stem": "If we increase the wavelength of the light that falls on the metal in a photoelectric-effect experiment, which of the following will happen?",
+      "options": {
+        "A": "The work function of the metal increases.",
+        "B": "The cutoff frequency decreases.",
+        "C": "The stopping potential decreases.",
+        "D": "The time delay of the emission of photoelectron increases.",
+        "E": "All of the above."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 4,
+      "answer": "D",
+      "stem": "For the particles listed below with the same kinetic energy, which has the shortest wavelength?",
+      "options": {
+        "A": "electron",
+        "B": "positron",
+        "C": "proton",
+        "D": "α particle",
+        "E": "neutron"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 4,
+      "answer": "B",
+      "stem": "In the given reaction coordinate diagram, how many intermediate(s) is/are presented?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "4"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-16.png"
+      ]
+    },
+    {
+      "number": 17,
+      "sourcePage": 4,
+      "answer": "B",
+      "stem": "How many nanometers is equal to 7.6 meters?",
+      "options": {
+        "A": "76 × 10⁷",
+        "B": "76 × 10⁸",
+        "C": "76 × 10⁹",
+        "D": "76 × 10⁻⁸",
+        "E": "76 × 10⁻⁹"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 4,
+      "answer": "C",
+      "stem": "A specific type of nucleus has a half-life of 40 min. How long is required for 80% of the nuclides to decompose? (ln2 = 0.693; ln0.2 = -1.609)",
+      "options": {
+        "A": "80 min",
+        "B": "85 min",
+        "C": "95 min",
+        "D": "102 min",
+        "E": "120 min"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 4,
+      "answer": "A",
+      "stem": "Which of the following ionic compounds has the largest lattice energy (i.e., the lattice energy most favorable to a stable lattice)?",
+      "options": {
+        "A": "MgO",
+        "B": "CaO",
+        "C": "Li₂O",
+        "D": "Na₂O",
+        "E": "K₂O"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 4,
+      "answer": "D",
+      "stem": "Determine the hybridization of Cl in ClF₂⁻.",
+      "options": {
+        "A": "sp",
+        "B": "sp²",
+        "C": "sp³",
+        "D": "dsp³",
+        "E": "d2sp³"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 5,
+      "answer": "A",
+      "stem": "Determine, respectively, the proper formulas for sodium tetrachloroaluminate(III) and sodium tetrachlorocobaltate(II).",
+      "options": {
+        "A": "Na(AlCl₄); Na₂(CoCl₄)",
+        "B": "Na(AlCl₄); Na(CoCl₄)",
+        "C": "Na₂(AlCl₄); Na(CoCl₄)",
+        "D": "Na₂(AlCl₄); Na₂(CoCl₄)",
+        "E": "Na₃(AlCl₄); Na₂(CoCl₄)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 5,
+      "answer": "D",
+      "stem": "What is the sum of all coefficients when the following equation is balanced? NH₃(g) + O₂(g) → NO₂(g) + H₂O(g)",
+      "options": {
+        "A": "6",
+        "B": "14",
+        "C": "17",
+        "D": "21",
+        "E": "23"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 5,
+      "answer": "C",
+      "stem": "A compound is composed of element X and hydrogen. A mass analysis shows the compound contains 82.35% of X, with three times as many hydrogen atoms as X atoms per molecule. Which element is X? (atomic mass: B = 10.81, C = 12.01, N = 14.01, Al = 26.98, P = 30.97)",
+      "options": {
+        "A": "B",
+        "B": "C",
+        "C": "N",
+        "D": "Al",
+        "E": "P"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 5,
+      "answer": "D",
+      "stem": "Which of the following statements is incorrect?",
+      "options": {
+        "A": "Heteronuclear linear molecules can have a net dipole moment.",
+        "B": "A molecular dipormenant is the dipole moment of the molecular taken as a whole.",
+        "C": "Ionic bonding results from the transfer of electrons from one atom to another.",
+        "D": "A molecule with polar bonds must be polar.",
+        "E": "The distribution of electrons in a polar bond is closer to the more electronegative element."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 5,
+      "answer": "E",
+      "stem": "Regarding to the concept of reduction and oxidation, which of the following statements is true?",
+      "options": {
+        "A": "All chemical changes is accompanied by reduction and oxidation.",
+        "B": "When the atom is oxidized, the size becomes larger.",
+        "C": "The oxidizing agent is electron donor.",
+        "D": "Reduction and oxidation can occur independently of each other.",
+        "E": "Reduction and oxidation describe the gain and loss of electron(s), respectively."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 5,
+      "answer": "E",
+      "stem": "You have immersed electrodes of a light bulb in a solution of H₂SO₄ such that the light bulb is on. You add a dilute solution and the bulb grows dim. Which of the following molecule could be in the solution?",
+      "options": {
+        "A": "Cu(NO₃)₂",
+        "B": "K₂SO₄",
+        "C": "NaNO₃",
+        "D": "ZnCl₂",
+        "E": "Pb(NO₃)₂"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 27,
+      "sourcePage": 5,
+      "answer": "A",
+      "stem": "Which of the following anions is the most basic?",
+      "options": {
+        "A": "ClO⁻",
+        "B": "ClO₂⁻",
+        "C": "ClO₃⁻",
+        "D": "ClO₄⁻",
+        "E": "Cl⁻"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "sourcePage": 5,
+      "answer": "A",
+      "stem": "Which of the following element or ions is the largest in size?",
+      "options": {
+        "A": "O²⁻",
+        "B": "F⁻",
+        "C": "Ne",
+        "D": "Na⁺",
+        "E": "Mg²⁺"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 5,
+      "answer": "D",
+      "stem": "Which of the following molecules has the largest dipole moment?",
+      "options": {
+        "A": "CO₂",
+        "B": "Cl₂",
+        "C": "XeF₄",
+        "D": "SF₄",
+        "E": "BF₃"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "sourcePage": 6,
+      "answer": "E",
+      "stem": "I. The hybridization of boron in BF₃ is sp³.\nII. The molecule of I₃⁻ is polar.\nIII. The bond order of N₂ molecule is two.\nIV. The molecule of HCN has one pi bond and two sigma bonds.\nWhich is true?",
+      "options": {
+        "A": "All four statements are correct.",
+        "B": "II is incorrect.",
+        "C": "I and IV are incorrect.",
+        "D": "II and III are incorrect.",
+        "E": "All four statements are incorrect."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "sourcePage": 6,
+      "answer": "D",
+      "stem": "The velocities of drivers A and B are shown as functions of time in the figure below. Driver B starts her car at the instant driver A passes her. At which moment on the graph are drivers A and B side by side?",
+      "options": {
+        "A": "0 s, 2 s",
+        "B": "0 s, 4 s",
+        "C": "2 s, 4 s",
+        "D": "2 s, 6 s",
+        "E": "4 s, 6 s"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-31.png"
+      ]
+    },
+    {
+      "number": 32,
+      "sourcePage": 6,
+      "answer": "B",
+      "stem": "A uniform cord has the mass per unit length λ and it is arranged as that shown in the figure. Here the tension is maintained by suspending an object of mass M from one end. What is the speed of a pulse on the cord if the tension force is not affected by the mass of the cord? (Gravitational acceleration is g)",
+      "options": {
+        "A": "v = √(Mg/(2λ))",
+        "B": "v = √(Mg/λ)",
+        "C": "v = 3√(Mg/λ)",
+        "D": "v = 2√(Mg/λ)",
+        "E": "v = π√(Mg/λ)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-32.png"
+      ]
+    },
+    {
+      "number": 33,
+      "sourcePage": 7,
+      "answer": "D",
+      "stem": "As shown in figures (a) and (b), a constant force F is applied to the two contact blocks in both cases. In figure (a), block A pushes against block B with a 20 N force directed horizontally to the right. In figure (b), block A pushes against block B with a 10 N force directed horizontally to the left. The total mass of two blocks is 12 kg. Which of the following statement is correct? (Gravitational acceleration g = 10 m/s²)",
+      "options": {
+        "A": "The magnitude of F is 20 N.",
+        "B": "The mass ratio between block A and B is 2.",
+        "C": "The acceleration in (a) is 1.5 m/s².",
+        "D": "The acceleration in (b) is 2.5 m/s².",
+        "E": "The mass of block A is 8 kg."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-33.png"
+      ]
+    },
+    {
+      "number": 34,
+      "sourcePage": 7,
+      "answer": "E",
+      "stem": "A force of F⃗ = 3x²î + 4yĵ acts on a particle, changing only the kinetic energy of the particle. How much work is done on the particle as it moves from (2, 3) to (3, 0)?",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "3",
+        "D": "2",
+        "E": "1"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 35,
+      "sourcePage": 7,
+      "answer": "E",
+      "stem": "A block of mass 2 kg on a table is pushed by a force of 20 N directed with an angle of 30° downward from the horizontal as shown in the figure. The kinetic frictional coefficient is 0.2. What is the work done by the frictional force after traveling 10 m long? (Gravitational acceleration g = 10 m/s²)",
+      "options": {
+        "A": "10 J",
+        "B": "30 J",
+        "C": "40 J",
+        "D": "50 J",
+        "E": "60 J"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-35.png"
+      ]
+    },
+    {
+      "number": 36,
+      "sourcePage": 7,
+      "answer": "A",
+      "stem": "A bullet is hitting and getting stuck in a wood cube, which is sitting on a frictionless table. For this bullet-wood system, which item is not conserved before and after the collision event?",
+      "options": {
+        "A": "total kinetic energy",
+        "B": "total linear momentum",
+        "C": "total angular momentum",
+        "D": "total mass",
+        "E": "None of the above."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 37,
+      "sourcePage": 8,
+      "answer": "E",
+      "stem": "An estimated force-time curve for a baseball struck by a bat is shown in the figure. From this curve, determine the average force exerted on the ball.",
+      "options": {
+        "A": "3 kN",
+        "B": "5 kN",
+        "C": "6 kN",
+        "D": "7 kN",
+        "E": "9 kN"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-37.png"
+      ]
+    },
+    {
+      "number": 38,
+      "sourcePage": 8,
+      "answer": "C",
+      "stem": "A ball of mass m is released from a height of H. What is its speed when it is at a height of y? (Gravitational acceleration is g)",
+      "options": {
+        "A": "√(gH)",
+        "B": "2√(gy)",
+        "C": "√[2g(H − y)]",
+        "D": "√[g(H − y)]",
+        "E": "√(2gy)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "sourcePage": 8,
+      "answer": "A",
+      "stem": "A wheel of radius R and moment of inertia I is mounted on a frictionless horizontal axle as shown in the figure. A light cord wrapped around the wheel supports an object of mass m. What is the linear acceleration of the object? (Gravitational acceleration is g)",
+      "options": {
+        "A": "a = mg/(m + I/R²)",
+        "B": "a = mg/[m + I/(2R²)]",
+        "C": "a = mg/(m + 2I/R²)",
+        "D": "a = mg/(2m + I/R²)",
+        "E": "a = 2mg/[3(m + I/R²)]"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-39.png"
+      ]
+    },
+    {
+      "number": 40,
+      "sourcePage": 8,
+      "answer": "E",
+      "stem": "A block with a speaker bolted to it is connected to a spring having spring constant k = 20 N/m as shown in figure. The total mass of the block and speaker is 5 kg, and the amplitude of this unit’s motion is 0.5 m. The speaker emits sound waves of frequency 440 Hz. Determine the highest frequency heard by the person to the right of the speaker. (Assume that the speed of sound is 343 m/s)",
+      "options": {
+        "A": "481 Hz",
+        "B": "471 Hz",
+        "C": "461 Hz",
+        "D": "451 Hz",
+        "E": "441 Hz"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-40.png"
+      ]
+    },
+    {
+      "number": 41,
+      "sourcePage": 9,
+      "answer": "D",
+      "stem": "A wire of length L, Young’s modulus Y, and cross-sectional area A is stretched elastically by an amount ∆L. It behaves as a spring by using the Hooke’s law. What is the work done in stretching the wire by an amount ∆L?",
+      "options": {
+        "A": "(YA/L²)(ΔL)²",
+        "B": "(1/2)(YA/L²)(ΔL)²",
+        "C": "(1/2)(Y/L²)(ΔL)²",
+        "D": "(1/2)(YA/L)(ΔL)²",
+        "E": "(YA/L)ΔL"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "sourcePage": 9,
+      "answer": "A",
+      "stem": "A balloon filled with air is pulled into a tank of water at room temperature. As the balloon sinks, the air pressure inside the balloon ______.",
+      "options": {
+        "A": "increases",
+        "B": "remains the same",
+        "C": "decreases",
+        "D": "increases then decreases",
+        "E": "decreases then increases"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "sourcePage": 9,
+      "answer": "A",
+      "stem": "Ethanol of density ρₑ flows smoothly through a horizontal pipe that tapers in cross-sectional area from A₁ to A₂ (A₁ = 2A₂) as shown in the figure. The pressure difference between the wide and narrow sections of pipe is ∆P. What is the volume flow rate of the ethanol?",
+      "options": {
+        "A": "A₁√[2ΔP/(3ρₑ)]",
+        "B": "A₁√(ΔP/ρₑ)",
+        "C": "A₁√[ΔP/(3ρₑ)]",
+        "D": "A₁ΔP/ρₑ",
+        "E": "A₁ΔP/(3ρₑ)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-43.png"
+      ]
+    },
+    {
+      "number": 44,
+      "sourcePage": 9,
+      "answer": "C",
+      "stem": "An ideal monoatomic gas of one mole is at pressure P, volume V, and temperature T. The gas is heated at constant volume to 2T. Then the gas is allowed to expand at constant temperature to 2V. Finally, the gas cools at constant pressure to T. What is the net entropy change for this ideal gas? (The ideal gas constant is R)",
+      "options": {
+        "A": "R ln 2",
+        "B": "−R ln 2",
+        "C": "0",
+        "D": "R ln 4",
+        "E": "not calculatable by the above information"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 45,
+      "sourcePage": 9,
+      "answer": "C",
+      "stem": "The figure shows a closed cycle for a gas. From c to b, 60 J is transferred from the gas as heat. From b to a, 100 J is transferred from the gas as heat, and the magnitude of the work done by the gas is 80 J. From a to c, 400 J is transferred to the gas as heat. What is the work done by the gas from a to c?",
+      "options": {
+        "A": "-240 J",
+        "B": "240 J",
+        "C": "320 J",
+        "D": "-320J",
+        "E": "-160 J"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-45.png"
+      ]
+    },
+    {
+      "number": 46,
+      "sourcePage": 10,
+      "answer": "E",
+      "stem": "A quantity of an ideal gas is compressed to half its initial volume. The process may be adiabatic, isothermal or occurring at isobaric. Rank those three processes in order of the work required of an external agent, least to greatest.",
+      "options": {
+        "A": "adiabatic, isothermal, isobaric",
+        "B": "adiabatic, isobaric, isothermal",
+        "C": "isothermal, adiabatic, isobaric",
+        "D": "isobaric, adiabatic, isothermal",
+        "E": "isobaric, isothermal, adiabatic"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 47,
+      "sourcePage": 10,
+      "answer": "B",
+      "stem": "An ideal parallel-plate capacitor connected to a battery of voltage V₀, it has charge of magnitude Q₀ on its plates. The plates are pulled apart to a separation from d to 2d while the capacitor remains connected to the battery. After the plates are 2 d apart, what are the magnitude of the charge on the plates and the potential difference between them?",
+      "options": {
+        "A": "0.5 Q₀, 0.5 V₀",
+        "B": "0.5 Q₀, V₀",
+        "C": "Q₀, V₀",
+        "D": "2Q0, V₀",
+        "E": "2Q0, 2 V₀"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "sourcePage": 10,
+      "answer": "B",
+      "stem": "A group of identical capacitors is connected first in series and then in parallel. The combined capacitance in parallel is 100 times larger than for the series connection. How many capacitors are in the group?",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "50",
+        "D": "100",
+        "E": "200"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "sourcePage": 10,
+      "answer": "C",
+      "stem": "A cylinder contains n mol of helium gas (ideal monatomic gas) at a temperature of 300 K. The universal gas constant is R ( R = NAkB ), where NA is Avogadro’ number and kB is Boltzmann’s constant. If the gas is heated at constant pressure, how much energy must be transferred by heat to the gas after it is heated to 500 K?",
+      "options": {
+        "A": "200nR",
+        "B": "300nR",
+        "C": "500nR",
+        "D": "800nR",
+        "E": "1000nR"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "sourcePage": 10,
+      "answer": "A",
+      "stem": "The switch is connected to position a for a long time interval as shown in the figure. At t = 0, the switch is thrown to position b. After this time, what are the frequency of oscillation of the LC circuit?",
+      "options": {
+        "A": "159 Hz",
+        "B": "359 Hz",
+        "C": "559 Hz",
+        "D": "759 Hz",
+        "E": "959 Hz"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-50.png"
+      ]
+    },
+    {
+      "number": 51,
+      "sourcePage": 10,
+      "answer": "C",
+      "stem": "An infinite long wire is charged uniformly with line charge density λ. What is the electric field at a point with a distance y from the stick? (Electric constant is ε0)",
+      "options": {
+        "A": "λ/(ε₀y)",
+        "B": "λ/(πε₀y)",
+        "C": "λ/(2πε₀y)",
+        "D": "λ/ε₀",
+        "E": "2λ/ε₀"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 52,
+      "sourcePage": 11,
+      "answer": "D",
+      "stem": "A charge +q is at the position a and a second charge – q is placed at – a as shown in the figure. What is the limiting form of the electric field for x ≫ a? (Coulomb’s constant is ke )",
+      "options": {
+        "A": "kₑqa/x²",
+        "B": "4kₑqa/x²",
+        "C": "kₑqa/x³",
+        "D": "4kₑqa/x³",
+        "E": "2kₑqa/x³"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-52.png"
+      ]
+    },
+    {
+      "number": 53,
+      "sourcePage": 11,
+      "answer": "C",
+      "stem": "A 30-turn circular coil of radius 1 m and resistance 1 Ω is placed in a magnetic field directed perpendicular to the plane of the coil. The magnitude of the magnetic field varies in time according to the expression B = 0.1 t + 0.04 t², where B is in tesla and t is in second. Calculate the induced emf in the coil at t = 5 s.",
+      "options": {
+        "A": "27 V",
+        "B": "37 V",
+        "C": "47 V",
+        "D": "57 V",
+        "E": "67 V"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 54,
+      "sourcePage": 11,
+      "answer": "C",
+      "stem": "Electric currents I₁ and I₂ are flowing through two parallel electric wires which are separated apart by a distance R. What is the force per unit length between the two parallel wires? (Magnetic constant is μ0)",
+      "options": {
+        "A": "μ₀I₁/(2πR)",
+        "B": "μ₀I₂/(πR)",
+        "C": "μ₀I₁I₂/(2πR)",
+        "D": "μ₀I₁I₂/(πR)",
+        "E": "2μ₀I₁I₂/(πR)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 55,
+      "sourcePage": 11,
+      "answer": "E",
+      "stem": "While you are under water in a pool, you look up and see objects above water in a circle of light with a radius R. The rest of your vision is the color of the sides of the pool. Assume that the index of refraction of air is 1 and that of water is n. How deep are you in the pool?",
+      "options": {
+        "A": "R√(n − 1)",
+        "B": "R/n",
+        "C": "R/√(n² − 1)",
+        "D": "Rn",
+        "E": "R√(n² − 1)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 56,
+      "sourcePage": 11,
+      "answer": "A",
+      "stem": "The pupil of a cat’s eye narrows to a vertical slit of width 0.5 mm in daylight. Assume the average wavelength of the light is 500 nm. What is the angular resolution for horizontally separated mice?",
+      "options": {
+        "A": "1.0 × 10⁻³ rad",
+        "B": "2.0 × 10⁻³ rad",
+        "C": "2.5 × 10⁻³ rad",
+        "D": "3.0 × 10⁻³ rad",
+        "E": "3.5 × 10⁻³ rad"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 57,
+      "sourcePage": 11,
+      "answer": "C",
+      "stem": "The focal length of a spherical, concave mirror is 8 cm. An object is placed at a distance of 24 cm in front of the mirror. How fast does the image move if the object starts to move at speed vp toward the concave mirror?",
+      "options": {
+        "A": "vp",
+        "B": "0.50 vp",
+        "C": "0.25 vp",
+        "D": "0.20 vp",
+        "E": "0.18 vp"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 58,
+      "sourcePage": 12,
+      "answer": "B",
+      "stem": "In a lecture demonstration of single-slit diffraction, a laser beam of wavelength λ passes through a vertical slit of a wide a and hits a screen at a distance of L away. What is the width of the central diffraction maximum on the screen?",
+      "options": {
+        "A": "Lλ/a",
+        "B": "2Lλ/a",
+        "C": "4Lλ/a",
+        "D": "3La/λ",
+        "E": "La/λ"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 59,
+      "sourcePage": 12,
+      "answer": "A",
+      "stem": "An AC voltage source is connected to a capacitor. There is a phase difference between the voltage across the capacitor and the current passing it. Which of the following statement is correct?",
+      "options": {
+        "A": "The phase of the current leads the voltage by π /2.",
+        "B": "The phase of the current leads the voltage by π /4.",
+        "C": "The phase of the current lags the voltage by π /2.",
+        "D": "The phase of the current lags the voltage by π /4.",
+        "E": "None of the above."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 60,
+      "sourcePage": 12,
+      "answer": "B",
+      "stem": "MRI machine probes the concentration distribution of water molecules by detecting the magnetic resonance between the nucleus of hydrogen atoms, placed in a strong static magnetic field B, and a small alternating magnetic field of frequency f. If B is 2T and the z-component of the proton magnetic moment is 1.4 × 10⁻²⁶ J/T. What is the frequency f of the alternating magnetic field? (Plank constant is 6.6 × 10⁻³⁴ J/s)",
+      "options": {
+        "A": "43 MHz",
+        "B": "85 MHz",
+        "C": "170 MHz",
+        "D": "340 MHz",
+        "E": "680 MHz"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 61,
+      "sourcePage": 12,
+      "answer": "A",
+      "stem": "When a certain atom emits a photon of light at 232 nm, what is the frequency of this light?",
+      "options": {
+        "A": "1.29 × 10¹⁵ s⁻¹",
+        "B": "1.15 × 10¹⁵ s⁻¹",
+        "C": "1.15 × 10⁻¹⁵ s⁻¹",
+        "D": "76.7 s⁻¹",
+        "E": "None of the above."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 62,
+      "sourcePage": 12,
+      "answer": "B",
+      "stem": "Given a cylinder of fixed volume filled with 1 mol of argon gas, which of the following is correct? (Assume all gases obey the ideal gas law.)",
+      "options": {
+        "A": "If the temperature of the cylinder is changed from 25°C to 50°C, the pressure inside the cylinder will remain the same.",
+        "B": "If a second mole of argon is added to the cylinder, the ratio of T/P would decrease.",
+        "C": "A cylinder of identical volume filled with the same pressure of helium must contain more atoms of gas, because helium has a smaller atomic radius than argon.",
+        "D": "Two of the above.",
+        "E": "None of the above."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 63,
+      "sourcePage": 13,
+      "answer": "E",
+      "stem": "Which of the following statements is true?",
+      "options": {
+        "A": "The energy of electromagnetic radiation increases as its frequency decreases.",
+        "B": "An electron in the n = 4 state in the hydrogen atom can go to the n = 2 state by absorbing electromagnetic radiation at the appropriate frequency.",
+        "C": "The frequency and wavelength of electromagnetic radiation are proportional to each other.",
+        "D": "The energy of an atom is increased when electromagnetic radiation is emitted from it.",
+        "E": "An excited atom can return to its ground state by emitting electromagnetic radiation."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 64,
+      "sourcePage": 13,
+      "answer": "A",
+      "stem": "What is the hybridization of the central carbon atom of allene (H₂C=C=CH₂)?",
+      "options": {
+        "A": "sp",
+        "B": "sp²",
+        "C": "sp³",
+        "D": "dsp³",
+        "E": "d2sp³"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 65,
+      "sourcePage": 13,
+      "answer": "B",
+      "stem": "How many of the following molecules have all of their atoms in the same plane? H₂C=CH₂, H₂C=C=CH₂, CH₃COCH₃, NH₃, CO₂, BeCl₂",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 66,
+      "sourcePage": 13,
+      "answer": "E",
+      "stem": "Which of these species, O₂⁻, O₂, and O₂⁺, should be paramagnetic?",
+      "options": {
+        "A": "O₂⁺ and O₂⁻",
+        "B": "O₂⁺ and O₂",
+        "C": "O₂ and O₂⁻",
+        "D": "only O₂",
+        "E": "All three are paramagnetic."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 67,
+      "sourcePage": 13,
+      "answer": "A",
+      "stem": "Based on the molecular orbital theory, which of the following molecules has the strongest bond?",
+      "options": {
+        "A": "NO⁺",
+        "B": "NO",
+        "C": "NO⁻",
+        "D": "NO²⁻",
+        "E": "All the above molecules have the same bond strength."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 68,
+      "sourcePage": 13,
+      "answer": "E",
+      "stem": "Which of the following molecules has the smallest bond angle?",
+      "options": {
+        "A": "CH₄",
+        "B": "SiH₄",
+        "C": "NH₃",
+        "D": "H₂O",
+        "E": "H₂S"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 69,
+      "sourcePage": 13,
+      "answer": "D",
+      "stem": "Which of the following statements is false?",
+      "options": {
+        "A": "The layering in a hexagonal closest-packed structure is aba.",
+        "B": "A body-centered cubic unit cell has two atoms per unit cell.",
+        "C": "For unit cells having the same edge length, a simple cubic structure would have a smaller density than a body-centered cube.",
+        "D": "The size of tetrahedral hole is always larger than the size of octahedral hole.",
+        "E": "Atoms in a solid, consisting of only one element would have six nearest neighbors if the crystal structure was a simple cubic array."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 70,
+      "sourcePage": 14,
+      "answer": "C",
+      "stem": "Rank the following compounds in the order from the highest boiling point to the lowest boiling point. (a) C₂H₅OC₂H₅ (b) CH₃OH (c) HCONH₂ (d) HCOOH",
+      "options": {
+        "A": "(b) > (a) > (c) > (d)",
+        "B": "(b) > (a) > (d) > (c)",
+        "C": "(c) > (d) > (b) > (a)",
+        "D": "(d) > (c) > (b) > (a)",
+        "E": "(b) > (d) > (a) > (c)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 71,
+      "sourcePage": 14,
+      "answer": "D",
+      "stem": "The reaction “A + 2B → 2 C” exhibits the rate law as following: Rate = k [A][B]²\nWhich of the following mechanisms could be consistent with this rate law?",
+      "options": {
+        "A": "A + 2B → D (fast), D → 2 C (slow)",
+        "B": "2B → D (fast), D + A → 2 C (slow)",
+        "C": "2B → D (slow), A + D → E (fast), E → 2 C (fast)",
+        "D": "A + B ⇌ D (fast equilibrium), B + D → 2 C (slow)",
+        "E": "B ⇌ 2 D (fast equilibrium), D + A → C (slow)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 72,
+      "sourcePage": 14,
+      "answer": "D",
+      "stem": "Consider the following reaction: N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), equilibrium constant (K) = 6.0 × 10⁻² M⁻² at 500 °C. Predict the reaction direction of the following cases:\na. [N₂] = 1.00 × 10⁻² M; [H₂] = 3.00 × 10⁻² M; [NH₃] = 6.00 × 10⁻⁴ M\nb. [N₂] = 1.00 × 10⁻³ M; [H₂] = 4.00 × 10⁻² M; [NH₃] = 1.00 × 10⁻⁵ M\nc. [N₂] = 1.00 × 10⁻⁵ M; [H₂] = 5.00 × 10⁻¹ M; [NH₃] = 2.00 × 10⁻⁴ M",
+      "options": {
+        "A": "a. No shift; b. shift to left; c. shift to right",
+        "B": "a. No shift; b. shift to right; c. shift to left",
+        "C": "a. Shift to right; b. shift to left; c. no shift",
+        "D": "a. Shift to left; b. shift to right; c. shift to right",
+        "E": "a. Shift to left; b. shift to right; c. shift to left"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 73,
+      "sourcePage": 14,
+      "answer": "C",
+      "stem": "Consider the following reaction at equilibrium. Which change will cause the equilibrium to shift to the left? 2NOBr(g) ⇌ 2NO(g) + Br₂(g), ΔH°ᵣₓₙ = +30 kJ/mol",
+      "options": {
+        "A": "Increase the container volume",
+        "B": "Remove some NO",
+        "C": "Decrease the temperature",
+        "D": "Add more NOBr",
+        "E": "Increase the temperature"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 74,
+      "sourcePage": 15,
+      "answer": "C",
+      "stem": "How many of the following will raise the pH of a weak acid HA in aqueous solution?\nI. Addition of water.\nII. Making a buffered solution by adding NaA( s).\nIII. Addition of NaCl( s).\nIV. Addition of HNO₃.\nV. Titrating with KOH.",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "3",
+        "D": "2",
+        "E": "1"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 75,
+      "sourcePage": 15,
+      "answer": "D",
+      "stem": "What is the point group of triphenylphosphine?",
+      "options": {
+        "A": "D₃d",
+        "B": "D₃",
+        "C": "D₃h",
+        "D": "C₃",
+        "E": "C₃v"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 76,
+      "sourcePage": 15,
+      "answer": "E",
+      "stem": "Consider a galvanic cell based on the following reactions:\n2 Au³⁺ + 3 Mg → 2 Au + 3 Mg²⁺\nThe reduction potentials for Au³⁺ and Mg²⁺:\nAu³⁺ + 3 e⁻ → Au, ε° = 1.5 V\nMg²⁺ + 2 e⁻ → Mg, ε° = −2.37 V\nWhat is the value of ΔG°?",
+      "options": {
+        "A": "-84 kJ",
+        "B": "-373 kJ",
+        "C": "-746 kJ",
+        "D": "-1120 kJ",
+        "E": "-2240 kJ"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 77,
+      "sourcePage": 15,
+      "answer": "B",
+      "stem": "What type of radioactive process would be expected in the following reaction? ²³⁴₉₀Th → ²³⁴₉₁Pa",
+      "options": {
+        "A": "α particle production",
+        "B": "β particle production",
+        "C": "positron production",
+        "D": "γ ray production",
+        "E": "electron capture"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 78,
+      "sourcePage": 15,
+      "answer": "C",
+      "stem": "Which of the following complexes can exhibit optical isomerism?",
+      "options": {
+        "A": "cis-Co(NH₃)₄Cl₂",
+        "B": "trans-Co(en)₂Br₂",
+        "C": "cis-Co(en)₂Cl₂",
+        "D": "Co(NH₃)₃Cl₃",
+        "E": "None of the above."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 79,
+      "sourcePage": 15,
+      "answer": "D",
+      "stem": "Which one of the following is paramagnetic?",
+      "options": {
+        "A": "Zn(H₂O)₆²⁺",
+        "B": "Co(NH₃)₆³⁺",
+        "C": "Cu(CN)₃²⁻",
+        "D": "Mn(CN)₆²⁻",
+        "E": "Fe(SCN)₆²⁺"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 80,
+      "sourcePage": 15,
+      "answer": "C",
+      "stem": "A formula of a certain compound is [M(NH₃)₅Cl]Cl₂, where the M is a type of metal. The metal ion has 24 electrons in this complex. Determine the identity of the metal.",
+      "options": {
+        "A": "Mn",
+        "B": "Fe",
+        "C": "Co",
+        "D": "Ni",
+        "E": "Cu"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 81,
+      "sourcePage": 16,
+      "answer": "A",
+      "stem": "Two well-known complex ions containing Ni are [Ni(H₂O)₆]²⁺, which is green, and [Ni(en)₃]²⁺, which is purple. Which one of the following statements is true?",
+      "options": {
+        "A": "The crystal field splitting energy ( Δ) is greater for [Ni(en)₃]²⁺ than for [Ni(H₂O)₆]²⁺.",
+        "B": "[Ni(en)₃]²⁺ absorbs energy in the red region of the spectrum.",
+        "C": "Both complex ions are diamagnetic.",
+        "D": "[Ni(H₂O)₆]²⁺ transmits light with wavelengths of approximately 650 –700 nm.",
+        "E": "The green complex absorbs green light."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 82,
+      "sourcePage": 16,
+      "answer": "B",
+      "stem": "Which of the labeled C-H bond is the weakest?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV",
+        "E": "V"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-82.png"
+      ]
+    },
+    {
+      "number": 83,
+      "sourcePage": 16,
+      "answer": "B",
+      "stem": "Which of the following alkenes generates the greatest heat upon hydrogenation?",
+      "options": {
+        "A": "1,3-pentadine",
+        "B": "1,4-pentadiene",
+        "C": "1,3-butadiene",
+        "D": "cis-2-pentene",
+        "E": "trans-2-pentene"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 84,
+      "sourcePage": 16,
+      "answer": "D",
+      "stem": "What is the structural relationship of the following two compounds?",
+      "options": {
+        "A": "not isomers",
+        "B": "conformational isomers",
+        "C": "cis-trans isomers",
+        "D": "structural isomers",
+        "E": "both conformational isomers and structural isomers"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-84.png"
+      ]
+    },
+    {
+      "number": 85,
+      "sourcePage": 16,
+      "answer": "B",
+      "stem": "A tetracyclic compound, aldrin (C₁₂H₈Cl₆), was used as an insecticide. How many double bonds are presented in aldrin?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 86,
+      "sourcePage": 17,
+      "answer": "B",
+      "stem": "Which of following structures presents the most stable conformation of cis-1-ethyl-2- isopropylcyclohexane?",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D",
+        "E": "見原圖選項 E"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-86.png"
+      ]
+    },
+    {
+      "number": 87,
+      "sourcePage": 17,
+      "answer": "A",
+      "stem": "Determine the most acidic compound shown below.",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D",
+        "E": "There is not enough information to determine the acidic order."
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-87.png"
+      ]
+    },
+    {
+      "number": 88,
+      "sourcePage": 17,
+      "answer": "C",
+      "stem": "Peramivir has shown to be effective against the influenza B virus. Rank following nitrogen atoms in the order from the strongest base to the weakest base.",
+      "options": {
+        "A": "1 > 3 > 2",
+        "B": "2 > 1 > 3",
+        "C": "2 > 3 > 1",
+        "D": "3 > 2 > 1",
+        "E": "3 > 1 = 2"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/kmu111-chem-88.png"
+      ]
+    },
+    {
+      "number": 89,
+      "sourcePage": 17,
+      "answer": "C",
+      "stem": "Arrange the following arenes in the decreasing reactivity toward HNO₃/H₂SO₄. (a) PhH (b) PhCl (c) PhCO₂H (d) PhCH₃",
+      "options": {
+        "A": "(c) > (d) > (b) > (a)",
+        "B": "(a) > (b) > (d) > (c)",
+        "C": "(d) > (a) > (b) > (c)",
+        "D": "(d) > (b) > (a) > (c)",
+        "E": "(a) > (b) > (c) > (d)"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 90,
+      "sourcePage": 17,
+      "answer": "A",
+      "stem": "Which compound exhibits only two signals in its 1H NMR spectrum, a triplet and a quintet?",
+      "options": {
+        "A": "BrCH₂CH₂CH₂Br",
+        "B": "BrCH₂CH₂CH₂Cl",
+        "C": "(CH₃)₂CHCH(CH₃)₂",
+        "D": "CH₃CH₂CH₂CH₃",
+        "E": "(CH₃)₂CHOCH(CH₃)₂"
+      },
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

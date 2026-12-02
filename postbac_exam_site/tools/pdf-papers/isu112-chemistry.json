@@ -1,0 +1,790 @@
+{
+  "year": "112",
+  "school": "義守",
+  "subject": "化學",
+  "sourceFile": "112年/義守/化學.pdf",
+  "answerFile": "112年/義守/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 1,
+      "stem": "下面有多少分子的所有原子都在同一平面上？\nH₂C=CH₂、F₂O、H₂CO、NH₃、CO₂、BeCl₂、H₂O₂",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "4",
+        "D": "3"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 1,
+      "stem": "請根據以下依實驗數據所繪製的濃度 -時間曲線圖判斷是幾級反應？",
+      "options": {
+        "A": "零級反應",
+        "B": "一級反應",
+        "C": "二級反應",
+        "D": "以上皆非"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu112-chem-2.png"
+      ]
+    },
+    {
+      "number": 3,
+      "sourcePage": 1,
+      "stem": "蛋白質在加熱的時候 2 級結構中的氫鍵斷裂，在這個變性 (denaturation) 的過程中 ΔH 和 ΔS 的值？",
+      "options": {
+        "A": "ΔH < 0 , ΔS < 0",
+        "B": "ΔH > 0 , ΔS < 0",
+        "C": "ΔH < 0 , ΔS > 0",
+        "D": "ΔH > 0 , ΔS > 0"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 1,
+      "stem": "下圖所示之聚合物的單體為何？\nI. HOCH₂CH₂OH　II. HOOCCH₂CH₂COOH　III. HOCH₂CH₂COOH\nIV. HOCH=CHOH　V. HOOCCH=CHCOOH",
+      "options": {
+        "A": "I 和 II",
+        "B": "III",
+        "C": "II 和 III",
+        "D": "IV 和 V"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu112-chem-4.png"
+      ]
+    },
+    {
+      "number": 5,
+      "sourcePage": 1,
+      "stem": "分子中的振動能階躍遷，通常是對應何種電磁波？",
+      "options": {
+        "A": "可見光",
+        "B": "紫外光",
+        "C": "紅外光",
+        "D": "微波"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 1,
+      "stem": "請依照 NaNO₃、CH₃OH、C₃H₈ 和 He 的沸點高低排列。",
+      "options": {
+        "A": "He < C₃H₈ < NaNO₃ < CH₃OH",
+        "B": "He < C₃H₈ < CH₃OH < NaNO₃",
+        "C": "He < CH₃OH < C₃H₈ < NaNO₃",
+        "D": "NaNO₃ < CH₃OH < C₃H₈ < He"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 1,
+      "stem": "以下那種碳的異構物全部以 sp³ 混成軌域鍵結而成？",
+      "options": {
+        "A": "石墨烯 (graphene)",
+        "B": "鑽石 (diamond)",
+        "C": "富勒烯 (Fullerene)",
+        "D": "奈米碳管 (carbon nanotube)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 2,
+      "stem": "哪個有更多的未成對電子？\nI. 平面四邊形 Ni(CN)₄²⁻　II. 四面體 FeCl₄⁻",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "二者相同",
+        "D": "兩者皆無未成對電子"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "sourcePage": 2,
+      "stem": "以下何種化學反應的產物為圖中所示？",
+      "options": {
+        "A": "見原卷圖 (A)",
+        "B": "見原卷圖 (B)",
+        "C": "見原卷圖 (C)",
+        "D": "以上皆是"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu112-chem-9.png"
+      ]
+    },
+    {
+      "number": 10,
+      "sourcePage": 2,
+      "stem": "欣斯貝格反應(Hinsberg reaction)是一種化學鑑定方法，可以用於區分何者？",
+      "options": {
+        "A": "一級胺、二級胺和三級胺",
+        "B": "一級醇、二級醇和三級醇",
+        "C": "蛋白質的一級、二級和三級結構",
+        "D": "有機化學的 Sₙ1 和 Sₙ2 反應或 E1 和 E2 反應"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 2,
+      "stem": "下列哪些化合物的紅外線吸收光譜在波數 (wave number) 約 1700 cm⁻¹ 和 2500–3100 cm⁻¹ 有明顯的吸收峰？\nI. Cyclohexanol　II. Formaldehyde　III. Benzoic acid\nIV. Pentanol　V. Butanoic acid",
+      "options": {
+        "A": "I, II & III",
+        "B": "II & IV",
+        "C": "IV & V",
+        "D": "III & V"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 2,
+      "stem": "以下哪一項是正確的量子數組合？",
+      "options": {
+        "A": "n = 4, l = 3, mₗ = 2, mₛ = 1",
+        "B": "n = 3, l = 3, mₗ = 3, mₛ = −1/2",
+        "C": "n = 4, l = 3, mₗ = 2, mₛ = 1/2",
+        "D": "n = 2, l = 3, mₗ = 3, mₛ = −1/2"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 2,
+      "stem": "壁虎因為腳掌上有奈米級結構的纖毛，可於垂直的牆面及天花板面行走，原因是？",
+      "options": {
+        "A": "纖毛有倒鈎，可鈎住物體表面",
+        "B": "纖毛末端分泌出黏液而能附著在物體表面",
+        "C": "纖毛奈米級結構與物體表面產生極大的摩擦力而吸附",
+        "D": "纖毛奈米級結構與物體表面之間的凡得瓦爾力而吸附"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 3,
+      "stem": "以下反應的產物存在多少個 ¹H NMR 信號？",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu112-chem-14.png"
+      ]
+    },
+    {
+      "number": 15,
+      "sourcePage": 3,
+      "stem": "平面四邊形的錯離子 d 軌域中何者能量最高？",
+      "options": {
+        "A": "d(xy)",
+        "B": "d(x²−y²)",
+        "C": "d(z²)",
+        "D": "d(yz) or d(zx)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 3,
+      "stem": "就有機化合物官能基之陳述，何者為非？",
+      "options": {
+        "A": "B 不可稱為 dihydrazone",
+        "B": "只有 D 錯誤",
+        "C": "F 不可稱為 diazo",
+        "D": "均正確"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu112-chem-16.png"
+      ]
+    },
+    {
+      "number": 17,
+      "sourcePage": 3,
+      "stem": "下列偶合反應 (coupling reaction) 中，發現作者與其使用試劑之配對何者有誤？",
+      "options": {
+        "A": "Stille 反應與 organostannane 試劑",
+        "B": "Heck 反應與 organotriflate 試劑",
+        "C": "Szuki 反應與 organoboron 試劑",
+        "D": "Sonogashira 反應與 internal alkyne 試劑"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 3,
+      "stem": "關於有機電化學合成 (organic electrochemical synthesis)，請問以下陳述何者為非？",
+      "options": {
+        "A": "在電極 /溶液界面上進行鍵的斷裂與生成",
+        "B": "產物可自電極表面向溶液體相中傳遞",
+        "C": "反應物在遠離電極表面的液層中進行反應",
+        "D": "反應物自溶液體相向電極表面區域傳遞"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 3,
+      "stem": "針對含碳多苯環化合物之骨架與名稱的組合，何者正確？",
+      "options": {
+        "A": "均正確",
+        "B": "A, C, D, E 正確",
+        "C": "只有 B 錯誤",
+        "D": "B, C 錯誤"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu112-chem-19.png"
+      ]
+    },
+    {
+      "number": 20,
+      "sourcePage": 3,
+      "stem": "某一材料是由鋁 (Al)、鎵 (Ga)以及砷 (As)等三種元素所組成，該材料內含三種元素的莫爾分率分別為 0.25、0.26 以及 0.49。關於此材料的敘述，何者正確？",
+      "options": {
+        "A": "因為有鋁的存在，本材料為導體",
+        "B": "本材料為絕緣體",
+        "C": "本材料為 n 型半導體",
+        "D": "本材料為 p 型半導體"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 4,
+      "stem": "已知兩鹽類 AgX 以及 AgY 皆難溶於水中並且擁有很接近的 Ksp，而兩鹽類的共軛酸中， HX 的 Ka 則遠大於 HY 的 Ka。請問 AgX 以及 AgY 在酸性水溶液中哪一個的溶解度較高？",
+      "options": {
+        "A": "AgX",
+        "B": "AgY",
+        "C": "溶解度相同",
+        "D": "無法判斷"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 4,
+      "stem": "關於含氟之金屬錯合物，請問以下陳述何者為非？",
+      "options": {
+        "A": "PtF6 可氧化氧氣分子",
+        "B": "MnF₄ 在常溫下很穩定",
+        "C": "BiF₅ 具揮發性",
+        "D": "BeF₂ 極易溶於水"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 4,
+      "stem": "就有機化合物的純化方式，以下何者不適合毫克級？",
+      "options": {
+        "A": "再結晶 recrystallization",
+        "B": "萃取 extraction",
+        "C": "蒸餾 distallation",
+        "D": "層析 chromatography"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 4,
+      "stem": "下列五個元素在基態時的電子組態敘述，有幾個是正確的？\n(i) Ca：1s² 2s² 2p⁶ 3s² 3p⁶ 4s²\n(ii) Mg：1s² 2s² 2p⁶ 3s¹\n(iii) V：[Ar] 3s² 3d³\n(iv) As：[Ar] 4s² 3d¹⁰ 4p³\n(v) P：1s² 2s² 2p⁶ 3p⁵",
+      "options": {
+        "A": "2 個",
+        "B": "3 個",
+        "C": "4 個",
+        "D": "1 個"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 4,
+      "stem": "以下為還原反應試劑全名與其縮寫之組合，何者陳述不正確？",
+      "options": {
+        "A": "lithium aluminum hydride / LAH",
+        "B": "diisobutylaluminum hydride / DBALH",
+        "C": "sodium borohydride / SBH",
+        "D": "lithium triisobutylhydroborate / L-Selectride"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 4,
+      "stem": "下列選項何者不屬於單萜類 (monoterpenoids)？",
+      "options": {
+        "A": "薄荷醇 (menthol)",
+        "B": "樟腦 (camphor)",
+        "C": "視網膜醇 (retinol)",
+        "D": "檸檬烯 (limonene)"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 27,
+      "sourcePage": 4,
+      "stem": "就濫用藥物之化學結構，以下配對何者不正確？",
+      "options": {
+        "A": "I / 安非他命 (amphetamine)",
+        "B": "II / 大麻酚 (THC)",
+        "C": "III / 嗎啡 (morphine)",
+        "D": "IV / K 他命 (ketamine)"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu112-chem-27.png"
+      ]
+    },
+    {
+      "number": 28,
+      "sourcePage": 4,
+      "stem": "N-Nitrosodimethylamine (NDMA) 為胃藥或糖尿病用藥中常發現之不純物，以下相關之描述，何者錯誤？",
+      "options": {
+        "A": "Nitroso 是指 -NO 取代基",
+        "B": "NDMA 具致癌性",
+        "C": "紅外光譜於 1468 cm⁻¹ 有強吸收",
+        "D": "NDMA 的核磁共振氫譜有一個甲基訊號"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 5,
+      "stem": "就含氧雙環化合物骨架之陳述，何者正確？",
+      "options": {
+        "A": "A 稱黃酮， E 稱異黃酮，均屬類黃酮骨架",
+        "B": "C 又稱色酮，常見於橘黃色花朵中",
+        "C": "D 稱香豆素，溶於有機溶劑但不能溶於沸水",
+        "D": "五個選項名稱與結構配對均正確"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu112-chem-29.png"
+      ]
+    },
+    {
+      "number": 30,
+      "sourcePage": 5,
+      "stem": "Rubidium–87 透過 β 衰變，其半衰期為 4.9 × 10¹⁰ 年。於月球岩石樣品中，若是 Rb 衰變率為每小時 3500 次，則此樣品有多少個 ⁸⁷Rb 原子？",
+      "options": {
+        "A": "9.0 × 10¹⁶ atoms",
+        "B": "4.3 × 10⁻⁴ atoms",
+        "C": "2.2 × 10¹⁸ atoms",
+        "D": "2.5 × 10¹⁴ atoms"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "sourcePage": 5,
+      "stem": "以下之複合離子中哪個會吸收最長波長的光？",
+      "options": {
+        "A": "[Co(H₂O)₆]²⁺",
+        "B": "[Co(NH₃)₆]²⁺",
+        "C": "[CoF₆]⁴⁻",
+        "D": "[Co(CN)₆]⁴⁻"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "sourcePage": 5,
+      "stem": "一容器中含有溶於 1 M 硫酸之 0.1 M FeSO₄ 溶液 100 ml，於此溶液中加入 25 ml 的 0.1 M Ce(SO₄)₂ 溶液 25 ml 後，則此溶液呈現之電動勢 (emf) 為何？（E°(Fe) = 0.771；E°(Ce) = 1.610）",
+      "options": {
+        "A": "0.743 V",
+        "B": "1.486 V",
+        "C": "0.653 V",
+        "D": "1.306 V"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "sourcePage": 5,
+      "stem": "在標準條件下，下列哪種金屬不會於鹼性溶液中將水還原為氫？",
+      "options": {
+        "A": "Cd",
+        "B": "Sr",
+        "C": "Mg",
+        "D": "Ba"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "sourcePage": 5,
+      "stem": "一顆非處方藥含有 200 毫克的咖啡因（C₈H₁₀N₄O₂，Kᵦ = 4.1 × 10⁻⁴），取二顆溶解在 225 mL 的水中，則此溶液的 pH 值是多少？",
+      "options": {
+        "A": "2.76",
+        "B": "7.67",
+        "C": "10.96",
+        "D": "11.24"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 35,
+      "sourcePage": 5,
+      "stem": "自來水可藉由通入氯氣達到消毒作用。在 10 °C，1.00 atm 下， 1 體積的水可以溶解 3.10 體積的氯氣，則亨利定律常數 (Henry's Law constant) 為多少 mol / L·atm？",
+      "options": {
+        "A": "3.8",
+        "B": "0.043",
+        "C": "36",
+        "D": "0.13"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "sourcePage": 5,
+      "stem": "此三結構中 N₂⁻、N₂ 和 N₂⁺，哪些具順磁性 (paramagnetic)？",
+      "options": {
+        "A": "N₂ 和 N₂⁻",
+        "B": "N₂⁺ 和 N₂⁻",
+        "C": "N₂⁺ 和 N₂",
+        "D": "N₂⁻"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 37,
+      "sourcePage": 5,
+      "stem": "密度為 1.049 g/cm³ 果糖溶液於 25 °C 時的滲透壓為 17.0 atm，求此溶液凝結時的溫度。\n[水的 K_f = 1.86 °C/m；果糖的分子量 = 180.16 g/mol]",
+      "options": {
+        "A": "–1.52 °C",
+        "B": "–1.41 °C",
+        "C": "–1.57 °C",
+        "D": "–1.69 °C"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 38,
+      "sourcePage": 5,
+      "stem": "很多中藥的有效成分為配醣體 (glycoside)，此類有機化合物的結構特徵為：",
+      "options": {
+        "A": "Aldehydes and alcohols",
+        "B": "Acetals and alcohols",
+        "C": "Hemiacetals and alcohols",
+        "D": "Ketones and alcohols"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "sourcePage": 6,
+      "stem": "某元素的連續電離能 (ionization energy) 為 I₁ = 589.5 kJ/mol、I₂ = 1145 kJ/mol、I₃ = 4900 kJ/mol、I₄ = 6500 kJ/mol、I₅ = 8100 kJ/mol，下列何者為此未知元素？",
+      "options": {
+        "A": "Ca",
+        "B": "Si",
+        "C": "As",
+        "D": "K"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "sourcePage": 6,
+      "stem": "汽油的主要成分為辛烷 (C₈H₁₈)，按以下熱化學方程式進行燃燒，計算辛烷的標準生成焓 (standard enthalpy of formation)。\n2 C₈H₁₈(l) + 25 O₂(g) → 16 CO₂(g) + 18 H₂O(l)\nΔH°(rxn) = −11,020 kJ/mol，ΔH°_f[CO₂(g)] = −393.5 kJ/mol，ΔH°_f[H₂O(l)] = −285.8 kJ/mol",
+      "options": {
+        "A": "–210 kJ/mol",
+        "B": "–11,230 kJ/mol",
+        "C": "22,040 kJ/mol",
+        "D": "–420 kJ/mol"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "sourcePage": 6,
+      "stem": "近來研究 EGCG (Epigallocatechin gallate)，具有抗 Covid-19 之活性，下列何者為其立體結構？",
+      "options": {
+        "A": "2S, 3S",
+        "B": "2R, 3R",
+        "C": "2S, 3R",
+        "D": "2R, 3S"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu112-chem-41.png"
+      ]
+    },
+    {
+      "number": 42,
+      "sourcePage": 6,
+      "stem": "將某金奈米粒子水溶液置於透明玻璃燒杯中，後方以白光光源照射，觀察穿過溶液之光線，發現呈現紫紅色，請選出最合理之解釋。",
+      "options": {
+        "A": "金奈米粒子受白光激發而發出紫紅色之螢光",
+        "B": "金奈米粒子吸收可見光譜中綠色光，因此僅見互補之紫紅色",
+        "C": "金奈米粒子受白光照射而分解水分子，產生紅色之 OH⁻離子",
+        "D": "金奈米粒子與水反應，產生 Au³⁺離子，放出紫紅色螢光"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "sourcePage": 6,
+      "stem": "已知錯合物 [Pt(NH₃)ₓBrᵧ]Br_z 的實驗數據如下：\n(a) 將 5.83 g 錯合物分解可得 1.95 g Pt；\n(b) 將 11.66 g 錯合物溶於 200.0 g 的水中，測得溶液凝固點為 −0.558 °C。\n則下列有關 x、y 和 z 的敘述何者不正確？",
+      "options": {
+        "A": "z = 2",
+        "B": "x – y = 2",
+        "C": "z + y = 4",
+        "D": "x + y + z = 6"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 44,
+      "sourcePage": 6,
+      "stem": "經佛爾降解反應 (Wohl degradation) 後，哪兩種醛糖會產生 D-lyxose？",
+      "options": {
+        "A": "D-Glucose and D-Mannose",
+        "B": "D-Erythrose and D-Threose",
+        "C": "D-Galactose and D-Altrose",
+        "D": "D-Galactose and D-Talose"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 45,
+      "sourcePage": 6,
+      "stem": "進行羰基縮合反應 (carbonyl condensation) 時，若不想獲得 α-substitution 的產物，應該要如何操作？",
+      "options": {
+        "A": "降低溫度",
+        "B": "加一當量鹼",
+        "C": "使用催化量的鹼",
+        "D": "用極性非質子溶劑"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "sourcePage": 7,
+      "stem": "下列哪個化合物可經由 Grignard carboxylation 反應，也能由 nitrile 水解而獲得？",
+      "options": {
+        "A": "Phenylacetic acid",
+        "B": "Benzoic acid",
+        "C": "Trimethylacetic acid",
+        "D": "3-Butynoic acid"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 47,
+      "sourcePage": 7,
+      "stem": "氫鍵不會影響以下哪項性質？",
+      "options": {
+        "A": "沸點",
+        "B": "溶解度",
+        "C": "–OH 在 IR 光譜中的吸收位置",
+        "D": "–C-O- 中之碳在 ¹³C NMR 中的化學位移"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "sourcePage": 7,
+      "stem": "下列是利用自由基反應機制進行，則哪個產物之產率最高？",
+      "options": {
+        "A": "見原卷圖 A",
+        "B": "見原卷圖 B",
+        "C": "見原卷圖 C",
+        "D": "見原卷圖 D"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/isu112-chem-48.png"
+      ]
+    },
+    {
+      "number": 49,
+      "sourcePage": 7,
+      "stem": "如果未取代二烯化合物的 λ_max 之值大約為 220 nm，並且每增加一個雙鍵會使 λ_max 的值增加 30 nm，則要在可見光範圍內有吸光的化合物其雙鍵的最小數量是多少？",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "sourcePage": 7,
+      "stem": "以下質譜斷裂之片段為陽離子，而非陽離子自由基？",
+      "options": {
+        "A": "分子離子",
+        "B": "α-裂解的產物",
+        "C": "McLafferty rearrangement 的產物",
+        "D": "醇的脫水產物"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "year": "112",
+  "school": "義守",
+  "subject": "生物",
+  "sourceFile": "112年/義守/生物.pdf",
+  "answerFile": "112年/義守/答案.pdf",
+  "answerPage": 1,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 1,
+      "stem": "出生時耳朵裡沒有耳石 (otolith) 的人，主要會有下列哪種問題？",
+      "options": {
+        "A": "無法將動作電位從耳朵發送到大腦",
+        "B": "無法確定頭部相對位置",
+        "C": "聽力受損，但並非完全失聰",
+        "D": "完全失聰"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 1,
+      "stem": "車禍造成枕葉損傷，最有可能導致 ______。",
+      "options": {
+        "A": "聽覺障礙",
+        "B": "視力障礙",
+        "C": "言語障礙",
+        "D": "四肢麻木"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "sourcePage": 1,
+      "stem": "除了輔助性 T 細胞之外， HIV 還會感染的其他兩種細胞是什麼？",
+      "options": {
+        "A": "巨噬細胞和腦細胞",
+        "B": "B 細胞和肝細胞",
+        "C": "毒殺型 T 細胞和腦細胞",
+        "D": "漿細胞和嗜中性細胞"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 1,
+      "stem": "下列何者是導致淋巴液在淋巴管流動的主要因素？",
+      "options": {
+        "A": "滲透壓",
+        "B": "血壓",
+        "C": "擴散",
+        "D": "靠近淋巴管附近的骨骼肌肉收縮"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "sourcePage": 1,
+      "stem": "下列哪種有關循環系統的特性是人類與兩生類所共有的？",
+      "options": {
+        "A": "心臟房室的數量",
+        "B": "循環迴路的完全分離",
+        "C": "循環迴路的數目",
+        "D": "體循環血壓通常較低"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 1,
+      "stem": "下列哪種結締組織含有膠原蛋白和鈣鹽的基質？",
+      "options": {
+        "A": "脂肪組織",
+        "B": "疏鬆結締組織",
+        "C": "纖維結締組織",
+        "D": "硬骨"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 1,
+      "stem": "下列哪項敘述是神經系統的特徵，而非內分泌系統的特徵？",
+      "options": {
+        "A": "訊息傳遞緩慢，通常需要很多秒才能產生效果",
+        "B": "訊息通常是持久的",
+        "C": "訊息會傳送到全身各處",
+        "D": "訊息聯絡通常涉及不止一種類型的訊息"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 1,
+      "stem": "下列哪種生物會引起“赤潮 (red tide)”？",
+      "options": {
+        "A": "渦鞭藻 (dinoflagellates)",
+        "B": "矽藻 (diatoms)",
+        "C": "眼蟲 (euglenids)",
+        "D": "放線蟲 (radiolarians)"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "sourcePage": 1,
+      "stem": "下列哪項包含了原核細胞間的代謝協作 (metabolic cooperation)？",
+      "options": {
+        "A": "二分裂",
+        "B": "形成內孢子",
+        "C": "形成生物膜",
+        "D": "光合自營性"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "sourcePage": 1,
+      "stem": "如果現存飛鳥的羽毛最初是因作為祖先爬行動物的體溫調節裝置而出現的，那飛行羽毛可以稱為 ______。",
+      "options": {
+        "A": "擴展適應 (exaptation)",
+        "B": "退化構造 (degenerate structures)",
+        "C": "痕跡構造 (vestigial structures)",
+        "D": "適應性輻射 (adaptive radiation)"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 2,
+      "stem": "關於合子前屏障的敘述，下列何者正確？",
+      "options": {
+        "A": "只發生在無性生殖生物中",
+        "B": "防止近親物種成員的配子受精成功",
+        "C": "防止雜交受精卵發育成可存活、可發育的成體",
+        "D": "防止驢馬交配屬之"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 2,
+      "stem": "植物病毒藉由下列哪種構造或方式在整個植物中傳播？",
+      "options": {
+        "A": "液泡 (vacuoles)",
+        "B": "垂直傳輸 (vertical transfusion)",
+        "C": "胞間連絲 (plasmodesmata)",
+        "D": "葉綠體 (chloroplasts)"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 2,
+      "stem": "血凝素在流感病毒中的作用是什麼？",
+      "options": {
+        "A": "是流感病毒蛋白質衣殼的一部分",
+        "B": "參與組裝病毒離開受感染細胞時所需要之外套膜",
+        "C": "幫助流感病毒附著在宿主細胞上的蛋白質",
+        "D": "有助於從受感染的細胞中釋放新病毒"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 2,
+      "stem": "使 tRNA 分子保持正確三維結構的主要鍵結是 ______。",
+      "options": {
+        "A": "共價鍵",
+        "B": "疏水性相互作用",
+        "C": "氫鍵",
+        "D": "胜肽鍵"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 2,
+      "stem": "在複製泡 (replication bubbles) 形成後，下列何者是用來合成延遲股 DNA (lagging DNA strand) 所需酶的正確順序？",
+      "options": {
+        "A": "引發酶 (primase)、DNA 聚合酶 (polymerase) III、DNA 聚合酶 (polymerase) I、連接酶 (ligase)",
+        "B": "連接酶、引發酶、 DNA 聚合酶 I、DNA 聚合酶 III",
+        "C": "DNA 聚合酶 I、引發酶、 DNA 聚合酶 III、連接酶",
+        "D": "DNA 聚合酶 I、引發酶、連接酶、 DNA 聚合酶 III"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 2,
+      "stem": "人類捲舌屬顯性，非捲舌屬隱性。有一家庭，父為捲舌者而母非，他們有兩個捲舌的孩子和一個非捲舌的孩子，請問第四名孩子是男生且捲舌者的機會是多少？",
+      "options": {
+        "A": "1/2",
+        "B": "1/4",
+        "C": "1/8",
+        "D": "1/16"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 2,
+      "stem": "二磷酸核酮糖羧化酶 (rubisco) 是______。",
+      "options": {
+        "A": "在植物裡捕獲二氧化碳以開始卡爾文循環 (Calvin cycle) 的酶",
+        "B": "與二氧化碳反應以開始卡爾文循環的五碳糖分子",
+        "C": "在光合作用中負責分裂 H₂O 以產生 O₂ 的酶",
+        "D": "在 CAM 光合作用中形成四碳化合物的酶"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 2,
+      "stem": "膽固醇含量高被認為是心臟病的主要危險因素。請問身體會優先製造膽固醇的主要原因是？",
+      "options": {
+        "A": "膽固醇是一種重要的能量儲存分子",
+        "B": "膽固醇有助於形成用於構建蛋白質的胺基酸",
+        "C": "膽固醇是許多重要分子 (如性激素)的前驅物",
+        "D": "膽固醇是核苷酸的重要組成部分"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 3,
+      "stem": "海膽精子穿透卵的膠質外鞘，並粘附在卵表面的受體蛋白上，是藉由 ______。",
+      "options": {
+        "A": "頂體反應 (acrosomal reaction)",
+        "B": "皮層反應 (cortical reaction)",
+        "C": "卵裂作用 (cleavage)",
+        "D": "去極化作用 (depolarization)"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 3,
+      "stem": "如將細胞打破，取細胞內含物以離心機分離，隨著離心機轉速增加，沉澱物 (pellet) 中依序出現：",
+      "options": {
+        "A": "核糖體，細胞核，粒線體",
+        "B": "細胞核，粒線體，核糖體",
+        "C": "葉綠體，核糖體，液泡",
+        "D": "液泡，核糖體，細胞核"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 3,
+      "stem": "人類乳突病毒 (HPV)疫苗已廣為使用，關於該疫苗的敘述，下列何者錯誤？",
+      "options": {
+        "A": "該疫苗可以視為一種癌症疫苗",
+        "B": "該疫苗為次單位蛋白質疫苗",
+        "C": "該疫苗通常以多價方式施用",
+        "D": "該疫苗只能施用於女性身上"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 3,
+      "stem": "族群的瓶頸效應 (bottleneck effect) 可用以探討某族群因天災等原因，而造成族群數目嚴重減少的現象。關於此效應的解釋，下列何者不適當？",
+      "options": {
+        "A": "族群瓶頸效應發生後，可能造成族群滅絕",
+        "B": "經過族群瓶頸效應的物種，遺傳多樣性會減少",
+        "C": "族群瓶頸效應可以減少遺傳漂變程度",
+        "D": "族群瓶頸效應可能會讓族群中某些基因型在後代出現比率顯著變高"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 3,
+      "stem": "下列哪種敘述最適宜解釋 DNA 突變所造成生物個體的新性狀？",
+      "options": {
+        "A": "全新型態的蛋白質產生所造成的作用",
+        "B": "因為突變影響 tRNA 的密碼子組成，導致基因轉譯結果異常",
+        "C": "基因啟動子異常，造成生化反應的差異",
+        "D": "核糖體蛋白的變異，造成轉譯功能的差異"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 3,
+      "stem": "次世代定序 (next generation sequencing) 技術有非常廣泛的應用，下列何者非其主要適用的範圍？",
+      "options": {
+        "A": "非侵入性胎兒基因檢測 (NIPD)",
+        "B": "腸道菌叢多樣性分析",
+        "C": "臨床病原菌快速鑑定",
+        "D": "轉錄體 (transcriptome) 分析"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 3,
+      "stem": "針對 COVID-19 唾液快篩檢測試劑而言，關於該試劑特性的敘述，下列何者為非？",
+      "options": {
+        "A": "靈敏度 (sensitivity) 可以反應檢測後的偽陽性比率",
+        "B": "特異性 (specificity) 可以反應檢測後的真陰性比率",
+        "C": "盛行率高低會影響檢測的陽性預測率",
+        "D": "特異性越高，表示誤將非染病者判定為染病者的比率越低"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 3,
+      "stem": "新冠肺炎病毒的棘蛋白在被感染的宿主細胞中，是如何被製造出來？",
+      "options": {
+        "A": "用宿主細胞的 DNA、酵素與原料，配合病毒 RNA 的指令製造",
+        "B": "用宿主細胞的酵素、宿主細胞的原料與病毒的 RNA 製造",
+        "C": "用病毒的 RNA 與酵素，再配合宿主細胞的原料製造",
+        "D": "用病毒 RNA 反轉錄成的 cDNA 與病毒的酵素，加上宿主細胞的原料製造"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 27,
+      "sourcePage": 3,
+      "stem": "下列何者並非屬於哺乳類動物生理系統的內恆定性 (homeostatic)？",
+      "options": {
+        "A": "體溫",
+        "B": "血液酸鹼值",
+        "C": "代謝速率",
+        "D": "血糖濃度"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "sourcePage": 4,
+      "stem": "通常生物化學家會將生物體內的有機分子歸納為四大類，是下列哪四大類？",
+      "options": {
+        "A": "羥基、羰基、胺基、磷酸根",
+        "B": "DNA、RNA、胺基酸、醣類",
+        "C": "蛋白質、碳水化合物、脂質、核酸",
+        "D": "碳、氫、氧、氮"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 4,
+      "stem": "當基因開始被轉錄時， DNA 雙螺旋必須被打開，然而隨著 RNA 聚合酶開始參與合成， DNA 雙螺旋結構也會因為應力而在轉錄起始處兩旁旋得更緊，反而會阻礙轉錄持續進行，這時候主要靠下列何種蛋白質處理這樣的生物物理問題？",
+      "options": {
+        "A": "解旋酶 (helicase)",
+        "B": "DNA 接合酶 (DNA ligase)",
+        "C": "轉錄因子 (transcription factor)",
+        "D": "DNA 拓樸異構酶 (DNA topoisomerase)"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "sourcePage": 4,
+      "stem": "DNA 損害修復機制有很多種，下列哪種修復機制被認為是精確率最差的？",
+      "options": {
+        "A": "非同源末端接合修復 (non-homologous end-joining repair)",
+        "B": "配錯修復 (mismatch repair)",
+        "C": "鹼基切除修復 (base excision repair)",
+        "D": "同源重組修復 (homologous recombination repair)"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "sourcePage": 4,
+      "stem": "根據目前分子證據顯示，跟真菌親緣關係最接近的生物是下列何者？",
+      "options": {
+        "A": "綠藻",
+        "B": "苔類",
+        "C": "粘菌",
+        "D": "海綿"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 32,
+      "sourcePage": 4,
+      "stem": "海葵是刺胞動物的一種，這類動物有獨特的刺細胞 (cnidocytes)，關於刺細胞特性的敘述，下列何者有誤？",
+      "options": {
+        "A": "刺細胞具有防衛與獵食功能",
+        "B": "刺細胞的絲狀體，是細胞質中的某種多醣類聚合物",
+        "C": "絲狀體有黏附小獵物的能力",
+        "D": "絲狀體通常具毒性"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "sourcePage": 4,
+      "stem": "依照科學證據顯示，目前的脊椎動物可以分成兩個主要的演化分支，下列哪兩種是合乎這樣的分類？",
+      "options": {
+        "A": "真獸類與有袋類",
+        "B": "硬骨魚類與軟骨魚類",
+        "C": "脊索動物與脊椎動物",
+        "D": "爬蟲類與哺乳類"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "sourcePage": 4,
+      "stem": "對於人體而言，微量元素 (trace element) 所指稱的概念是？",
+      "options": {
+        "A": "該元素的需求極微量",
+        "B": "該元素在自然界的含量極少",
+        "C": "該元素透過食物吸收的能力極差",
+        "D": "該元素雖可促進健康，但並非維持生命現象所必要"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 35,
+      "sourcePage": 4,
+      "stem": "有關於動物的胞外基質 (extracellular matrix, ECM) 的敘述，下列何者為非？",
+      "options": {
+        "A": "其成份為蛋白質與醣類",
+        "B": "ECM可以保護細胞免於凋亡",
+        "C": "ECM 可以促進細胞間的粘附、聚集和信號傳遞",
+        "D": "它是由細胞合成並分泌至胞外的網狀結構"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "sourcePage": 5,
+      "stem": "下列何種反應在檸檬酸循環中沒有發生？",
+      "options": {
+        "A": "NADH 被氧化",
+        "B": "產生 GTP",
+        "C": "排出兩個 CO₂ 分子",
+        "D": "草醯乙酸 (Oxaloacetate) 再生"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 37,
+      "sourcePage": 5,
+      "stem": "在自然狀況下，細菌無法透過下列哪種方式獲得外來 DNA，以達到不同物種間水平基因轉移？",
+      "options": {
+        "A": "轉型 (transformation)",
+        "B": "轉導 (transduction)",
+        "C": "接合 (conjugation)",
+        "D": "融合 (fusion)"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 38,
+      "sourcePage": 5,
+      "stem": "有性生命週期中所產生的遺傳變異，有助於增加族群的遺傳變異程度，有幫助該族群演化。下列何者並非有性生殖過程中特別能增加此種變異的因素？",
+      "options": {
+        "A": "減數分裂時的獨立分配",
+        "B": "減數分裂第一階段時的互換",
+        "C": "卵細胞跟精子細胞的隨機受精",
+        "D": "細胞分裂過程中遺傳物質產生的隨機突變"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "sourcePage": 5,
+      "stem": "哺乳動物中，少數基因的表型會取決於該基因是遺傳自父親或母親來決定。這種現象稱之為？",
+      "options": {
+        "A": "基因體印記",
+        "B": "基因上位性",
+        "C": "基因多效性",
+        "D": "胞器基因遺傳"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "sourcePage": 5,
+      "stem": "歷史上利用實驗證明 DNA 是遺傳物質的科學家是下列哪些人？",
+      "options": {
+        "A": "Watson and Crick",
+        "B": "Avery、MacLeod、McCarty",
+        "C": "Hershey and Chase",
+        "D": "Franklin and Wilkins"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "sourcePage": 5,
+      "stem": "下列生化分析方法中，哪些可用於評估蛋白質的表現量？\n甲、免疫組織化學染色 (immunohistochemical staining)\n乙、西方墨漬法 (western blot)\n丙、北方墨漬法 (northern blot)\n丁、酵素結合免疫吸附分析法 (enzyme-linked immunosorbent assay)\n戊、即時聚合酶鏈式反應 (real-time polymerase chain reaction)",
+      "options": {
+        "A": "甲、乙、丁",
+        "B": "乙、丙、丁",
+        "C": "乙、丙、戊",
+        "D": "乙、丙、丁、戊"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "sourcePage": 5,
+      "stem": "下列何種工具可用來進行蛋白質與代謝體學分析？",
+      "options": {
+        "A": "北方墨漬法 (northern blot)",
+        "B": "核糖核酸定序 (RNA-seq)",
+        "C": "即時聚合酶鏈式反應 (real-time polymerase chain reaction)",
+        "D": "質譜分析 (mass spectrometry)"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "sourcePage": 5,
+      "stem": "下列何者不屬於免疫檢查點 (immune checkpoint) 蛋白？",
+      "options": {
+        "A": "PD-L1",
+        "B": "CTLA4",
+        "C": "CD27",
+        "D": "CD133"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 44,
+      "sourcePage": 5,
+      "stem": "組蛋白 (histone) 的轉譯後修飾為表觀遺傳學中關鍵的基因調控機制之一，下列何種胺基酸不參與其中？",
+      "options": {
+        "A": "絲胺酸 (serine)",
+        "B": "離胺酸 (lysine)",
+        "C": "精胺酸 (arginine)",
+        "D": "組胺酸 (histidine)"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 45,
+      "sourcePage": 6,
+      "stem": "細胞自噬作用 (autophagy) 為細胞在飢餓時 (如缺乏營養)，透過吞噬胞器來產生能量而存活，此作用主要在下列何種胞器中進行？",
+      "options": {
+        "A": "過氧化體 (peroxisome)",
+        "B": "醣氧化體 (glyoxysome)",
+        "C": "溶體 (lysosome)",
+        "D": "高基氏體 (Golgi apparatus)"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "sourcePage": 6,
+      "stem": "下列何者為微型 RNA (microRNA, miRNA)與小干擾 RNA (small interfering RNA, siRNA) 間的最主要區別？",
+      "options": {
+        "A": "miRNA 不參與 RNA 干擾作用， siRNA 參與",
+        "B": "miRNA 為單股結構， siRNA 為雙股結構",
+        "C": "miRNA 源自於基因體， siRNA 為外源性",
+        "D": "miRNA 是由其前驅物經由 Dicer 酵素切割產生，siRNA 是由核酸內切酶(endonuclease)切割產生"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 47,
+      "sourcePage": 6,
+      "stem": "關於受體酪胺酸激酶 (receptor tyrosine kinase) 的敘述，下列何者正確？",
+      "options": {
+        "A": "酪胺酸激酶 (tyrosine kinase) 為受體的一部分",
+        "B": "酪胺酸激酶區塊 (domain) 多位於細胞外，可與配體 (ligand) 結合",
+        "C": "酪胺酸激酶可催化磷酸根的去除",
+        "D": "受體酪胺酸激酶與配體結合後，多以單體 (monomer) 的型式向胞內傳遞訊息"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "sourcePage": 6,
+      "stem": "同一個人的神經細胞和胰腺細胞所表達的蛋白質組不同的原因，最可能是因為神經和胰腺細胞含有不同的 ______。",
+      "options": {
+        "A": "基因 (genes)",
+        "B": "調節蛋白集 (sets of regulatory proteins)",
+        "C": "調控序列 (regulatory sequences)",
+        "D": "啟動子 (promoters)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "sourcePage": 6,
+      "stem": "具細胞壁的生物從細胞外運送物質到細胞內，下列何種方式最不可能？",
+      "options": {
+        "A": "滲透作用 (osmosis)",
+        "B": "吞噬作用 (phagocytosis)",
+        "C": "主動運輸 (active transport)",
+        "D": "促進性擴散 (facilitated diffusion)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "sourcePage": 6,
+      "stem": "當病原真菌入侵植物時，下列何者是被感染的植物細胞最有可能產生與釋放的物質？",
+      "options": {
+        "A": "反義股 RNA (antisense RNA)",
+        "B": "植物防禦素 (phytoalexins)",
+        "C": "光敏色素 (phytochrome)",
+        "D": "甲殼素 (chitin)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}

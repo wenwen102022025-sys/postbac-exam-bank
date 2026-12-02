@@ -1,0 +1,811 @@
+{
+  "year": "112",
+  "school": "慈濟",
+  "subject": "化學",
+  "sourceFile": "112年/慈濟/化學.pdf",
+  "answerFile": "112年/慈濟/答案.pdf",
+  "answerPage": 2,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "stem": "請問下列錯合物的混成軌域和形狀之敘述何者正確？",
+      "options": {
+        "A": "Ni(CO)₄，dsp²，平面四邊形",
+        "B": "[Cu(H₂O)₄]²⁺，sp³，四面體",
+        "C": "Zn(NH₃)₄Cl₂，sp³d²，八面體",
+        "D": "Pt(NH₃)₄Cl₄，dsp²，平面四邊形"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "stem": "針對 C₂H₅Cl → products 的實驗，紀錄 [C₂H₅Cl] 濃度（單位：M）的實驗數據如下。請問此反應的 C₂H₅Cl 在 t＝5 sec 時的濃度為何？（e＝2.72）",
+      "options": {
+        "A": "0.22 M",
+        "B": "0.19 M",
+        "C": "0.13 M",
+        "D": "0.08 M"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-2.png"
+      ]
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "stem": "請問下列何種離子化合物具有最大的晶格能（lattice energy）？",
+      "options": {
+        "A": "MgO",
+        "B": "CaO",
+        "C": "Li₂O",
+        "D": "Na₂O"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "stem": "根據理想氣體方程式 PV＝nRT，請問比熱容（heat capacity）在固定壓力（Cₚ）和固定體積（Cᵥ）下的差異值相當於？",
+      "options": {
+        "A": "PV",
+        "B": "Vn",
+        "C": "nR",
+        "D": "RT"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "sourcePage": 2,
+      "stem": "請問下列何者為熱化學的標準狀態？",
+      "options": {
+        "A": "0 K, 1 bar",
+        "B": "273 K, 0 bar",
+        "C": "298 K, 0 bar",
+        "D": "298 K, 1 bar"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 2,
+      "stem": "在赫斯定律（Hess’s law）中，請問何者是與變化途徑無關的狀態函數（state function）？",
+      "options": {
+        "A": "焓（enthalpy, H）",
+        "B": "壓力（pressure, P）",
+        "C": "內能（internal energy, U）",
+        "D": "熵（entropy, S）"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 2,
+      "stem": "在可逆的卡諾循環（Carnot cycle）中包含絕熱（adiabatic）過程，請問以下敘述何者正確？",
+      "options": {
+        "A": "熱（q）等於 0",
+        "B": "功（w）等於 0",
+        "C": "內能的變化（ΔU）等於 0",
+        "D": "壓力（P）等於 0"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 2,
+      "stem": "請問以下何者為配置 500 ml 的 2 M Na₂CO₃（分子量 105.99）水溶液之最佳程序？",
+      "options": {
+        "A": "加 212 公克 Na₂CO₃ 固體到 500 ml 蒸餾水中。",
+        "B": "加 212 公克 Na₂CO₃ 固體到少量蒸餾水中，溶解後再加蒸餾水到 500 ml。",
+        "C": "加 106 公克 Na₂CO₃ 固體到 500 ml 蒸餾水中。",
+        "D": "加 106 公克 Na₂CO₃ 固體到少量蒸餾水中，溶解後再加蒸餾水到 500 ml。"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "sourcePage": 2,
+      "stem": "已知\n4 B(s) + 3 O₂(g) → 2 B₂O₃(s)，ΔH＝−2546 kJ\nB₂H₆(g) + 3 O₂(g) → B₂O₃(s) + 3 H₂O(g)，ΔH＝−2035 kJ\n2 H₂(g) + O₂(g) → 2 H₂O(l)，ΔH＝−572 kJ\nH₂O(l) → H₂O(g)，ΔH＝44 kJ\n請問 2 B(s) + 3 H₂(g) → B₂H₆(g) 的 ΔH 為何？",
+      "options": {
+        "A": "36 kJ",
+        "B": "465 kJ",
+        "C": "930 kJ",
+        "D": "72 kJ"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "sourcePage": 3,
+      "stem": "請問下列何者不是理想氣體方程式的假設？",
+      "options": {
+        "A": "氣體不佔有體積",
+        "B": "忽略分子間作用力",
+        "C": "分子與容器氣壁間的碰撞屬於非彈性碰撞",
+        "D": "一般氣體在高溫低壓下較接近理想氣體"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 3,
+      "stem": "請問下列氮氧化物何者為順磁性（paramagnetics）？",
+      "options": {
+        "A": "N₂O₄",
+        "B": "N₂O",
+        "C": "NO₂",
+        "D": "N₂O₃"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 3,
+      "stem": "下圖顯示 3 種不同物質其溫度與電阻率之間的關係，請問下列何者正確？",
+      "options": {
+        "A": "(a) 半導體　(b) 超導體　(c) 金屬",
+        "B": "(a) 超導體　(b) 半導體　(c) 金屬",
+        "C": "(a) 金屬　(b) 超導體　(c) 半導體",
+        "D": "(a) 半導體　(b) 金屬　(c) 超導體"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-12.png"
+      ]
+    },
+    {
+      "number": 13,
+      "sourcePage": 3,
+      "stem": "有關配位子（ligand）由強場（strong-field）至弱場（weak-field）的排序，請問下列何者正確？",
+      "options": {
+        "A": "CO ＞ NH₃ ＞ I⁻ ＞ H₂O",
+        "B": "I⁻ ＞ NH₃ ＞ H₂O ＞ CO",
+        "C": "CO ＞ NH₃ ＞ H₂O ＞ I⁻",
+        "D": "NH₃ ＞ H₂O ＞ CO ＞ I⁻"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 3,
+      "stem": "請問下圖是何種化學儀器之最佳示意圖？",
+      "options": {
+        "A": "原子發射光譜儀",
+        "B": "熱重分析儀",
+        "C": "氣相層析儀",
+        "D": "元素分析儀"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-14.png"
+      ]
+    },
+    {
+      "number": 15,
+      "sourcePage": 3,
+      "stem": "下圖是一種銅金合金（alloy）的晶格，請問其化學式為何？",
+      "options": {
+        "A": "CuAu",
+        "B": "Cu₃Au₄",
+        "C": "Cu₃Au",
+        "D": "CuAu₃"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-15.png"
+      ]
+    },
+    {
+      "number": 16,
+      "sourcePage": 3,
+      "stem": "請問下列何種金屬錯化合物的紅外線光譜其 CO 伸縮振動（stretching vibration）頻率最高？",
+      "options": {
+        "A": "Cr(CO)₆",
+        "B": "[V(CO)₆]⁻",
+        "C": "[Ti(CO)₆]²⁻",
+        "D": "[Mn(CO)₆]⁺"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 4,
+      "stem": "鎵（Gallium, Ga）在自然界中存在兩種穩定的同位素，分別為 60% 的 ⁶⁹Ga 和 40% 的 ⁷¹Ga，而砷（Arsenic, As）只存在一種同位素 ⁷⁵As。假設將聚合物 Ga₂As₂ 送到質譜儀分析，請問質譜圖上可看到片段數目和比例分別為何？",
+      "options": {
+        "A": "1，1",
+        "B": "2，1:1",
+        "C": "3，9:12:4",
+        "D": "4，9:6:6:4"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 4,
+      "stem": "由銀和氯化銀電極組成的伏打電池，其電池半反應式如下：\nAgCl(s) + e⁻ → Ag(s) + Cl⁻(aq)，E°＝+0.222 V\n以氯離子為電解質在兩電極的濃度分別為 0.0222 M 和 2.22 M，請問此電池的電動勢（emf）為何？",
+      "options": {
+        "A": "0.212 V",
+        "B": "0.118 V",
+        "C": "0.00222 V",
+        "D": "0.232 V"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 4,
+      "stem": "以 0.500 M HCl 滴定 100.0 mL 0.250 M 苯胺（aniline, Kᵦ＝3.8 × 10⁻¹⁰），當滴定達當量點時，請問此溶液的 pH 值為何？",
+      "options": {
+        "A": "8.70",
+        "B": "2.68",
+        "C": "11.62",
+        "D": "−0.85"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 4,
+      "stem": "將以下離子 K⁺、P³⁻、S²⁻、Cl⁻ 依照其半徑大小排序，請問下列何者正確？",
+      "options": {
+        "A": "K⁺ ＜ Cl⁻ ＜ S²⁻ ＜ P³⁻",
+        "B": "K⁺ ＜ P³⁻ ＜ S²⁻ ＜ Cl⁻",
+        "C": "P³⁻ ＜ S²⁻ ＜ Cl⁻ ＜ K⁺",
+        "D": "Cl⁻ ＜ S²⁻ ＜ P³⁻ ＜ K⁺"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 4,
+      "stem": "從以下化學反應式：\n2 A(g) + B(g) ⇌ A₂B(g)　Kₚ₁\n2 A(g) + C₂(g) ⇌ 2 AC(g)　Kₚ₂\n3/2 A₂(g) + B(g) + C(g) ⇌ AC(g) + A₂B(g)　Kₚ₃\n請問下列何者選項可以表示以下反應的平衡常數？\n3 A₂(g) + 3 B(g) + 2 C(g) ⇌ 3 A₂B(g) + C₂(g)　Knet＝？",
+      "options": {
+        "A": "Knet＝Kₚ₁ × Kₚ₂ × Kₚ₃",
+        "B": "Knet＝Kₚ₁ × 2 Kₚ₃ / Kₚ₂",
+        "C": "Knet＝Kₚ₁ − Kₚ₂ + 2 Kₚ₃",
+        "D": "Knet＝Kₚ₁ × Kₚ₃² / Kₚ₂"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 4,
+      "stem": "將 200.0 mL 0.30 M HClO（Kₐ for HClO is 2.9 × 10⁻⁸）和 300.0 mL 0.20 M KClO 的溶液混合後，請問此溶液的 pH 值為何？",
+      "options": {
+        "A": "5.99",
+        "B": "8.01",
+        "C": "7.54",
+        "D": "7.06"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 23,
+      "sourcePage": 4,
+      "stem": "請問以下化合物的正確命名為何？",
+      "options": {
+        "A": "3,5-dimethylheptane",
+        "B": "secondary ethylpentane",
+        "C": "2,4-diethylpentane",
+        "D": "2,3-dimethyl-2,3-diethylpropane"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-23.png"
+      ]
+    },
+    {
+      "number": 24,
+      "sourcePage": 5,
+      "stem": "請問以下何種化合物具有順式和反式（cis-trans）的異構物？",
+      "options": {
+        "A": "[Cr(H₂O)₄Br₂]⁺",
+        "B": "[Cu(CO)₅Br]⁺",
+        "C": "[Fe(CO)₃(NH₃)₃]³⁺",
+        "D": "[Fe(CO)₅ONO]²⁺"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 5,
+      "stem": "順鉑（cisplatin）是一種含鉑（Pt）的抗癌藥物：cis-Pt(NH₃)₂Cl₂。關於順鉑化合物的敘述，請問下列何者錯誤？",
+      "options": {
+        "A": "鉑的電荷：Pt(II)",
+        "B": "幾何結構是平面正方形",
+        "C": "具有極性",
+        "D": "水中溶解度：trans-Pt(NH₃)₂Cl₂ ＞ cis-Pt(NH₃)₂Cl₂"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 5,
+      "stem": "請問以下的化學結構式有幾個對掌性（chiral centers）中心？",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-26.png"
+      ]
+    },
+    {
+      "number": 27,
+      "sourcePage": 5,
+      "stem": "依照以下數據判讀來自分子式 C₈H₉BrO 的 ¹H NMR 圖譜，請問下列何者為正確結構？\ntriplet, δ 1.4\nquartet, δ 3.9\nmultiplet, δ 7.0 (4H)",
+      "options": {
+        "A": "圖 I",
+        "B": "圖 II",
+        "C": "圖 III",
+        "D": "圖 IV"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-27.png"
+      ]
+    },
+    {
+      "number": 28,
+      "sourcePage": 5,
+      "stem": "當 C₄H₈ 與水和硫酸反應時，會產生三級醇（tertiary alcohol），請問以下何種 C₄H₈ 的化學結構符合以上的化學反應？",
+      "options": {
+        "A": "CH₃CH₂CH=CH₂",
+        "B": "CH₃CH=CHCH₃",
+        "C": "CH₃–C(CH₃)=CH₂",
+        "D": "CH₃CH₂CH₂CH₃"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 5,
+      "stem": "請問以下有機化合物的命名何者正確？",
+      "options": {
+        "A": "3-butyl-4-pentene",
+        "B": "3-ethyl-1-heptene",
+        "C": "3-etheneheptane",
+        "D": "5-ethyl-6-heptene"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 30,
+      "sourcePage": 6,
+      "stem": "2-methyl-1-butanol 經氧化作用後，請問會產生下列哪些產物？\nI. 2-methyl-1-butanone\nII. 2-methylbutanal\nIII. 2-methylbutanoic acid",
+      "options": {
+        "A": "II",
+        "B": "II 和 III",
+        "C": "I 和 III",
+        "D": "III"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "sourcePage": 6,
+      "stem": "請預測下列化學反應的產物為何？",
+      "options": {
+        "A": "見原卷圖 (A)",
+        "B": "見原卷圖 (B)",
+        "C": "見原卷圖 (C)",
+        "D": "見原卷圖 (D)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-31.png"
+      ]
+    },
+    {
+      "number": 32,
+      "sourcePage": 6,
+      "stem": "在常溫常壓下，丙二烯（H₂CCCH₂）為無色氣體。關於丙二烯結構的敘述，請問下列何者錯誤？",
+      "options": {
+        "A": "兩個 π 鍵",
+        "B": "四個（H）取代基是共平面",
+        "C": "C–C–C 的鍵角是 180 度",
+        "D": "中心碳原子的混成軌域（hybrid orbitals）為 sp"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "sourcePage": 6,
+      "stem": "關於右方結構（C₁₄H₁₄）中所標示的兩個氫（Hₐ 和 Hᵦ），請問下列何者接近這兩個氫化學位移（chemical shift）訊號的差距（ppm）？",
+      "options": {
+        "A": "約 1",
+        "B": "約 4",
+        "C": "約 6",
+        "D": "約 9"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-33.png"
+      ]
+    },
+    {
+      "number": 34,
+      "sourcePage": 6,
+      "stem": "在適當 pH 值的條件下，酮（ketone）或醛（aldehyde）能夠與一級胺（primary amine）進行反應產生亞胺（imine），請問下列何者是最佳反應的 pH 值？",
+      "options": {
+        "A": "2",
+        "B": "4.5",
+        "C": "7",
+        "D": "10"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 35,
+      "sourcePage": 6,
+      "stem": "請問下列何者的酸解離常數（acid dissociation constant）其值最大？",
+      "options": {
+        "A": "CH₃COOH",
+        "B": "ClCH₂COOH",
+        "C": "Cl₂CHCOOH",
+        "D": "Cl₃CCOOH"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "sourcePage": 6,
+      "stem": "Merrifield 所開發的固相（solid-phase）胜肽合成法，是將帶有保護基的胺基酸接在高分子衍生物樹脂（polymer derivative resin）上，然後去除保護基，再依序連接其他的胺基酸單體，最後切除固相表面連結而取得目標胜肽。請問下列何者是切除表面連結的試劑？",
+      "options": {
+        "A": "HF",
+        "B": "CH₃COOH",
+        "C": "酚（phenol）",
+        "D": "NaHCO₃"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 37,
+      "sourcePage": 6,
+      "stem": "請問下列何種結構是澱粉能夠在碘-澱粉測試（iodine-starch test）中作為指示劑的關鍵？",
+      "options": {
+        "A": "摺疊（sheet）",
+        "B": "螺旋（helix）",
+        "C": "平面（planar）",
+        "D": "球形（globular）"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 38,
+      "sourcePage": 6,
+      "stem": "已知吡啶（pyridine, C₅H₅N）可進行硝化反應（nitration）。請問硝基（nitro-）取代基在吡啶環上的主要位置是在何處？",
+      "options": {
+        "A": "2-nitro",
+        "B": "3-nitro",
+        "C": "4-nitro",
+        "D": "以上皆是"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "sourcePage": 7,
+      "stem": "請問下列何者能夠將 2-環己烯-1-酮（1-cyclohex-2-enone）還原成環己醇（cyclohexanol）？",
+      "options": {
+        "A": "H₂/Pt",
+        "B": "NaBH₄/CH₃OH",
+        "C": "NaBH₄/H₂O",
+        "D": "以上皆是"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "sourcePage": 7,
+      "stem": "以下列化合物進行電子吸收光譜實驗，請問其結果何者具有最長波長之吸收帶（absorption band）？",
+      "options": {
+        "A": "見原卷圖 (A)",
+        "B": "見原卷圖 (B)",
+        "C": "見原卷圖 (C)",
+        "D": "見原卷圖 (D)"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-40.png"
+      ]
+    },
+    {
+      "number": 41,
+      "sourcePage": 7,
+      "stem": "1,3-環己二烯 4 個分子軌域的能量由低至高排序為：π₁、π₂、π₃、π₄。請問下列軌域何者為其最低未佔用分子軌域（LUMO）？",
+      "options": {
+        "A": "π₁",
+        "B": "π₂",
+        "C": "π₃",
+        "D": "π₄"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "sourcePage": 7,
+      "stem": "請問下列化學反應的產物為何？",
+      "options": {
+        "A": "見原卷圖 (A)",
+        "B": "見原卷圖 (B)",
+        "C": "見原卷圖 (C)",
+        "D": "見原卷圖 (D)"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-42.png"
+      ]
+    },
+    {
+      "number": 43,
+      "sourcePage": 7,
+      "stem": "請問下列化學反應所需的試劑為何？",
+      "options": {
+        "A": "CH₃–C(=O)–OOH",
+        "B": "CH₃–CO–OH",
+        "C": "CH₃–OH",
+        "D": "Na₂O"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-43.png"
+      ]
+    },
+    {
+      "number": 44,
+      "sourcePage": 7,
+      "stem": "請問下列化學反應的產物為何？",
+      "options": {
+        "A": "見原卷圖 (A)",
+        "B": "見原卷圖 (B)",
+        "C": "見原卷圖 (C)",
+        "D": "見原卷圖 (D)"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-44.png"
+      ]
+    },
+    {
+      "number": 45,
+      "sourcePage": 7,
+      "stem": "已知林德拉催化劑（Lindlar’s catalyst）能夠將氫氣與炔（alkyne）反應成烯（alkene），請問下列何者是林德拉催化劑的金屬成分？",
+      "options": {
+        "A": "Pt",
+        "B": "Au",
+        "C": "Pd",
+        "D": "Rh"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "sourcePage": 7,
+      "stem": "請問下列有機化合物何者不具芳香性？",
+      "options": {
+        "A": "見原卷圖 (A)",
+        "B": "見原卷圖 (B)",
+        "C": "見原卷圖 (C)",
+        "D": "見原卷圖 (D)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-46.png"
+      ]
+    },
+    {
+      "number": 47,
+      "sourcePage": 8,
+      "stem": "請問下列何者是製備阿斯匹靈（aspirin）的最佳反應條件？",
+      "options": {
+        "A": "圖 I",
+        "B": "圖 II",
+        "C": "圖 III",
+        "D": "圖 IV"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-47.png"
+      ]
+    },
+    {
+      "number": 48,
+      "sourcePage": 8,
+      "stem": "依照下列脂肪酸的熔點由低到高進行排序，請問何者正確？\nI. CH₃(CH₂)₁₆CO₂H\nII. CH₃(CH₂)₇CH=CH(CH₂)₇CO₂H（cis）\nIII. CH₃(CH₂)₇CH=CH(CH₂)₇CO₂H（trans）\nIV. CH₃(CH₂)₇CH=CHCH₂CH=CH(CH₂)₇CO₂H（cis, cis）",
+      "options": {
+        "A": "I ＜ II ＜ III ＜ IV",
+        "B": "IV ＜ III ＜ II ＜ I",
+        "C": "II ＜ IV ＜ III ＜ I",
+        "D": "IV ＜ II ＜ III ＜ I"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 49,
+      "sourcePage": 8,
+      "stem": "依照下列化合物的鹼性（basicity）強度由小到大進行排序，請問何者正確？",
+      "options": {
+        "A": "IV ＜ II ＜ I ＜ III",
+        "B": "III ＜ II ＜ IV ＜ I",
+        "C": "III ＜ I ＜ II ＜ IV",
+        "D": "II ＜ III ＜ I ＜ IV"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-49.png"
+      ]
+    },
+    {
+      "number": 50,
+      "sourcePage": 8,
+      "stem": "請問下列何者的反應產物具有光學活性？",
+      "options": {
+        "A": "見原卷圖 (A)",
+        "B": "見原卷圖 (B)",
+        "C": "見原卷圖 (C)",
+        "D": "見原卷圖 (D)"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/tcu112-chem-50.png"
+      ]
+    }
+  ]
+}

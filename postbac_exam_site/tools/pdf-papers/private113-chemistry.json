@@ -1,0 +1,799 @@
+{
+  "year": "113",
+  "school": "私醫",
+  "subject": "化學",
+  "sourceFile": "113年/私醫/化學.pdf",
+  "answerFile": "113年/私醫/答案.pdf",
+  "answerPage": 2,
+  "questions": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "stem": "根據化學反應：PCl₃ (g) + Cl₂ (g) ⇌ PCl₅ (g)。在 258°C 時，ΔG°= –92.50 kJ。下列敘述何者正確？",
+      "options": {
+        "A": "此反應為 endothermic reaction",
+        "B": "ΔS°為正值",
+        "C": "當溫度升高，PCl₅/PCl₃ 之比值增加",
+        "D": "當該反應的ΔG°為負值時，則 K 值大於 1.00"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "stem": "利用以下的條件計算 LiCl(s)的晶格能：\nsublimation energy for Li(s) +166 kJ/mol\nbond energy of Cl₂(g) +238 kJ/mol\nfirst ionization energy of Li(g) +520 kJ/mol\nelectron affinity of Cl(g) –349 kJ/mol\nenthalpy of formation of LiCl(s) –409 kJ/mol",
+      "options": {
+        "A": "47 kJ/mol",
+        "B": "171 kJ/mol",
+        "C": "–580 kJ/mol",
+        "D": "–865 kJ/mol"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "stem": "在形成配位化合物(coordination compound) 的反應過程中，配位基(ligands) 所扮演的角色為何？",
+      "options": {
+        "A": "當作路易士鹼(Lewis bases)",
+        "B": "當作阿瑞尼亞士鹼(Arrhenius bases)",
+        "C": "當作布忍斯特鹼(Brønsted bases)",
+        "D": "當作路易士酸(Lewis acids )"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "stem": "N₂O(g)在白金表面上發生的解離反應式為 2N₂O(g) → 2N₂(g) + O₂(g)，已知 N₂O(g)的初始濃度為 4.3M，此反應第一及第二個半衰期分別為 56 分鐘和 28 分鐘。請就以上資料計算此反應的 k 值(M min⁻¹)。",
+      "options": {
+        "A": "7.6 × 10⁻²",
+        "B": "4.2 × 10⁻³",
+        "C": "3.8 × 10⁻²",
+        "D": "1.9 × 10⁻²"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 5,
+      "sourcePage": 2,
+      "stem": "以下為有關未知物質 X 的資訊，請根據這些資訊回答問題：\nΔHvap = 20.00 kJ/mol\nΔHfus = 5.00 kJ/mol\nSpecific heat capacity of solid = 3.00 J/g °C\nSpecific heat capacity of liquid = 2.50 J/g °C\nBoiling point = 75.0°C\nMelting point = –15.0°C\nMolar mass = 100.0 g/mol\n現以 450.0 J/min的速率穩定供熱給物質 X，若在此加熱速率下將 10.0 g X從 –35.0°C 加熱到 25.0°C大約需要多長時間？",
+      "options": {
+        "A": "4.67 min",
+        "B": "4.89 min",
+        "C": "8.53 min",
+        "D": "9.34 min"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 6,
+      "sourcePage": 2,
+      "stem": "PF₆⁻ 離子的 Lewis 結構中，位於中間位置的磷原子，形式電荷(formal charge)是多少？",
+      "options": {
+        "A": "–1",
+        "B": "0",
+        "C": "+1",
+        "D": "+3"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 7,
+      "sourcePage": 2,
+      "stem": "下列離子何者不具惰性氣體電子組態(noble-gas configuration)？",
+      "options": {
+        "A": "Br⁻",
+        "B": "Ni²⁺",
+        "C": "Se²⁻",
+        "D": "Sr²⁺"
+      },
+      "answer": "B",
+      "stemUnderlines": [
+        [
+          6,
+          8
+        ]
+      ],
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 8,
+      "sourcePage": 3,
+      "stem": "下列為氧化還原反應，請問此反應在 25 °C 時的平衡常數 K 為何？\nS₄O₆²⁻(aq) + Cr²⁺(aq) → Cr³⁺(aq) + S₂O₃²⁻(aq)\n其包含的半反應如下\nS₄O₆²⁻ + 2e⁻ → 2S₂O₃²⁻，E° = 0.17 V\nCr³⁺ + e⁻ → Cr²⁺，E° = −0.50 V",
+      "options": {
+        "A": "10^(−22.6)",
+        "B": "10^(−11.3)",
+        "C": "10^11.3",
+        "D": "10^22.6"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 9,
+      "sourcePage": 3,
+      "stem": "一溶液含有 1.93 M 氫氟酸 HF (Ka = 7.2 × 10⁻⁴)以及 3.00 M 氫氰酸 HCN (Ka = 6.2 × 10⁻¹⁰)， 請計算此酸性混合溶液之 pH 值。(已知 log1.7 = 0.23, log2.7 = 0.43, log3.7 = 0.57)",
+      "options": {
+        "A": "1.43",
+        "B": "2.86",
+        "C": "4.46",
+        "D": "8.92"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 10,
+      "sourcePage": 3,
+      "stem": "氫(Hydrogen)是週期表中最簡單的原子，中性氫原子具有一個電子，試問氫可以具有哪些氧化態？",
+      "options": {
+        "A": "+1 only",
+        "B": "–1, 0, and +1",
+        "C": "0 and +1 only",
+        "D": "–1 and +1 only"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 11,
+      "sourcePage": 3,
+      "stem": "依據有效數字(significant figures)原則運算 6.85 ÷ 112.04 =？",
+      "options": {
+        "A": "0.061",
+        "B": "0.0611",
+        "C": "0.06114",
+        "D": "0.061139"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 12,
+      "sourcePage": 3,
+      "stem": "依據價殼層電子對互斥理論(valence-shell electron-pair repulsion, VSEPR)，預測 ClF₃ 之分子幾何結構(molecular geometry)為下列何者？",
+      "options": {
+        "A": "Seesaw",
+        "B": "Trigonal bipyramidal",
+        "C": "Square planar",
+        "D": "T-shaped"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 13,
+      "sourcePage": 3,
+      "stem": "下列反應之反應物 A 初始濃度(initial concentration)為 0.80 M，當 A 之濃度降至 0.10 M 需要時間為 54 sec，則其反應半衰期(t1/2, half-life)為何？\nA → B rate = k[A]",
+      "options": {
+        "A": "6 sec",
+        "B": "18 sec",
+        "C": "24 sec",
+        "D": "36 sec"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 14,
+      "sourcePage": 3,
+      "stem": "下列反應之平衡常數(equilibrium constant) K 為 3.1×10⁻³，若氯化銀(AgCl)之溶解度積 (product of solubility) Ksp為1.8×10⁻¹⁰，則Ag(NH₃)₂⁺之生成常數 (formation constant) Kf為何？\nAgCl(s) + 2NH₃(aq) → Ag(NH₃)₂⁺(aq) + Cl⁻(aq)",
+      "options": {
+        "A": "1.1 × 10¹⁰",
+        "B": "2.25 × 10⁻⁷",
+        "C": "5.5 × 10⁷",
+        "D": "1.7 × 10⁷"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 15,
+      "sourcePage": 3,
+      "stem": "下列離子半徑(radius)大小排序何者正確？ Al³⁺, Mg²⁺, Ca²⁺, and Ga³⁺",
+      "options": {
+        "A": "Al³⁺ < Mg²⁺ < Ga³⁺ < Ca²⁺",
+        "B": "Al³⁺ < Ga³⁺ < Mg²⁺ < Ca²⁺",
+        "C": "Mg²⁺ < Al³⁺ < Ga³⁺ < Ca²⁺",
+        "D": "Ga³⁺ < Ca²⁺ < Al³⁺ < Mg²⁺"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 16,
+      "sourcePage": 3,
+      "stem": "下列分子其電子組態中何者具有未配對(unpaired)電子(electrons)？",
+      "options": {
+        "A": "N₂",
+        "B": "O₂",
+        "C": "F₂",
+        "D": "Ne₂"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 17,
+      "sourcePage": 4,
+      "stem": "下列何者具有最高之沸點(boiling point)？",
+      "options": {
+        "A": "CH₃CN (acetonitrile)",
+        "B": "CH₃CHO (acetaldehyde)",
+        "C": "CH₃OCH₃ (dimethyl ether)",
+        "D": "CH₃CH₂CH₃ (propane)"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 18,
+      "sourcePage": 4,
+      "stem": "依據晶場理論(crystal field theory)，下列何種錯合物具有最小之分裂能(splitting energy)？",
+      "options": {
+        "A": "Co(NH₃)₆³⁺",
+        "B": "Co(NH₃)₅F²⁺",
+        "C": "Co(NH₃)₅H₂O³⁺",
+        "D": "Co(NH₃)₅NCS²⁺"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 19,
+      "sourcePage": 4,
+      "stem": "K₄[FeCl₂(CN)₄]的最適當名稱為何？",
+      "options": {
+        "A": "tetrapotassium dichlorodicyanoiron (II)",
+        "B": "potassium dichlorotetracyanoferrate (II)",
+        "C": "potassium dichlorodicyanoiron (II)",
+        "D": "tetrapotassium dichlorobis(cyano)iron (III)"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 20,
+      "sourcePage": 4,
+      "stem": "依據本化學電池反應式，選出最適當的電池符號(cell notation)？\nCu²⁺ (aq) + 2Ag(s) + 2Cl-(aq) → Cu(s) + 2AgCl(s)",
+      "options": {
+        "A": "Ag | AgCl | Cl⁻ || Cu²⁺ | Cu",
+        "B": "Ag | AgCl || Cl⁻ || Cu²⁺ | Cu",
+        "C": "Cu | Cu²⁺ || Cl⁻ | AgCl | Ag",
+        "D": "Cu | Cu²⁺ || Cl⁻ | Ag | AgCl"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 21,
+      "sourcePage": 4,
+      "stem": "將濃硫酸(sulfuric acid)進行稀釋操作時，常導致溶液溫度快速上升，需要注意安全緩慢添加，此操作步驟之ΔH、ΔS、與ΔG 熱力學特徵為何？",
+      "options": {
+        "A": "ΔH < 0, ΔS > 0, ΔG < 0",
+        "B": "ΔH < 0, ΔS < 0, ΔG < 0",
+        "C": "ΔH > 0, ΔS > 0, ΔG < 0",
+        "D": "ΔH > 0, ΔS < 0, ΔG > 0"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 22,
+      "sourcePage": 4,
+      "stem": "下列化合物的 IUPAC 命名為何？",
+      "options": {
+        "A": "5-ethyl-3, 4-diisopropyl-6, 7-dimethyldecane",
+        "B": "5-ethyl-3, 4-diisopropyl-6, 7-dimethylnonane",
+        "C": "3, 5-diethyl-4-isopropyl-2, 6, 7-trimethyldecane",
+        "D": "6-ethyl-7, 8-diisopropyl-4, 5-dimethyldecane"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private113-chemistry-22.png"
+      ]
+    },
+    {
+      "number": 23,
+      "sourcePage": 4,
+      "stem": "小明於普化實驗的鋁明礬回收實驗中，將可樂罐瓶身以砂紙磨除廣告原料，將鋁片剪成小片狀，接著將鋁片加入\n1.4 M KOH 溶液 50 毫升後加熱，加熱過程中不斷有氣泡(A)產生， 最後鋁片完全溶解，過濾殘渣後，澄清溶液(B)緩慢加入硫酸溶液，剛開始有白色沉澱(C) 產生，最後白色沉澱又溶解消失，靜置數天後即得到透明的鋁明礬結晶。 關於下列敘述何者正確？\n1. A氣體為氮氣\n2. B溶液含Al(OH)₄⁻\n3. C沉澱為Al(OH)₃",
+      "options": {
+        "A": "1, 2",
+        "B": "1, 3",
+        "C": "2, 3",
+        "D": "1, 2, 3"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 24,
+      "sourcePage": 5,
+      "stem": "核電廠發電需使用核燃料棒，核燃料棒提煉過程中，需使用只含溴(Br 原子量為 79.90)及氟(F 原子量為 19.00)的化合物來製備 UF₆；假如該化合物含溴的重量百分率為 58.37%，則該化合物的經驗式 (empirical formula)為何？",
+      "options": {
+        "A": "BrF",
+        "B": "BrF₂",
+        "C": "BrF₃",
+        "D": "Br₂F₃"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 25,
+      "sourcePage": 5,
+      "stem": "早期科學家使用氣態氟氯碳化合物冷媒 Freon–11 (CFCl₃分子量為 137.5)，其密度約 5.60 g/L，因氟氯碳化合物冷媒會導致臭氧層破壞，影響地球環境，科學家開發出另一種氣態環保冷媒，在相同條件下，新冷媒密度約 4.00 g/L，該新冷媒的分子量為何？",
+      "options": {
+        "A": "98.2 g/mol",
+        "B": "126 g/mol",
+        "C": "155 g/mol",
+        "D": "193 g/mol"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 26,
+      "sourcePage": 5,
+      "stem": "氧化鋰(Li₂O, Fw = 29.9 g/mol)為一有效的二氧化碳吸附劑，可作為太空船中淨化空氣使用， 在 25°C一大氣壓下， 1.196公斤的氧化鋰可以吸附多少體積的二氧化碳？ Li₂O(aq) + CO₂(g) → Li₂CO₃(s)",
+      "options": {
+        "A": "613 L",
+        "B": "735 L",
+        "C": "980 L",
+        "D": "1103 L"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 27,
+      "sourcePage": 5,
+      "stem": "在下列何組溫度與壓力條件下，氮氣(nitrogen gas)之氣體行為較趨近理想氣體(ideal gas)？",
+      "options": {
+        "A": "90 MPa and 1,000 K",
+        "B": "90 MPa and 200 K",
+        "C": "0.1 MPa and 1,000 K",
+        "D": "0.1 MPa and 200 K"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 28,
+      "sourcePage": 5,
+      "stem": "白金(Pt)在日常生活中常作為催化劑使用，其功函數(work function φ，為將電子從金屬表面釋放出來所需的最低能量)為 9.00 × 10⁻¹⁹ J，則能將白金電子激發出來所需電磁波之最長波長為何？(h = 6.626 × 10⁻³⁴ kg∙m²/s；c = 3.00 × 10⁸ m/s)",
+      "options": {
+        "A": "1.37 × 10⁻⁹ m",
+        "B": "2.21 × 10⁻⁷ m",
+        "C": "4.50 × 10⁻⁶ m",
+        "D": "5.65 × 10⁻³ m"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 29,
+      "sourcePage": 5,
+      "stem": "某化合物相圖如下，右列描述有幾項正確？\nI、A 為三相點\nII、當壓力大於 1 大氣壓時，此化合物不會昇華\nIII、從 C 到 D，物質由液體變氣體\nIV、此物質固體密度比液體大",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private113-chemistry-29.png"
+      ]
+    },
+    {
+      "number": 30,
+      "sourcePage": 5,
+      "stem": "某鹽類(MX，分子量為 60.0 g/mol)水溶液濃度約為 0.90 %，溶解後鹽類完全解離，其水溶液密度假設為 1.0 g/mL，該溶液滲透壓約與人體內血液的滲透壓相同，請問人體內在 300. K時滲透壓約為何？(R = 0.082 atm∙L/mol∙K)",
+      "options": {
+        "A": "7.4 atm",
+        "B": "6.3 atm",
+        "C": "3.7 atm",
+        "D": "2.6 atm"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 31,
+      "sourcePage": 6,
+      "stem": "市售綠油精中含有冬青油(wintergreen)的成份，其分子結構如下，若將此化合物在鹼中加水進行水解反應，再以鹽酸酸化溶液，最後會得到何種產物？",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "不會反應，回收冬青油"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private113-chemistry-31.png"
+      ]
+    },
+    {
+      "number": 32,
+      "sourcePage": 6,
+      "stem": "在高溫下，碳和氧氣產生一氧化碳，反應式如下：\n2C(s) + O₂(g) ⇌ 2CO(g)\n將 0.280 mol的氧氣和過量的碳粉放在 4.0公升密閉容器中反應，達到反應平衡時，一氧化碳的平衡濃度為 0.060 M，請問該反應在此條件下的平衡常數(Kc)為何？",
+      "options": {
+        "A": "0.010",
+        "B": "0.072",
+        "C": "0.090",
+        "D": "0.17"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 33,
+      "sourcePage": 6,
+      "stem": "為配置適用於 pH>4.0 且最接近 pH 4.0之緩衝液(buffer)，哪一個弱酸(weak acid)水溶液可與等當量(equivalent)的強鹼(strong base)進行配置最為適當？",
+      "options": {
+        "A": "Hydrofluoric acid, HF; Ka = 6.9 × 10⁻⁴",
+        "B": "Lactic acid , HLAc; Ka = 1.4 × 10⁻⁴",
+        "C": "Acetic acid, HC₂H₃O₄; Ka = 1.8 × 10⁻⁵",
+        "D": "Benzoic acid, HC₇H₅O₂; Ka = 6.6 × 10⁻⁵"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 34,
+      "sourcePage": 6,
+      "stem": "下列有關於ΔG°, K 和 E°cell 之間的敘述何者正確？",
+      "options": {
+        "A": "當 K > 1時，E°cell < 0",
+        "B": "當 K < 1時，E°cell > 0",
+        "C": "當 K = 1時，ΔG° < 0",
+        "D": "當 K > 1時，ΔG° < 0"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 35,
+      "sourcePage": 6,
+      "stem": "某金屬氫氧化物[M(OH)₂]飽和溶液之 pH 值為 9.0，其溶度積常數(Ksp)數值為何？",
+      "options": {
+        "A": "5.0 × 10⁻¹⁶",
+        "B": "2.5 × 10⁻¹⁵",
+        "C": "5.0 × 10⁻¹³",
+        "D": "2.5 × 10⁻¹¹"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 36,
+      "sourcePage": 6,
+      "stem": "下列化合物或離子中，依原子(底線標記處)的氧化數(oxidation number) 大小排序，何者正確？",
+      "options": {
+        "A": "C₂O₄²⁻ < Mg₃N₂ < H₄P₂O₇",
+        "B": "H₃PO₂ < ZnO₂²⁻ < CsO₂",
+        "C": "CaC₂ < H₃PO₃ < NaBH₄",
+        "D": "CO₃²⁻ < H₅P₃O₁₀ < WO₄²⁻"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private113-chemistry-36.png"
+      ]
+    },
+    {
+      "number": 37,
+      "sourcePage": 7,
+      "stem": "在STP條件時，1.0 L 容器中裝有氖氣。下列不同條件下，平均動能會如何改變？請選出正確的敘述。",
+      "options": {
+        "A": "當溫度升高到 100°C時，平均動能增加",
+        "B": "溫度降低至–50°C 時，平均動能增加",
+        "C": "當溫度降至–50°C 時，平均動能不變",
+        "D": "當體積減少到 0.5 L時，平均動能增加"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 38,
+      "sourcePage": 7,
+      "stem": "某金屬固體的密度為 1.00 g/cm³，該金屬原子的堆積方式為體心立方堆積 (body centered cubic)，假如晶格體積為1.00 × 10⁻²² cm³，則該金屬原子量為何？ (亞弗加厥數為 6.02 × 10⁻²³)",
+      "options": {
+        "A": "30.1 g/mol",
+        "B": "60.2 g/mol",
+        "C": "90.3 g/mol",
+        "D": "120.4 g/mol"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 39,
+      "sourcePage": 7,
+      "stem": "若將少量鹽酸加到 0.1 M的 HF (aq)中，則下列何者為可能發生的狀況？",
+      "options": {
+        "A": "HF的解離百分率增加",
+        "B": "HF 的解離百分率減少",
+        "C": "HF的解離百分率不變",
+        "D": "HF 的 Ka值上升"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 40,
+      "sourcePage": 7,
+      "stem": "根據分子軌域模型(molecular orbital model)，請問N₂⁺的鍵級(bond order)和磁性行為 (magnetic behavior)為何？",
+      "options": {
+        "A": "鍵級為 1.5；逆磁(diamagnetic)",
+        "B": "鍵級為 2.0；順磁(paramagnetic)",
+        "C": "鍵級為 2.5；順磁(paramagnetic)",
+        "D": "鍵級為 3.0；逆磁(diamagnetic)"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 41,
+      "sourcePage": 7,
+      "stem": "下述實驗操作方式何者最不恰當？",
+      "options": {
+        "A": "使用分析天平秤重遇到氧氣或水氣敏感的化學物質時，應考慮置放在有蓋的容器中執行",
+        "B": "進行離心時，應在離心機中使用成對的離心管，保持相等重量且以對角線方式放置",
+        "C": "滴定實驗裝填滴定試劑時，需關閉滴定管活栓，接著以分液漏斗將其緩慢裝填至滴定管內中，確保液面中央最低處位於正確刻度線",
+        "D": "蒸餾實驗裝置中的冷凝管入水口應為近桌面者，出水口為較高處者，確保最大冷卻功效來收集沸騰之液體"
+      },
+      "answer": "C",
+      "stemUnderlines": [
+        [
+          10,
+          14
+        ]
+      ],
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 42,
+      "sourcePage": 7,
+      "stem": "下列哪一組量子數為正確組合？",
+      "options": {
+        "A": "n = 3, l = 1, ml = –2",
+        "B": "n = 4, l = 3, ml = 1",
+        "C": "n = 1, l = 2, ml = 0",
+        "D": "n = 2, l = –1, ml = 1"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 43,
+      "sourcePage": 7,
+      "stem": "過氧化氫分解成水和氧氣之反應所需活化能為42 kJ/mol，當過氧化氫酶作為催化劑時， 反應活化能可降低為7 kJ/mol。考慮頻率因子不變，無酵素情況下，溫度需升高至多少， 反應速率才會等同35 °C 時的酵素催化反應？",
+      "options": {
+        "A": "1.8 × 10² K",
+        "B": "3.6 × 10² K",
+        "C": "9.0 × 10² K",
+        "D": "1.8 × 10³ K"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 44,
+      "sourcePage": 8,
+      "stem": "雌二醇(estradiol)為一種雌激素，主要由卵巢所分泌。其化學結構如下，請問該分子有幾個不對稱碳原子(chiral carbon atom)？",
+      "options": {
+        "A": "2個",
+        "B": "3個",
+        "C": "5 個",
+        "D": "8個"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private113-chemistry-44.png"
+      ]
+    },
+    {
+      "number": 45,
+      "sourcePage": 8,
+      "stem": "有一電化學電池 Mg(s) ∣ Mg²⁺(0.08 M) ∥ Mg²⁺(0.80 M) ∣ Mg(s)，E°(Mg²⁺/Mg) = −2.37 V。\n請問此電池電位為何？",
+      "options": {
+        "A": "Ecell = −2.34 V",
+        "B": "Ecell = 0.03 V",
+        "C": "Ecell =1.37 V",
+        "D": "Ecell = 2.34 V"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 46,
+      "sourcePage": 8,
+      "stem": "根據結晶場論(crystal field theory)，下列何者代表[Mn(H₂O)₆]²⁺的 d軌域能階圖？(H₂O 為弱配位基)",
+      "options": {
+        "A": "見原圖選項 A",
+        "B": "見原圖選項 B",
+        "C": "見原圖選項 C",
+        "D": "見原圖選項 D"
+      },
+      "answer": "A",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private113-chemistry-46.png"
+      ]
+    },
+    {
+      "number": 47,
+      "sourcePage": 8,
+      "stem": "放射性元素鋂–241(americium-241)，由²⁴¹₉₅Am最後衰變至²⁰⁹₈₃Bi的過程中，會釋放出一系列的α和β粒子，請問此兩種粒子的總數目是多少？",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "12"
+      },
+      "answer": "D",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 48,
+      "sourcePage": 8,
+      "stem": "可待因(codeine)為鴉片類藥物，具鎮痛、止咳功效。其化學結構如下，在下述何種溶液中， 該分子的溶解度最高？",
+      "options": {
+        "A": "純水",
+        "B": "pH 7.4磷酸緩衝液",
+        "C": "1M 鹽酸水溶液",
+        "D": "1M 氫氧化鈉水溶液"
+      },
+      "answer": "C",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false,
+      "originalImages": [
+        "assets/private113-chemistry-48.png"
+      ]
+    },
+    {
+      "number": 49,
+      "sourcePage": 8,
+      "stem": "對某一鉑鹽(platinum salt)水溶液通電進行電解(electrolysis)反應，電流為 1.50安培，通電 2小時後，於陰極處生成鉑金屬10.9克。試推算鉑離子的電荷(charge)是多少？ (鉑原子量=195)",
+      "options": {
+        "A": "+1",
+        "B": "+2",
+        "C": "+3",
+        "D": "+4"
+      },
+      "answer": "B",
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    },
+    {
+      "number": 50,
+      "sourcePage": 8,
+      "stem": "何者分子不具極性？",
+      "options": {
+        "A": "SO₃",
+        "B": "CH₂Cl₂",
+        "C": "PCl₃",
+        "D": "IF₅"
+      },
+      "answer": "A",
+      "stemUnderlines": [
+        [
+          4,
+          6
+        ]
+      ],
+      "pdfLayoutChecked": true,
+      "incomplete": false,
+      "possibleImageMissing": false
+    }
+  ]
+}
