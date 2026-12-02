@@ -15,6 +15,7 @@
   const read = (name, fallback) => { try { return JSON.parse(localStorage.getItem(name)) ?? fallback; } catch { return fallback; } };
   const write = (name, value) => { try { localStorage.setItem(name, JSON.stringify(value)); } catch {} };
   let progress = read(key, {});
+  let cloud;
   const drafts = new Map();
   let view = 'bank', exam = null, result = null, reviewFilter = 'all', page = 0, modalState;
   const html = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -35,25 +36,20 @@
     write('postbac_exam_theme', $('theme').value);
   };
 
+  function practiceSnapshot() { return cloud ? cloud.snapshot() : read(key,progress); }
+  function commit(operations) {
+    if (cloud) progress = cloud.commit(operations);
+    else {
+      progress = practiceSnapshot();
+      operations.forEach(op => window.ExamProgress.apply(progress,op));
+      write(key,progress);
+    }
+  }
   function update(id, values) {
-    progress = read(key,progress);
-    const old = progress[id] || {};
-    progress[id] = {...old, ...(typeof values === 'function' ? values(old) : values)};
-    write(key, progress);
+    const old = practiceSnapshot()[id] || {};
+    commit([{kind:'patch',questionId:id,data:typeof values === 'function' ? values(old) : values}]);
   }
-  function recordScore(q, answer) {
-    const old = progress[q.id] || {};
-    const correct = answer === q.answer;
-    progress[q.id] = {...old, lastAnswer: answer, gradedAnswer: answer, attempts: (old.attempts || 0) + 1,
-      correctCount: (old.correctCount || 0) + Number(correct), wrong: !!old.wrong || !correct};
-  }
-  // gradedAnswer controls what the practice card restores. lastAnswer and counts are historical.
-  function clearPracticeAnswer(id) {
-    drafts.delete(id);
-    if (!progress[id] || !Object.hasOwn(progress[id],'gradedAnswer')) return false;
-    delete progress[id].gradedAnswer;
-    return true;
-  }
+  const scoreOperation = (q,answer) => ({kind:'score',questionId:q.id,data:{answer,correct:answer===q.answer}});
   const answeredInPractice = p => !!(p?.gradedAnswer || p?.writtenDraft?.trim());
   function updateBankProgress() {
     let current = 0, attempted = 0;
@@ -204,9 +200,8 @@
     $('reset').onclick = () => { exam.elapsed = 0; if (exam.since !== null) exam.since = Date.now(); $('clock').textContent = '00:00'; };
     $('finish').onclick = () => {
       if (Object.keys(exam.answers).length !== exam.questions.length || !confirm('確定交卷？')) return;
-      progress = read(key,progress);
-      for (const q of exam.questions) { recordScore(q,exam.answers[q.id]); drafts.delete(q.id); }
-      write(key,progress);
+      commit(exam.questions.map(q=>scoreOperation(q,exam.answers[q.id])));
+      for (const q of exam.questions) drafts.delete(q.id);
       result = {...exam, elapsed: elapsed(), states: {}};
       exam = null;
       reviewFilter = 'all';
@@ -274,17 +269,13 @@
     }
     if (action === 'submit') {
       if (!state.choice) { alert('請先選擇答案。'); return; }
-      if (!state.graded) {
-        progress = read(key,progress);
-        recordScore(q,state.choice);
-        write(key,progress);
-      }
+      if (!state.graded) commit([scoreOperation(q,state.choice)]);
       Object.assign(state,{revealed:true,graded:true});
       if (mode === 'bank') updateBankProgress();
     }
     if (action === 'retry' && mode === 'bank') {
-      progress = read(key,progress);
-      if (clearPracticeAnswer(q.id)) write(key,progress);
+      if (practiceSnapshot()[q.id]?.gradedAnswer) commit([{kind:'retry',questionId:q.id}]);
+      drafts.delete(q.id);
       updateBankProgress();
     }
     if (action === 'answer') state.revealed = !state.revealed;
@@ -336,13 +327,30 @@
   };
   controls.oninput = () => { page = 0; bank(); };
   $('retry-all').onclick = () => {
-    progress = read(key,progress);
-    let changed = false;
-    for (const id of Object.keys(progress)) if (clearPracticeAnswer(id)) changed = true;
+    commit([{kind:'retry-all'}]);
     drafts.clear();
-    if (changed) write(key,progress);
     bank();
   };
   $('top').onclick = () => window.scrollTo({top:0,behavior:'smooth'});
   bank();
+  if (window.addEventListener) cloud = window.ExamProgress.create({guestKey:key,read,knownQuestion:id=>byId.has(id),
+    onProgress(next, switched) {
+      const old = progress;
+      progress = next;
+      if (switched) {
+        drafts.clear();
+        if (dialog.open) dialog.close();
+        result = exam = null;
+        view = 'bank';
+        controls.hidden = false;
+        document.querySelectorAll('.nav').forEach(tab=>tab.classList.toggle('active',tab.dataset.view==='bank'));
+        bank();
+      } else {
+        for (const [id,draft] of drafts) {
+          if (old[id]?.gradedAnswer !== next[id]?.gradedAnswer && (draft.graded || !draft.choice)) drafts.delete(id);
+        }
+        if (view === 'bank' && !document.activeElement?.matches('[data-written]')) bank();
+      }
+    }
+  });
 })();

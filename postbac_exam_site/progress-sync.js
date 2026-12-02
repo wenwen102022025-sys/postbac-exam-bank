@@ -1,0 +1,260 @@
+(() => {
+  'use strict';
+  const projectUrl = 'https://ysfqcvnpwasxjkuaskhq.supabase.co';
+  const publishableKey = 'sb_publishable_XRW7CzA0FwX617bjkkK4GQ_09Ch0pqF';
+  const sdkUrl = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js';
+  const sdkIntegrity = 'sha384-A97u3Qnt9GZHURO9YJZRe7VQgGUeFzcv6I1oIGnUTxQrCxnpQMwR0/G8F2zt9abZ';
+  const storageKey = 'postbac_exam_supabase_auth';
+
+  function apply(progress, {kind, questionId, data = {}}) {
+    if (kind === 'retry-all') {
+      for (const row of Object.values(progress)) delete row.gradedAnswer;
+      return;
+    }
+    const old = progress[questionId] || {};
+    if (kind === 'retry') {
+      delete old.gradedAnswer;
+    } else if (kind === 'score') {
+      progress[questionId] = {...old, lastAnswer: data.answer, gradedAnswer: data.answer,
+        attempts: (old.attempts || 0) + 1, correctCount: (old.correctCount || 0) + Number(data.correct),
+        wrong: !!old.wrong || !data.correct};
+    } else if (kind === 'patch') {
+      progress[questionId] = {...old, ...data};
+    } else if (kind === 'import') {
+      const correct = Math.max(old.correctCount || 0, data.correctCount || 0);
+      const wrong = Math.max(0,(old.attempts || 0)-(old.correctCount || 0),(data.attempts || 0)-(data.correctCount || 0));
+      const merged = {...data, ...old, attempts: correct + wrong, correctCount: correct,
+        wrong: !!(old.wrong || data.wrong), favorite: !!(old.favorite || data.favorite), uncertain: !!(old.uncertain || data.uncertain)};
+      if (Object.keys(old).length && !Object.hasOwn(old,'gradedAnswer')) delete merged.gradedAnswer;
+      progress[questionId] = merged;
+    }
+  }
+
+  function create({guestKey, read, onProgress, knownQuestion}) {
+    const el = id => document.getElementById(id);
+    const modal = el('account-dialog');
+    const status = el('sync-status');
+    const setStatus = value => { status.textContent = value; };
+    const keyFor = id => `${guestKey}_account_${id}`;
+    const accountState = id => read(keyFor(id), {base: {}, pending: []});
+    let user = null, client, loading, timer, running = false, setupPassword = false;
+
+    function snapshot() {
+      if (!user) return read(guestKey, {});
+      const {base, pending} = accountState(user.id);
+      pending.forEach(op => apply(base,op));
+      return base;
+    }
+
+    function writeProgress(key, value) {
+      try { localStorage.setItem(key, JSON.stringify(value)); }
+      catch { setStatus('瀏覽器儲存空間不足，這次變更未儲存。'); return false; }
+      return true;
+    }
+
+    function schedule(delay = 700) {
+      clearTimeout(timer);
+      if (user) timer = setTimeout(sync, delay);
+    }
+
+    function commit(ops, imported = false) {
+      if (!user) {
+        const next = snapshot();
+        ops.forEach(op => apply(next,op));
+        writeProgress(guestKey,next);
+        return next;
+      }
+      const id = user.id;
+      const state = accountState(id);
+      for (const op of ops) {
+        const last = state.pending.at(-1);
+        if (op.kind === 'patch' && last?.kind === 'patch' && last.questionId === op.questionId
+            && Object.hasOwn(op.data,'writtenDraft') && Object.hasOwn(last.data,'writtenDraft')) {
+          state.pending.pop();
+        }
+        state.pending.push({...op,id:crypto.randomUUID()});
+      }
+      if (imported) state.imported = true;
+      if (writeProgress(keyFor(id),state)) {
+        setStatus('已存於此裝置，等待同步');
+        renderAccount();
+        schedule();
+        return snapshot();
+      }
+      return snapshot();
+    }
+
+    async function pull(id) {
+      const base = Object.create(null);
+      let lastId = '';
+      while (true) {
+        const {data, error} = await client.from('question_progress').select('question_id,progress')
+          .eq('user_id', id).gt('question_id', lastId).order('question_id').limit(500);
+        if (error) throw error;
+        if (!data.length) return base;
+        for (const row of data) if (knownQuestion(row.question_id)) base[row.question_id] = row.progress;
+        lastId = data.at(-1).question_id;
+      }
+    }
+
+    async function sync() {
+      if (!user || running) return;
+      const id = user.id;
+      running = true;
+      setStatus('同步中…');
+      let retry = 0;
+      try {
+        const synchronize = async () => {
+          if (user?.id !== id) return;
+          const pending = accountState(id).pending;
+          for (let index=0; index<pending.length; index+=100) {
+            if (user?.id !== id) return;
+            const {error} = await client.rpc('apply_question_progress',{
+              expected_user: id, operations: pending.slice(index,index+100)
+            });
+            if (error) throw error;
+          }
+          const base = await pull(id);
+          if (user?.id !== id) return;
+          const sent = new Set(pending.map(op => op.id));
+          const current = accountState(id);
+          const unsent = current.pending.filter(op => !sent.has(op.id));
+          const before = snapshot();
+          if (!writeProgress(keyFor(id),{...current,base,pending:unsent})) return;
+          const after = snapshot();
+          if (JSON.stringify(before) !== JSON.stringify(after)) onProgress(after,false);
+          setStatus(unsent.length ? '已存於此裝置，等待同步' : '雲端已同步');
+          if (unsent.length) retry = 150;
+        };
+        if (navigator.locks) await navigator.locks.request(keyFor(id),synchronize);
+        else await synchronize();
+      } catch (error) {
+        if (user?.id === id) {
+          const setupError = ['PGRST202','PGRST205','42501','42P01'].includes(error.code);
+          setStatus(setupError ? '雲端權限或資料表尚未設定，已保留此裝置的紀錄。' : '同步暫未完成，已保留此裝置的紀錄。');
+          if (!setupError) retry = 15000;
+        }
+      } finally {
+        running = false;
+        if (user && user.id !== id) schedule(0);
+        else if (retry) schedule(retry);
+      }
+    }
+
+    function renderAccount() {
+      el('account-open').textContent = user ? '雲端帳戶' : '登入同步';
+      el('account-email-view').textContent = user?.email || '';
+      el('account-login').hidden = !!user;
+      el('account-signed-in').hidden = !user || setupPassword;
+      el('account-password').hidden = !user || !setupPassword;
+      el('account-import').hidden = !user || accountState(user.id).imported || !Object.keys(read(guestKey,{})).length;
+    }
+
+    function useSession(event, session, invitation) {
+      const next = session?.user || null;
+      const changed = next?.id !== user?.id;
+      user = next;
+      if (!user) setupPassword = false;
+      renderAccount();
+      if (changed) onProgress(snapshot(),true);
+      if (session && (event === 'PASSWORD_RECOVERY' || invitation)) {
+        setupPassword = true;
+        renderAccount();
+        if (!modal.open) modal.showModal();
+      }
+      if (changed && user) schedule(0);
+      if (!user) setStatus('本機練習');
+    }
+
+    function start() {
+      if (client) return Promise.resolve();
+      loading ??= (window.supabase ? Promise.resolve() : new Promise((resolve,reject) => {
+        const script = document.createElement('script');
+        script.src = sdkUrl;
+        script.integrity = sdkIntegrity;
+        script.crossOrigin = 'anonymous';
+        script.onload = resolve;
+        script.onerror = () => { script.remove(); reject(new Error('SDK unavailable')); };
+        document.head.append(script);
+      })).then(() => {
+        const params = new URLSearchParams(location.hash.slice(1));
+        let invitation = params.get('type') === 'invite' && params.has('access_token');
+        client = window.supabase.createClient(projectUrl,publishableKey,{auth:{storageKey,flowType:'implicit'}});
+        client.auth.onAuthStateChange((event,session) => {
+          const acceptedInvite = invitation && !!session;
+          if (acceptedInvite) invitation = false;
+          useSession(event,session,acceptedInvite);
+        });
+      }).catch(error => { loading = null; throw error; });
+      return loading;
+    }
+
+    el('account-open').onclick = () => { el('account-message').textContent = ''; renderAccount(); modal.showModal(); };
+    el('account-close').onclick = () => modal.close();
+    el('account-set-password').onclick = () => {
+      setupPassword = true;
+      el('account-message').textContent = '';
+      renderAccount();
+    };
+    el('account-cancel-password').onclick = () => {
+      setupPassword = false;
+      el('account-password').reset();
+      renderAccount();
+    };
+    el('account-login').onsubmit = async event => {
+      event.preventDefault();
+      const message = el('account-message');
+      const button = el('account-login-submit');
+      button.disabled = true;
+      message.textContent = '登入中…';
+      try {
+        await start();
+        const {error} = await client.auth.signInWithPassword({email:el('account-email').value.trim(),password:el('account-pass').value});
+        if (error) throw error;
+        el('account-login').reset();
+        message.textContent = '已登入。';
+      } catch {
+        message.textContent = '登入失敗。請確認帳戶已啟用、電子郵件和密碼正確，並檢查連線。';
+      } finally { button.disabled = false; }
+    };
+    el('account-password').onsubmit = async event => {
+      event.preventDefault();
+      const form = el('account-password');
+      const message = el('account-message');
+      try {
+        const {error} = await client.auth.updateUser({password:el('account-new-pass').value});
+        if (error) throw error;
+        form.reset();
+        setupPassword = false;
+        renderAccount();
+        message.textContent = '密碼已設定。';
+      } catch { message.textContent = '設定失敗。請檢查連線或換一個密碼。'; }
+    };
+    el('account-logout').onclick = async () => {
+      try {
+        const {error} = await client.auth.signOut({scope:'local'});
+        if (error) throw error;
+        modal.close();
+      } catch { el('account-message').textContent = '暫時無法登出，請再試一次。'; }
+    };
+    el('account-sync').onclick = () => schedule(0);
+    el('account-import').onclick = () => {
+      if (!user || accountState(user.id).imported || !confirm(`將此瀏覽器的本機練習紀錄合併到 ${user.email}？`)) return;
+      const ops = Object.entries(read(guestKey,{})).filter(([id])=>knownQuestion(id))
+        .map(([questionId,data])=>({kind:'import',questionId,data}));
+      if (ops.length) onProgress(commit(ops,true),false);
+    };
+    window.addEventListener('online',()=>schedule(0));
+    window.addEventListener('focus',()=>schedule(200));
+    window.addEventListener('storage',event=>{
+      if (user && event.key === keyFor(user.id)) onProgress(snapshot(),false);
+    });
+    renderAccount();
+    if (read(storageKey,null) || /(?:access_token|refresh_token)=/.test(location.hash)) {
+      start().catch(()=>setStatus('暫時連不上登入服務。'));
+    }
+    return {snapshot,commit};
+  }
+
+  window.ExamProgress = {apply,create};
+})();
