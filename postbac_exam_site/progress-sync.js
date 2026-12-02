@@ -5,6 +5,7 @@
   const sdkUrl = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js';
   const sdkIntegrity = 'sha384-A97u3Qnt9GZHURO9YJZRe7VQgGUeFzcv6I1oIGnUTxQrCxnpQMwR0/G8F2zt9abZ';
   const storageKey = 'postbac_exam_supabase_auth';
+  const siteUrl = 'https://wenwen102022025-sys.github.io/postbac-exam-bank/postbac_exam_site/';
 
   function apply(progress, {kind, questionId, data = {}}) {
     if (kind === 'retry-all') {
@@ -34,10 +35,13 @@
     const el = id => document.getElementById(id);
     const modal = el('account-dialog');
     const status = el('sync-status');
+    const authForm = el('account-login');
+    const authPassword = el('account-pass');
+    const authMessage = el('account-message');
     const setStatus = value => { status.textContent = value; };
     const keyFor = id => `${guestKey}_account_${id}`;
     const accountState = id => read(keyFor(id), {base: {}, pending: []});
-    let user = null, client, loading, timer, running = false, setupPassword = false;
+    let user = null, client, loading, timer, running = false, setupPassword = false, registering = false;
 
     function snapshot() {
       if (!user) return read(guestKey, {});
@@ -143,8 +147,14 @@
 
     function renderAccount() {
       el('account-open').textContent = user ? '雲端帳戶' : '登入同步';
+      el('account-signup-open').hidden = !!user;
       el('account-email-view').textContent = user?.email || '';
-      el('account-login').hidden = !!user;
+      authForm.hidden = !!user;
+      el('account-login-submit').textContent = registering ? '建立帳戶' : '登入';
+      el('account-switch').textContent = registering ? '已有帳戶，返回登入' : '還沒有帳戶？註冊';
+      authPassword.autocomplete = registering ? 'new-password' : 'current-password';
+      if (registering) authPassword.minLength = 8;
+      else authPassword.removeAttribute('minlength');
       el('account-signed-in').hidden = !user || setupPassword;
       el('account-password').hidden = !user || !setupPassword;
       el('account-import').hidden = !user || accountState(user.id).imported || !Object.keys(read(guestKey,{})).length;
@@ -189,7 +199,16 @@
       return loading;
     }
 
-    el('account-open').onclick = () => { el('account-message').textContent = ''; renderAccount(); modal.showModal(); };
+    function showAuthForm(signup) {
+      registering = signup;
+      authPassword.value = '';
+      authMessage.textContent = '';
+      renderAccount();
+      if (!modal.open) modal.showModal();
+    }
+    el('account-open').onclick = () => showAuthForm(false);
+    el('account-signup-open').onclick = () => showAuthForm(true);
+    el('account-switch').onclick = () => showAuthForm(!registering);
     el('account-close').onclick = () => modal.close();
     el('account-set-password').onclick = () => {
       setupPassword = true;
@@ -201,21 +220,41 @@
       el('account-password').reset();
       renderAccount();
     };
-    el('account-login').onsubmit = async event => {
+    authForm.onsubmit = async event => {
       event.preventDefault();
-      const message = el('account-message');
       const button = el('account-login-submit');
+      const modeSwitch = el('account-switch');
+      const signup = registering;
+      const credentials = {email:el('account-email').value.trim(),password:authPassword.value};
       button.disabled = true;
-      message.textContent = '登入中…';
+      modeSwitch.disabled = true;
+      authMessage.textContent = signup ? '正在建立帳戶…' : '登入中…';
       try {
         await start();
-        const {error} = await client.auth.signInWithPassword({email:el('account-email').value.trim(),password:el('account-pass').value});
+        const {data,error} = signup
+          ? await client.auth.signUp({...credentials,options:{emailRedirectTo:siteUrl}})
+          : await client.auth.signInWithPassword(credentials);
         if (error) throw error;
-        el('account-login').reset();
-        message.textContent = '已登入。';
-      } catch {
-        message.textContent = '登入失敗。請確認帳戶已啟用、電子郵件和密碼正確，並檢查連線。';
-      } finally { button.disabled = false; }
+        if (signup && !data.session) {
+          showAuthForm(false);
+          authMessage.textContent = '請到信箱開啟確認連結，再回來登入。也可以檢查垃圾郵件。';
+        } else {
+          authForm.reset();
+          authMessage.textContent = signup ? '已註冊並登入。' : '已登入。';
+        }
+      } catch (error) {
+        const messages = {
+          email_address_not_authorized: '目前寄信服務尚未開放這個信箱，請聯絡題庫管理者。',
+          over_email_send_rate_limit: '確認信暫時達到寄送上限，請稍後再試。',
+          signup_disabled: '目前暫停開放註冊，請聯絡題庫管理者。',
+          weak_password: '這個密碼不符合要求，請改用更長且不容易猜到的密碼。',
+          email_not_confirmed: '請先到信箱點擊確認連結，再回來登入。',
+          user_already_exists: '這個信箱已註冊，請切換到登入。',
+        };
+        authMessage.textContent = messages[error.code] || (signup
+          ? '暫時無法完成註冊。請檢查電子郵件與連線，稍後再試。'
+          : '登入失敗。請確認電子郵件和密碼正確，並檢查連線。');
+      } finally { button.disabled = modeSwitch.disabled = false; }
     };
     el('account-password').onsubmit = async event => {
       event.preventDefault();
