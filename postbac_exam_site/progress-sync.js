@@ -6,6 +6,7 @@
   const sdkIntegrity = 'sha384-A97u3Qnt9GZHURO9YJZRe7VQgGUeFzcv6I1oIGnUTxQrCxnpQMwR0/G8F2zt9abZ';
   const storageKey = 'postbac_exam_supabase_auth';
   const siteUrl = 'https://wenwen102022025-sys.github.io/postbac-exam-bank/postbac_exam_site/';
+  const refreshInterval = 15000;
 
   function apply(progress, {kind, questionId, data = {}}) {
     if (kind === 'retry-all') {
@@ -38,10 +39,14 @@
     const authForm = el('account-login');
     const authPassword = el('account-pass');
     const authMessage = el('account-message');
-    const setStatus = value => { status.textContent = value; };
+    const setStatus = value => {
+      status.textContent = value;
+      el('account-sync-status').textContent = user ? value : '';
+    };
     const keyFor = id => `${guestKey}_account_${id}`;
     const accountState = id => read(keyFor(id), {base: {}, pending: []});
     let user = null, client, loading, timer, running = false, setupPassword = false, registering = false;
+    let writeReady = false, setupRequired = false;
 
     function snapshot() {
       if (!user) return read(guestKey, {});
@@ -111,13 +116,18 @@
         const synchronize = async () => {
           if (user?.id !== id) return;
           const pending = accountState(id).pending;
-          for (let index=0; index<pending.length; index+=100) {
+          // Check the write endpoint on login, even if this device has no changes to send.
+          const queueLength = pending.length || Number(!writeReady);
+          for (let index=0; index<queueLength; index+=100) {
             if (user?.id !== id) return;
             const {error} = await client.rpc('apply_question_progress',{
               expected_user: id, operations: pending.slice(index,index+100)
             });
             if (error) throw error;
           }
+          if (user?.id !== id) return;
+          writeReady = true;
+          setupRequired = false;
           const base = await pull(id);
           if (user?.id !== id) return;
           const sent = new Set(pending.map(op => op.id));
@@ -134,9 +144,13 @@
         else await synchronize();
       } catch (error) {
         if (user?.id === id) {
-          const setupError = ['PGRST202','PGRST205','42501','42P01'].includes(error.code);
-          setStatus(setupError ? '雲端權限或資料表尚未設定，已保留此裝置的紀錄。' : '同步暫未完成，已保留此裝置的紀錄。');
-          if (!setupError) retry = 15000;
+          setupRequired = ['PGRST202','PGRST205','42501','42P01'].includes(error.code);
+          if (setupRequired) writeReady = false;
+          const message = error.code === 'PGRST202' ? 'Supabase 尚未啟用同步寫入，紀錄仍保留在此裝置。'
+            : setupRequired ? '雲端權限或資料表尚未設定，已保留此裝置的紀錄。'
+            : '同步暫未完成，已保留此裝置的紀錄。';
+          setStatus(message);
+          if (!setupRequired) retry = refreshInterval;
         }
       } finally {
         running = false;
@@ -164,6 +178,7 @@
       const next = session?.user || null;
       const changed = next?.id !== user?.id;
       user = next;
+      if (changed) writeReady = setupRequired = false;
       if (!user) setupPassword = false;
       renderAccount();
       if (changed) onProgress(snapshot(),true);
@@ -285,6 +300,12 @@
     };
     window.addEventListener('online',()=>schedule(0));
     window.addEventListener('focus',()=>schedule(200));
+    document.addEventListener('visibilitychange',()=>{
+      if (!document.hidden) schedule(0);
+    });
+    setInterval(()=>{
+      if (user && !document.hidden && navigator.onLine && !setupRequired) schedule(0);
+    },refreshInterval);
     window.addEventListener('storage',event=>{
       if (user && event.key === keyFor(user.id)) onProgress(snapshot(),false);
     });
