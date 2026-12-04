@@ -13,7 +13,9 @@
   const app = $('app'), controls = $('controls'), dialog = $('relatedDialog');
   const key = 'postbac_exam_progress_v1';
   const read = (name, fallback) => { try { return JSON.parse(localStorage.getItem(name)) ?? fallback; } catch { return fallback; } };
-  const write = (name, value) => { try { localStorage.setItem(name, JSON.stringify(value)); } catch {} };
+  const write = (name, value) => {
+    try { localStorage.setItem(name, JSON.stringify(value)); return true; } catch { return false; }
+  };
   let progress = read(key, {});
   let cloud;
   const drafts = new Map();
@@ -27,6 +29,8 @@
     && Object.values(q.options).every(v=>String(v ?? '').trim())
     && (!q.possibleImageMissing || notes[q.id]?.imageChecked);
   const topic = q => notes[q.id]?.topic || '待標註觀念';
+  const examRecordKey = /^exam:[0-9a-f-]{36}$/;
+  const formatDate = new Intl.DateTimeFormat('zh-TW', {dateStyle:'medium',timeStyle:'medium'});
   for (const field of ['year','school','subject']) $(field).insertAdjacentHTML('beforeend', listOptions(field));
   const theme = read('postbac_exam_theme', 'tea');
   $('theme').value = ['tea','dark','light'].includes(theme) ? theme : 'tea';
@@ -38,13 +42,19 @@
 
   function practiceSnapshot() { return cloud ? cloud.snapshot() : read(key,progress); }
   function commit(operations) {
-    if (cloud) progress = cloud.commit(operations);
+    if (cloud) {
+      const next = cloud.commit(operations);
+      if (!next) return false;
+      progress = next;
+    }
     else {
-      progress = practiceSnapshot();
-      operations.forEach(op => window.ExamProgress.apply(progress,op));
-      write(key,progress);
+      const next = practiceSnapshot();
+      operations.forEach(op => window.ExamProgress.apply(next,op));
+      if (!write(key,next)) return false;
+      progress = next;
     }
     if (dialog.open) modalProgressChanged = true;
+    return true;
   }
   function update(id, values) {
     const old = practiceSnapshot()[id] || {};
@@ -113,7 +123,7 @@
         <button class="small" data-do="explain">${written ? (explain?'收合自評指引':'顯示自評指引') : (explain?'收合詳解':'顯示詳解')}</button>
         ${showFlags && p.wrong ? '<button class="small danger" data-do="clearWrong">已理解，移出錯題</button>' : ''}
         ${showFlags && p.favorite ? '<button class="small" data-do="clearFavorite">移出收藏</button>' : ''}</div>
-        ${revealed ? `<div class="answer open" role="status">原卷答案 <b>${html(q.answer || '待核')}</b>${state.graded ? (choice===q.answer?' · 答對':' · 答錯') : ''}${n.answerNote ? `<br>${html(n.answerNote)}` : ''}</div>` : ''}
+        ${revealed ? `<div class="answer open" role="status">${reviewing && result.historical ? '交卷時正解' : '原卷答案'} <b>${html(q.answer || '待核')}</b>${state.graded ? (choice===q.answer?' · 答對':' · 答錯') : ''}${reviewing ? ` · 你的答案 <b>${html(choice)}</b>` : ''}${n.answerNote ? `<br>${html(n.answerNote)}` : ''}</div>` : ''}
         ${explain ? `<div class="explanation open"><div class="note">${html(n.explanation || q.explanation || '這題的詳解仍在編寫中。')}</div>
         ${n.reference ? `<p><a class="source-reference" href="${html(n.reference[1])}" target="_blank" rel="noopener">${html(n.reference[0])}</a></p>` : ''}
         ${q.sourcePage || n.sourcePage ? `<p><a class="source-reference" href="../${source}#page=${Number(q.sourcePage || n.sourcePage)}" target="_blank" rel="noopener">對照原題 PDF 第 ${Number(q.sourcePage || n.sourcePage)} 頁</a></p>` : ''}
@@ -157,7 +167,7 @@
     app.innerHTML = `<section class="setup"><h2>考試模式</h2><div class="setup-grid">
       ${[['year','年度'],['school','學校'],['subject','科目']].map(([field,label]) => `<label>${label}<select id="exam-${field}"><option value="">全部</option>${listOptions(field)}</select></label>`).join('')}
       <label>題數<select id="exam-count"><option>20</option><option>50</option><option>100</option><option value="all">全部</option></select></label></div>
-      <p id="available" aria-live="polite"></p><div class="actions"><button id="start" class="primary">開始考試</button><button id="preview" class="small">預覽交卷結果</button></div></section>`;
+      <p id="available" aria-live="polite"></p><div class="actions"><button id="start" class="primary">開始考試</button><button id="preview" class="small">預覽交卷結果</button><button data-exam-action="list" class="small">考試紀錄</button></div></section>`;
     const matches = q => ['year','school','subject'].every(f => !$('exam-'+f).value || q[f] === $('exam-'+f).value);
     const pool = () => questions.filter(q => usable(q) && matches(q));
     function availability() {
@@ -170,13 +180,16 @@
     availability();
     $('start').onclick = () => {
       const selected = pool(), count = $('exam-count').value;
+      const scope = Object.fromEntries(['year','school','subject'].map(field=>[field,$('exam-'+field).value]));
       if (count !== 'all') {
         for (let i=selected.length-1;i>0;i--) {
           const j = Math.floor(Math.random()*(i+1));
           [selected[i],selected[j]] = [selected[j],selected[i]];
         }
       }
-      exam = {questions: count === 'all' ? selected : selected.slice(0, Number(count)), answers: {}, elapsed: 0, since: Date.now()};
+      const startedAt = Date.now();
+      exam = {id:'exam:'+crypto.randomUUID(), startedAt, scope,
+        questions: count === 'all' ? selected : selected.slice(0, Number(count)), answers: {}, elapsed: 0, since: startedAt};
       renderExam();
     };
     $('preview').onclick = () => {
@@ -195,7 +208,7 @@
   function renderExam() {
     app.innerHTML = `<section class="exam-head"><h2>模擬考</h2><div class="actions"><output id="clock">${clock(elapsed())}</output><button id="pause" class="small">暫停計時</button><button id="reset" class="small">計時歸零</button></div></section>
       ${exam.questions.map(q => renderCard(q,'exam')).join('')}
-      <div class="submitbar"><span id="answered"></span><button id="finish" class="primary">交卷並計分</button></div>`;
+      <div class="submitbar"><span id="answered"></span><span id="exam-save-status" role="status"></span><button id="finish" class="primary">交卷並計分</button></div>`;
     examStatus();
     $('pause').onclick = () => {
       if (exam.since === null) exam.since = Date.now();
@@ -205,9 +218,21 @@
     $('reset').onclick = () => { exam.elapsed = 0; if (exam.since !== null) exam.since = Date.now(); $('clock').textContent = '00:00'; };
     $('finish').onclick = () => {
       if (Object.keys(exam.answers).length !== exam.questions.length || !confirm('確定交卷？')) return;
-      commit(exam.questions.map(q=>scoreOperation(q,exam.answers[q.id])));
+      const entries = exam.questions.map(q=>({id:q.id, label:labelled(q), topic:topic(q),
+        choice:exam.answers[q.id], answer:q.answer, uncertain:!!progress[q.id]?.uncertain}));
+      const correctCount = entries.filter(entry=>entry.choice===entry.answer).length;
+      const record = {
+        startedAt: exam.startedAt, submittedAt: Date.now(), elapsed: elapsed(), scope: exam.scope,
+        correctCount, score:Number((100*correctCount/entries.length).toFixed(1)), questions:entries,
+      };
+      const operations = exam.questions.map(q=>scoreOperation(q,exam.answers[q.id]));
+      operations.push({kind:'patch',questionId:exam.id,data:{examRecord:record}});
+      if (!commit(operations)) {
+        $('exam-save-status').textContent = '瀏覽器無法儲存考試紀錄。答案仍在這一頁，請騰出儲存空間後再交卷。';
+        return;
+      }
       for (const q of exam.questions) drafts.delete(q.id);
-      result = {...exam, elapsed: elapsed(), states: {}};
+      result = {id:exam.id, record, questions:exam.questions, answers:exam.answers, elapsed:record.elapsed, states:{}};
       exam = null;
       reviewFilter = 'all';
       renderResult();
@@ -222,28 +247,87 @@
   setInterval(() => { if (exam && $('clock')) $('clock').textContent = clock(elapsed()); },250);
 
   function renderResult() {
+    const entries = result.record?.questions;
+    const saved = entries ? new Map(entries.map(entry=>[entry.id,entry])) : null;
     const wrong = result.questions.filter(q => result.answers[q.id] !== q.answer);
-    const uncertain = result.questions.filter(q => progress[q.id]?.uncertain);
+    const uncertain = result.questions.filter(q => saved ? saved.get(q.id)?.uncertain : progress[q.id]?.uncertain);
     const groups = new Map();
     for (const q of result.questions) {
-      const label = notes[q.id]?.topic || `${q.subject}（觀念待標註）`;
+      const label = saved?.get(q.id)?.topic || notes[q.id]?.topic || `${q.subject}（觀念待標註）`;
       if (!groups.has(label)) groups.set(label, []);
       groups.get(label).push(q);
     }
     const rows = [...groups].map(([label, group]) => ({label, total:group.length, misses: group.filter(q => wrong.includes(q))})).filter(row => row.misses.length).sort((a,b) => b.misses.length/b.total-a.misses.length/a.total);
     const visible = reviewFilter === 'wrong' ? wrong : reviewFilter === 'uncertain' ? uncertain : result.questions;
-    app.innerHTML = `<section class="result"><h2>${result.preview?'交卷結果預覽':'考試結果'}</h2>
+    app.innerHTML = `<section class="result"><h2>${result.preview?'交卷結果預覽':result.historical?'歷次考試結果':'考試結果'}</h2>
+      ${result.record ? `<p>開始 ${html(formatDate.format(result.record.startedAt))} · 交卷 ${html(formatDate.format(result.record.submittedAt))}</p>` : ''}
       <p class="score">${((1-wrong.length/result.questions.length)*100).toFixed(1)} 分</p>
       <p>答對 ${result.questions.length-wrong.length} / ${result.questions.length} · 作答時間 ${clock(result.elapsed)} · 不確定 ${uncertain.length} 題</p>
       ${result.preview?'<p>以下為示範成績，未計入練習紀錄。</p>':''}
       <h3>錯題觀念</h3>
       ${rows.length ? `<ul>${rows.map(r => `<li>${html(r.label)} · 答錯 ${r.misses.length} / ${r.total} · ${html(r.misses.map(labelled).join('、'))}</li>`).join('')}</ul>` : '<p>本次全數答對。</p>'}
-      <div class="actions"><button id="reviewAll" class="small">全部</button><button id="reviewWrong" class="small">錯題（${wrong.length}）</button><button id="reviewUncertain" class="small">不確定（${uncertain.length}）</button><button id="again" class="primary">返回考試設定</button></div></section>
-      ${visible.map(q => renderCard(q,'result')).join('') || '<p>沒有符合條件的題目。</p>'}`;
-    $('again').onclick = () => { result = null; setup(); window.scrollTo(0,0); };
+      <div class="actions"><button id="reviewAll" class="small">全部</button><button id="reviewWrong" class="small">錯題（${wrong.length}）</button><button id="reviewUncertain" class="small">不確定（${uncertain.length}）</button><button id="again" class="primary">${result.historical?'返回考試紀錄':'返回考試設定'}</button>
+      ${result.record ? `<button data-exam-action="${result.historical?'download':'list'}" data-record-id="${html(result.id)}" class="small">${result.historical?'下載紀錄':'考試紀錄'}</button>` : ''}</div></section>
+      ${visible.map(q=>renderCard(q,'result')).join('') || '<p>沒有符合條件的題目。</p>'}`;
+    $('again').onclick = () => {
+      const historical = result.historical;
+      result = null;
+      if (historical) showExamHistory();
+      else setup();
+      window.scrollTo(0,0);
+    };
     for (const [id, filter] of [['reviewAll','all'],['reviewWrong','wrong'],['reviewUncertain','uncertain']]) {
       $(id).setAttribute('aria-pressed', reviewFilter === filter);
       $(id).onclick = () => { reviewFilter = filter; renderResult(); };
+    }
+  }
+  function showExamHistory() {
+    result = null;
+    const records = Object.entries(progress).filter(([id,row])=>examRecordKey.test(id) && row.examRecord)
+      .sort(([,a],[,b])=>b.examRecord.submittedAt-a.examRecord.submittedAt);
+    app.innerHTML = `<section class="setup" id="exam-history"><h2>考試紀錄</h2><div class="actions"><button class="small" data-exam-action="setup">返回考試設定</button></div>
+      ${records.length ? `<ul class="exam-history">${records.map(([id,{examRecord:r}])=>{
+        const scope=[r.scope.year && `${r.scope.year} 年`,r.scope.school,r.scope.subject].filter(Boolean).join(' · ') || '全題庫';
+        return `<li><strong>${html(formatDate.format(r.submittedAt))}</strong><div>${html(scope)} · ${r.score.toFixed(1)} 分 · ${r.correctCount} / ${r.questions.length} 題答對 · ${clock(r.elapsed)}</div>
+          <div class="actions"><button data-exam-action="view" data-record-id="${html(id)}" class="small">查看作答</button>
+          <button data-exam-action="download" data-record-id="${html(id)}" class="small">下載紀錄</button>
+          <button data-exam-action="delete" data-record-id="${html(id)}" class="small danger">刪除</button></div></li>`;
+      }).join('')}</ul>` : '<p>交卷後，考試紀錄會出現在這裡。</p>'}</section>`;
+  }
+  function examHistoryAction({examAction,recordId}) {
+    if (examAction === 'list' || examAction === 'setup') {
+      if (examAction === 'list') showExamHistory(); else setup();
+      window.scrollTo(0,0);
+      return;
+    }
+    const record = progress[recordId]?.examRecord;
+    if (!record) return;
+    if (examAction === 'view') {
+      result = {id:recordId,record,historical:true,elapsed:record.elapsed,states:{},
+        questions:record.questions.map(entry=>{
+          const [year,school,subject,number] = entry.id.split('-');
+          const q = byId.get(entry.id) || {id:entry.id,year,school,subject,number:Number(number),
+            sourceFile:'',stem:'此題已移出題庫，仍可查看當時的作答結果。',options:{}};
+          return {...q,answer:entry.answer};
+        }),
+        answers:Object.fromEntries(record.questions.map(entry=>[entry.id,entry.choice]))};
+      reviewFilter = 'all';
+      renderResult();
+      window.scrollTo(0,0);
+    }
+    if (examAction === 'download') {
+      const contents = JSON.stringify({...record,id:recordId,
+        startedAt:new Date(record.startedAt).toISOString(),submittedAt:new Date(record.submittedAt).toISOString()},null,2);
+      const url = URL.createObjectURL(new Blob([contents],{type:'application/json'}));
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `考試紀錄-${new Intl.DateTimeFormat('sv-SE').format(record.submittedAt)}-${recordId.slice(5,13)}.json`;
+      link.click();
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+    }
+    if (examAction === 'delete' && confirm('確定刪除這次考試紀錄？逐題的累計作答次數會保留。')) {
+      if (commit([{kind:'patch',questionId:recordId,data:{examRecord:null}}])) showExamHistory();
+      else alert('目前無法儲存刪除動作，原紀錄仍保留。');
     }
   }
   function popup(id, origin) {
@@ -262,7 +346,10 @@
     const button = event.target.closest('[data-do]');
     const article = button?.closest('[data-id]');
     if (!article) return;
-    const q = byId.get(article.dataset.id), action = button.dataset.do, state = stateFor(q,mode);
+    const id = article.dataset.id;
+    const q = mode === 'result' ? result?.questions.find(question=>question.id===id) : byId.get(id);
+    if (!q) return;
+    const action = button.dataset.do, state = stateFor(q,mode);
     const passageOpen = !!article.querySelector?.('.passage')?.open;
     if (action === 'related') { popup(button.dataset.target,{id:q.id,target:button.dataset.target}); return; }
     if (action === 'pick') {
@@ -303,7 +390,11 @@
     const buttons = [...next.querySelectorAll('[data-do]')];
     (buttons.find(b => b.dataset.do === action && b.dataset.option === button.dataset.option) || buttons[0])?.focus({preventScroll:true});
   }
-  app.onclick = event => actions(event,view==='bank'?'bank':exam?'exam':'result');
+  app.onclick = event => {
+    const historyButton = event.target.closest('[data-exam-action]');
+    if (historyButton?.dataset.examAction) examHistoryAction(historyButton.dataset);
+    else actions(event,view==='bank'?'bank':exam?'exam':'result');
+  };
   function saveWritten(event) {
     if (!event.target.matches('[data-written]')) return;
     update(event.target.closest('[data-id]').dataset.id,{writtenDraft:event.target.value});
@@ -356,7 +447,7 @@
   };
   $('top').onclick = () => window.scrollTo({top:0,behavior:'smooth'});
   bank();
-  if (window.addEventListener) cloud = window.ExamProgress.create({guestKey:key,read,knownQuestion:id=>byId.has(id),
+  if (window.addEventListener) cloud = window.ExamProgress.create({guestKey:key,read,knownQuestion:id=>byId.has(id) || examRecordKey.test(id),
     onProgress(next, switched) {
       const old = progress;
       progress = next;
@@ -374,6 +465,7 @@
         }
         if (dialog.open) modalProgressChanged = true;
         else if (view === 'bank' && !document.activeElement?.matches('[data-written]')) bank(true);
+        else if (view === 'exam' && $('exam-history')) showExamHistory();
       }
     }
   });

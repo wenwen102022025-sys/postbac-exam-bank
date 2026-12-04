@@ -26,6 +26,9 @@ body { background:radial-gradient(circle at 50% -10%,var(--glow),transparent 34r
 .question-image { display:block; max-width:100%; height:auto; border-radius:5px; margin:10px 0 15px; background:white; }
 .result { margin-bottom:16px; }
 .score { font-size:2rem; font-weight:700; margin:.2em 0; }
+.exam-history { list-style:none; margin:12px 0 0; padding:0; }
+.exam-history li { border-top:1px solid var(--line); padding:12px 0; }
+.exam-history .actions { margin:8px 0 0; }
 #clock { font-variant-numeric:tabular-nums; font-weight:700; }
 .exam-head { flex-wrap:wrap; }
 .exam-head .actions { margin:0; }

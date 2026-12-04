@@ -70,8 +70,7 @@
       if (!user) {
         const next = snapshot();
         ops.forEach(op => apply(next,op));
-        writeProgress(guestKey,next);
-        return next;
+        return writeProgress(guestKey,next) ? next : null;
       }
       const id = user.id;
       const state = accountState(id);
@@ -90,7 +89,7 @@
         schedule();
         return snapshot();
       }
-      return snapshot();
+      return null;
     }
 
     async function pull(id) {
@@ -296,7 +295,10 @@
       if (!user || accountState(user.id).imported || !confirm(`將此瀏覽器的本機練習紀錄合併到 ${user.email}？`)) return;
       const ops = Object.entries(read(guestKey,{})).filter(([id])=>knownQuestion(id))
         .map(([questionId,data])=>({kind:'import',questionId,data}));
-      if (ops.length) onProgress(commit(ops,true),false);
+      if (ops.length) {
+        const next = commit(ops,true);
+        if (next) onProgress(next,false);
+      }
     };
     window.addEventListener('online',()=>schedule(0));
     window.addEventListener('focus',()=>schedule(200));
