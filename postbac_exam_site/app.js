@@ -17,7 +17,7 @@
   let progress = read(key, {});
   let cloud;
   const drafts = new Map();
-  let view = 'bank', exam = null, result = null, reviewFilter = 'all', page = 0, modalState;
+  let view = 'bank', exam = null, result = null, reviewFilter = 'all', page = 0, modalState, modalOrigin, modalProgressChanged = false;
   const html = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const listOptions = field => [...new Set(questions.map(q => q[field]))].sort().map(v => `<option>${html(v)}</option>`).join('');
   const labelled = q => `${q.year} ${q.school} ${q.subject} ${q.type === 'written' ? q.section : '第 '+q.number+' 題'}`;
@@ -44,6 +44,7 @@
       operations.forEach(op => window.ExamProgress.apply(progress,op));
       write(key,progress);
     }
+    if (dialog.open) modalProgressChanged = true;
   }
   function update(id, values) {
     const old = practiceSnapshot()[id] || {};
@@ -73,10 +74,11 @@
   }
   function card(q, mode, state = {}) {
     const n = notes[q.id] || {}, p = progress[q.id] || {};
-    const taking = mode === 'exam', reviewing = mode === 'result', popup = mode === 'popup';
+    const taking = mode === 'exam', reviewing = mode === 'result';
+    const practicing = mode === 'bank' || mode === 'popup';
     const written = q.type === 'written';
-    const showFlags = !popup && !(reviewing && result.preview);
-    const showCounts = mode === 'bank' && !written;
+    const showFlags = !(reviewing && result.preview);
+    const showCounts = practicing && !written;
     const {choice, revealed = false, explain = false} = state;
     const attempts = p.attempts || 0, correct = p.correctCount || 0;
     const flagged = q.possibleImageMissing && !n.imageChecked;
@@ -96,7 +98,7 @@
       ${flagged || q.incomplete ? `<p class="notice">請對照<a href="../${source}" target="_blank" rel="noopener">原題 PDF</a>確認題文與圖示。</p>` : ''}
       ${q.multiple ? '<p class="tag">複選題 · 選出所有正確選項</p>' : ''}
       ${written ? `<p class="tag">${q.points ? `原卷 ${html(q.points)} 分 · ` : ''}作答後可開啟自評指引</p>
-        ${mode === 'bank' ? `<label class="written">我的作答<textarea rows="9" data-written>\n${html(p.writtenDraft)}</textarea></label>` : ''}` :
+        ${practicing ? `<label class="written">我的作答<textarea rows="9" data-written>\n${html(p.writtenDraft)}</textarea></label>` : ''}` :
         `<div class="options">${letters(q).map(k => {
         const selected = (choice || '').includes(k);
         const correct = revealed && !!q.answer?.includes(k);
@@ -105,8 +107,8 @@
         return `<button class="option ${selected?'selected':''} ${correct?'correct':''} ${wrong?'wrong':''}" data-do="pick" data-option="${k}" aria-pressed="${selected}" ${reviewing?'disabled':''}><span class="letter">${k}</span><span>${html(option)}${correct?' <strong class="verdict">✓ 正解</strong>':wrong?' <strong class="verdict">✕ 你的答案</strong>':''}</span></button>`;
       }).join('')}</div>`}
       ${taking ? '' : `<div class="actions">
-        ${!reviewing && !popup && usable(q) ? '<button class="primary" data-do="submit">送出答案</button>' : ''}
-        ${mode === 'bank' && !written && (choice || revealed || explain || p.gradedAnswer) ? '<button class="small" data-do="retry">重新作答</button>' : ''}
+        ${practicing && usable(q) ? '<button class="primary" data-do="submit">送出答案</button>' : ''}
+        ${practicing && !written && (choice || revealed || explain || (mode === 'bank' && p.gradedAnswer)) ? '<button class="small" data-do="retry">重新作答</button>' : ''}
         ${written?'':`<button class="small" data-do="answer">${revealed?'收合答案':'顯示答案'}</button>`}
         <button class="small" data-do="explain">${written ? (explain?'收合自評指引':'顯示自評指引') : (explain?'收合詳解':'顯示詳解')}</button>
         ${showFlags && p.wrong ? '<button class="small danger" data-do="clearWrong">已理解，移出錯題</button>' : ''}
@@ -129,7 +131,10 @@
     return drafts.get(q.id);
   }
   function renderCard(q, mode) { return card(q, mode, stateFor(q, mode)); }
-  function bank() {
+  function bank(preservePassages = false) {
+    const openPassages = new Set(preservePassages
+      ? Array.from(app.querySelectorAll?.('.passage[open]') || [], element => element.closest('[data-id]').dataset.id)
+      : []);
     const year = $('year').value, school = $('school').value, subject = $('subject').value;
     const term = $('search').value.trim().toLowerCase(), filter = $('mode').value;
     let visible = questions.filter(q => {
@@ -142,7 +147,7 @@
     const pages = Math.max(1, Math.ceil(visible.length / 30));
     page = Math.min(page, pages - 1);
     app.innerHTML = `<div class="summary"><span>符合 ${visible.length} 題 · 第 ${page+1} / ${pages} 頁</span><span id="bank-progress" aria-live="polite"></span></div>
-      ${visible.slice(page*30,page*30+30).map(q => renderCard(q,'bank')).join('') || '<p>沒有符合條件的題目。</p>'}
+      ${visible.slice(page*30,page*30+30).map(q => card(q,'bank',{...stateFor(q,'bank'),passageOpen:openPassages.has(q.id)})).join('') || '<p>沒有符合條件的題目。</p>'}
       <div class="actions"><button class="small" id="prev" ${page===0?'disabled':''}>上一頁</button><button class="small" id="next" ${page+1>=pages?'disabled':''}>下一頁</button></div>`;
     updateBankProgress();
     $('prev').onclick = () => { page--; bank(); window.scrollTo(0,0); };
@@ -241,9 +246,13 @@
       $(id).onclick = () => { reviewFilter = filter; renderResult(); };
     }
   }
-  function popup(id) {
+  function popup(id, origin) {
     const q = byId.get(id);
     if (!q) return;
+    if (!dialog.open) {
+      modalOrigin = origin;
+      modalProgressChanged = false;
+    }
     modalState = {};
     $('relatedContent').innerHTML = renderCard(q,'popup');
     if (!dialog.open) dialog.showModal();
@@ -255,7 +264,7 @@
     if (!article) return;
     const q = byId.get(article.dataset.id), action = button.dataset.do, state = stateFor(q,mode);
     const passageOpen = !!article.querySelector?.('.passage')?.open;
-    if (action === 'related') { popup(button.dataset.target); return; }
+    if (action === 'related') { popup(button.dataset.target,{id:q.id,target:button.dataset.target}); return; }
     if (action === 'pick') {
       const key = button.dataset.option;
       const previous = state.choice || '';
@@ -278,6 +287,7 @@
       drafts.delete(q.id);
       updateBankProgress();
     }
+    if (action === 'retry' && mode === 'popup') modalState = {};
     if (action === 'answer') state.revealed = !state.revealed;
     if (action === 'explain') state.explain = !state.explain;
     if (action === 'uncertain') update(q.id,old=>({uncertain:!old.uncertain}));
@@ -294,14 +304,27 @@
     (buttons.find(b => b.dataset.do === action && b.dataset.option === button.dataset.option) || buttons[0])?.focus({preventScroll:true});
   }
   app.onclick = event => actions(event,view==='bank'?'bank':exam?'exam':'result');
-  app.oninput = event => {
-    if (view !== 'bank' || !event.target.matches('[data-written]')) return;
+  function saveWritten(event) {
+    if (!event.target.matches('[data-written]')) return;
     update(event.target.closest('[data-id]').dataset.id,{writtenDraft:event.target.value});
-    updateBankProgress();
-  };
+    if (view === 'bank' && !dialog.open) updateBankProgress();
+  }
+  app.oninput = event => { if (view === 'bank') saveWritten(event); };
   $('relatedContent').onclick = event => actions(event,'popup');
+  $('relatedContent').oninput = saveWritten;
   $('closeRelated').onclick = () => dialog.close();
   dialog.onclick = event => { if (event.target === dialog) dialog.close(); };
+  dialog.onclose = () => {
+    if (dialog.open) return;
+    if (modalProgressChanged && view === 'bank') {
+      bank(true);
+      Array.from(app.querySelectorAll?.('[data-do="related"]') || [])
+        .find(button=>button.dataset.target===modalOrigin?.target && button.closest('[data-id]').dataset.id===modalOrigin?.id)
+        ?.focus({preventScroll:true});
+    }
+    modalOrigin = undefined;
+    modalProgressChanged = false;
+  };
   function showReport() {
     const images = new Set(questions.flatMap(q=>[...(q.originalImages||[]),...(notes[q.id]?.passageImages||[]),notes[q.id]?.image].filter(Boolean)));
     app.innerHTML = `<section class="report"><h2>匯入狀態</h2><p>已撰寫詳解 ${questions.filter(q=>notes[q.id]?.explanation).length} / ${questions.length} 題 · 原卷裁圖 ${images.size} 張 · 可能缺圖待查 ${questions.filter(q=>q.possibleImageMissing&&!notes[q.id]?.imageChecked).length} 題</p>
@@ -349,7 +372,8 @@
         for (const [id,draft] of drafts) {
           if (old[id]?.gradedAnswer !== next[id]?.gradedAnswer && (draft.graded || !draft.choice)) drafts.delete(id);
         }
-        if (view === 'bank' && !document.activeElement?.matches('[data-written]')) bank();
+        if (dialog.open) modalProgressChanged = true;
+        else if (view === 'bank' && !document.activeElement?.matches('[data-written]')) bank(true);
       }
     }
   });
